@@ -107,7 +107,7 @@ import { useRoute, useRouter } from "vue-router";
 import { NDrawer, NDrawerContent, NDropdown, NIcon, type DropdownOption } from "naive-ui";
 import {
   ChevronBackOutline, ChevronForwardOutline,
-  LogOutOutline, PersonOutline, SettingsOutline, ShieldCheckmarkOutline,
+  LogOutOutline, PersonOutline, SettingsOutline, ShieldCheckmarkOutline, WalletOutline,
 } from "@vicons/ionicons5";
 import SiderNav from "./SiderNav.vue";
 import MobileTabBar from "../components/MobileTabBar.vue";
@@ -234,7 +234,7 @@ const initial = computed(() => {
   return /^[a-z]$/.test(ch) ? ch.toUpperCase() : ch;
 });
 
-/** 右上角统一菜单：设置 / 管理（仅管理员）/ 退出 */
+/** 右上角统一菜单：设置 / 管理（管理员进后台，普通用户进 AI 计费）/ 账号 / 退出 */
 const userMenu = computed<DropdownOption[]>(() => {
   const who = devMode.value ? "开发环境 · DEV" : userName.value;
   const options: DropdownOption[] = [
@@ -243,9 +243,11 @@ const userMenu = computed<DropdownOption[]>(() => {
     { key: "settings", label: "备考", icon: renderIcon(SettingsOutline) },
     { key: "account", label: "账号", icon: renderIcon(PersonOutline) },
   ];
-  if (auth.isAdmin) {
-    options.push({ key: "admin", label: "管理", icon: renderIcon(ShieldCheckmarkOutline) });
-  }
+  options.push(
+    auth.isAdmin
+      ? { key: "admin", label: "管理", icon: renderIcon(ShieldCheckmarkOutline) }
+      : { key: "manage", label: "管理", icon: renderIcon(WalletOutline) },
+  );
   options.push(
     { type: "divider", key: "d2" },
     {
@@ -262,6 +264,7 @@ function onUserMenu(key: string): void {
   if (key === "settings") void router.push("/settings");
   else if (key === "account") void router.push("/account");
   else if (key === "admin") void router.push("/admin");
+  else if (key === "manage") void router.push("/manage");
   else if (key === "logout") logout();
 }
 

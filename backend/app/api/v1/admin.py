@@ -8,6 +8,18 @@ from sqlalchemy.orm import Session
 
 from app.core.deps import require_admin
 from app.db import get_db
+from app.models.budget import AiSession, UsageAlert
+from app.models.extra import CustomSentence, CustomWord
+from app.models.learning import Mastery, Mistake, Plan, Progress
+from app.models.speak import (
+    SpeakDay,
+    SpeakLog,
+    SpeakPlan,
+    SpeakProfile,
+    SpeakReview,
+    SpeakTime,
+)
+from app.models.usage import Usage
 from app.models.user import InviteCode, User
 from app.services import ai_enrich, usage as usage_svc, word_import
 
@@ -15,6 +27,25 @@ router = APIRouter(prefix="/admin", tags=["admin"])
 
 _SECRET_KEYS = {"llm.api_key"}
 _SECRET_JSON_FIELDS = {"api_key", "secret_key"}
+
+# 删除账号时一并清理的用户级数据表（邀请码记录保留用于审计）
+_USER_SCOPED_MODELS = (
+    Mastery,
+    Mistake,
+    Progress,
+    Plan,
+    Usage,
+    UsageAlert,
+    AiSession,
+    CustomWord,
+    CustomSentence,
+    SpeakLog,
+    SpeakDay,
+    SpeakPlan,
+    SpeakTime,
+    SpeakProfile,
+    SpeakReview,
+)
 
 
 class CfgIn(BaseModel):
@@ -130,7 +161,7 @@ def list_codes(
         {
             "code": r.code,
             "used": r.used_by is not None,
-            "used_by": names.get(r.used_by or 0, ""),
+            "used_by": names.get(r.used_by or 0, "已删除账号") if r.used_by else "",
             "used_at": r.used_at.isoformat() if r.used_at else None,
         }
         for r in rows
@@ -185,6 +216,33 @@ def _user_row(db: Session, u: User) -> dict:
         "remaining_milli": st["remaining_milli"],
         "alert_stage": st["alert_stage"],
     }
+
+
+@router.delete("/users/{user_id}")
+def delete_user(
+    user_id: int,
+    admin: User = Depends(require_admin),
+    db: Session = Depends(get_db),
+) -> dict:
+    """删除普通账号及其全部业务数据；管理员账号与当前登录账号不可删除。"""
+    target = db.get(User, user_id)
+    if target is None:
+        raise HTTPException(404, "用户不存在")
+    if target.id == admin.id:
+        raise HTTPException(400, "不能删除当前登录的账号")
+    if target.is_admin:
+        raise HTTPException(400, "不能删除管理员账号")
+
+    username = target.username
+    for model in _USER_SCOPED_MODELS:
+        db.query(model).filter(model.user_id == user_id).delete(synchronize_session=False)
+    # 邀请码保留「已使用」状态（-1 = 原用户已删除），避免 id 复用后误挂到新账号
+    db.query(InviteCode).filter(InviteCode.used_by == user_id).update(
+        {InviteCode.used_by: -1}, synchronize_session=False
+    )
+    db.delete(target)
+    db.commit()
+    return {"deleted": True, "username": username}
 
 
 def _norm_cell(v: object) -> str:

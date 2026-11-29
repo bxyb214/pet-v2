@@ -102,7 +102,7 @@
         </router-link>
         <router-link class="mod" to="/math/progress">
           <span class="top"><span class="m-ic b"><n-icon :component="StatsChartOutline" size="15" /></span>学习进度</span>
-          <span class="status">{{ mathView.detail }}<br>按年级查看进度墙</span>
+          <span class="status">{{ mathView.detail }}<br>查看当前年级进度墙</span>
         </router-link>
       </div>
     </section>
@@ -138,6 +138,7 @@ import {
   greetingOf, nextSpeakRoute, overallProgress, pickContinue, planProgress, speakProgress, summarizeMath,
 } from "../core/home";
 import { formatTime, lessonKey, loadMath, type MathData, type VideoRec } from "../core/math";
+import { MATH_GRADE_LABEL, getMathGrade } from "../core/mathGrade";
 import { englishModulesFor, moduleAvailable } from "../core/examContent";
 import { loadVocabResult, PER_EXAM, type VocabResult } from "../core/vocabTest";
 import type { DayCheck } from "../core/speak";
@@ -158,6 +159,8 @@ const speakLength = ref(0);
 const speakChecks = ref<DayCheck[]>([]);
 const speakTime = ref({ shadow: 0, make: 0, talk: 0 });
 const mathData = ref<MathData | null>(null);
+/** 李永乐首页/学习进度与「备考」里选中的年级保持一致 */
+const mathGrade = getMathGrade(auth.username);
 const vocabLast = ref<VocabResult | null>(null);
 
 const userName = computed(() => auth.displayName || auth.username || "同学");
@@ -231,14 +234,19 @@ function recOf(id: string): VideoRec | null {
   return learning.progressOf(lessonKey(id));
 }
 const mathView = computed(() => {
-  const sum = summarizeMath(mathData.value?.books ?? [], recOf);
+  const sum = summarizeMath(mathData.value?.books ?? [], recOf, mathGrade);
   if (sum.hasBooks) return sum;
   // 读取 math.json 前/失败时给稳定的静态信息，避免出现「还没有开始」的误导
-  return { ...sum, grades: "三年级 / 四年级已上线", detail: "查看课程与学习进度" };
+  return {
+    ...sum,
+    grades: sum.grades || `${MATH_GRADE_LABEL[mathGrade]}即将上线`,
+    detail: "查看课程与学习进度",
+  };
 });
 const mathActionText = computed(() => {
   if (mathView.value.lessonLabel) return `继续 ${mathView.value.lessonLabel}`;
   const { done, total } = mathView.value;
+  if (!mathView.value.hasBooks) return "该年级整理中";
   return total > 0 && done >= total ? "本轮课程已学完" : "选择年级开始";
 });
 const chineseModules = [

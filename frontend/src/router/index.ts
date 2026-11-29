@@ -9,7 +9,7 @@ declare module "vue-router" {
     /** 所属学科（布局侧边栏高亮） */
     subject?: "english" | "chinese" | "math";
     /** 所属二级板块 */
-    module?: "words" | "reading" | "grammar" | "listening" | "speak" | "books" | "progress";
+    module?: "words" | "reading" | "grammar" | "listening" | "speak" | "books" | "progress" | "gaosi";
     /** 面包屑 */
     crumbs?: Crumb[];
     /** 三级页签条（内容区顶部） */
@@ -48,6 +48,14 @@ const MATH_TABS = [
   { label: "课程", to: "/math" },
   { label: "学习进度", to: "/math/progress" },
 ];
+const GAOSI_TABS = [
+  { label: "兴趣", to: "/math/gaosi/interest" },
+  { label: "拓展", to: "/math/gaosi/expand" },
+  { label: "超越", to: "/math/gaosi/advanced" },
+  { label: "学习进度", to: "/math/gaosi/progress" },
+  { label: "错题", to: "/math/gaosi/mistakes" },
+];
+const GAOSI_CRUMB = { label: "高思导引习题", to: "/math/gaosi/interest" };
 
 export const router = createRouter({
   history: createWebHistory(),
@@ -78,10 +86,12 @@ export const router = createRouter({
           component: () => import("../views/AccountPage.vue"),
           meta: { crumbs: ["账号"], width: "narrow" },
         },
+        // AI 计费独立页：入口从「备考」挪到右上角用户菜单「管理」
+        { path: "settings/usage", redirect: "/manage" },
         {
-          path: "settings/usage",
+          path: "manage",
           component: () => import("../views/UsagePage.vue"),
-          meta: { crumbs: [{ label: "备考", to: "/settings" }, "AI 计费"] },
+          meta: { crumbs: ["管理", "AI 计费"] },
         },
         // 旧路径兼容：账号页曾短暂挂在 /settings/account
         { path: "settings/account", redirect: "/account" },
@@ -202,13 +212,13 @@ export const router = createRouter({
         },
         {
           path: "math",
-          component: () => import("../views/MathHome.vue"),
-          meta: { subject: "math", module: "books", crumbs: ["数学", "一课通关", "课程"], tabs: MATH_TABS },
+          component: () => import("../views/MathBook.vue"),
+          meta: { subject: "math", module: "books", crumbs: ["数学", "李永乐", "课程"], tabs: MATH_TABS },
         },
         {
           path: "math/books/:bookId",
           component: () => import("../views/MathBook.vue"),
-          meta: { subject: "math", module: "books", title: "年级课程" },
+          meta: { subject: "math", module: "books", crumbs: ["数学", "李永乐", "课程"], tabs: MATH_TABS },
         },
         {
           path: "math/books/:bookId/:lessonId",
@@ -218,7 +228,45 @@ export const router = createRouter({
         {
           path: "math/progress",
           component: () => import("../views/MathProgress.vue"),
-          meta: { subject: "math", module: "progress", crumbs: ["数学", { label: "一课通关", to: "/math" }, "学习进度"], tabs: MATH_TABS },
+          meta: { subject: "math", module: "progress", crumbs: ["数学", { label: "李永乐", to: "/math" }, "学习进度"], tabs: MATH_TABS },
+        },
+        {
+          path: "math/gaosi",
+          redirect: "/math/gaosi/interest",
+        },
+        {
+          path: "math/gaosi/:section(interest|expand|advanced)",
+          component: () => import("../views/GaosiCategory.vue"),
+          meta: { subject: "math", module: "gaosi", crumbs: ["数学", GAOSI_CRUMB], tabs: GAOSI_TABS },
+        },
+        {
+          path: "math/gaosi/progress",
+          component: () => import("../views/GaosiProgress.vue"),
+          meta: {
+            subject: "math", module: "gaosi", tabs: GAOSI_TABS,
+            crumbs: ["数学", GAOSI_CRUMB, "学习进度"],
+          },
+        },
+        {
+          path: "math/gaosi/mistakes",
+          component: () => import("../views/GaosiMistakes.vue"),
+          meta: {
+            subject: "math", module: "gaosi", tabs: GAOSI_TABS,
+            crumbs: ["数学", GAOSI_CRUMB, "错题本"],
+          },
+        },
+        {
+          path: "math/gaosi/:section(interest|expand|advanced)/:lectureNo",
+          component: () => import("../views/GaosiLecture.vue"),
+          meta: { subject: "math", module: "gaosi", crumbs: ["数学", GAOSI_CRUMB], tabs: GAOSI_TABS },
+        },
+        // 旧链接 /math/gaosi/301 兼容到兴趣篇
+        {
+          path: "math/gaosi/:lectureNo(\\d+)",
+          redirect: (to) => ({
+            path: `/math/gaosi/interest/${String(to.params.lectureNo)}`,
+            query: to.query,
+          }),
         },
         // 首版路径兼容（2026-11-23 已上线过 /math/lessons）
         { path: "math/lessons", redirect: "/math/books/yongle-g3" },

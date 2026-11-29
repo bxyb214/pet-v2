@@ -102,6 +102,15 @@ data-src/english/
 - 配图建议 `img/listen/<book_id>-t<test_no>-q<题号>.png`。
 - 原文 t0/t1 按 part 内升序；缺时间轴时播放器不能逐句高亮。
 
+### ket/listening-transcripts.json
+
+无时间轴的听力原文，按 `book_id -> test_no -> part` 索引，值为逐行文本（`\n` 分隔）。
+`listening.xlsx` 的「原文」为空时，`tools/build_ket_content.py` 用这里的文本填充
+`transcript`；已有 t0/t1 的 Part（2021 真题）仍以逐句字幕为准。
+
+- 覆盖 Trainer 1/2 的 12 套、2022 真题 4 套、2025 真题 4 套，共 100 个 Part。
+- 原文从教材 PDF 的「Audio scripts」OCR 整理；不含时间轴。
+
 ### speaking.xlsx
 
 | 工作表 | 列 |
@@ -145,6 +154,6 @@ $PY tools/check_content.py --exam ket --module listening
 
 - 已完成：模板、校验器、KET 词库合并（核心词 + 易混词 → 必默，生难词 → 高频，短语 → 固搭）。
 - 已导出：PET 单词 / 阅读 / 语法 / 听力 / 口语，KET 单词。
-- KET 已接入：阅读（五本教材 24 套 360 句）、语法（10 天 / 20 考点 / 20 例句）、听力（五本教材 24 套 120 个 Part 音频；2021 真题带 400 句原文，其余纯音频）、口语（45 个场景 / 135 条跟读句 / 90 道造句题；Part 1 25 个、Part 2 20 个）。构建命令 `tools/build_ket_content.py --exam ket`，产物为 `frontend/public/data/ket/{reading,listening,speak}.json`；前端按 `auth.exam` 加载。
+- KET 已接入：阅读（五本教材 24 套 360 句）、语法（10 天 / 20 考点 / 20 例句）、听力（五本教材 24 套 120 个 Part 音频；2021 真题带 400 句逐句字幕，其余 100 个 Part 用 `ket/listening-transcripts.json` 的纯原文）、口语（45 个场景 / 135 条跟读句 / 90 道造句题；Part 1 25 个、Part 2 20 个）。构建命令 `tools/build_ket_content.py --exam ket`，产物为 `frontend/public/data/ket/{reading,listening,speak}.json`；前端按 `auth.exam` 加载。
 - KET 待补：听力题目/选项原文未提供。
 - 构建脚本：PET 仍走旧链（`build_reading_v2.js` 等），KET 走 `build_ket_content.py`；后续可把 PET 也迁到模板构建。

@@ -17,6 +17,7 @@
 import { computed } from "vue";
 import { NButton, useMessage } from "naive-ui";
 import { paidBlocked, paidClickHint, type AiStatus } from "../core/aiStatus";
+import { promptQuotaExhausted } from "../core/quotaPrompt";
 
 const props = withDefaults(defineProps<{
   status: AiStatus | null | undefined;
@@ -31,7 +32,9 @@ const hint = computed(() => paidClickHint(props.status));
 
 function onClick(): void {
   if (locked.value) {
-    message.warning(hint.value, { duration: 6000 });
+    // 额度用完：弹带「查看 AI 计费」的对话框；未开通：轻提示联系管理员
+    if (props.status?.ai_enabled) promptQuotaExhausted();
+    else message.warning(hint.value, { duration: 6000 });
     return;
   }
   emit("click");

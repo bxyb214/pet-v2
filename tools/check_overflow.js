@@ -30,6 +30,10 @@ const ROUTES = onlyArg
       "/english/listening/home", "/english/listening/review", "/english/listening/1/1",
       "/english/speak", "/english/speak/shadow", "/english/speak/talk", "/english/speak/review", "/english/speak/make",
       "/math", "/math/books/yongle-g3", "/math/books/yongle-g3/g3-40", "/math/progress",
+      "/math/gaosi", "/math/gaosi/interest", "/math/gaosi/expand", "/math/gaosi/advanced",
+      "/math/gaosi/progress", "/math/gaosi/mistakes",
+      "/math/gaosi/interest/301", "/math/gaosi/expand/301", "/math/gaosi/advanced/302",
+      "/math/gaosi/interest/324",
       "/settings", "/admin",
     ];
 // 路由表与 router/index.ts 同步维护；404 的路由跳过即可（Playwright 会等待 networkidle 失败也不影响溢出判断）

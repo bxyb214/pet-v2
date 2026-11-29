@@ -2,6 +2,7 @@
   <n-config-provider :theme-overrides="themeOverrides" style="min-height: 100vh">
     <n-message-provider>
       <n-dialog-provider>
+        <GlobalQuotaPrompt />
         <router-view />
         <TtsDebugPanel />
       </n-dialog-provider>
@@ -13,6 +14,7 @@
 import { onMounted } from "vue";
 import { NConfigProvider, NDialogProvider, NMessageProvider } from "naive-ui";
 import TtsDebugPanel from "./components/TtsDebugPanel.vue";
+import GlobalQuotaPrompt from "./components/GlobalQuotaPrompt.vue";
 import { themeOverrides } from "./theme";
 import { useAuthStore } from "./stores/auth";
 

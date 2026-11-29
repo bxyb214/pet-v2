@@ -40,6 +40,8 @@
           @import-words="openImport"
           @reset-password="resetPwd"
           @reset-alert="resetAlert"
+          :delete-busy="deleteBusy === u.id"
+          @delete-user="confirmDelete"
         />
       </div>
       <p v-else-if="loading" class="adm-empty">加载中…</p>
@@ -126,7 +128,7 @@
 import { computed, onMounted, ref } from "vue";
 import {
   NAlert, NButton, NInput, NInputNumber, NLi, NModal, NRadioButton, NRadioGroup,
-  NUl, useMessage,
+  NUl, useDialog, useMessage,
 } from "naive-ui";
 import { api, downloadFile } from "../../core/api";
 import AdminQuotaModal from "./AdminQuotaModal.vue";
@@ -143,6 +145,7 @@ const FILTERS: { id: FilterId; name: string }[] = [
 ];
 
 const message = useMessage();
+const dialog = useDialog();
 const codes = ref<CodeRow[]>([]);
 const users = ref<AdminUserRow[]>([]);
 const codeCount = ref(3);
@@ -310,6 +313,34 @@ onMounted(() => {
   void loadCodes();
   void loadUsers();
 });
+
+// ---- 删除账号
+const deleteBusy = ref(0);
+
+function confirmDelete(u: AdminUserRow): void {
+  dialog.error({
+    title: "删除账号",
+    content:
+      `确定删除 @${u.username}（${u.display_name || u.username}）吗？` +
+      "该账号的学习记录、错题、计划、口语记录、自建词句与 AI 用量会一并删除，且无法恢复。",
+    positiveText: "删除账号",
+    negativeText: "取消",
+    onPositiveClick: () => doDelete(u),
+  });
+}
+
+async function doDelete(u: AdminUserRow): Promise<void> {
+  deleteBusy.value = u.id;
+  try {
+    await api<{ deleted: boolean }>(`/admin/users/${u.id}`, { method: "DELETE" });
+    users.value = users.value.filter((x) => x.id !== u.id);
+    message.success(`已删除 @${u.username}`);
+  } catch (e) {
+    message.error("删除失败：" + (e as Error).message);
+  } finally {
+    deleteBusy.value = 0;
+  }
+}
 
 // ---- Excel 导入生词
 const importOpen = ref(false);

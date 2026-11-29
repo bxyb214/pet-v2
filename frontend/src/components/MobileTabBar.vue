@@ -33,7 +33,9 @@ const subjectName = computed(() => (route.meta.subject === "math" ? "数学" : "
 const current = computed(() => route.meta.module ?? "");
 
 function isActive(key: string): boolean {
-  return current.value === key;
+  if (current.value === key) return true;
+  // 学习进度是李永乐课程内页签，底栏仍高亮李永乐
+  return key === "books" && current.value === "progress";
 }
 </script>
 

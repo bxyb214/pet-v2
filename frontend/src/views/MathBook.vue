@@ -1,15 +1,13 @@
 <template>
   <main class="page">
-    <BackButton to="/math" label="返回课程" />
-
     <LoadingBlock v-if="loading" />
     <EmptyState
       v-else-if="!book || book.comingSoon || !book.lessons.length"
       title="这个年级的课程还没上线"
-      desc="上线后会自动出现在课程首页。"
+      desc="课程跟随「备考」里选择的年级显示；上线后会自动出现在这里。"
     >
       <template #action>
-        <n-button type="primary" @click="router.push('/math')">返回课程</n-button>
+        <n-button type="primary" @click="router.push('/settings')">去备考切换</n-button>
       </template>
     </EmptyState>
     <template v-else>
@@ -59,6 +57,14 @@
         </div>
       </section>
     </template>
+
+    <footer class="src-note">
+      <p>内容来自互联网，仅供个人学习使用，请勿对外传播。</p>
+      <p>
+        李永樂数学一课通关（习题和讲义）网盘下载：
+        <span class="pan-link" @click="copyPan">百度网盘 · 提取码 5tj2</span>
+      </p>
+    </footer>
   </main>
 </template>
 
@@ -67,24 +73,31 @@ import { computed, onMounted, ref } from "vue";
 import { useRoute, useRouter } from "vue-router";
 import { NButton, NIcon } from "naive-ui";
 import { ChevronForwardOutline } from "@vicons/ionicons5";
-import BackButton from "../components/BackButton.vue";
 import LoadingBlock from "../components/LoadingBlock.vue";
 import EmptyState from "../components/EmptyState.vue";
 import {
   bookProgress, findBook, formatTime, groupsOf, lessonKey, loadMath, nextLesson, statusOf,
   type MathBook, type MathData, type MathLesson, type VideoRec,
 } from "../core/math";
+import { getMathGrade } from "../core/mathGrade";
+import { useAuthStore } from "../stores/auth";
 import { useLearningStore } from "../stores/learning";
 
 const route = useRoute();
 const router = useRouter();
+const auth = useAuthStore();
 const learning = useLearningStore();
 const data = ref<MathData | null>(null);
 const loading = ref(true);
 
+/** /math 没有 bookId 时按「备考」里的年级展开对应分册（三年级 → yongle-g3） */
+const bookId = computed(() => {
+  const p = route.params.bookId;
+  return p ? String(p) : `yongle-g${getMathGrade(auth.username)}`;
+});
 const courseTitle = computed(() => data.value?.course.title ?? "李永乐一课通关");
 const book = computed<MathBook | null>(() =>
-  data.value ? findBook(data.value.books, String(route.params.bookId)) : null,
+  data.value ? findBook(data.value.books, bookId.value) : null,
 );
 const groups = computed(() => groupsOf(book.value?.lessons ?? []));
 
@@ -112,9 +125,22 @@ function continueLearn(): void {
   if (next) open(next);
 }
 
+const PAN_URL = "https://pan.baidu.com/s/11VjAQTSaIlyoYPqzG4k2kg?pwd=5tj2";
+function copyPan(): void {
+  window.open(PAN_URL, "_blank", "noopener");
+}
+
 onMounted(async () => {
   try {
     data.value = await loadMath();
+    // 课程页直接落到当前年级分册，URL 与「课程」页签保持一致
+    const b = book.value;
+    if (!route.params.bookId && b) {
+      await router.replace({
+        path: `/math/books/${encodeURIComponent(b.id)}`,
+        query: route.query,
+      });
+    }
   } finally {
     loading.value = false;
   }
@@ -190,6 +216,11 @@ h1 { margin: 0 0 2px; color: var(--c-text); font-size: var(--fs-title); line-hei
 .state.watching { background: var(--c-accent-soft); color: var(--c-accent); }
 .state.done { background: var(--c-primary-soft); color: var(--c-primary-strong); }
 .chev { color: var(--c-text-3); flex: none; }
+
+.src-note { margin-top: 26px; padding: 14px 16px; border-top: 1px solid var(--c-line); }
+.src-note p { margin: 0 0 4px; color: var(--c-text-2); font-size: 12.5px; line-height: 1.7; }
+.src-note p:last-child { margin-bottom: 0; }
+.pan-link { color: var(--c-primary-strong); font-weight: 600; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
 
 @media (max-width: 520px) {
   .grade { min-width: 70px; height: 54px; font-size: 18px; padding: 0 10px; }

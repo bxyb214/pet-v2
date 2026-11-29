@@ -1,15 +1,19 @@
 import type { Component } from "vue";
 import {
-  BookOutline, CalculatorOutline, HeadsetOutline,
+  BookOutline, CalculatorOutline, ExtensionPuzzleOutline, HeadsetOutline,
   LanguageOutline, LibraryOutline, MicOutline, PlayCircleOutline,
-  ReaderOutline, StatsChartOutline,
+  ReaderOutline,
 } from "@vicons/ionicons5";
 import { englishModulesFor } from "../core/examContent";
 
 /** 侧栏 / 手机底栏共用的导航定义（唯一来源） */
 
+export type ModuleKey =
+  | "words" | "reading" | "grammar" | "listening" | "speak"
+  | "books" | "progress" | "gaosi";
+
 export type Module = {
-  key: "words" | "reading" | "grammar" | "listening" | "speak" | "books" | "progress";
+  key: ModuleKey;
   name: string;
   icon: Component;
   first: string;
@@ -28,7 +32,7 @@ export type Subject = {
 export const SUBJECTS: Subject[] = [
   { key: "english", name: "英语", icon: LanguageOutline, desc: "", first: "/english/words/browse", cls: "en" },
   { key: "chinese", name: "语文", icon: BookOutline, desc: "筹备中", first: "/chinese", cls: "cn" },
-  { key: "math", name: "数学", icon: CalculatorOutline, desc: "三、四年级已上线", first: "/math", cls: "ma" },
+  { key: "math", name: "数学", icon: CalculatorOutline, desc: "李永乐 · 高思", first: "/math", cls: "ma" },
 ];
 
 export const EN_MODULES: Module[] = [
@@ -38,9 +42,10 @@ export const EN_MODULES: Module[] = [
   { key: "speak", name: "口语", icon: MicOutline, first: "/english/speak" },
 ];
 
+/** 数学侧栏 / 手机底栏：与英语一样只列一级课程 */
 export const MATH_MODULES: Module[] = [
-  { key: "books", name: "一课通关", icon: PlayCircleOutline, first: "/math" },
-  { key: "progress", name: "学习进度", icon: StatsChartOutline, first: "/math/progress" },
+  { key: "books", name: "李永乐", icon: PlayCircleOutline, first: "/math" },
+  { key: "gaosi", name: "高思", icon: ExtensionPuzzleOutline, first: "/math/gaosi" },
 ];
 
 /** 手机底栏 / 侧栏：按当前路由学科取二级板块；无板块（首页 / 语文）返回空数组。

@@ -49,15 +49,15 @@
 
     <template v-if="showModules && subject === 'math'">
       <div class="divider"></div>
-      <div class="sider-title">数学 · 板块</div>
+      <div class="sider-title">数学 · 课程</div>
       <router-link
         v-for="m in MATH_MODULES"
         :key="m.key"
         :to="m.first"
         class="nav-item"
-        :class="{ active: module === m.key }"
+        :class="{ active: isMathActive(m.key) }"
         :title="m.name"
-        :aria-current="module === m.key ? 'true' : undefined"
+        :aria-current="isMathActive(m.key) ? 'page' : undefined"
         @click="emit('go')"
       >
         <span class="n-ico"><n-icon :component="m.icon" size="19" /></span>
@@ -75,6 +75,7 @@ import { computed } from "vue";
 import { NIcon } from "naive-ui";
 import { HomeOutline } from "@vicons/ionicons5";
 import { useAuthStore } from "../stores/auth";
+import { MATH_GRADE_LABEL, getMathGrade } from "../core/mathGrade";
 import { MATH_MODULES, SUBJECTS, modulesForSubject } from "./navModules";
 
 /** 手机抽屉只放一级导航（首页 + 学科），二级板块交给底部导航栏 */
@@ -84,7 +85,7 @@ const emit = defineEmits<{ (e: "go"): void }>();
 const route = useRoute();
 const auth = useAuthStore();
 
-/** 侧栏副标题跟随「我在备考」的级别 */
+/** 侧栏副标题跟随「我在备考」的级别；数学显示备考中的年级 */
 const EXAM_LABEL: Record<string, string> = {
   pet: "PET 备考进行中",
   ket: "KET 备考进行中",
@@ -92,13 +93,21 @@ const EXAM_LABEL: Record<string, string> = {
   junior: "初中英语同步",
 };
 const subjects = computed(() =>
-  SUBJECTS.map((s) =>
-    s.key === "english" ? { ...s, desc: EXAM_LABEL[auth.exam] ?? "PET 备考进行中" } : s,
-  ),
+  SUBJECTS.map((s) => {
+    if (s.key === "english") return { ...s, desc: EXAM_LABEL[auth.exam] ?? "PET 备考进行中" };
+    if (s.key === "math") {
+      return { ...s, desc: `${MATH_GRADE_LABEL[getMathGrade(auth.username)]}学习中` };
+    }
+    return s;
+  }),
 );
 
 const subject = computed(() => (route.meta.subject as string | undefined) ?? "");
 const module = computed(() => (route.meta.module as string | undefined) ?? "");
+/** 学习进度是李永乐课程内的页签，侧栏仍高亮「李永乐」 */
+function isMathActive(key: string): boolean {
+  return module.value === key || (key === "books" && module.value === "progress");
+}
 /** KET 已开放单词/阅读/听力；按级别过滤后，没内容的板块不显示 */
 const enModules = computed(() => modulesForSubject("english", auth.exam));
 </script>

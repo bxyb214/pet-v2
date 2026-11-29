@@ -107,11 +107,13 @@ export type MathSummary = {
   detail: string;
 };
 
-/** 数学：优先正在学的课节，其次第一节没学完的；统计只算已上线教材 */
-export function summarizeMath(books: MathBook[], recOf: RecLookup): MathSummary {
-  const avail = availableBooks(books);
-  const stat = courseProgress(books, recOf);
-  const soon = books.filter((b) => b.comingSoon).map((b) => `${b.gradeName}即将上线`);
+/** 数学：优先正在学的课节，其次第一节没学完的；统计只算已上线教材。
+ *  传入 grade 时只看「备考」里选中的年级，避免首页/进度页混入其他年级。 */
+export function summarizeMath(books: MathBook[], recOf: RecLookup, grade?: number): MathSummary {
+  const scoped = grade ? books.filter((b) => b.grade === grade) : books;
+  const avail = availableBooks(scoped);
+  const stat = courseProgress(scoped, recOf);
+  const soon = scoped.filter((b) => b.comingSoon).map((b) => `${b.gradeName}即将上线`);
   let current: { book: MathBook; lessonId: string; no: string } | null = null;
 
   for (const book of avail) {

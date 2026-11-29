@@ -1,22 +1,15 @@
 <template>
   <main class="page">
     <h1>学习进度</h1>
-    <p class="sub">按年级分别记录；看完整节才算学完，进度跟账号同步，换设备也能接着学。</p>
+    <p class="sub">{{ gradeName }} · 看完整节才算学完，进度跟账号同步，换设备也能接着学。</p>
 
     <LoadingBlock v-if="loading" />
-    <EmptyState v-else-if="!books.length" title="暂时没有课程" desc="课程上线后，进度会按年级记录在这里。" />
+    <EmptyState v-else-if="!books.length" :title="`${gradeName}内容整理中`" desc="李永乐课程跟随「备考」里选择的年级显示；该年级视频上线后，进度会出现在这里。">
+      <template #action>
+        <n-button type="primary" @click="router.push('/settings')">去备考切换</n-button>
+      </template>
+    </EmptyState>
     <template v-else>
-      <div class="gpicks" role="tablist" aria-label="选择年级">
-        <button
-          v-for="b in books" :key="b.id" type="button" role="tab"
-          class="gpick" :class="{ on: b.id === book?.id, soon: b.comingSoon }"
-          :aria-selected="b.id === book?.id" :disabled="b.comingSoon"
-          @click="selectedId = b.id"
-        >
-          {{ b.gradeName }}<i v-if="b.comingSoon">即将上线</i>
-        </button>
-      </div>
-
       <div v-if="!book || book.comingSoon || !book.lessons.length" class="card empty">
         {{ book?.gradeName ?? "这个年级" }}的视频上传后，进度会自动出现在这里。
       </div>
@@ -100,24 +93,28 @@ import { useRouter } from "vue-router";
 import { NButton, NIcon } from "naive-ui";
 import { CheckmarkCircleOutline, ChevronForwardOutline } from "@vicons/ionicons5";
 import {
-  bookProgress, findBook, firstBook, formatTime, lessonKey, loadMath, nextLesson, statusOf,
+  bookProgress, formatTime, lessonKey, loadMath, nextLesson, statusOf,
   type MathBook, type MathData, type MathLesson, type VideoRec,
 } from "../core/math";
+import { MATH_GRADE_LABEL, getMathGrade } from "../core/mathGrade";
+import { useAuthStore } from "../stores/auth";
 import { useLearningStore } from "../stores/learning";
 import LoadingBlock from "../components/LoadingBlock.vue";
 import EmptyState from "../components/EmptyState.vue";
 
 const router = useRouter();
+const auth = useAuthStore();
 const learning = useLearningStore();
 const data = ref<MathData | null>(null);
 const loading = ref(true);
-const selectedId = ref("");
+const mathGrade = getMathGrade(auth.username);
+const gradeName = MATH_GRADE_LABEL[mathGrade];
 
-const books = computed<MathBook[]>(() => data.value?.books ?? []);
-const book = computed<MathBook | null>(() => {
-  const id = selectedId.value || firstBook(books.value)?.id || "";
-  return id ? findBook(books.value, id) : null;
-});
+/** 只显示「备考」里选中的年级；年级切换统一在备考页完成 */
+const books = computed<MathBook[]>(
+  () => (data.value?.books ?? []).filter((b) => b.grade === mathGrade),
+);
+const book = computed<MathBook | null>(() => books.value[0] ?? null);
 
 function recOf(id: string): VideoRec | null {
   return learning.progressOf(lessonKey(id));
@@ -155,19 +152,6 @@ h1 { color: var(--c-text); font-size: var(--fs-display); margin: 0 0 4px; }
 .sub { color: var(--c-text-2); font-size: var(--fs-sub); margin: 0 0 14px; }
 .card { background: var(--c-surface); border: 1px solid var(--c-line); border-radius: var(--r-card); box-shadow: var(--shadow-card); }
 .empty { padding: 32px 16px; text-align: center; color: var(--c-text-2); }
-
-.gpicks { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
-.gpick {
-  display: inline-flex; align-items: baseline; gap: 6px;
-  min-height: 44px; padding: 0 16px; cursor: pointer;
-  border: 1.5px solid var(--c-line-strong); border-radius: 999px;
-  background: var(--c-surface); color: var(--c-text-2);
-  font: inherit; font-size: 15px; font-weight: 700;
-  transition: all var(--dur-2) var(--ease-out);
-}
-.gpick.on { background: var(--c-primary); border-color: var(--c-primary); color: #fff; }
-.gpick.soon { cursor: not-allowed; opacity: 0.65; border-style: dashed; }
-.gpick i { font-style: normal; font-size: 11px; font-weight: 600; }
 
 .stats { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; padding: 16px 20px; margin-bottom: 16px; }
 .stat { display: flex; flex-direction: column; align-items: center; min-width: 76px; }

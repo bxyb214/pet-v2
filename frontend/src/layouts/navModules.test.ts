@@ -26,7 +26,7 @@ describe("各级别已上线的英语板块", () => {
       .toEqual(["words", "reading", "listening", "speak"]);
     expect(modulesForSubject("english", "ket").map((m) => m.key))
       .toEqual(["words", "reading", "listening", "speak"]);
-    expect(modulesForSubject("math", "ket").map((m) => m.key)).toEqual(["books", "progress"]);
+    expect(modulesForSubject("math", "ket").map((m) => m.key)).toEqual(["books", "gaosi"]);
   });
 
   it("没有 module 的页面不拦截", () => {

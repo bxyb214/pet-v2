@@ -138,6 +138,18 @@ describe("summarizeMath", () => {
     expect(s.done).toBe(0);
   });
 
+  it("按选中年级过滤，不混入其他年级", () => {
+    const s3 = summarizeMath(books, recOf, 3);
+    expect(s3.grades).toBe("三年级");
+    expect(s3.total).toBe(2);
+
+    const s5 = summarizeMath(books, recOf, 5);
+    expect(s5.hasBooks).toBe(false);
+    expect(s5.grades).toBe("五年级即将上线");
+    expect(s5.total).toBe(0);
+    expect(s5.route).toBe("/math");
+  });
+
   it("全部学完时回课程首页", () => {
     const allDone = (): VideoRec => ({ idx: 100, seen: ["done"] });
     const s = summarizeMath(books, allDone);

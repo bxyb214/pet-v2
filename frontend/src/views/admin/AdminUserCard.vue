@@ -48,6 +48,12 @@
       <n-button size="tiny" secondary @click="emit('import-words', u)">导入生词</n-button>
       <n-button size="tiny" secondary :loading="resetBusy" @click="emit('reset-password', u)">重置密码</n-button>
       <n-button v-if="u.alert_stage > 0" size="tiny" quaternary @click="emit('reset-alert', u)">清除告警</n-button>
+      <n-button
+        v-if="!u.is_admin"
+        size="tiny" quaternary type="error"
+        :loading="deleteBusy"
+        @click="emit('delete-user', u)"
+      >删除</n-button>
     </footer>
   </article>
 </template>
@@ -58,13 +64,14 @@ import { NButton, NSwitch } from "naive-ui";
 import { fmtYuan, fmtYuanShort } from "./format";
 import type { AdminUserRow } from "./types";
 
-const props = defineProps<{ u: AdminUserRow; busy?: boolean; resetBusy?: boolean }>();
+const props = defineProps<{ u: AdminUserRow; busy?: boolean; resetBusy?: boolean; deleteBusy?: boolean }>();
 const emit = defineEmits<{
   (e: "toggle-ai", u: AdminUserRow, on: boolean): void;
   (e: "open-quota", u: AdminUserRow): void;
   (e: "import-words", u: AdminUserRow): void;
   (e: "reset-password", u: AdminUserRow): void;
   (e: "reset-alert", u: AdminUserRow): void;
+  (e: "delete-user", u: AdminUserRow): void;
 }>();
 
 const initial = computed(() => {

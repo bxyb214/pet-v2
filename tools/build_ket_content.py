@@ -21,8 +21,17 @@ from openpyxl import load_workbook
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT_DIR = ROOT / "frontend" / "public" / "data" / "ket"
+PLAIN_LISTENING = ROOT / "data-src" / "english" / "ket" / "listening-transcripts.json"
 
 GRAMMAR_BOOKS = {"ket": "新东方10天掌握KET核心语法"}
+
+
+def _plain_listening() -> dict[str, dict[str, dict[str, str]]]:
+    """无时间轴的听力原文，按 book -> test -> part 索引。"""
+    if not PLAIN_LISTENING.exists():
+        return {}
+    data = json.loads(PLAIN_LISTENING.read_text(encoding="utf-8"))
+    return data if isinstance(data, dict) else {}
 
 
 def _rows(path: Path, sheet: str) -> list[tuple[Any, ...]]:
@@ -335,10 +344,14 @@ def build_listening(path: Path, exam: str) -> dict[str, Any]:
     out_tests = [{**t, "parts": list(t["parts"].values())} for t in tests.values()]
     used_books = {t["book"] for t in out_tests}
     books = [b for b in books if b["id"] in used_books]
-    for p in (p for t in out_tests for p in t["parts"]):
-        p["transcript"] = " ".join(s["text"] for s in p["sentences"])
-        if not p["duration"] and p["sentences"]:
-            p["duration"] = p["sentences"][-1]["t1"] or p["sentences"][-1]["t0"]
+    plain = _plain_listening()
+    for t in out_tests:
+        for p in t["parts"]:
+            p["transcript"] = " ".join(s["text"] for s in p["sentences"])
+            if not p["transcript"]:
+                p["transcript"] = plain.get(t["book"], {}).get(str(t["no"]), {}).get(str(p["part"]), "")
+            if not p["duration"] and p["sentences"]:
+                p["duration"] = p["sentences"][-1]["t1"] or p["sentences"][-1]["t0"]
 
     items = sum(len(p["items"]) for t in out_tests for p in t["parts"])
     by_kind: dict[str, int] = {}
@@ -354,6 +367,9 @@ def build_listening(path: Path, exam: str) -> dict[str, Any]:
             "items": items,
             "items_by_kind": by_kind,
             "sentences": sum(len(p["sentences"]) for t in out_tests for p in t["parts"]),
+            "plain_transcripts": sum(
+                1 for t in out_tests for p in t["parts"] if p["transcript"] and not p["sentences"]
+            ),
             "built": date.today().isoformat(),
             "source": f"data-src/english/{exam}/listening.xlsx",
         },

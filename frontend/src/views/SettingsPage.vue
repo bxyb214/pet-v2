@@ -36,66 +36,82 @@
       </p>
     </n-card>
 
-    <n-card v-if="!auth.isAdmin" size="small" class="card">
+    <n-card size="small" class="card">
       <div class="sect-head">
-        <h2>AI 计费</h2>
-        <span class="sect-hint">只统计你本人的付费 AI 用量</span>
+        <h2>数学年级</h2>
+        <span class="sect-hint">用于李永乐课程与高思导引展示的年级；只保存在本机，不影响英语备考级别</span>
       </div>
-      <div class="billing">
-        <div class="billing-stat">
-          <span>今日</span>
-          <b class="tnum">{{ usage ? fmtMilli(usage.totals.today.est_cost_milli) : usageLoading ? "…" : "—" }}</b>
-        </div>
-        <div class="billing-stat">
-          <span>本月</span>
-          <b class="tnum">{{ usage ? fmtMilli(usage.totals.month.est_cost_milli) : usageLoading ? "…" : "—" }}</b>
-        </div>
-        <div class="billing-action">
-          <n-button size="small" secondary @click="router.push('/settings/usage')">查看明细</n-button>
-        </div>
+
+      <div class="exams">
+        <button
+          v-for="g in mathGrades"
+          :key="g.value"
+          type="button"
+          class="exam"
+          :class="{ on: g.value === mathGrade }"
+          :aria-pressed="g.value === mathGrade"
+          @click="chooseMathGrade(g.value)"
+        >
+          <span class="top">
+            <span class="tag">{{ g.label }}</span>
+            <span v-if="g.value === mathGrade" class="badge cur">
+              <svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12.5l4.5 4.5L19 6.5" />
+              </svg>
+              当前
+            </span>
+            <span v-else-if="g.value !== 3" class="badge">整理中</span>
+          </span>
+          <span class="desc">{{ g.desc }}</span>
+        </button>
       </div>
-      <p v-if="!usage && !usageLoading" class="usage-note">用量暂时加载失败，可进入明细页重试。</p>
+
+      <p class="note">
+        高思导引目前上线三年级（23 讲 677 题 + 数学万花筒阅读）；其他年级选择后会在页面显示「整理中」。
+      </p>
     </n-card>
   </div>
 </template>
 
 <script setup lang="ts">
 import { onMounted, ref } from "vue";
-import { useRouter } from "vue-router";
-import { NButton, NCard, useDialog, useMessage } from "naive-ui";
+import { NCard, useDialog, useMessage } from "naive-ui";
 
 import { loadBanks, DEFAULT_EXAMS, type ExamMeta } from "../core/banks";
-import { fmtMilli, loadMyUsage, type MyUsage } from "../core/usage";
+import {
+  MATH_GRADES, MATH_GRADE_LABEL, getMathGrade, setMathGrade, type MathGrade,
+} from "../core/mathGrade";
 import { useAuthStore } from "../stores/auth";
 import { useLearningStore } from "../stores/learning";
 
 const auth = useAuthStore();
 const learning = useLearningStore();
-const router = useRouter();
 const message = useMessage();
 const dialog = useDialog();
 const exams = ref<ExamMeta[]>(DEFAULT_EXAMS);
 const current = ref(auth.exam);
 const busy = ref(false);
-const usage = ref<MyUsage | null>(null);
-const usageLoading = ref(false);
+const mathGrade = ref<MathGrade>(getMathGrade(auth.username));
 
-async function loadUsageSummary(): Promise<void> {
-  usageLoading.value = true;
-  try {
-    usage.value = await loadMyUsage();
-  } catch {
-    usage.value = null;
-  } finally {
-    usageLoading.value = false;
-  }
+const MATH_DESC: Record<MathGrade, string> = {
+  3: "高思导引已上线",
+  4: "李永乐课程已上线",
+  5: "课程即将上线",
+  6: "课程即将上线",
+};
+const mathGrades = MATH_GRADES.map((g) => ({ value: g, label: MATH_GRADE_LABEL[g], desc: MATH_DESC[g] }));
+
+function chooseMathGrade(g: MathGrade): void {
+  if (g === mathGrade.value) return;
+  mathGrade.value = g;
+  setMathGrade(g, auth.username);
+  message.success(`数学年级已切换为${MATH_GRADE_LABEL[g]}`);
 }
 
 onMounted(async () => {
   const loaded = await loadBanks();
   if (loaded.exams.length) exams.value = loaded.exams;
   current.value = auth.exam;
-  if (!auth.isAdmin) void loadUsageSummary();
 });
 
 async function doChoose(e: ExamMeta): Promise<void> {
@@ -237,15 +253,6 @@ function choose(e: ExamMeta): void {
   line-height: 1.7;
   color: #8a5a13;
 }
-
-/* AI 计费入口 */
-.billing { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
-.billing-stat { display: flex; flex-direction: column; gap: 2px; min-width: 88px; }
-.billing-stat span { font-size: 11.5px; color: var(--c-text-3); }
-.billing-stat b { font-size: 17px; color: var(--c-primary-strong); }
-.billing-action { margin-left: auto; }
-.usage-note { margin: 10px 0 0; font-size: 12px; color: var(--c-text-3); }
-.tnum { font-variant-numeric: tabular-nums; }
 
 @media (max-width: 520px) {
   .exams { grid-template-columns: 1fr 1fr; }

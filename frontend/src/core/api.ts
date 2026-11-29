@@ -1,4 +1,5 @@
 /** 统一 API 客户端：业务组件禁止裸 fetch。 */
+import { promptQuotaExhausted } from "./quotaPrompt";
 
 const BASE = "/api/v1";
 
@@ -67,6 +68,15 @@ export async function api<T>(
       }
     } catch {
       /* 保留默认消息 */
+    }
+    // 额度用尽：弹全局提示，提供「查看 AI 计费」入口
+    if (
+      res.status === 429
+      && detail !== null
+      && typeof detail === "object"
+      && (detail as { code?: unknown }).code === "AI_CREDIT_EXHAUSTED"
+    ) {
+      promptQuotaExhausted();
     }
     // 登录/刷新失败由表单自己提示；其余 401 一律视为会话失效
     if (res.status === 401 && path !== "/auth/login" && path !== "/auth/refresh") {

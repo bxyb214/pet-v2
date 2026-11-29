@@ -2,7 +2,7 @@
   <main class="page">
     <BackButton to="/english/listening/home" label="返回听力" />
     <h1>{{ label }}</h1>
-    <p class="sub">{{ hasSubs ? "听音频 · 对照字幕（可隐藏）· 0.8–1.2 倍速" : "听音频 · 0.8–1.2 倍速" }}</p>
+    <p class="sub">{{ hasSubs ? "听音频 · 对照字幕（可隐藏）· 0.8–1.2 倍速" : hasTranscript ? "听音频 · 对照原文（可隐藏）· 0.8–1.2 倍速" : "听音频 · 0.8–1.2 倍速" }}</p>
 
     <LoadingBlock v-if="!loaded" />
     <EmptyState v-else-if="error" :title="error" plain />
@@ -41,13 +41,13 @@
           </div>
 
           <button
-            v-if="hasSubs"
+            v-if="hasSubs || hasTranscript"
             type="button"
             class="toggle"
             :class="{ on: showSubs }"
             :aria-pressed="showSubs"
             @click="showSubs = !showSubs"
-          >字幕 {{ showSubs ? "开" : "关" }}</button>
+          >{{ hasSubs ? "字幕" : "原文" }} {{ showSubs ? "开" : "关" }}</button>
         </div>
 
         <div class="p-time-row">
@@ -69,6 +69,9 @@
           @click="jump(s.t0)"
         >{{ s.text }}</div>
       </div>
+
+      <!-- 普通原文：无时间轴，不跟读高亮 -->
+      <div v-if="hasTranscript" v-show="showSubs" class="transcript card">{{ pt.transcript }}</div>
     </template>
   </main>
 </template>
@@ -94,6 +97,7 @@ const loaded = ref(false);
 const error = ref("");
 const pt = computed(() => test.value?.parts.find((p) => p.part === partNo.value) ?? null);
 const hasSubs = computed(() => !!pt.value && pt.value.sentences.length > 0);
+const hasTranscript = computed(() => !!pt.value?.transcript && !hasSubs.value);
 const label = computed(() =>
   test.value ? `${test.value.title} · Part ${partNo.value}${pt.value?.label ? " · " + pt.value.label : ""}` : "听力",
 );
@@ -248,6 +252,11 @@ h1 { color: var(--c-text); font-size: var(--fs-title); margin: 0 0 6px; }
 }
 .sub-line:hover { background: var(--c-mint-bg); }
 .sub-line.on { background: var(--c-primary-soft); color: var(--c-primary-strong); font-weight: 600; }
+
+.transcript {
+  padding: 12px 14px; color: var(--c-text-2);
+  font-size: var(--fs-sub); line-height: 1.75; white-space: pre-wrap;
+}
 
 @media (max-width: 520px) {
   .rates { order: 3; width: 100%; justify-content: space-between; }
