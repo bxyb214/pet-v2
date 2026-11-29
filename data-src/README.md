@@ -1,7 +1,7 @@
 # data-src — 学习数据源
 
-> 本目录放**口语**、**数学**的结构化源数据，以及**英语内容资料模板**（KET/PET/FCE）。
-> 词库/阅读/听力的现有构建仍读取上级旧站 `../PET/js/*.js`；英语模板尚未接入构建。
+> 本目录放**口语**、**数学**的结构化源数据，以及**英语内容资料与词书**（KET/PET/FCE、初中英语）。
+> 英语词库已接入模板与教材词书（`tools/build_wordlib.py`），阅读/听力仍读取上级旧站 `../PET/js/*.js`。
 > 产物统一输出到 `frontend/public/data/*.json`（不入 git）。运行期 JSON 是生成文件，不要手改。
 
 ```text
@@ -15,20 +15,51 @@ data-src/
 
 | 数据 | 命令 | 源 | 产物 |
 |---|---|---|---|
-| 词库（PET + KET） | `python tools/build_data.py` | `../PET/js/data.js`、`ket-data.js` | `banks.json` |
+| 词库（PET / KET / 初中英语） | `python tools/build_data.py` | `../PET/js/data.js`、`ket-data.js`；PET 核心词书、`data-src/教材/初中英语/*.json`（本地） | `banks.json` |
+| 单词总库（跨级别） | `python tools/build_wordlib.py` | `data-src/english/{ket,pet,fce}/words.xlsx`（必默/高频）+ `data-src/教材/初中英语/*.json` | `wordlib.json` |
 | 阅读 | `node tools/build_reading_v2.js` | `../PET/js/reading-data.js` | `reading.json` |
 | 听力 | `node tools/build_listening_v2.js` | `../PET/js/listening-data.js` | `listening.json` |
 | 口语 | `node tools/build_speak_v4.js` | `data-src/speak/*.json` | `speak.json`（schema 5） |
 | 数学 | `node tools/build_math.js` | `data-src/math/yongle.json` | `math.json`（schema 2） |
 | 英语模板（PET 已回填） | `tools/check_content.py` | `data-src/english/<exam>/*.xlsx` | —（校验） |
 | KET 阅读/语法/听力 | `python tools/build_ket_content.py --exam ket` | `data-src/english/ket/{reading,grammar,listening}.xlsx` | `data/ket/reading.json`、`data/ket/listening.json` |
-| 单词评测题库 | `python tools/build_vocab_test.py` | `data-src/english/{ket,pet}/words.xlsx` + `data-src/教材/*真题`（仅本地） | `vocab-test.json`；待补清单 `_work/真题生词待补.md` |
+| 单词评测题库 | `python tools/build_vocab_test.py` | `data-src/english/{ket,pet}/words.xlsx` + `data-src/教材/*真题`（仅本地）；释义优先取 PET 核心词书 | `vocab-test.json`；待补清单 `_work/真题生词待补.md` |
 | 模板回填现有数据 | `tools/export_content.py` | `frontend/public/data/*.json` | 写回 `data-src/english/pet|ket/*.xlsx` |
 
 - 脚本支持 `--dry`（只校验、不写文件）。
 - 评测题库只取 `words.xlsx` 的必默/高频/固搭（同义不计入）；`data-src/教材/` 不入库，缺失时真题标注为 0、构建仍成功，前端回退 `banks.json` 抽样。
 - 音频/图片（`frontend/public/audio`、`public/img`）体积大，不进 git，由部署阶段整目录同步。
 - 详细口语数据说明见 [speak/README.md](speak/README.md)。
+
+## 单词总库（wordlib）
+
+`tools/build_wordlib.py` 把同一英文跨级别、跨词书合并成一条，输出 `frontend/public/data/wordlib.json`：
+
+- 范围：KET / PET / FCE 的「必默」「高频」，加初中英语两本词书；**只收单词，含空格的短语跳过**。
+  FCE 模板当前为空（构建结果 0 词），填入 `data-src/english/fce/words.xlsx` 后会自动纳入。
+- 每条含 `key / word / levels / phonetic / pos / cn / example / senses[]` 等；`senses` 保留各来源原文，
+  顶层字段按 PET → KET → FCE → 初中英语取第一条有效值。
+- PET / KET 单库词条会用 `data-src/教材/PET/PET核心词图解+联想巧记速练.json` 回填：
+  中文释义、音标、词性以书为准，例句只补空；分类词表把相邻词条串在一起时按首个中文释义截断，
+  仍不可用的脏释义保留原值并计入 `dirty_skipped`。
+- `data-src/教材/` 是版权资料、不入 git：缺失时总库仍可用 xlsx 构建，只是没有初中英语与核心词书回填。
+- 当前产物：2630 词 / 4209 条来源（KET 1035 · PET 995 · 初中英语 1859）；只做数据层，前端暂未接入。
+
+## 初中英语词库（banks.json）
+
+`tools/build_data.py` 把 `data-src/教材/初中英语/` 两本词书整理为初中英语级别的词库
+（`tools/junior_source.py` + `tools/junior_clean.py`）：
+
+| 词库 key | 书 | 词数 | 维度 |
+|---|---|---|---|
+| `jbimo`（必默） | 能力预备一级上词汇册-27暑 | 497 | 中→英 / 英→中 / 拼写 |
+| `jgaopin`（高频） | 初中英语词汇词根+联想记忆法（23 版） | 1719 | 中→英 / 英→中 |
+
+- 源为 OCR 结果：词头缺字母按静态修正表处理（`xample→example`、`mpty→empty`），
+  一词多解时按释义关键字判断（`ven` + 烤箱 → `oven`，+ 甚至 → `even`）；仍无法判断的跳过并计数。
+- 释义清除串入的音标、词性碎片与页码/练习残留；音标整体噪声过大，暂不输出。
+- 只收单词：短语、含点的缩写跳过；同词多条合并，沿用原书顺序与分区。
+- 源文件是版权资料，不入 git；缺失时 `banks.json` 不生成初中英语两库，其余级别不受影响。
 
 ## 约定
 

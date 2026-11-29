@@ -34,6 +34,9 @@
       <p v-if="current === 'ket'" class="note">
         KET 已上线词库、阅读（含语法）、听力（5 本 24 套音频）与口语（45 个场景）。
       </p>
+      <p v-else-if="current === 'junior'" class="note">
+        初中英语目前只有单词：必默（能力预备词汇册）/ 高频（词汇词根+联想记忆法 23 版）两个词库；词书由 OCR 整理，暂不显示音标。
+      </p>
     </n-card>
 
     <n-card size="small" class="card">

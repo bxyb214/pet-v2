@@ -16,9 +16,11 @@ describe("各级别已上线的英语板块", () => {
     expect(moduleAvailable("ket", "speak")).toBe(true);
   });
 
-  it("FCE / 初中英语还没有内容", () => {
+  it("初中英语已上线单词，FCE 还没有内容", () => {
+    expect(englishModulesFor("junior")).toEqual(["words"]);
+    expect(moduleAvailable("junior", "words")).toBe(true);
+    expect(moduleAvailable("junior", "reading")).toBe(false);
     expect(englishModulesFor("fce")).toEqual([]);
-    expect(englishModulesFor("junior")).toEqual([]);
   });
 
   it("导航按级别过滤，语法不单列，数学不受影响", () => {
@@ -26,6 +28,7 @@ describe("各级别已上线的英语板块", () => {
       .toEqual(["words", "reading", "listening", "speak"]);
     expect(modulesForSubject("english", "ket").map((m) => m.key))
       .toEqual(["words", "reading", "listening", "speak"]);
+    expect(modulesForSubject("english", "junior").map((m) => m.key)).toEqual(["words"]);
     expect(modulesForSubject("math", "ket").map((m) => m.key)).toEqual(["books", "gaosi"]);
   });
 

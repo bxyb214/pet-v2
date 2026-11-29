@@ -23,8 +23,10 @@ export interface ExamMeta {
 const PET_BANKS = ["bimo", "gaopin", "guding", "tongyi"];
 /** KET 四库：核心词 + 易混词已合并为必默（kconfuse 不再输出） */
 const KET_BANKS = ["kword", "kcore", "kphrase", "ksyn"];
+/** 初中英语两库（词书 OCR 整理，暂只有单词） */
+const JUNIOR_BANKS = ["jbimo", "jgaopin"];
 
-export const ALL_BANK_KEYS = [...PET_BANKS, ...KET_BANKS];
+export const ALL_BANK_KEYS = [...PET_BANKS, ...KET_BANKS, ...JUNIOR_BANKS];
 
 /** 旧词库 key 的显示名兜底（历史生词带 kconfuse） */
 const LEGACY_BANK_LABELS: Record<string, string> = { kconfuse: "必默" };
@@ -38,6 +40,7 @@ export const EMPTY_BANKS: WordBanks = Object.fromEntries(ALL_BANK_KEYS.map((k) =
 export const DEFAULT_EXAMS: ExamMeta[] = [
   { id: "pet", name: "PET" },
   { id: "ket", name: "KET" },
+  { id: "junior", name: "初中英语" },
 ];
 
 /**

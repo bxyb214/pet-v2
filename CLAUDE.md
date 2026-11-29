@@ -15,7 +15,6 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - `python tools/dev.py init` — 首次：启动 + 迁移 + 演示数据（库在 `data/dev/pet.db`）
 - `python tools/dev.py up` — :5173（Vite HMR）+ :8000（uvicorn --reload）
 - `python tools/dev.py seed --reset` / `reset-db`；`test`（容器内 pytest + vitest）；`logs api`
-- 无 Docker 时用 `backend/.venv/Scripts/python.exe tools/dev_local.py --build`（:8088，仅发布前验证）
 
 前端（`cd frontend`，Node 22；Node 26 的 localStorage 会破坏 vitest）
 - `npm run dev` — :5173，`/api` 代理到 :8000

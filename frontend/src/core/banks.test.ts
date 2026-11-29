@@ -31,6 +31,29 @@ describe("splitTermMeaning（同义替换库中英混排）", () => {
   });
 });
 
+describe("初中英语两库", () => {
+  const meta: Record<string, BankMeta> = {
+    jbimo: { exam: "junior", name: "必默词", short: "必默", dims: ["m2w", "w2m", "spell"] },
+    jgaopin: { exam: "junior", name: "高频词", short: "高频", dims: ["m2w", "w2m"] },
+    bimo: { exam: "pet", name: "必默词", short: "必默", dims: ["m2w", "w2m", "spell"] },
+  };
+  const banks: WordBanks = {
+    jbimo: [{ id: "j1", en: "psychology", cn: "心理学" }],
+    jgaopin: [],
+    bimo: [{ id: "p1", en: "camera", cn: "照相机" }],
+  };
+
+  it("两库都登记在 ALL_BANK_KEYS，只返回有内容的库", () => {
+    expect(ALL_BANK_KEYS).toContain("jbimo");
+    expect(ALL_BANK_KEYS).toContain("jgaopin");
+    expect(availableBankKeys(banks, meta, "junior")).toEqual(["jbimo"]);
+  });
+
+  it("初中英语级别不会串到 PET 词库", () => {
+    expect(availableBankKeys(banks, meta, "pet")).toEqual(["bimo"]);
+  });
+});
+
 describe("KET 四库与旧词库兼容", () => {
   const meta: Record<string, BankMeta> = {
     kword: { exam: "ket", name: "必默词", short: "必默", dims: ["m2w", "w2m", "spell"] },

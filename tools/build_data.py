@@ -31,10 +31,16 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from junior_source import build_junior_banks
+from vocab_source import apply_book_to_rows, load_pet_book, split_en_cn
+
 ROOT = Path(__file__).resolve().parent.parent.parent  # D:/Works/PETWebSite
+REPO = Path(__file__).resolve().parent.parent
 SRC_PET = ROOT / "PET" / "js" / "data.js"
 SRC_KET = ROOT / "PET" / "js" / "ket-data.js"
-OUT = Path(__file__).resolve().parent.parent / "frontend" / "public" / "data" / "banks.json"
+OUT = REPO / "frontend" / "public" / "data" / "banks.json"
+PET_BOOK = REPO / "data-src" / "教材" / "PET" / "PET核心词图解+联想巧记速练.json"
 
 BANKS = ["bimo", "gaopin", "guding", "tongyi"]
 KET_BANKS = ["kword", "kcore", "kphrase", "ksyn"]
@@ -42,42 +48,6 @@ KET_MERGE_PREFIX = "易混 · "
 
 FULL_DIMS = ["m2w", "w2m", "spell"]
 NO_SPELL = ["m2w", "w2m"]
-
-# 同义库源数据把「英文 中文」混排在一个字段里（如「wonderful restaurant 绝佳餐厅」）。
-# 这里按首个中文字符拆开，产出纯英文字段给题面/选项，纯中文字段给释义，避免前端反复解析。
-_CJK_RE = re.compile(r"[\u3000-\u303F\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF\uFF00-\uFFEF]")
-# \u4E2D\u6587\u91CC\u4EE5\u6570\u5B57\u5F00\u5934\u7684\u91CF\u8BCD/\u5355\u4F4D\uFF1A\u6E90\u6570\u636E\u5E38\u5199\u6210\u300C10 \u7C73\u9AD8\u2026\u300D\uFF0C\u5207\u5206\u65F6\u6570\u5B57\u8981\u8DDF\u4E2D\u6587\u8D70
-_CN_UNIT_PREFIXES = (
-    "\u5C81", "\u7C73", "\u4E16\u7EAA", "\u5206\u949F", "\u5C0F\u65F6", "\u516C\u91CC", "\u516C\u65A4", "\u5143", "\u5757", "\u82F1\u9551", "\u7F8E\u5143",
-    "\u5E74", "\u6708", "\u65E5", "\u5929", "\u4E2A", "\u540D", "\u4F4D", "\u6B21", "\u500D", "\u6298", "\u5C42", "\u697C",
-    "\u53F7", "\u9875", "\u9898", "\u8BFE", "\u73ED", "\u7EC4", "\u7EA7",
-)
-# \u8FD9\u4E9B\u8BCD\u867D\u7136\u4EE5\u300C\u5E74/\u6708/\u65E5\u2026\u300D\u5F00\u5934\uFF0C\u4F46\u4E0D\u662F\u91CF\u8BCD\uFF0C\u672B\u5C3E\u6570\u5B57\u5E94\u7559\u5728\u82F1\u6587\u91CC
-_CN_UNIT_EXCLUDE = ("\u5E74\u9F84", "\u5E74\u7EAA", "\u5E74\u4EE3", "\u5E74\u5EA6", "\u5E74\u7EA7", "\u65E5\u5E38", "\u65E5\u671F", "\u65E5\u5B50")
-_TRAILING_NUM_RE = re.compile(r"(\d+(?:[.,]\d+)?)\s*$")
-
-
-def split_en_cn(text: str | None) -> tuple[str, str]:
-    s = (text or "").strip()
-    if not s:
-        return "", ""
-    m = _CJK_RE.search(s)
-    if not m:
-        return s, ""
-    i = m.start()
-    raw_en, tail = s[:i], s[i:]
-    num = _TRAILING_NUM_RE.search(raw_en)
-    if num:
-        token = num.group(1)
-        starts_unit = tail.startswith(_CN_UNIT_PREFIXES)
-        excluded = tail.startswith(_CN_UNIT_EXCLUDE)
-        # \u4E2D\u6587\u91CC\u5DF2\u7ECF\u91CD\u590D\u51FA\u73B0\u540C\u4E00\u4E2A\u6570\u5B57\u65F6\uFF08\u5982\u300Cmembers aged 12-18 \u5E74\u9F84\u5728 12-18 \u5C81\u2026\u300D\uFF09\uFF0C
-        # \u8BF4\u660E\u672B\u5C3E\u6570\u5B57\u5C5E\u4E8E\u82F1\u6587\uFF0C\u4E0D\u80FD\u632A\u8D70
-        duplicated = re.search(rf"(?<!\d){re.escape(token)}(?!\d)", tail) is not None
-        if starts_unit and not excluded and not duplicated:
-            tail = num.group(0) + tail
-            raw_en = raw_en[:num.start()]
-    return raw_en.strip(), tail.strip()
 
 
 def _split_syn_pair(text: str | None) -> tuple[str, str]:
@@ -117,19 +87,23 @@ BANK_META = {
                 "desc": "get / take / put 等高频短语"},
     "ksyn": {"exam": "ket", "name": "同义替换", "short": "同义", "dims": NO_SPELL,
              "desc": "听力/阅读里前后换说法的地方"},
+    "jbimo": {"exam": "junior", "name": "必默词", "short": "必默", "dims": FULL_DIMS,
+              "desc": "能力预备一级上词汇册"},
+    "jgaopin": {"exam": "junior", "name": "高频词", "short": "高频", "dims": NO_SPELL,
+                "desc": "初中英语词汇词根+联想记忆法（23版）"},
 }
 
 EXAMS = [
     {"id": "pet", "name": "PET", "desc": "B1 级别 · 单词 / 阅读 / 听力 / 口语"},
     {"id": "ket", "name": "KET", "desc": "A2 级别 · 单词（暂只有词库）"},
     {"id": "fce", "name": "FCE", "desc": "B2 级别 · 敬请期待", "soon": True},
-    {"id": "junior", "name": "初中英语", "desc": "课内同步 · 敬请期待", "soon": True},
+    {"id": "junior", "name": "初中英语", "desc": "初中备考 · 必默 / 高频"},
 ]
 
 
 def _load_js(path: Path, var: str) -> dict:
     s = path.read_text(encoding="utf-8")
-    m = re.search(rf"window\.{var}\s*=\s*(\{{.*)", s, re.S)
+    m = re.search(rf"window\.{var}\s*=\s*(\{{.*)", s, re.DOTALL)
     if not m:
         raise SystemExit(f"{path.name} 中未找到 window.{var}")
     return json.loads(m.group(1).strip().rstrip(";\n"))
@@ -321,6 +295,8 @@ def convert_ket(banks: dict, groups: dict, meta: dict) -> dict:
 
 
 def main() -> int:
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry", action="store_true", help="只校验不写文件")
     args = ap.parse_args()
@@ -328,8 +304,26 @@ def main() -> int:
     banks: dict[str, list[dict]] = {}
     groups: dict[str, list[dict]] = {}
     meta: dict[str, int] = {}
+    book = load_pet_book(PET_BOOK)
+    if not book:
+        print(f"提示：未找到 PET 核心词书 {PET_BOOK}，PET/KET 释义保持旧站原值")
     convert_pet(banks, groups, meta)
     stats = convert_ket(banks, groups, meta)
+    book_hits = {"matched": 0, "updated": 0, "dirty": 0, "example": 0}
+    for key in ("bimo", "gaopin", "kword", "kcore"):
+        part = apply_book_to_rows(banks[key], book)
+        for field in book_hits:
+            book_hits[field] += part[field]
+    junior_banks, junior_stats = build_junior_banks(book, banks)
+    for key, rows in junior_banks.items():
+        if rows:
+            banks[key] = rows
+            meta[key] = len(rows)
+    if book_hits["matched"]:
+        print(
+            "核心词书回填（PET/KET 单库）：命中 {matched} · 释义更新 {updated} · "
+            "脏释义跳过 {dirty} · 补空例句 {example}".format(**book_hits)
+        )
     print(
         "KET 必默合并：核心词 {kword_src} + 易混词 {kconfuse_src} → {kword_merged}"
         "（去重 {dropped} 条）".format(**stats)
@@ -338,6 +332,11 @@ def main() -> int:
         "KET 必默多词词组移入固定搭配：{moved} 条"
         "（与既有固搭重复合并 {merged} 条）".format(**stats)
     )
+    if junior_stats:
+        print(
+            "初中英语（备考）：修正 OCR 词头 {fixed} · 跳过短语 {skipped_phrase} · "
+            "跳过缩写 {skipped_abbreviation} · 合并重复 {merged}".format(**junior_stats)
+        )
 
     # 校验：ID 唯一、跨库无重复、计数与 meta 一致
     seen: set[str] = set()
@@ -373,7 +372,12 @@ def main() -> int:
     }
     pet_n = sum(len(banks[k]) for k in BANKS)
     ket_n = sum(len(banks[k]) for k in KET_BANKS)
-    print(f"校验通过：PET {pet_n} 条（{len(BANKS)} 库） · KET {ket_n} 条（{len(KET_BANKS)} 库） · 合计 {pet_n + ket_n}")
+    junior_keys = [k for k in ("jbimo", "jgaopin") if k in banks]
+    junior_n = sum(len(banks[k]) for k in junior_keys)
+    print(
+        f"校验通过：PET {pet_n} 条（{len(BANKS)} 库） · KET {ket_n} 条（{len(KET_BANKS)} 库）"
+        f" · 初中英语 {junior_n} 条（{len(junior_keys)} 库） · 合计 {pet_n + ket_n + junior_n}"
+    )
 
     if args.dry:
         print("dry run，未写出")

@@ -49,6 +49,10 @@ data-src/english/
 | 同义 | 分组、原短语、原短语中文、同义短语、同义短语中文、音频 |
 
 - 必默/高频/固搭：英文、中文必填；同义：原短语、同义短语必填。
+- 跨级别单词总库由 `tools/build_wordlib.py` 读取本目录的必默/高频（不含短语）与
+  `data-src/教材/初中英语/*.json` 生成 `public/data/wordlib.json`；PET/KET 释义会用
+  `data-src/教材/PET/PET核心词图解+联想巧记速练.json` 回填（本地资料，缺失时保持原值）。
+  详见 [data-src/README.md](../README.md) 的「单词总库」。
 - 去重：必默/高频/固搭按英文（去首尾空格、连续空白归一、转小写）去重；
   同义库按「原短语 + 同义短语」这一对去重（同一原短语可有多个同义说法）。
 - 跨库重复只提示不删。
@@ -154,6 +158,8 @@ $PY tools/check_content.py --exam ket --module listening
 
 - 已完成：模板、校验器、KET 词库合并（核心词 + 易混词 → 必默，生难词 → 高频，短语 → 固搭）。
 - 已导出：PET 单词 / 阅读 / 语法 / 听力 / 口语，KET 单词。
+- 单词总库：`tools/build_wordlib.py` 已生成跨级别 `wordlib.json`（KET/PET 必默+高频、初中英语两本词书；
+  仅单词、不含短语），PET/KET 释义按 PET 核心词书回填；本轮只做数据层，前端未接入。
 - KET 已接入：阅读（五本教材 24 套 360 句）、语法（10 天 / 20 考点 / 20 例句）、听力（五本教材 24 套 120 个 Part 音频；2021 真题带 400 句逐句字幕，其余 100 个 Part 用 `ket/listening-transcripts.json` 的纯原文）、口语（45 个场景 / 135 条跟读句 / 90 道造句题；Part 1 25 个、Part 2 20 个）。构建命令 `tools/build_ket_content.py --exam ket`，产物为 `frontend/public/data/ket/{reading,listening,speak}.json`；前端按 `auth.exam` 加载。
 - KET 待补：听力题目/选项原文未提供。
 - 构建脚本：PET 仍走旧链（`build_reading_v2.js` 等），KET 走 `build_ket_content.py`；后续可把 PET 也迁到模板构建。

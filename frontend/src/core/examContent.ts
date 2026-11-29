@@ -6,7 +6,7 @@ export const EXAM_ENGLISH_MODULES: Record<string, EnglishModule[]> = {
   pet: ["words", "reading", "listening", "speak"],
   ket: ["words", "reading", "listening", "speak"],
   fce: [],
-  junior: [],
+  junior: ["words"],
 };
 
 export function englishModulesFor(exam: string): EnglishModule[] {

@@ -32,7 +32,7 @@
       </button>
     </section>
 
-    <section class="leveltest" aria-label="单词量评测">
+    <section v-if="auth.exam !== 'junior'" class="leveltest" aria-label="单词量评测">
       <span class="lt-ic"><n-icon :component="RibbonOutline" size="18" /></span>
       <div class="lt-txt">
         <b>单词量评测</b>
@@ -167,7 +167,7 @@ const userName = computed(() => auth.displayName || auth.username || "同学");
 const greetText = computed(() => greetingOf(new Date().getHours()));
 const dateText = new Date().toLocaleDateString("zh-CN", { month: "long", day: "numeric", weekday: "long" });
 const EXAM_TEXT: Record<string, string> = {
-  pet: "PET 备考", ket: "KET 备考", fce: "FCE 备考", junior: "初中英语同步",
+  pet: "PET 备考", ket: "KET 备考", fce: "FCE 备考", junior: "初中英语备考",
 };
 const examText = computed(() => EXAM_TEXT[auth.exam] ?? "英语学习");
 const moduleCount = computed(() => englishModulesFor(auth.exam).length);
@@ -183,6 +183,7 @@ const levelSub = computed(() => {
 const moduleNote = computed(() => {
   if (moduleCount.value >= 5) return "";
   if (auth.exam === "ket") return "KET 已上线词库、阅读（含语法）、听力（5 本 24 套音频）与口语（45 个场景）；口语可按 45 天计划练习。";
+  if (auth.exam === "junior") return "初中英语目前只有单词：必默 / 高频两个词库，词书由 OCR 整理，暂不显示音标。";
   return `${examText.value} 已上线 ${moduleCount.value} 个板块，其余内容整理中。`;
 });
 

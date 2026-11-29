@@ -49,7 +49,6 @@
 - 开发：Docker（macOS / Windows 统一），`python tools/dev.py init` 首次、`up` 启动；
   Vite 5173 + uvicorn 8000 热更新，开发库 `data/dev/pet.db` 与生产隔离。
 - 演示数据：`python tools/dev.py seed --reset`；账号/邀请码见 `backend/app/seed_dev.py`。
-- 无 Docker 时用 `tools/dev_local.py --build`（Windows，8088），仅做发布前验证。
 - 版本：Node 22（`.nvmrc`）、Python 3.12（`.python-version`）。
 - Monorepo：`frontend/`、`backend/`、`data-src/`、`tools/`、`deploy/`。
 - 媒体文件用 ASCII slug 命名；音频/图片/视频与数据库不进 git。

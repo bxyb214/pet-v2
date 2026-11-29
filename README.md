@@ -60,23 +60,6 @@ python tools/deploy_nas.py deploy --host <NAS_IP>                # 日常发布
 备份/回滚：`python tools/deploy_nas.py backup --host <IP> --download`、`rollback --host <IP>`，
 见[部署文档 §4](docs/06-部署与运维.md)。
 
-### 无 Docker 的 Windows（仅发布前验证）
-
-```powershell
-# 首次：准备后端环境
-cd backend
-python -m venv .venv
-.venv\Scripts\pip install -e ".[dev]"
-
-# 仓库根目录：构建前端并启动
-backend\.venv\Scripts\python.exe tools\dev_local.py --build
-# 打开 http://localhost:8088
-```
-
-默认 `PET_DEV_MODE=1`（AI 走模拟，顶栏显示 DEV）；`--prod-mode` 关闭模拟。
-数据库在 `backend/data/pet.db`；设 `PET_MATH_MEDIA=D:\path\to\math` 才会挂载课程视频。
-详见[部署文档 §2.5](docs/06-部署与运维.md)。
-
 ### 本地验证生产 compose（可选）
 
 ```bash

@@ -6,6 +6,7 @@
   python tools/build_vocab_test.py
 
 - 词库：data-src/english/{ket,pet}/words.xlsx 的 必默/高频/固搭 三表（同义不计入评测）。
+  释义优先取 PET 核心词书（与 banks.json / wordlib.json 一致），书里缺失或可疑时用 xlsx 原值。
 - 真题：data-src/教材/{KET,PET}/01-*真题/**/*.md；只做词形近似匹配，记录出现次数。
   真题没有题目/答案，本脚本不生成题目、不补写释义。
 - 教材目录缺失时仍会生成 hits=0 的题库（前端有兜底），并跳过待补清单。
@@ -26,7 +27,9 @@ import openpyxl
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from content_schema import COLUMNS  # noqa: E402
+from vocab_source import book_entry, load_pet_book
+
+PET_BOOK = ROOT / "data-src" / "教材" / "PET" / "PET核心词图解+联想巧记速练.json"
 
 EXAMS: dict[str, dict[str, Any]] = {
     "ket": {
@@ -213,8 +216,14 @@ def make_id(exam: str, bank: str, en: str, used: set[str]) -> str:
     return candidate
 
 
-def load_eval_words(exam: str, cfg: dict[str, Any]) -> tuple[list[dict[str, Any]], dict[str, int], dict[str, int]]:
-    """读三张评测词库表；返回按级别去重后的词池。"""
+def load_eval_words(
+    exam: str, cfg: dict[str, Any], book: dict[str, Any]
+) -> tuple[list[dict[str, Any]], dict[str, int], dict[str, int]]:
+    """读三张评测词库表；返回按级别去重后的词池。
+
+    释义优先用 PET 核心词书（与 banks.json / wordlib.json 保持一致），
+    书里没有或释义可疑时保留 words.xlsx 原值。
+    """
     path: Path = cfg["words"]
     if not path.exists():
         raise SystemExit(f"缺少词库文件：{path}")
@@ -226,6 +235,7 @@ def load_eval_words(exam: str, cfg: dict[str, Any]) -> tuple[list[dict[str, Any]
         stats: dict[str, int] = {}
         skipped = 0
         duplicate = 0
+        book_updated = 0
         for bank, sheet in cfg["banks"]:
             if sheet not in wb.sheetnames:
                 raise SystemExit(f"{path} 缺少工作表：{sheet}")
@@ -241,10 +251,15 @@ def load_eval_words(exam: str, cfg: dict[str, Any]) -> tuple[list[dict[str, Any]
                     duplicate += 1
                     continue
                 seen.add(key)
+                entry = book_entry(book, en)
+                if entry and entry.get("_definition_clean") and entry.get("_cn"):
+                    if entry["_cn"] != cn:
+                        book_updated += 1
+                    cn = entry["_cn"]
                 words.append({"id": make_id(exam, bank, en, used_ids), "en": en, "cn": cn, "hits": 0})
             pools.append({"key": bank, "name": sheet, "words": words})
             stats[bank] = len(words)
-        return pools, stats, {"skipped": skipped, "duplicate": duplicate}
+        return pools, stats, {"skipped": skipped, "duplicate": duplicate, "book": book_updated}
     finally:
         wb.close()
 
@@ -430,6 +445,8 @@ def write_pending(
 
 
 def main() -> None:
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(description="构建 KET/PET 单词评测题库")
     ap.add_argument("--dry", action="store_true", help="只统计/校验，不写文件")
     ap.add_argument("--out", default=str(ROOT / "frontend/public/data/vocab-test.json"))
@@ -440,11 +457,14 @@ def main() -> None:
     args = ap.parse_args()
 
     exams_root = Path(args.exams_root)
+    book = load_pet_book(PET_BOOK)
+    if not book:
+        print(f"[warn] 未找到 PET 核心词书 {PET_BOOK}，评测释义只用 words.xlsx 原值", file=sys.stderr)
     pools_by_exam: dict[str, list[dict[str, Any]]] = {}
     stats_by_exam: dict[str, dict[str, int]] = {}
     build_report: dict[str, dict[str, int]] = {}
     for exam, cfg in EXAMS.items():
-        pools, stats, report = load_eval_words(exam, cfg)
+        pools, stats, report = load_eval_words(exam, cfg, book)
         pools_by_exam[exam] = pools
         stats_by_exam[exam] = stats
         build_report[exam] = report
@@ -494,7 +514,7 @@ def main() -> None:
         print(
             f"{name} 评测词 {m['total']}（真题标注 {m['tagged']}）"
             f" · 跳过空行 {rep['skipped']} · 去重 {rep['duplicate']}"
-            f" · 待补候选 {len(pending[exam])}"
+            f" · 词书改释义 {rep['book']} · 待补候选 {len(pending[exam])}"
         )
 
     if errors:

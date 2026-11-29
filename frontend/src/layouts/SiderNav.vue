@@ -90,7 +90,7 @@ const EXAM_LABEL: Record<string, string> = {
   pet: "PET 备考进行中",
   ket: "KET 备考进行中",
   fce: "FCE 备考进行中",
-  junior: "初中英语同步",
+  junior: "初中英语备考进行中",
 };
 const subjects = computed(() =>
   SUBJECTS.map((s) => {
