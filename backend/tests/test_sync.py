@@ -41,7 +41,11 @@ def test_push_roundtrip():
             "mastery": [{"word_id": "w1", "mastered_dims": ["spell"]}],
             "mistakes": [{"word_id": "w2", "dims": ["w2m"], "stage": 0, "due_at": "2026-11-23", "repeats": 0}],
             "progress": [{"key": "reading-101", "seen": ["q1"], "idx": 1}],
-            "plan": {"length": 30, "days_done": ["1"]},
+            "plan": {
+                "length": 30, "days_done": ["1"],
+                "banks": ["gaopin", "bimo", "gaopin"],
+                "bank_dims": {"bimo": ["spell", "w2m"], "gaopin": ["m2w"]},
+            },
         },
     }
     r = client.post("/api/v1/sync/push", headers=HEAD, json=payload)
@@ -51,6 +55,10 @@ def test_push_roundtrip():
     pull = client.get("/api/v1/sync/pull", headers=HEAD).json()
     assert pull["data"]["mastery"][0]["word_id"] == "w1"
     assert pull["data"]["plan"]["days_done"] == ["1"]
+    assert pull["data"]["plan"]["banks"] == ["bimo", "gaopin"]
+    assert pull["data"]["plan"]["bank_dims"] == {
+        "bimo": ["spell", "w2m"], "gaopin": ["m2w"],
+    }
 
 
 def test_push_conflict_409_and_merge_retry():

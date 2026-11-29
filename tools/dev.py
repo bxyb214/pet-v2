@@ -67,8 +67,10 @@ def compose_quiet(*args: str) -> str:
 
 def _prepare_path() -> None:
     """macOS 的 Docker Desktop 默认不把 CLI 放进 PATH。"""
-    # compose 里 ${DEV_POLL:-0} 在变量完全未定义时会警告；显式给默认值
-    os.environ.setdefault("DEV_POLL", "0")
+    # compose 里 ${DEV_POLL:-0} 在变量完全未定义时会警告；显式给默认值。
+    # Docker Desktop（macOS / Windows）挂载盘常丢文件事件，默认开轮询；
+    # 需要更低 CPU 时可 DEV_POLL=0 关闭。
+    os.environ.setdefault("DEV_POLL", "1" if sys.platform in ("win32", "darwin") else "0")
     if sys.platform == "darwin":
         extra = Path("/Applications/Docker.app/Contents/Resources/bin")
         if extra.is_dir():

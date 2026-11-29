@@ -13,6 +13,10 @@ type PlanData = {
   reading_days_done: string[];
   /** 阅读计划覆盖的教材 id；空/缺省 = 全部教材（兼容老数据） */
   reading_books?: string[];
+  /** 词汇计划覆盖的词库 id；空/缺省 = 当前级别全部词库（兼容老数据） */
+  banks?: string[];
+  /** 每个词库的测试题型 {词库: [spell/w2m/m2w]}；缺省 = 该库默认题型（兼容老数据） */
+  bank_dims?: Record<string, string[]>;
   /** 词汇计划结构变更时间（创建/删除/改天数）；用于让“删除”覆盖服务端旧计划 */
   plan_updated_at?: number;
   /** 阅读计划结构变更时间（创建/删除） */
@@ -55,6 +59,8 @@ export const EMPTY_PLAN: PlanData = {
   reading_length: 0,
   reading_days_done: [],
   reading_books: [],
+  banks: [],
+  bank_dims: {},
   plan_updated_at: 0,
   reading_updated_at: 0,
 };
@@ -131,6 +137,23 @@ function sortDays(days: Iterable<string>): string[] {
   return [...new Set(days)].sort((a, b) => Number(a) - Number(b));
 }
 
+/** {词库: 题型[]} 规范化：过滤空数组、去重排序；非对象视为空。 */
+function normalizeBankDims(v: unknown): Record<string, string[]> {
+  if (!v || typeof v !== "object" || Array.isArray(v)) return {};
+  const out: Record<string, string[]> = {};
+  for (const key of Object.keys(v as Record<string, unknown>).sort()) {
+    const raw = (v as Record<string, unknown>)[key];
+    if (!Array.isArray(raw)) continue;
+    const dims = [...new Set(raw.filter((d): d is string => typeof d === "string" && d.length > 0))].sort();
+    if (dims.length) out[key] = dims;
+  }
+  return out;
+}
+
+function hasBankDims(v: Record<string, string[]>): boolean {
+  return Object.keys(v).length > 0;
+}
+
 export function mergePlan(server: PlanData | undefined, client: PlanData | undefined): PlanData {
   const srv = server ?? EMPTY_PLAN;
   const cli = client ?? EMPTY_PLAN;
@@ -149,6 +172,19 @@ export function mergePlan(server: PlanData | undefined, client: PlanData | undef
     : vFresh === "server"
       ? toSeen(srv.days_done)
       : [...toSeen(srv.days_done), ...toSeen(cli.days_done)];
+  // 词库及其题型是同一份词汇计划的属性，不做并集：同代际客户端非空以客户端为准
+  const vbanks = vFresh === "client"
+    ? cli.banks ?? []
+    : vFresh === "server"
+      ? srv.banks ?? []
+      : (cli.banks?.length ? cli.banks : srv.banks) ?? [];
+  const cliBankDims = normalizeBankDims(cli.bank_dims);
+  const srvBankDims = normalizeBankDims(srv.bank_dims);
+  const vbankDims = vFresh === "client"
+    ? cliBankDims
+    : vFresh === "server"
+      ? srvBankDims
+      : (hasBankDims(cliBankDims) ? cliBankDims : srvBankDims);
 
   // 阅读计划独立时间戳
   const srvRAt = Number(srv.reading_updated_at) || 0;
@@ -177,6 +213,8 @@ export function mergePlan(server: PlanData | undefined, client: PlanData | undef
     reading_length: rlength,
     reading_days_done: sortDays(rdays),
     reading_books: [...new Set(rbooks)].sort(),
+    banks: [...new Set(vbanks)].sort(),
+    bank_dims: vbankDims,
     plan_updated_at: Math.max(srvAt, cliAt),
     reading_updated_at: Math.max(srvRAt, cliRAt),
   };

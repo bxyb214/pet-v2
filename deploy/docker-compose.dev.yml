@@ -19,7 +19,8 @@ services:
       # 固定开发密钥（PET_DEV_MODE=1 时生产密钥校验不生效）；不要用于任何正式环境
       PET_JWT_SECRET: pet-dev-insecure-jwt-secret-do-not-use-in-prod
       PET_DATABASE_URL: sqlite:////app/data/pet.db
-      # 1=强制 watchfiles 轮询（Docker Desktop 挂载盘收不到文件事件时）；默认 0
+      # 1=强制 watchfiles 轮询（Docker Desktop 挂载盘收不到文件事件时）；
+      # tools/dev.py 在 macOS/Windows 默认设为 1，DEV_POLL=0 可关闭
       DEV_POLL: ${DEV_POLL:-0}
     volumes:
       - ../backend:/app

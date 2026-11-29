@@ -220,6 +220,33 @@ def test_ket_bank_names_merge_into_four_banks():
     }
 
 
+def test_junior_bank_names_import():
+    """初中英语：必默/高频落到 jbimo/jgaopin，PET 独有词库不认。"""
+    admin_head, student_id = _setup_admin()
+    data = _xlsx([
+        ["单词", "词库", "词性", "释义", "英文例句", "中文翻译"],
+        ["camera", "必默", "n.", "照相机", "", ""],
+        ["absolutely", "高频", "adv.", "完全地", "", ""],
+        ["get up", "固搭", "phr.", "起床", "", ""],
+    ])
+    r = client.post(
+        f"/api/v1/admin/users/{student_id}/words/import?exam=junior",
+        headers=admin_head,
+        files={"file": ("w.xlsx", data)},
+    )
+    assert r.status_code == 200, r.text
+    assert r.json()["added"] == 2
+    assert any("不属于 JUNIOR" in s for s in r.json()["skipped"])
+
+    stu = client.post("/api/v1/auth/login", json={"username": "imp-student", "password": "pet-test-pass"}).json()
+    stu_head = {"Authorization": f"Bearer {stu['access_token']}"}
+    words = client.get("/api/v1/words/custom", headers=stu_head).json()
+    assert {w["word"]: (w["bank"], w["exam"]) for w in words} == {
+        "camera": ("jbimo", "junior"),
+        "absolutely": ("jgaopin", "junior"),
+    }
+
+
 def test_import_template_download():
     admin_head, _ = _setup_admin()
     r = client.get("/api/v1/admin/words/import/template", headers=admin_head)

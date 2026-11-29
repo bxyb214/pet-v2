@@ -1,7 +1,8 @@
 import { describe, expect, it } from "vitest";
 import {
   makeQuestion, makeRound, makeTestRound, seedFrom, testDimsForBank, stemOf, enPart,
-  checkAnswer, ALL_DIMS, bankDimLabel, isSynonymBank, SYN_DIM_LABEL, type QuizDim,
+  checkAnswer, ALL_DIMS, bankDimLabel, isSynonymBank, SYN_DIM_LABEL, normalizeDims,
+  planDimsForBank, type QuizDim,
 } from "./quiz";
 import type { PlanWord } from "./plan";
 
@@ -133,6 +134,35 @@ describe("bankDimLabel（同义库用英英配对说法）", () => {
     expect(bankDimLabel("m2w", true)).toBe(SYN_DIM_LABEL.m2w);
     expect(SYN_DIM_LABEL.w2m).toContain("原短语");
     expect(SYN_DIM_LABEL.m2w).toContain("原短语");
+  });
+});
+
+describe("normalizeDims（计划题型选择）", () => {
+  it("去重、按固定顺序、过滤非法值", () => {
+    expect(normalizeDims(["spell", "w2m", "spell", "bad"])).toEqual(["w2m", "spell"]);
+    expect(normalizeDims(["m2w"])).toEqual(["m2w"]);
+  });
+
+  it("空 / undefined → 空数组（调用方按默认题型处理）", () => {
+    expect(normalizeDims([])).toEqual([]);
+    expect(normalizeDims(undefined)).toEqual([]);
+  });
+});
+
+describe("planDimsForBank（计划题型与词库能力取交集）", () => {
+  it("选中的题型在该库可用时按选择出题", () => {
+    expect(planDimsForBank("bimo", ["spell", "w2m"])).toEqual(["spell", "w2m"]);
+    expect(planDimsForBank("gaopin", ["w2m"])).toEqual(["w2m"]);
+  });
+
+  it("同义库 / 不考拼写的库自动去掉 spell", () => {
+    expect(planDimsForBank("tongyi", ["spell", "m2w"])).toEqual(["m2w"]);
+    expect(planDimsForBank("ksyn", ALL_DIMS, ["w2m", "m2w"])).toEqual(["w2m", "m2w"]);
+  });
+
+  it("选中题型在该库都不适用时回退该库默认题型", () => {
+    expect(planDimsForBank("gaopin", ["spell"])).toEqual(["w2m", "m2w"]);
+    expect(planDimsForBank("bimo", [])).toEqual(["spell", "w2m", "m2w"]);
   });
 });
 

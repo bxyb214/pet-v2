@@ -47,6 +47,8 @@ class Plan(Base):
     reading_length: Mapped[int] = mapped_column(Integer, default=0)  # 阅读计划天数，0=未生成
     reading_days_done: Mapped[str] = mapped_column(String(4096), default="[]")  # JSON 数组
     reading_books: Mapped[str] = mapped_column(String(256), default="[]")  # 覆盖的教材 id 数组，空=全部
+    banks: Mapped[str] = mapped_column(String(256), default="[]")  # 覆盖的词库 id 数组，空=当前级别全部
+    bank_dims: Mapped[str] = mapped_column(String(2048), default="{}")  # {词库: 题型[]}，缺省=各库默认
     # 计划结构变更时间（epoch ms）：创建/删除/改天数时更新，让删除能覆盖服务端旧计划
     plan_updated_at: Mapped[int] = mapped_column(BigInteger, default=0)
     reading_updated_at: Mapped[int] = mapped_column(BigInteger, default=0)

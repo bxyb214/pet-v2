@@ -11,6 +11,7 @@ IMPORT_EXAMS = {
     "pet": {"bimo", "gaopin", "guding", "tongyi"},
     "ket": {"kword", "kcore", "kphrase", "ksyn"},
     "fce": {"bimo", "gaopin", "guding", "tongyi"},
+    "junior": {"jbimo", "jgaopin"},
 }
 # Excel 模板列名
 IMPORT_HEADERS = ["单词", "词库", "词性", "释义", "英文例句", "中文翻译"]
@@ -31,12 +32,20 @@ _KET_BANK_NAMES = {
     "短语": "kphrase", "动词短语": "kphrase",
     "同义": "ksyn", "同义替换": "ksyn",
 }
-BANK_NAME_MAPS = {"pet": _PET_BANK_NAMES, "fce": _PET_BANK_NAMES, "ket": _KET_BANK_NAMES}
+_JUNIOR_BANK_NAMES = {
+    "必默": "jbimo", "必默词": "jbimo",
+    "高频": "jgaopin", "高频词": "jgaopin",
+}
+BANK_NAME_MAPS = {
+    "pet": _PET_BANK_NAMES, "fce": _PET_BANK_NAMES,
+    "ket": _KET_BANK_NAMES, "junior": _JUNIOR_BANK_NAMES,
+}
 # 错误提示里展示的推荐词库名
 BANK_HINTS = {
     "pet": "必默/高频/固搭/同义",
     "fce": "必默/高频/固搭/同义",
     "ket": "必默/高频/固搭/同义（旧表的核心词/生难词/短语/易混词也认）",
+    "junior": "必默/高频",
 }
 
 
@@ -66,7 +75,7 @@ def _bank_of(name: str, exam: str) -> str | None:
 def import_words_from_excel(db: Session, user_id: int, exam: str, data: bytes) -> dict:
     """解析 Excel 并导入到 user_id 的生词本；返回 {added, skipped, skipped_more}。"""
     if exam not in IMPORT_EXAMS:
-        raise HTTPException(400, "级别仅支持 pet / ket / fce")
+        raise HTTPException(400, "级别仅支持 pet / ket / fce / junior")
 
     try:
         from openpyxl import load_workbook

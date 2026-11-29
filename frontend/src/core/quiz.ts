@@ -42,6 +42,12 @@ function isDim(v: string): v is QuizDim {
   return v === "spell" || v === "w2m" || v === "m2w";
 }
 
+/** 过滤并归一化题型选择：去重、按 ALL_DIMS 顺序；全部非法时返回空数组（调用方按默认处理） */
+export function normalizeDims(values?: readonly string[]): QuizDim[] {
+  const keep = new Set((values ?? []).filter(isDim));
+  return ALL_DIMS.filter((d) => keep.has(d));
+}
+
 /** 同义替换词（带 alt 字段）：考「原短语 ↔ 同义短语」，不考中文释义 */
 export function isSynonymWord(w: PlanWord): boolean {
   const alt = w.alt;
@@ -84,6 +90,21 @@ export function testDimsForBank(key: string, metaDims?: string[]): QuizDim[] {
   if (fixed) return [...fixed];
   const dims = (metaDims ?? []).filter(isDim);
   return dims.length ? dims : [...ALL_DIMS];
+}
+
+/**
+ * 计划勾选的题型按词库取交集：同义库不支持拼写、高频/固搭等库也不考拼写。
+ * 选中的题型在该库都不适用时，退回该库默认题型，避免生成空题组。
+ */
+export function planDimsForBank(
+  key: string,
+  selected: readonly QuizDim[],
+  metaDims?: string[],
+): QuizDim[] {
+  const allowed = testDimsForBank(key, metaDims);
+  if (!selected.length) return allowed;
+  const picked = allowed.filter((d) => selected.includes(d));
+  return picked.length ? picked : allowed;
 }
 
 export function makeQuestion(

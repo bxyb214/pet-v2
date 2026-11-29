@@ -87,8 +87,14 @@ void loadBanks()
 
 const planLength = computed(() => learning.data.plan.length);
 const activeKeys = computed(() => availableBankKeys(banks.value, bankMeta.value, auth.exam));
+/** 计划创建时选中的词库；空/失效则回退当前级别全部词库（兼容老计划） */
+const planKeys = computed(() => {
+  const chosen = new Set(learning.data.plan.banks ?? []);
+  const stored = activeKeys.value.filter((k) => chosen.has(k));
+  return stored.length ? stored : activeKeys.value;
+});
 const planDays = computed(() =>
-  planLength.value > 0 ? splitPlan(banks.value, planLength.value, activeKeys.value) : [],
+  planLength.value > 0 ? splitPlan(banks.value, planLength.value, planKeys.value) : [],
 );
 const dayNo = computed(() => {
   const n = Number(route.query.day ?? 0);
@@ -101,7 +107,7 @@ const dayNo = computed(() => {
 });
 const planDay = computed(() => planDays.value[dayNo.value - 1] ?? null);
 const bankKeys = computed(() =>
-  activeKeys.value.filter((k) => (planDay.value?.banks[k]?.length ?? 0) > 0),
+  planKeys.value.filter((k) => (planDay.value?.banks[k]?.length ?? 0) > 0),
 );
 
 const bank = ref(String(route.query.bank ?? ""));
@@ -123,7 +129,7 @@ const word = computed(() => words.value[index.value] ?? null);
 const breakdown = computed(() => {
   const pd = planDay.value;
   if (!pd) return "";
-  return activeKeys.value
+  return planKeys.value
     .map((k) => ({ label: bankMeta.value[k]?.short || k, n: pd.banks[k]?.length ?? 0 }))
     .filter((x) => x.n > 0)
     .map((x) => `${x.label} ${x.n}`)

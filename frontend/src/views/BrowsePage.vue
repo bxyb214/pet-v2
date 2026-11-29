@@ -44,7 +44,9 @@
     <!-- 我的生词（Excel 批量导入） -->
     <template v-if="current === 'custom'">
       <n-card title="批量导入生词" size="small" class="mb">
-        <template #header-extra><span class="muted">线下整理好 Excel 后上传，自动配到对应词库</span></template>
+        <template #header-extra>
+          <span class="muted">按当前备考级别 {{ examName }} 导入，自动配到对应词库</span>
+        </template>
         <div class="improw">
           <n-button size="large" secondary @click="downloadTemplate">
             <template #icon><n-icon :component="DownloadOutline" /></template>
@@ -54,14 +56,9 @@
           <n-button type="primary" size="large" :loading="importBusy" :disabled="importBusy" @click="pickFile">
             {{ importBusy ? "导入中…" : "上传 Excel" }}
           </n-button>
-          <n-radio-group v-model:value="importExam" size="large">
-            <n-radio-button value="pet">PET</n-radio-button>
-            <n-radio-button value="ket">KET</n-radio-button>
-            <n-radio-button value="fce">FCE</n-radio-button>
-          </n-radio-group>
         </div>
         <p class="muted mt">
-          模板列：单词 / 词库 / 词性 / 释义 / 英文例句 / 中文翻译。词库填：必默 · 高频 · 固搭 · 同义（KET 为核心词 / 生难词 / 短语 / 易混词 / 同义）；已存在的词自动跳过。
+          模板列：单词 / 词库 / 词性 / 释义 / 英文例句 / 中文翻译。词库填：必默 · 高频 · 固搭 · 同义（KET 为核心词 / 生难词 / 短语 / 易混词 / 同义；初中英语为必默 / 高频）；已存在的词自动跳过。
         </p>
         <n-alert v-if="importResult" type="success" size="small" class="mt" closable @close="importResult = null">
           成功导入 {{ importResult.added }} 个词{{ importResult.skipped.length ? `；跳过 ${importResult.skipped.length} 行` : "" }}
@@ -176,7 +173,7 @@ import { computed, h, ref, watch } from "vue";
 import { useRouter } from "vue-router";
 import {
   NAlert, NButton, NCard, NDataTable, NEmpty, NIcon, NInput,
-  NPopconfirm, NProgress, NRadioButton, NRadioGroup, NTag, type DataTableColumns,
+  NPopconfirm, NProgress, NTag, type DataTableColumns,
 } from "naive-ui";
 import {
   VolumeHighOutline, SearchOutline, LibraryOutline, CheckmarkCircleOutline,
@@ -200,6 +197,11 @@ const router = useRouter();
 const banks = ref<WordBanks>({});
 const bankMeta = ref<Record<string, BankMeta>>({});
 const exams = ref<ExamMeta[]>([]);
+/** 当前备考级别名称；Excel 导入按这个级别解析词库，不再单独选择 */
+const examName = computed(() => {
+  const id = auth.exam || "pet";
+  return exams.value.find((e) => e.id === id)?.name || id.toUpperCase();
+});
 
 /** 词库分类：当前级别下的词库 + 我的生词（词库顺序来自 banks.json） */
 const CATS = computed<Array<{ key: CatKey; label: string }>>(() => {
@@ -220,7 +222,6 @@ const flipped = ref(false);
 
 // 生词本（Excel 批量导入）
 const myWords = ref<CustomWordItem[]>([]);
-const importExam = ref<"pet" | "ket" | "fce">("pet");
 const importBusy = ref(false);
 const importErr = ref("");
 const importResult = ref<{ added: number; skipped: string[]; skipped_more: number } | null>(null);
@@ -498,7 +499,7 @@ async function onImportFile(ev: Event): Promise<void> {
     form.append("file", file);
     // multipart 上传：api() 是 JSON 通道，附件走 downloadFile 同级的裸 fetch 并带鉴权
     const token = localStorage.getItem("pet_access") ?? "";
-    const res = await fetch(`/api/v1/words/custom/import?exam=${importExam.value}`, {
+    const res = await fetch(`/api/v1/words/custom/import?exam=${auth.exam || "pet"}`, {
       method: "POST",
       headers: token ? { Authorization: `Bearer ${token}` } : {},
       body: form,

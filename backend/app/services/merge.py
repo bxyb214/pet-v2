@@ -99,6 +99,18 @@ def _plan_at(plan: dict, key: str) -> int:
         return 0
 
 
+def _bank_dims(v: Any) -> dict[str, list[str]]:
+    """{词库: 题型[]} 规范化：过滤空数组、去重排序；非 dict 视为空。"""
+    if isinstance(v, str):
+        try:
+            v = json.loads(v or "{}")
+        except (json.JSONDecodeError, TypeError):
+            return {}
+    if not isinstance(v, dict):
+        return {}
+    return {str(k): sorted(set(_seen_list(v[k]))) for k in sorted(v) if _seen_list(v[k])}
+
+
 def merge_plan(server: dict | None, client: dict | None) -> dict:
     """计划合并。
 
@@ -119,12 +131,19 @@ def merge_plan(server: dict | None, client: dict | None) -> dict:
     if cli_at > srv_at:
         length = cli.get("length") or 0
         days = cli_days
+        vbanks = _seen_list(cli.get("banks"))
+        vbank_dims = _bank_dims(cli.get("bank_dims"))
     elif srv_at > cli_at:
         length = srv.get("length") or 0
         days = srv_days
+        vbanks = _seen_list(srv.get("banks"))
+        vbank_dims = _bank_dims(srv.get("bank_dims"))
     else:
         length = cli.get("length") or srv.get("length") or 0
         days = srv_days | cli_days
+        # 词库及其题型是「同一份计划的属性」，不做并集：客户端非空即以客户端为准
+        vbanks = _seen_list(cli.get("banks")) or _seen_list(srv.get("banks"))
+        vbank_dims = _bank_dims(cli.get("bank_dims")) or _bank_dims(srv.get("bank_dims"))
 
     srv_rat = _plan_at(srv, "reading_updated_at")
     cli_rat = _plan_at(cli, "reading_updated_at")
@@ -148,6 +167,8 @@ def merge_plan(server: dict | None, client: dict | None) -> dict:
         "reading_length": rlength,
         "reading_days_done": sorted(rdays, key=lambda x: int(x)),
         "reading_books": sorted(set(rbooks)),
+        "banks": sorted(set(vbanks)),
+        "bank_dims": vbank_dims,
         "plan_updated_at": max(srv_at, cli_at),
         "reading_updated_at": max(srv_rat, cli_rat),
     }

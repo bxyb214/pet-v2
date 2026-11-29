@@ -284,9 +284,9 @@ import { useImmersive } from "../core/immersive";
 import { availableBankKeys, loadBanks, type BankMeta } from "../core/banks";
 import { useAuthStore } from "../stores/auth";
 import {
-  makeRound, makeTestRound, seedFrom, testDimsForBank, stemOf, isSynonymWord,
-  bankDimLabel, checkAnswer, DIM_LABEL, SYN_DIM_LABEL, isSynonymBank,
-  type QuizDim, type QuizQuestion,
+  makeRound, makeTestRound, seedFrom, stemOf, isSynonymWord,
+  bankDimLabel, checkAnswer, DIM_LABEL, SYN_DIM_LABEL, isSynonymBank, normalizeDims,
+  planDimsForBank, type QuizDim, type QuizQuestion,
 } from "../core/quiz";
 import { splitPlan, type WordBanks, type BankKey, type PlanWord } from "../core/plan";
 import { englishOnly, audioPending, playWordAudio, say } from "../core/say";
@@ -323,26 +323,33 @@ const planLength = computed(() => learning.data.plan.length);
 const planMode = computed(() => planLength.value > 0 && route.query.day != null);
 const planUpdatedAt = computed(() => learning.data.plan.plan_updated_at ?? 0);
 const activePlanDay = ref(0);
+/** 计划创建时选中的词库；空/失效则回退当前级别全部词库（兼容老计划） */
+const planBankKeys = computed(() => {
+  const chosen = new Set(learning.data.plan.banks ?? []);
+  const stored = activeKeys.value.filter((k) => chosen.has(k));
+  return stored.length ? stored : activeKeys.value;
+});
 const planDays = computed(() =>
-  planLength.value > 0 ? splitPlan(banks.value, planLength.value, activeKeys.value) : [],
+  planLength.value > 0 ? splitPlan(banks.value, planLength.value, planBankKeys.value) : [],
 );
 const planDayNo = computed(() => activePlanDay.value || resolvePlanDay());
 const planDay = computed(() => planDays.value[planDayNo.value - 1] ?? null);
-/** 计划测试的每题题型（必默三型，其他 PET 库两型） */
+/** 计划创建时选中的题型：每个词库独立，缺省用该库默认（兼容老计划） */
 function planBankDims(key: string): QuizDim[] {
-  return testDimsForBank(key, bankMeta.value[key]?.dims);
+  const stored = normalizeDims(learning.data.plan.bank_dims?.[key]);
+  return planDimsForBank(key, stored, bankMeta.value[key]?.dims);
 }
 /** 当天有词的词库 */
 const planKeys = computed(() => {
   const pd = planDay.value;
   if (!pd) return [];
-  return activeKeys.value.filter((k) => (pd.banks[k]?.length ?? 0) > 0);
+  return planBankKeys.value.filter((k) => (pd.banks[k]?.length ?? 0) > 0);
 });
 /** 当天测试总题数：各库词数 × 该库每题题型数 */
 const planTestTotal = computed(() => {
   const pd = planDay.value;
   if (!pd) return 0;
-  return activeKeys.value.reduce(
+  return planBankKeys.value.reduce(
     (s, k) => s + (pd.banks[k]?.length ?? 0) * planBankDims(k).length,
     0,
   );
@@ -350,7 +357,7 @@ const planTestTotal = computed(() => {
 const planBreakdown = computed(() => {
   const pd = planDay.value;
   if (!pd) return "";
-  return activeKeys.value
+  return planBankKeys.value
     .map((k) => ({ label: bankMeta.value[k]?.short || k, n: pd.banks[k]?.length ?? 0 }))
     .filter((x) => x.n > 0)
     .map((x) => `${x.label} ${x.n}`)
@@ -679,7 +686,7 @@ function startPlanTest(dayArg?: number): void {
   startedDay = day;
   startedAt = planUpdatedAt.value;
   if (ownerName.value) pruneQuizSessions(ownerName.value, planUpdatedAt.value);
-  const keys = activeKeys.value.filter((k) => (pd.banks[k]?.length ?? 0) > 0);
+  const keys = planBankKeys.value.filter((k) => (pd.banks[k]?.length ?? 0) > 0);
   if (!keys.length) return;
   const states: Record<string, BankTestState> = {};
   for (const key of keys) states[key] = restoreBankState(key) ?? buildBankState(key);

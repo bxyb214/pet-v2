@@ -28,16 +28,20 @@ describe("learning store（无网络，纯本地逻辑）", () => {
 
   it("markPlanDayDone 并集 + deletePlan 清空", () => {
     const s = useLearningStore();
-    s.setPlan(40);
+    s.setPlan(40, ["tongyi", "bimo", "tongyi"], {
+      tongyi: ["m2w"], bimo: ["spell", "m2w", "spell"], gaopin: [],
+    });
     s.markPlanDayDone(3);
     s.markPlanDayDone(1);
     expect(s.data.plan).toMatchObject({
       length: 40, days_done: ["1", "3"], reading_length: 0, reading_days_done: [], reading_books: [],
+      banks: ["bimo", "tongyi"], bank_dims: { bimo: ["m2w", "spell"], tongyi: ["m2w"] },
     });
     expect(s.data.plan.plan_updated_at).toBeGreaterThan(0);
     s.deletePlan();
     expect(s.data.plan).toMatchObject({
       length: 0, days_done: [], reading_length: 0, reading_days_done: [], reading_books: [],
+      banks: [], bank_dims: {},
     });
     expect(s.data.plan.plan_updated_at).toBeGreaterThan(0);
   });

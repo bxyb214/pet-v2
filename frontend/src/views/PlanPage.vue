@@ -44,13 +44,62 @@
         <div class="genrow" :class="{ mt: hasPlan }">
           <span class="lbl">计划天数</span>
           <n-input-number v-model:value="days" :min="1" :max="180" style="width: 132px" />
-          <n-button secondary :disabled="!validDays" @click="preview">预览</n-button>
+        </div>
+        <div class="genrow">
+          <span class="lbl">词库</span>
+          <span class="hint">先选词库，再为它选题型；勾选「纳入本计划」的词库才参与切分</span>
+        </div>
+        <n-tabs
+          v-if="activeKeys.length"
+          v-model:value="activeBank"
+          type="line"
+          animated
+          class="bank-tabs"
+        >
+          <n-tab-pane v-for="k in activeKeys" :key="k" :name="k">
+            <template #tab>
+              <span class="tab-lb">{{ bankMeta[k]?.short || k }}</span>
+              <span v-if="formBanks.includes(k)" class="tab-dot" aria-label="已纳入计划" />
+            </template>
+            <div class="bankbox">
+              <div class="genrow">
+                <n-checkbox
+                  :checked="formBanks.includes(k)"
+                  @update:checked="(v) => toggleFormBank(k, v)"
+                >
+                  纳入本计划
+                </n-checkbox>
+                <span class="hint">该词库共 {{ banks[k]?.length ?? 0 }} 词</span>
+              </div>
+              <div class="genrow">
+                <span class="lbl">测试题型</span>
+                <div class="checks">
+                  <n-checkbox
+                    v-for="d in ALL_DIMS"
+                    :key="d"
+                    :checked="(formBankDims[k] ?? []).includes(d)"
+                    :disabled="!formBanks.includes(k) || !bankSupportsDim(k, d)"
+                    :label="DIM_LABEL[d]"
+                    @update:checked="(v) => toggleBankDim(k, d, v)"
+                  />
+                </div>
+              </div>
+              <p v-if="formBanks.includes(k) && (formBankDims[k] ?? []).length" class="hint">
+                已选：{{ dimsLabel(k) }}
+              </p>
+              <p v-else-if="formBanks.includes(k)" class="hint warn">至少选择一种测试题型</p>
+              <p v-else class="hint">未纳入本计划，不参与切分</p>
+            </div>
+          </n-tab-pane>
+        </n-tabs>
+        <div class="genrow">
+          <n-button secondary :disabled="!validForm" @click="preview">预览</n-button>
           <n-button v-if="previewDays.length && validateOk" type="primary" @click="confirmPlan">确认生成</n-button>
           <n-button v-if="!hasPlan" quaternary @click="cancelCreate">取消</n-button>
         </div>
         <LoadingBlock v-if="!banksReady" plain text="词库加载中…" />
         <p v-if="previewDays.length" class="muted">
-          共 {{ previewDays.length }} 天，每种词库各自平均分到各天，每天约 {{ avgTotal }} 词（{{ bankNames }}）。
+          共 {{ previewDays.length }} 天，每种词库各自平均分到各天，每天约 {{ avgTotal }} 词（{{ previewBankNames }}）。
           <n-tag v-if="!validateOk" type="error" size="small">切分校验未通过，请重试</n-tag>
         </p>
         <div v-if="previewDays.length" class="grid">
@@ -73,7 +122,7 @@
 <script setup lang="ts">
 import { computed, ref, watch } from "vue";
 import { useRouter } from "vue-router";
-import { NButton, NCard, NInputNumber, NTag } from "naive-ui";
+import { NButton, NCard, NCheckbox, NInputNumber, NTabPane, NTabs, NTag } from "naive-ui";
 import { useLearningStore } from "../stores/learning";
 import PlanWall from "../components/PlanWall.vue";
 import LoadingBlock from "../components/LoadingBlock.vue";
@@ -81,7 +130,10 @@ import DeletePlanModal from "../components/DeletePlanModal.vue";
 import { availableBankKeys, loadBanks, EMPTY_BANKS, type BankMeta } from "../core/banks";
 import { useAuthStore } from "../stores/auth";
 import { splitPlan, validatePlan, type PlanDay, type WordBanks } from "../core/plan";
-import { bankDimLabel, isSynonymBank, testDimsForBank, type QuizDim } from "../core/quiz";
+import {
+  ALL_DIMS, DIM_LABEL, bankDimLabel, isSynonymBank, normalizeDims, planDimsForBank,
+  testDimsForBank, type QuizDim,
+} from "../core/quiz";
 
 const learning = useLearningStore();
 const router = useRouter();
@@ -96,42 +148,103 @@ const auth = useAuthStore();
 
 /** 当前级别下要参与计划的词库（PET / KET 均为四库），顺序即切分顺序 */
 const activeKeys = ref<string[]>([]);
+/** 创建计划：词库为一级菜单，每个词库单独选择是否纳入与测试题型 */
+const formBanks = ref<string[]>([]);
+const formBankDims = ref<Record<string, string[]>>({});
+const activeBank = ref("");
 const banksReady = ref(false);
 void loadBanks()
   .then((r) => {
     banks.value = r.banks;
     bankMeta.value = r.bankMeta;
     activeKeys.value = availableBankKeys(r.banks, r.bankMeta, auth.exam);
+    formBanks.value = [...activeKeys.value];
+    formBankDims.value = Object.fromEntries(
+      activeKeys.value.map((k) => [k, testDimsForBank(k, r.bankMeta[k]?.dims)]),
+    );
+    activeBank.value = activeKeys.value[0] ?? "";
   })
   .finally(() => {
     banksReady.value = true;
   });
 
-const bankNames = computed(() =>
-  activeKeys.value.map((k) => bankMeta.value[k]?.short || k).join(" / "),
+/** 创建时选中的词库，按词库原始顺序 */
+const formKeys = computed(() => activeKeys.value.filter((k) => formBanks.value.includes(k)));
+const previewBankNames = computed(() =>
+  formKeys.value.map((k) => bankMeta.value[k]?.short || k).join(" / "),
 );
 function dayBreakdown(d: PlanDay): string {
-  return activeKeys.value
+  return formKeys.value
     .map((k) => (d.banks[k]?.length ?? 0))
     .filter((n) => n > 0)
     .join("+");
 }
+/** 该词库支持的题型 */
+function bankSupportsDim(k: string, d: QuizDim): boolean {
+  return testDimsForBank(k, bankMeta.value[k]?.dims).includes(d);
+}
+/** 纳入 / 移出本次计划 */
+function toggleFormBank(k: string, on: boolean): void {
+  if (on) {
+    if (!formBanks.value.includes(k)) formBanks.value = [...formBanks.value, k];
+    if (!(formBankDims.value[k] ?? []).length) {
+      formBankDims.value = {
+        ...formBankDims.value,
+        [k]: testDimsForBank(k, bankMeta.value[k]?.dims),
+      };
+    }
+  } else {
+    formBanks.value = formBanks.value.filter((x) => x !== k);
+  }
+  resetPreview();
+}
+/** 单个词库的题型开关；按 ALL_DIMS 顺序保存 */
+function toggleBankDim(k: string, d: QuizDim, on: boolean): void {
+  const keep = new Set(formBankDims.value[k] ?? []);
+  if (on) keep.add(d);
+  else keep.delete(d);
+  formBankDims.value = {
+    ...formBankDims.value,
+    [k]: ALL_DIMS.filter((x) => keep.has(x)),
+  };
+  resetPreview();
+}
+function dimsLabel(k: string): string {
+  const syn = isSynonymBank(k);
+  return (formBankDims.value[k] ?? [])
+    .map((d) => bankDimLabel(d as QuizDim, syn))
+    .join(" / ");
+}
+/** 本次创建要保存的 {词库: 题型} */
+const selectedBankDims = computed(() =>
+  Object.fromEntries(formKeys.value.map((k) => [k, formBankDims.value[k] ?? []])),
+);
 
 const hasPlan = computed(() => learning.data.plan.length > 0);
 const planLen = computed(() => learning.data.plan.length);
+/** 已生成计划实际使用的词库：优先计划创建时的选择，空/失效则回退当前级别全部词库 */
+const planKeys = computed(() => {
+  const chosen = new Set(learning.data.plan.banks ?? []);
+  const stored = activeKeys.value.filter((k) => chosen.has(k));
+  return stored.length ? stored : activeKeys.value;
+});
+/** 已生成计划实际使用的题型：每个词库优先用创建时的选择，缺省按该库默认 */
+function planBankDims(key: string): QuizDim[] {
+  const stored = normalizeDims(learning.data.plan.bank_dims?.[key]);
+  return planDimsForBank(key, stored, bankMeta.value[key]?.dims);
+}
 /** 已生成的天/题：与学习页同一套 splitPlan，保证「生成」和「开练」内容一致 */
 const planDays = computed(() =>
-  hasPlan.value ? splitPlan(banks.value, planLen.value, activeKeys.value) : [],
+  hasPlan.value ? splitPlan(banks.value, planLen.value, planKeys.value) : [],
 );
 const totalQuestions = computed(() => planDays.value.reduce((s, d) => s + d.total, 0));
-/** 测试题量：每库词数 × 该库每题题型数（必默三型，其他库两型） */
+/** 测试题量：每库词数 × 该库实际题型数（计划统一题型或各库默认） */
 const totalTestQuestions = computed(() =>
   planDays.value.reduce(
     (sum, d) =>
       sum +
-      activeKeys.value.reduce(
-        (s, k) =>
-          s + (d.banks[k]?.length ?? 0) * testDimsForBank(k, bankMeta.value[k]?.dims).length,
+      planKeys.value.reduce(
+        (s, k) => s + (d.banks[k]?.length ?? 0) * planBankDims(k).length,
         0,
       ),
     0,
@@ -139,8 +252,8 @@ const totalTestQuestions = computed(() =>
 );
 /** 各库题型说明（页面文案用）；同义库按「原短语 ↔ 同义短语」描述 */
 const bankRules = computed(() =>
-  activeKeys.value.map((k) => {
-    const dims = testDimsForBank(k, bankMeta.value[k]?.dims) as QuizDim[];
+  planKeys.value.map((k) => {
+    const dims = planBankDims(k);
     const syn = isSynonymBank(k);
     return {
       key: k,
@@ -157,12 +270,13 @@ const nextPlanDay = computed(() => {
   }
   return planLen.value || 1;
 });
-const validDays = computed(
+const validForm = computed(
   () =>
     Number.isInteger(days.value) &&
     days.value >= 1 &&
     days.value <= 180 &&
-    activeKeys.value.length > 0,
+    formBanks.value.length > 0 &&
+    formBanks.value.every((k) => (formBankDims.value[k] ?? []).length > 0),
 );
 const avgTotal = computed(() =>
   previewDays.value.length
@@ -171,20 +285,23 @@ const avgTotal = computed(() =>
 );
 
 function preview(): void {
-  if (!activeKeys.value.length) return;
-  const plan = splitPlan(banks.value, days.value, activeKeys.value);
+  if (!validForm.value) return;
+  // 按词库原始顺序切分，与学习/测试页的标签顺序一致
+  const keys = formKeys.value;
+  const plan = splitPlan(banks.value, days.value, keys);
   previewDays.value = plan;
-  // 只校验当前级别参与切分的库；banks.json 同时含 PET + KET，不能一起校验
-  validateOk.value = validatePlan(banks.value, plan, activeKeys.value);
+  // 只校验当前选中的词库；banks.json 同时含多个级别，不能一起校验
+  validateOk.value = validatePlan(banks.value, plan, keys);
 }
-// 改天数后旧预览失效，避免「确认生成」沿用上一次的天数
-watch(days, () => {
+function resetPreview(): void {
   previewDays.value = [];
   validateOk.value = false;
-});
+}
+// 改天数后旧预览失效，避免「确认生成」沿用上一次的天数
+watch(days, resetPreview);
 function confirmPlan(): void {
-  learning.setPlan(previewDays.value.length);
-  previewDays.value = [];
+  learning.setPlan(previewDays.value.length, [...formKeys.value], selectedBankDims.value);
+  resetPreview();
   creating.value = false;
 }
 function cancelCreate(): void {
@@ -230,9 +347,20 @@ function goTest(): void {
 /* 删除计划：填充红 + 图标 + 投影，避免被当成普通文字按钮 */
 .del-plan { min-height: 42px; padding: 0 18px; box-shadow: 0 6px 14px rgba(220, 38, 38, 0.18); }
 .del-plan:hover { box-shadow: 0 8px 18px rgba(220, 38, 38, 0.26); }
-.genrow { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.genrow { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 10px; }
 .genrow.mt { margin-top: 18px; padding-top: 16px; border-top: 1px dashed var(--c-line); }
+.checks { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.hint { font-size: 12.5px; color: var(--c-text-3, var(--c-text-2)); }
+.hint.warn { color: var(--c-danger); }
 .lbl { font-size: 14px; color: var(--c-text-2); }
+.bank-tabs { margin-top: 2px; }
+.tab-lb { font-weight: 600; }
+.tab-dot {
+  display: inline-block; width: 6px; height: 6px; margin-left: 6px;
+  border-radius: 50%; background: var(--c-primary); vertical-align: middle;
+}
+.bankbox { padding: 2px 2px 4px; }
+.bankbox .genrow:first-child { margin-top: 0; }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-top: 12px; }
 .daycard { background: var(--c-mint-bg, #f6faf7); border-radius: 10px; padding: 10px 12px; }
 .daynum { margin: 0 0 2px; font-weight: 700; font-size: 13.5px; }

@@ -54,6 +54,8 @@ def test_plan_union():
         "reading_length": 20,
         "reading_days_done": ["1"],
         "reading_books": [],
+        "banks": [],
+        "bank_dims": {},
         "plan_updated_at": 0,
         "reading_updated_at": 0,
     }
@@ -98,6 +100,51 @@ def test_plan_reading_books_client_wins():
     assert merge_plan(srv, cli)["reading_books"] == ["t1"]
     # 客户端没带（老版本 / 首次合并）→ 保留服务端
     assert merge_plan(srv, {"reading_length": 20})["reading_books"] == ["t1", "t2"]
+
+
+def test_plan_banks_dims_follow_freshness():
+    """词库及其题型随计划代际切换：新时间戳一方覆盖；同代际客户端非空优先。"""
+    srv = {
+        "length": 30, "banks": ["bimo", "gaopin"],
+        "bank_dims": {"bimo": ["spell"], "gaopin": ["m2w"]},
+        "plan_updated_at": 100,
+    }
+    cli = {
+        "length": 30, "banks": ["tongyi"],
+        "bank_dims": {"tongyi": ["spell", "m2w"]},
+        "plan_updated_at": 200,
+    }
+    out = merge_plan(srv, cli)
+    assert out["banks"] == ["tongyi"]
+    assert out["bank_dims"] == {"tongyi": ["m2w", "spell"]}
+
+    # 同代际：客户端非空即覆盖，不做并集
+    out2 = merge_plan(
+        {"length": 30, "banks": ["bimo"], "bank_dims": {"bimo": ["spell"]}, "plan_updated_at": 200},
+        {"length": 30, "banks": ["gaopin"], "bank_dims": {"gaopin": ["m2w"]}, "plan_updated_at": 200},
+    )
+    assert out2["banks"] == ["gaopin"]
+    assert out2["bank_dims"] == {"gaopin": ["m2w"]}
+
+    # 老数据 / 客户端没带 → 保留服务端选择
+    out3 = merge_plan(
+        {"length": 30, "banks": ["bimo"], "bank_dims": {"bimo": ["spell"]}, "plan_updated_at": 200},
+        {"length": 30, "plan_updated_at": 200},
+    )
+    assert out3["banks"] == ["bimo"]
+    assert out3["bank_dims"] == {"bimo": ["spell"]}
+
+
+def test_plan_banks_dims_dedup_sorted():
+    out = merge_plan(
+        {},
+        {
+            "length": 10, "banks": ["tongyi", "bimo", "tongyi"],
+            "bank_dims": {"bimo": ["spell", "m2w", "spell"], "tongyi": []},
+        },
+    )
+    assert out["banks"] == ["bimo", "tongyi"]
+    assert out["bank_dims"] == {"bimo": ["m2w", "spell"]}
 
 
 def test_custom_sentences_union():

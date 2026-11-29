@@ -73,6 +73,8 @@ describe("mergePlan", () => {
       reading_length: 0,
       reading_days_done: [],
       reading_books: [],
+      banks: [],
+      bank_dims: {},
       plan_updated_at: 0,
       reading_updated_at: 0,
     });
@@ -90,6 +92,8 @@ describe("mergePlan", () => {
       reading_length: 20,
       reading_days_done: ["1", "2"],
       reading_books: [],
+      banks: [],
+      bank_dims: {},
       plan_updated_at: 0,
       reading_updated_at: 0,
     });
@@ -144,6 +148,43 @@ describe("mergePlan · 教材选择", () => {
       { length: 0, days_done: [], reading_length: 20, reading_days_done: [] },
     );
     expect(out.reading_books).toEqual(["t2"]);
+  });
+});
+
+describe("mergePlan · 词库与题型", () => {
+  it("新时间戳一方覆盖词库/题型", () => {
+    const out = mergePlan(
+      { length: 30, days_done: [], reading_length: 0, reading_days_done: [], banks: ["bimo", "gaopin"], bank_dims: { bimo: ["spell"], gaopin: ["m2w"] }, plan_updated_at: 100 },
+      { length: 30, days_done: [], reading_length: 0, reading_days_done: [], banks: ["tongyi"], bank_dims: { tongyi: ["spell", "m2w"] }, plan_updated_at: 200 },
+    );
+    expect(out.banks).toEqual(["tongyi"]);
+    expect(out.bank_dims).toEqual({ tongyi: ["m2w", "spell"] });
+  });
+
+  it("同代际客户端非空优先，客户端没带则保留服务端", () => {
+    const base = { length: 30, days_done: [], reading_length: 0, reading_days_done: [], plan_updated_at: 200 };
+    const out = mergePlan(
+      { ...base, banks: ["bimo"], bank_dims: { bimo: ["spell"] } },
+      { ...base, banks: ["gaopin"], bank_dims: { gaopin: ["m2w"] } },
+    );
+    expect(out.banks).toEqual(["gaopin"]);
+    expect(out.bank_dims).toEqual({ gaopin: ["m2w"] });
+    const kept = mergePlan({ ...base, banks: ["bimo"], bank_dims: { bimo: ["spell"] } }, base);
+    expect(kept.banks).toEqual(["bimo"]);
+    expect(kept.bank_dims).toEqual({ bimo: ["spell"] });
+  });
+
+  it("去重排序，空题型数组不保存", () => {
+    const out = mergePlan(
+      { length: 0, days_done: [], reading_length: 0, reading_days_done: [] },
+      {
+        length: 10, days_done: [], reading_length: 0, reading_days_done: [],
+        banks: ["tongyi", "bimo", "tongyi"],
+        bank_dims: { bimo: ["spell", "m2w", "spell"], tongyi: [] },
+      },
+    );
+    expect(out.banks).toEqual(["bimo", "tongyi"]);
+    expect(out.bank_dims).toEqual({ bimo: ["m2w", "spell"] });
   });
 });
 
