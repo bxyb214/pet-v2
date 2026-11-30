@@ -1,0 +1,963 @@
+{
+ "schema": 1,
+ "exam": "ket",
+ "test_no": 106,
+ "parts": {
+  "1": {
+   "hash": "342cac0d88577673",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文由五则校园通知/告示组成，涉及演出表扬、征文比赛、读书俱乐部、乒乓球比赛表扬、图书馆闭馆及关爱独居老人。语言为A2水平，以一般现在时、一般过去时和祈使句为主，难度较低。",
+    "structure": [
+     {
+      "label": "第1则",
+      "cn": "校长祝贺戏剧俱乐部演出成功"
+     },
+     {
+      "label": "第2则",
+      "cn": "青少年记者征文比赛通知"
+     },
+     {
+      "label": "第3则",
+      "cn": "读书俱乐部招募新成员"
+     },
+     {
+      "label": "第4则",
+      "cn": "表扬Andy Hassan乒乓球比赛表现"
+     },
+     {
+      "label": "第5则",
+      "cn": "图书馆闭馆及还书通知"
+     },
+     {
+      "label": "第6则",
+      "cn": "号召每周看望独居老人"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Everyone says this was the best school performance they've ever seen.",
+      "type": "宾语从句+定语从句",
+      "analysis": "主句Everyone says后接宾语从句this was the best school performance；they've ever seen是省略that的定语从句修饰performance，用现在完成时表经历。",
+      "cn": "大家都说这是他们看过的最好的学校演出。"
+     },
+     {
+      "en": "Enter your 100-word article on any topic by 7th May.",
+      "type": "祈使句",
+      "analysis": "祈使句以动词Enter开头；on any topic作后置定语修饰article；by 7th May表示截止时间。",
+      "cn": "在5月7日前提交你关于任何主题的100词文章。"
+     },
+     {
+      "en": "Do you know an old person who lives alone?",
+      "type": "一般疑问句+定语从句",
+      "analysis": "主句Do you know an old person；who lives alone是定语从句修饰person，who作主语。",
+      "cn": "你认识一位独居的老人吗？"
+     },
+     {
+      "en": "Could you go and see them once a week?",
+      "type": "情态动词疑问句",
+      "analysis": "Could you...表示礼貌请求；go and see为并列动词结构；once a week作频率状语。",
+      "cn": "你能每周去看望他们一次吗？"
+     },
+     {
+      "en": "The library will be closed from 19 March for about 4-6 weeks.",
+      "type": "一般将来时被动语态",
+      "analysis": "主语The library；will be closed为一般将来时被动；from...for...分别表示开始时间和持续时长。",
+      "cn": "图书馆将从3月19日起关闭约4至6周。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "You played brilliantly at the Paris Table Tennis competition.",
+      "explain": "描述过去发生的比赛表现，动词用过去式played。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "they've ever seen",
+      "explain": "have/has+过去分词，表示到目前为止的经历，常与ever连用。"
+     },
+     {
+      "point": "定语从句（who）",
+      "example": "an old person who lives alone",
+      "explain": "who引导定语从句修饰人，在从句中作主语。"
+     },
+     {
+      "point": "祈使句",
+      "example": "Bring your favourite book.",
+      "explain": "以动词原形开头，表示请求、命令或建议，主语you省略。"
+     },
+     {
+      "point": "一般将来时被动语态",
+      "example": "The library will be closed",
+      "explain": "will be+过去分词，表示将来某事物被处理。"
+     },
+     {
+      "point": "介词表时间",
+      "example": "by 7th May / from 19 March for about 4-6 weeks",
+      "explain": "by表示截止时间；from表示起点；for表示持续时长。"
+     },
+     {
+      "point": "情态动词表请求",
+      "example": "Could you go and see them once a week?",
+      "explain": "Could you...?用于礼貌地提出请求或建议。"
+     }
+    ],
+    "tips": [
+     "注意by+日期表示“在……之前”，是截止时间，不是“在……期间”。",
+     "from...for...要区分：from是开始时间，for是持续多久。",
+     "who引导的定语从句修饰人，阅读时先找先行词。",
+     "通知类文本要快速抓取时间、地点、对象和动作要求。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "Head teacher",
+     "cn": "校长",
+     "pos": "n."
+    },
+    {
+     "en": "school theatre club",
+     "cn": "学校戏剧俱乐部",
+     "pos": "n."
+    },
+    {
+     "en": "school performance",
+     "cn": "学校演出",
+     "pos": "n."
+    },
+    {
+     "en": "young journalists",
+     "cn": "年轻记者",
+     "pos": "n."
+    },
+    {
+     "en": "on any topic",
+     "cn": "关于任何主题",
+     "pos": "phr."
+    },
+    {
+     "en": "reading club",
+     "cn": "读书俱乐部",
+     "pos": "n."
+    },
+    {
+     "en": "Every Thursday afternoon",
+     "cn": "每周四下午",
+     "pos": "phr."
+    },
+    {
+     "en": "school library",
+     "cn": "学校图书馆",
+     "pos": "n."
+    },
+    {
+     "en": "favourite book",
+     "cn": "最喜欢的书",
+     "pos": "n."
+    },
+    {
+     "en": "New members welcome",
+     "cn": "欢迎新成员",
+     "pos": "phr."
+    },
+    {
+     "en": "Table Tennis competition",
+     "cn": "乒乓球比赛",
+     "pos": "n."
+    },
+    {
+     "en": "will be closed",
+     "cn": "将被关闭",
+     "pos": "phr."
+    },
+    {
+     "en": "return any books",
+     "cn": "归还任何书籍",
+     "pos": "phr."
+    },
+    {
+     "en": "lives alone",
+     "cn": "独居",
+     "pos": "phr."
+    },
+    {
+     "en": "once a week",
+     "cn": "每周一次",
+     "pos": "phr."
+    },
+    {
+     "en": "chat with you",
+     "cn": "和你聊天",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "a4dd2750aa89d430",
+   "kind": "匹配",
+   "analysis": {
+    "overview": "本文是12岁女孩Emilia Diaz对三部电影的评论，语言为A2水平，含少量定语从句、被动语态和时间状语从句，整体易懂。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍作者及评论主题：12岁的Emilia Diaz评论她最喜欢的电影。"
+     },
+     {
+      "label": "第2段",
+      "cn": "评论《The Car Guy》：Joel Bradley一人分饰两角，故事搞笑。"
+     },
+     {
+      "label": "第3段",
+      "cn": "评论《Bookstore》：Sally Denior年少时写剧本，后由Denise Wilkins主演，喜剧精彩。"
+     },
+     {
+      "label": "第4段",
+      "cn": "评论《Instrument》：两个女孩从互不喜欢到成为好友，Patty Rodriguez因此成名。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Not all the films that Joel Bradley was in were successful in his short career as an actor before he became a professional dancer.",
+      "type": "定语从句+时间状语从句",
+      "analysis": "主句为Not all the films were successful；that Joel Bradley was in是定语从句修饰films；before he became a professional dancer是时间状语从句。",
+      "cn": "Joel Bradley在成为职业舞者之前短暂的演员生涯中，并非他参演的所有电影都成功。"
+     },
+     {
+      "en": "Bradley doesn't only play Mike, the bad guy. He's also Danny, the policeman who is trying to find Mike.",
+      "type": "定语从句",
+      "analysis": "第一句主谓宾结构，the bad guy是Mike的同位语；第二句who is trying to find Mike是定语从句修饰the policeman。",
+      "cn": "Bradley不仅扮演坏人Mike，还扮演正在寻找Mike的警察Danny。"
+     },
+     {
+      "en": "Sally Denior wrote this film while she was a teenager, but she had to wait until she was a successful writer and actor herself before it was finally made into a film.",
+      "type": "时间状语从句+被动语态",
+      "analysis": "but连接两个并列分句；while引导时间状语从句；until引导时间状语从句；before引导时间状语从句；it was finally made into a film为被动语态。",
+      "cn": "Sally Denior十几岁时写了这部电影，但她不得不等到自己成为成功的作家和演员之后，这部电影才最终被拍成电影。"
+     },
+     {
+      "en": "By this time, she was too old to play Maria, the 15-year-old girl at the centre of the film.",
+      "type": "too...to结构+同位语",
+      "analysis": "主系表结构；too old to play Maria表示“太老而不能演Maria”；the 15-year-old girl at the centre of the film是Maria的同位语。",
+      "cn": "到那时，她年纪太大，无法扮演电影中心人物、15岁的女孩Maria。"
+     },
+     {
+      "en": "This is the film that began the career of world famous movie star Patty Rodriguez, who is brilliant as Nadia.",
+      "type": "定语从句",
+      "analysis": "主句为This is the film；that began the career...是定语从句修饰the film；who is brilliant as Nadia是非限制性定语从句修饰Patty Rodriguez。",
+      "cn": "这就是开启世界著名影星Patty Rodriguez职业生涯的电影，她饰演Nadia非常出色。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "定语从句",
+      "example": "the policeman who is trying to find Mike",
+      "explain": "who引导定语从句，修饰人，在从句中作主语。"
+     },
+     {
+      "point": "被动语态",
+      "example": "it was finally made into a film",
+      "explain": "be+过去分词表示被动，此处指电影“被拍成”。"
+     },
+     {
+      "point": "时间状语从句",
+      "example": "before he became a professional dancer",
+      "explain": "before/while/until等连词引导时间状语从句，说明主句动作的时间。"
+     },
+     {
+      "point": "too...to结构",
+      "example": "too old to play Maria",
+      "explain": "too+形容词+to do表示“太……而不能做某事”。"
+     },
+     {
+      "point": "not all表示部分否定",
+      "example": "Not all the films ... were successful",
+      "explain": "not all表示“并非所有都”，是部分否定。"
+     },
+     {
+      "point": "同位语",
+      "example": "Mike, the bad guy",
+      "explain": "名词后接名词短语作同位语，解释说明前面的名词。"
+     },
+     {
+      "point": "并列句",
+      "example": "Sally Denior wrote this film ..., but she had to wait ...",
+      "explain": "but连接两个并列分句，表示转折。"
+     }
+    ],
+    "tips": [
+     "注意not all是部分否定，意为“并非所有都”，不要理解为“全都不”。",
+     "too...to结构表示否定结果，不要误读为肯定。",
+     "定语从句中who指人、which指物，注意先行词。",
+     "阅读时注意时间状语从句连词before/while/until，理清动作先后。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "favourite films",
+     "cn": "最喜欢的电影",
+     "pos": "phr."
+    },
+    {
+     "en": "short career",
+     "cn": "短暂的职业生涯",
+     "pos": "phr."
+    },
+    {
+     "en": "professional dancer",
+     "cn": "职业舞者",
+     "pos": "phr."
+    },
+    {
+     "en": "the bad guy",
+     "cn": "坏人",
+     "pos": "phr."
+    },
+    {
+     "en": "the policeman",
+     "cn": "警察",
+     "pos": "phr."
+    },
+    {
+     "en": "losing lots money",
+     "cn": "损失很多钱",
+     "pos": "phr."
+    },
+    {
+     "en": "comedy story",
+     "cn": "喜剧故事",
+     "pos": "phr."
+    },
+    {
+     "en": "a successful writer",
+     "cn": "成功的作家",
+     "pos": "phr."
+    },
+    {
+     "en": "made into a film",
+     "cn": "被拍成电影",
+     "pos": "phr."
+    },
+    {
+     "en": "at the centre of",
+     "cn": "在……的中心",
+     "pos": "phr."
+    },
+    {
+     "en": "was chosen as",
+     "cn": "被选为",
+     "pos": "phr."
+    },
+    {
+     "en": "each time",
+     "cn": "每次",
+     "pos": "phr."
+    },
+    {
+     "en": "at school together",
+     "cn": "一起上学",
+     "pos": "phr."
+    },
+    {
+     "en": "each other",
+     "cn": "彼此",
+     "pos": "phr."
+    },
+    {
+     "en": "before long",
+     "cn": "不久以后",
+     "pos": "phr."
+    },
+    {
+     "en": "best mates",
+     "cn": "最好的朋友",
+     "pos": "phr."
+    },
+    {
+     "en": "world famous",
+     "cn": "世界著名的",
+     "pos": "phr."
+    },
+    {
+     "en": "movie star",
+     "cn": "电影明星",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "5e52df7f34cab41f",
+   "kind": "长篇阅读",
+   "analysis": {
+    "overview": "这是一篇13岁作者介绍夜间观星爱好的说明文，语言为A2水平，句子以简单句和常见复合句为主，话题贴近生活，适合KET长篇阅读训练。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "引出话题：作者喜欢夜晚看星星，并说明很多人可能不理解为什么大家喜欢这项活动，因此要解释原因。"
+     },
+     {
+      "label": "第2段",
+      "cn": "观星的好处之一：花费少，可以买望远镜，也可以只用眼睛看。"
+     },
+     {
+      "label": "第3段",
+      "cn": "观星很简单：需要黑暗环境，秋冬晴朗夜晚更清楚，要穿暖并等眼睛适应黑暗。"
+     },
+     {
+      "label": "第4段",
+      "cn": "月亮的影响：满月太亮看不到很多星星，新月时天空更暗，星星更亮更多。"
+     },
+     {
+      "label": "第5段",
+      "cn": "观星的社交乐趣：独自看也不错，但和别人一起更好，朋友间的好对话常发生在星空下，祖孙三代都能享受。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "But if you've never tried it yourself, it might be hard to understand the reason why so many of us love doing this.",
+      "type": "含条件状语从句和宾语从句的复合句",
+      "analysis": "主句为 it might be hard to understand the reason，it 是形式主语，真正主语是 to understand the reason；if 引导条件状语从句；why so many of us love doing this 是定语从句修饰 the reason。",
+      "cn": "但如果你自己从未尝试过，可能很难理解为什么我们这么多人喜欢这样做。"
+     },
+     {
+      "en": "Of course, you can buy equipment like a telescope to see the stars more clearly, but it's also possible to look at the sky just with your eyes.",
+      "type": "并列句含不定式作目的状语",
+      "analysis": "由 but 连接两个分句；第一分句中 to see the stars more clearly 作目的状语；第二分句中 it 是形式主语，真正主语是 to look at the sky just with your eyes。",
+      "cn": "当然，你可以买望远镜之类的设备来更清楚地看星星，但也可能只用眼睛看天空。"
+     },
+     {
+      "en": "For the best view of the stars, it needs to be dark.",
+      "type": "简单句含目的状语",
+      "analysis": "For the best view of the stars 作目的状语；主句主语 it 指天气/环境，谓语 needs，后接不定式 to be dark。",
+      "cn": "为了获得最佳的观星视野，环境需要是黑暗的。"
+     },
+     {
+      "en": "A big bright moon (a ‘full' moon) may be beautiful, but the extra light means that you can't see many stars.",
+      "type": "并列句含宾语从句",
+      "analysis": "由 but 连接两个分句；第一分句主语 A big bright moon，谓语 may be，表语 beautiful；第二分句主语 the extra light，谓语 means，that 引导宾语从句。",
+      "cn": "又大又亮的月亮（“满月”）可能很美，但额外的光线意味着你看不到很多星星。"
+     },
+     {
+      "en": "When no light from the sun reaches the moon, this is called a 'new' moon.",
+      "type": "含时间状语从句的复合句",
+      "analysis": "When 引导时间状语从句，主语 no light from the sun，谓语 reaches，宾语 the moon；主句 this is called a 'new' moon 为被动语态。",
+      "cn": "当没有太阳光到达月球时，这被称为“新月”。"
+     },
+     {
+      "en": "I sometimes look at the stars when I'm on my own, but it gets even better when you're with others.",
+      "type": "并列句含两个时间状语从句",
+      "analysis": "由 but 连接两个分句；第一分句含 when I'm on my own 时间状语从句；第二分句含 when you're with others 时间状语从句，it 指观星这件事。",
+      "cn": "我有时独自看星星，但和别人在一起时感觉更好。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "if 引导的条件状语从句",
+      "example": "But if you've never tried it yourself, it might be hard to understand the reason why so many of us love doing this.",
+      "explain": "if 表示“如果”，从句用一般现在时或现在完成时，主句常用情态动词或一般将来时。KET阅读中常见条件句，注意主将从现。"
+     },
+     {
+      "point": "it 作形式主语",
+      "example": "it might be hard to understand the reason；it's also possible to look at the sky just with your eyes",
+      "explain": "当真正主语是不定式或从句时，常用 it 放在句首作形式主语，避免头重脚轻。考生要能识别 it 指代后面的 to do 内容。"
+     },
+     {
+      "point": "不定式作目的状语",
+      "example": "to see the stars more clearly",
+      "explain": "to + 动词原形可表示目的“为了……”。阅读中看到 to do 放句末，常问“为什么”，答案就是目的。"
+     },
+     {
+      "point": "定语从句 why 引导",
+      "example": "the reason why so many of us love doing this",
+      "explain": "why 引导定语从句修饰 the reason，表示“……的原因”。A2阶段只需理解 why 后面接完整句子说明原因。"
+     },
+     {
+      "point": "被动语态",
+      "example": "this is called a 'new' moon",
+      "explain": "be + 过去分词表示被动“被称为……”。阅读中注意被动句的主语是动作承受者，不要误读为主动。"
+     },
+     {
+      "point": "when 引导的时间状语从句",
+      "example": "When no light from the sun reaches the moon；when I'm on my own；when you're with others",
+      "explain": "when 表示“当……时”，从句用一般现在时表示习惯或事实。注意从句和主句的先后顺序不影响意思。"
+     },
+     {
+      "point": "情态动词 must 表示必须",
+      "example": "Your eyes must get used to the dark",
+      "explain": "must 表示“必须、一定”。get used to 表示“习惯于”，后接名词或动名词，是固定搭配。"
+     },
+     {
+      "point": "比较级 even better",
+      "example": "it gets even better when you're with others",
+      "explain": "even 修饰比较级，表示“更加……”，加强语气。KET阅读中常见 better, clearer, brighter 等比较级。"
+     }
+    ],
+    "tips": [
+     "注意区分 full moon（满月）和 new moon（新月）对观星的影响：满月太亮看不到星星，新月天空暗星星更亮。",
+     "阅读时抓住每段主题句，如 First, it's something that... / And it's easy. / Think about the moon as well. / but it gets even better...，帮助快速定位信息。",
+     "注意 it 的指代：有时指观星这件事，有时作形式主语，要结合上下文判断。",
+     "短语 get used to 后接名词或动名词，不要和 used to do（过去常常）混淆。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "look at the stars",
+     "cn": "看星星",
+     "pos": "phr."
+    },
+    {
+     "en": "at night",
+     "cn": "在夜晚",
+     "pos": "phr."
+    },
+    {
+     "en": "the reason why",
+     "cn": "……的原因",
+     "pos": "phr."
+    },
+    {
+     "en": "lots of good things",
+     "cn": "许多好处",
+     "pos": "phr."
+    },
+    {
+     "en": "of course",
+     "cn": "当然",
+     "pos": "phr."
+    },
+    {
+     "en": "more clearly",
+     "cn": "更清楚地",
+     "pos": "phr."
+    },
+    {
+     "en": "with your eyes",
+     "cn": "用你的眼睛",
+     "pos": "phr."
+    },
+    {
+     "en": "the best view",
+     "cn": "最佳视野",
+     "pos": "phr."
+    },
+    {
+     "en": "get used to the dark",
+     "cn": "习惯于黑暗",
+     "pos": "phr."
+    },
+    {
+     "en": "wait a few minutes",
+     "cn": "等几分钟",
+     "pos": "phr."
+    },
+    {
+     "en": "think about",
+     "cn": "考虑；想想",
+     "pos": "phr."
+    },
+    {
+     "en": "a big bright moon",
+     "cn": "又大又亮的月亮",
+     "pos": "phr."
+    },
+    {
+     "en": "extra light",
+     "cn": "额外的光线",
+     "pos": "phr."
+    },
+    {
+     "en": "on my own",
+     "cn": "独自",
+     "pos": "phr."
+    },
+    {
+     "en": "with others",
+     "cn": "和别人一起",
+     "pos": "phr."
+    },
+    {
+     "en": "some of the best conversations",
+     "cn": "一些最好的对话",
+     "pos": "phr."
+    },
+    {
+     "en": "between friends",
+     "cn": "朋友之间",
+     "pos": "phr."
+    },
+    {
+     "en": "under the stars",
+     "cn": "在星空下",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "034fb375f95e6407",
+   "kind": "完形填空",
+   "analysis": {
+    "overview": "这是一则安大略省学校写作比赛的招募通知，面向10-18岁在校学生，按三个年龄段评奖。原文含多处拼写/用词错误（如move应为enter、ready应为share、groups应为open等），整体为A2完形填空素材，难度中等偏低。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "用提问吸引读者，介绍写作比赛并说明参赛意义。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说明参赛对象、三个年龄组及获奖方式，并给出网址。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Do you enjoy writing short stories?",
+      "type": "一般疑问句",
+      "analysis": "助动词Do+主语you+实义动词enjoy+动名词短语writing short stories作宾语；一般现在时，用于引出话题。",
+      "cn": "你喜欢写短篇故事吗？"
+     },
+     {
+      "en": "Then why don't you move our writing competition?",
+      "type": "特殊疑问句（含建议句型）",
+      "analysis": "Why don't you...? 是提建议的固定句型；move在此为错误用词，应为enter（参加）；our writing competition作宾语。",
+      "cn": "那么你为什么不参加我们的写作比赛呢？"
+     },
+     {
+      "en": "We believe it is a good idea for young writers to ready their work with others, and to see what others have written.",
+      "type": "宾语从句+不定式并列+what从句",
+      "analysis": "主句We believe后接宾语从句it is a good idea；it为形式主语，真正主语是并列不定式to ready...and to see...；for young writers引出不定式的逻辑主语；see后接what引导的宾语从句。",
+      "cn": "我们认为，年轻作者把自己的作品与他人分享、并看看别人写了什么，是个好主意。"
+     },
+     {
+      "en": "The competition is groups to all 10-18-year-olds who go to school in Ontario.",
+      "type": "定语从句",
+      "analysis": "主系表结构The competition is groups（groups应为open）；to all 10-18-year-olds为介词短语；who go to school in Ontario为定语从句修饰10-18-year-olds。",
+      "cn": "该比赛面向所有在安大略省上学的10至18岁青少年。"
+     },
+     {
+      "en": "There are three age receive : 10 to 12, 13 to 15 and 16 to 18.",
+      "type": "There be句型",
+      "analysis": "There are+复数名词three age receive（receive应为groups）；冒号后列举三个年龄段。",
+      "cn": "共有三个年龄组：10至12岁、13至15岁和16至18岁。"
+     },
+     {
+      "en": "The best stories in each one will directions a prize.",
+      "type": "一般将来时",
+      "analysis": "主语The best stories+介词短语in each one作定语；will directions a prize中directions应为receive（获得），构成will receive a prize。",
+      "cn": "每个组中最好的故事将获得奖品。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "提建议句型 Why don't you...?",
+      "example": "Then why don't you move our writing competition?",
+      "explain": "Why don't you + 动词原形？用来向对方提建议，意为“你为什么不……呢？”，回答常用Good idea等。"
+     },
+     {
+      "point": "形式主语 it",
+      "example": "it is a good idea for young writers to ready their work with others",
+      "explain": "it作形式主语，真正主语是后面的不定式；for+人引出不定式的逻辑主语，常见结构：It is + adj. + for sb. + to do sth."
+     },
+     {
+      "point": "定语从句 who",
+      "example": "all 10-18-year-olds who go to school in Ontario",
+      "explain": "who引导定语从句，修饰表示人的名词，who在从句中作主语，谓语动词与先行词一致（复数用go）。"
+     },
+     {
+      "point": "There be 句型",
+      "example": "There are three age receive",
+      "explain": "There be表示“有”，be动词与后面最近的名词单复数一致；此处three age groups为复数，用are。"
+     },
+     {
+      "point": "一般将来时 will + 动词原形",
+      "example": "The best stories in each one will directions a prize.",
+      "explain": "will后必须接动词原形，表示将来会发生的事；此处应为will receive a prize（将获得奖品）。"
+     },
+     {
+      "point": "并列不定式",
+      "example": "to ready their work with others, and to see what others have written",
+      "explain": "两个不定式由and并列，第二个to可省略；see后接what引导的宾语从句，注意从句用陈述语序。"
+     },
+     {
+      "point": "介词短语作后置定语",
+      "example": "The best stories in each one",
+      "explain": "介词短语in each one放在名词后修饰The best stories，意为“每个组中最好的故事”。"
+     }
+    ],
+    "tips": [
+     "完形填空要先通读全文抓主旨，再逐空结合上下文和固定搭配选择。",
+     "注意常见搭配：enter a competition（参加比赛）、share sth. with sb.（与某人分享）、receive a prize（获奖）。",
+     "注意will后接动词原形，以及There be句型中be与最近名词的一致。",
+     "网址、年龄数字等细节题信息要快速定位，不要被拼写错误干扰理解。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "short stories",
+     "cn": "短篇故事",
+     "pos": "phr."
+    },
+    {
+     "en": "writing competition",
+     "cn": "写作比赛",
+     "pos": "phr."
+    },
+    {
+     "en": "a good idea",
+     "cn": "一个好主意",
+     "pos": "phr."
+    },
+    {
+     "en": "young writers",
+     "cn": "年轻作者",
+     "pos": "phr."
+    },
+    {
+     "en": "with others",
+     "cn": "与他人一起",
+     "pos": "phr."
+    },
+    {
+     "en": "go to school",
+     "cn": "上学",
+     "pos": "phr."
+    },
+    {
+     "en": "in Ontario",
+     "cn": "在安大略省",
+     "pos": "phr."
+    },
+    {
+     "en": "10 to 12",
+     "cn": "10至12岁",
+     "pos": "phr."
+    },
+    {
+     "en": "13 to 15",
+     "cn": "13至15岁",
+     "pos": "phr."
+    },
+    {
+     "en": "16 to 18",
+     "cn": "16至18岁",
+     "pos": "phr."
+    },
+    {
+     "en": "The best stories",
+     "cn": "最好的故事",
+     "pos": "phr."
+    },
+    {
+     "en": "in each one",
+     "cn": "在每个（组）中",
+     "pos": "phr."
+    },
+    {
+     "en": "a prize",
+     "cn": "一个奖品",
+     "pos": "phr."
+    },
+    {
+     "en": "For more",
+     "cn": "了解更多（信息）",
+     "pos": "phr."
+    },
+    {
+     "en": "visit our website",
+     "cn": "访问我们的网站",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "df0289ef4240921a",
+   "kind": "开放式完形",
+   "analysis": {
+    "overview": "这是一篇12岁女孩Lucy介绍自己最喜爱的爱好——观鸟的短文，属于KET开放式完形文本。语言以一般现在时为主，含少量一般过去时，句子结构清晰，难度为A2。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍自己是一名观鸟者，喜欢在野外观察鸟类。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说明观鸟成为爱好的起因：奶奶去年送了一本鸟类书，奶奶也爱观鸟，两人常一起去乡下找鸟。"
+     },
+     {
+      "label": "第3段",
+      "cn": "最喜欢春天，因为那是幼鸟出生的时节；也喜欢听鸟叫，并用手机应用识别鸟的种类。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Birdwatching became my favourite hobby after my grandma gave me a bird book last year.",
+      "type": "时间状语从句",
+      "analysis": "主句Birdwatching became my favourite hobby为主谓宾结构；after引导时间状语从句，从句my grandma gave me a bird book last year为主谓双宾结构（gave sb sth），last year为时间状语。",
+      "cn": "去年奶奶送给我一本鸟类书之后，观鸟就成了我最喜欢的爱好。"
+     },
+     {
+      "en": "We often go out in the countryside together, and look for birds.",
+      "type": "并列句",
+      "analysis": "主语We，谓语go out和look for由and连接构成并列谓语；often为频度副词，in the countryside和together为状语。",
+      "cn": "我们经常一起去乡下，寻找鸟类。"
+     },
+     {
+      "en": "My favourite time is spring, because this is when baby birds are born.",
+      "type": "原因状语从句+表语从句",
+      "analysis": "主句My favourite time is spring为主系表结构；because引导原因状语从句，从句中this is when...为表语从句，when baby birds are born作is的表语。",
+      "cn": "我最喜欢的时间是春天，因为那是幼鸟出生的时候。"
+     },
+     {
+      "en": "I also love hearing birds sing, because every kind of bird has its own song.",
+      "type": "原因状语从句+非谓语动词",
+      "analysis": "主句I also love hearing birds sing为主谓宾结构，hearing为动名词作宾语，birds sing为hear的复合宾语（hear sb do）；because引导原因状语从句，every kind of bird为主语，has为谓语，its own song为宾语。",
+      "cn": "我也喜欢听鸟唱歌，因为每种鸟都有自己的歌声。"
+     },
+     {
+      "en": "When a bird is singing, the app tells me what kind of bird it is.",
+      "type": "时间状语从句+宾语从句",
+      "analysis": "When引导时间状语从句，a bird为主语，is singing为现在进行时谓语；主句the app tells me...为主谓双宾结构，what kind of bird it is为宾语从句作tells的直接宾语。",
+      "cn": "当鸟在唱歌时，这个应用会告诉我它是什么种类的鸟。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时",
+      "example": "She loves birdwatching and now I do too!",
+      "explain": "表示经常性、习惯性的动作或现在的状态。主语为第三人称单数时动词加-s，如loves。"
+     },
+     {
+      "point": "一般过去时",
+      "example": "my grandma gave me a bird book last year",
+      "explain": "表示过去发生的动作，常与last year等过去时间状语连用。give的过去式为gave。"
+     },
+     {
+      "point": "动名词作宾语",
+      "example": "I also love hearing birds sing",
+      "explain": "love/enjoy/like等动词后常接动名词（-ing形式）作宾语，表示喜欢做某事。"
+     },
+     {
+      "point": "原因状语从句",
+      "example": "because this is when baby birds are born",
+      "explain": "because引导原因状语从句，说明主句动作或状态的原因，回答why的问题。"
+     },
+     {
+      "point": "时间状语从句",
+      "example": "When a bird is singing, the app tells me...",
+      "explain": "when引导时间状语从句，表示“当……时候”，从句可用现在进行时描述正在进行的动作。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "the app tells me what kind of bird it is",
+      "explain": "what kind of bird it is作tells的直接宾语，从句用陈述语序（主语it在be动词is前）。"
+     },
+     {
+      "point": "表语从句",
+      "example": "this is when baby birds are born",
+      "explain": "when引导的从句放在be动词后作表语，说明this所指的时间。"
+     },
+     {
+      "point": "被动语态",
+      "example": "baby birds are born",
+      "explain": "be born表示“出生”，是固定被动结构，常用一般过去时或一般现在时。"
+     }
+    ],
+    "tips": [
+     "注意第三人称单数：主语是she/he/it时，动词要加-s，如She loves birdwatching。",
+     "because和when引导从句时，从句要用陈述语序，不要用疑问语序。",
+     "love后接动词时要用-ing形式，如love hearing，不能直接接hear。",
+     "go out in the countryside表示“去乡下”，注意介词in的搭配。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "in the wild",
+     "cn": "在野外",
+     "pos": "phr."
+    },
+    {
+     "en": "favourite hobby",
+     "cn": "最喜欢的爱好",
+     "pos": "phr."
+    },
+    {
+     "en": "bird book",
+     "cn": "鸟类书",
+     "pos": "phr."
+    },
+    {
+     "en": "go out",
+     "cn": "外出",
+     "pos": "phr."
+    },
+    {
+     "en": "in the countryside",
+     "cn": "在乡下",
+     "pos": "phr."
+    },
+    {
+     "en": "look for",
+     "cn": "寻找",
+     "pos": "phr."
+    },
+    {
+     "en": "favourite time",
+     "cn": "最喜欢的时间",
+     "pos": "phr."
+    },
+    {
+     "en": "baby birds",
+     "cn": "幼鸟",
+     "pos": "phr."
+    },
+    {
+     "en": "every kind of",
+     "cn": "每一种",
+     "pos": "phr."
+    },
+    {
+     "en": "its own",
+     "cn": "它自己的",
+     "pos": "phr."
+    },
+    {
+     "en": "what kind of",
+     "cn": "什么种类的",
+     "pos": "phr."
+    },
+    {
+     "en": "go out in the countryside",
+     "cn": "去乡下",
+     "pos": "phr."
+    },
+    {
+     "en": "look for birds",
+     "cn": "寻找鸟类",
+     "pos": "phr."
+    },
+    {
+     "en": "hearing birds sing",
+     "cn": "听鸟唱歌",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

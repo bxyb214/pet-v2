@@ -1,0 +1,1193 @@
+{
+ "schema": 1,
+ "exam": "pet",
+ "test_no": 403,
+ "parts": {
+  "1": {
+   "hash": "c1eefbac4583439d",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文由四则生活类短信息组成（便条、邮件通知、告示、留言），语言贴近日常，整体为B1基础难度，主要考查细节定位与简单推断。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Tessa邀请Sue明天看新电影，票已买好且半价，若没空就把票给姑姑。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Jameson老师通知全体学生博物馆参观要带纸笔写生，部分展厅禁止用手机拍照。"
+     },
+     {
+      "label": "第3段",
+      "cn": "告示说明体育馆更衣室装修期间，应改用游泳池旁的更衣室。"
+     },
+     {
+      "label": "第4段",
+      "cn": "Hollison老师要求文学学生做关于影响自己的作家的展示，周二答疑。"
+     },
+     {
+      "label": "第5段",
+      "cn": "妈妈留言：板球教练来电说天气可能影响明天比赛，若取消就去探望奶奶。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "I thought you might want to come to that new film tomorrow so Mum bought another ticket - half price!",
+      "type": "宾语从句+并列句",
+      "analysis": "主句I thought后接省略that的宾语从句you might want to come...；so连接结果分句Mum bought another ticket；half price为补充说明。",
+      "cn": "我想你也许想明天去看那部新电影，所以妈妈又买了一张票——半价！"
+     },
+     {
+      "en": "Bring paper and pencils with you to draw what's in the exhibition - using phones to take photos is forbidden in some of the rooms.",
+      "type": "祈使句+宾语从句+动名词作主语",
+      "analysis": "Bring...为祈使句；to draw后接what引导的宾语从句；破折号后using phones to take photos为动名词短语作主语，is forbidden为谓语。",
+      "cn": "带上纸和笔来画展览里的东西——有些房间禁止用手机拍照。"
+     },
+     {
+      "en": "Until decorating in the gym changing rooms is complete, the ones next to the swimming pool should be used instead.",
+      "type": "时间状语从句+被动语态",
+      "analysis": "Until引导时间状语从句，主语为动名词短语decorating in the gym changing rooms；主句the ones指代changing rooms，should be used为被动。",
+      "cn": "在体育馆更衣室装修完成之前，应改用游泳池旁边的更衣室。"
+     },
+     {
+      "en": "Your presentation must be about an author who's influenced you personally.",
+      "type": "定语从句+被动语态",
+      "analysis": "主句谓语must be about；who's influenced you personally为定语从句修饰an author，who's=who has。",
+      "cn": "你的展示必须关于一位对你个人产生过影响的作家。"
+     },
+     {
+      "en": "He says the weather might be too bad for tomorrow's match.",
+      "type": "宾语从句",
+      "analysis": "He says后接省略that的宾语从句；might be为情态动词表推测；too bad for...表示“对……来说太糟糕”。",
+      "cn": "他说天气对明天的比赛来说可能太糟糕了。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "宾语从句",
+      "example": "I thought you might want to come to that new film tomorrow.",
+      "explain": "think、say等动词后常接从句，连词that常省略；从句要用陈述语序。"
+     },
+     {
+      "point": "动名词作主语",
+      "example": "using phones to take photos is forbidden",
+      "explain": "动词ing形式可作主语，谓语用单数，如is forbidden。"
+     },
+     {
+      "point": "被动语态",
+      "example": "should be used instead",
+      "explain": "should be + 过去分词表示“应该被……”，通知类文本中很常见。"
+     },
+     {
+      "point": "定语从句（who）",
+      "example": "an author who's influenced you personally",
+      "explain": "who引导定语从句修饰人，who's在此=who has，后接过去分词构成现在完成时。"
+     },
+     {
+      "point": "时间状语从句 Until",
+      "example": "Until decorating ... is complete",
+      "explain": "until表示“直到……为止”，从句用一般现在时表将来。"
+     },
+     {
+      "point": "情态动词表推测",
+      "example": "the weather might be too bad",
+      "explain": "might表示可能性较小的推测，语气比may更不确定。"
+     },
+     {
+      "point": "祈使句",
+      "example": "Bring paper and pencils with you",
+      "explain": "以动词原形开头表示指令、要求，通知中常用。"
+     },
+     {
+      "point": "条件句 If",
+      "example": "If you're free, let me know",
+      "explain": "if引导条件状语从句，主句常用祈使句，表示“如果……就……”。"
+     }
+    ],
+    "tips": [
+     "通知类文本先看标题和称呼，快速判断发文人和对象。",
+     "注意否定与禁止表达，如is forbidden，避免理解反。",
+     "留意代词指代，如the ones指代前面的changing rooms。",
+     "留言中常含条件与建议（If..., how about...），要能推断言外之意。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "come to that new film",
+     "cn": "去看那部新电影",
+     "pos": "phr."
+    },
+    {
+     "en": "half price",
+     "cn": "半价",
+     "pos": "phr."
+    },
+    {
+     "en": "let me know",
+     "cn": "告诉我一声",
+     "pos": "phr."
+    },
+    {
+     "en": "give it to my aunt",
+     "cn": "把它给我姑姑",
+     "pos": "phr."
+    },
+    {
+     "en": "Museum trip",
+     "cn": "博物馆参观",
+     "pos": "phr."
+    },
+    {
+     "en": "take photos",
+     "cn": "拍照",
+     "pos": "phr."
+    },
+    {
+     "en": "is forbidden",
+     "cn": "被禁止",
+     "pos": "phr."
+    },
+    {
+     "en": "in some of the rooms",
+     "cn": "在一些房间里",
+     "pos": "phr."
+    },
+    {
+     "en": "changing rooms",
+     "cn": "更衣室",
+     "pos": "phr."
+    },
+    {
+     "en": "next to the swimming pool",
+     "cn": "游泳池旁边",
+     "pos": "phr."
+    },
+    {
+     "en": "used instead",
+     "cn": "改用（替代）",
+     "pos": "phr."
+    },
+    {
+     "en": "Literature students",
+     "cn": "文学专业学生",
+     "pos": "phr."
+    },
+    {
+     "en": "influenced you personally",
+     "cn": "对你个人产生影响",
+     "pos": "phr."
+    },
+    {
+     "en": "It doesn't matter whether",
+     "cn": "是否……都没关系",
+     "pos": "phr."
+    },
+    {
+     "en": "answer questions about",
+     "cn": "回答关于……的问题",
+     "pos": "phr."
+    },
+    {
+     "en": "preparing it",
+     "cn": "准备它（展示）",
+     "pos": "phr."
+    },
+    {
+     "en": "cricket coach",
+     "cn": "板球教练",
+     "pos": "phr."
+    },
+    {
+     "en": "answering your mobile",
+     "cn": "接手机",
+     "pos": "phr."
+    },
+    {
+     "en": "how about coming to visit Grandma",
+     "cn": "去探望奶奶怎么样",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "2be657b270b20164",
+   "kind": "长文理解",
+   "analysis": {
+    "overview": "本文是 PET 长文理解中的个人经历类文章，讲述作者从城市搬到威尔士后接触攀岩并爱上这项运动的过程，语言难度适中，含较多从句、非谓语和完成时。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "作者12岁时父母搬到威尔士乡下工作，他担心无法适应、会想念同学。"
+     },
+     {
+      "label": "第2段",
+      "cn": "新家靠近山区，爸爸建议攀岩；作者勉强去室内攀岩中心上课，却立刻被吸引，打消了疑虑。"
+     },
+     {
+      "label": "第3段",
+      "cn": "教练教初学者使用绳索、手脚抓握和规划动作；作者第一次登顶时既害怕又高兴。"
+     },
+     {
+      "label": "第4段",
+      "cn": "此后作者参加艰难的山地攀岩，享受刺激，空闲时间都在攀岩、阅读或计划下一次旅行。"
+     },
+     {
+      "label": "第5段",
+      "cn": "人们攀岩的原因：锻炼全身、动脑解决问题、证明自己比别人强，还能结交很多朋友。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "I knew I'd miss my school mates, and even though I could text them, I'd feel lonely without them.",
+      "type": "宾语从句+让步状语从句",
+      "analysis": "主句 I knew 后接宾语从句 I'd miss my school mates；and 连接并列句，even though 引导让步状语从句，主句 I'd feel lonely without them 中 without them 作状语。",
+      "cn": "我知道我会想念同学，而且即使我能给他们发短信，没有他们我也会感到孤独。"
+     },
+     {
+      "en": "I didn't think much of the idea, but I agreed to a lesson at the local indoor climbing centre just to please him.",
+      "type": "并列句+不定式作目的状语",
+      "analysis": "but 连接两个并列分句；agree to 后接名词 a lesson；just to please him 为不定式短语作目的状语。",
+      "cn": "我不太看好这个主意，但为了让他高兴，我同意去当地室内攀岩中心上一节课。"
+     },
+     {
+      "en": "I walked into the place, and all the climbing walls, ropes and stuff made it look like the most fantastic playground I'd ever been to.",
+      "type": "并列句+宾语补足语+定语从句",
+      "analysis": "and 连接两个分句；made it look like... 中 it 为宾语，look like 为宾语补足语；the most fantastic playground 后接省略关系代词 that 的定语从句 I'd ever been to。",
+      "cn": "我走进那个地方，所有的攀岩墙、绳索之类的东西让它看起来像我去过的最棒的游乐场。"
+     },
+     {
+      "en": "The lesson began with our instructor showing me and the other beginners how to use the ropes to keep safe while going up the wall, how to hold on using your feet and hands, and how to plan each movement.",
+      "type": "动名词复合结构+三个宾语从句",
+      "analysis": "began with 后接动名词复合结构 our instructor showing...；showing 后接三个 how to do 宾语；while going up the wall 为时间状语，using your feet and hands 为方式状语。",
+      "cn": "课程开始时，教练向我们和其他初学者展示如何用绳索在爬墙时保持安全、如何用手脚抓握，以及如何规划每个动作。"
+     },
+     {
+      "en": "I was so terrified I could hear my heart beating, but you wouldn't believe how delighted I was as I got to the top.",
+      "type": "so...that 结果状语从句+宾语从句+时间状语从句",
+      "analysis": "so terrified 后省略 that，接结果状语从句 I could hear my heart beating；but 连接并列句；believe 后接 how delighted I was 宾语从句；as 引导时间状语从句。",
+      "cn": "我害怕得能听见自己的心跳，但你不会相信当我到达顶部时有多高兴。"
+     },
+     {
+      "en": "Since then, I've been with groups on extremely hard climbs in the mountains when it's been wet, windy and freezing.",
+      "type": "现在完成时+时间状语从句",
+      "analysis": "主句用现在完成时 I've been with groups；on extremely hard climbs 作后置定语；when 引导时间状语从句，从句用现在完成时。",
+      "cn": "从那以后，我参加过山地中极其艰难的攀岩活动，当时又湿、风又大、还冷得要命。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "宾语从句",
+      "example": "I knew I'd miss my school mates.",
+      "explain": "动词 know、think、believe 等后面常接 that 引导的宾语从句，that 可省略；从句要用陈述语序。"
+     },
+     {
+      "point": "让步状语从句",
+      "example": "even though I could text them, I'd feel lonely without them",
+      "explain": "even though 表示“即使、尽管”，引导让步状语从句，说明主句情况不受影响。"
+     },
+     {
+      "point": "不定式作目的状语",
+      "example": "just to please him",
+      "explain": "to do 可表示目的，意为“为了做某事”，常放在句末。"
+     },
+     {
+      "point": "宾语补足语",
+      "example": "made it look like the most fantastic playground",
+      "explain": "make + 宾语 + 动词原形/形容词/介词短语，表示“使某物……”，look like 是宾语补足语。"
+     },
+     {
+      "point": "定语从句（省略关系代词）",
+      "example": "the most fantastic playground I'd ever been to",
+      "explain": "先行词 playground 后接定语从句，关系代词 that/which 作宾语时可省略；be to 后要保留介词 to。"
+     },
+     {
+      "point": "动名词复合结构",
+      "example": "our instructor showing me and the other beginners how to use the ropes",
+      "explain": "介词 with 后接“名词 + 动名词”结构，名词是动名词的逻辑主语。"
+     },
+     {
+      "point": "so...that 结果状语从句",
+      "example": "I was so terrified I could hear my heart beating",
+      "explain": "so + 形容词 + (that) 从句，表示“如此……以至于……”，口语中 that 常省略。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "I've been with groups on extremely hard climbs",
+      "explain": "现在完成时表示过去开始并持续到现在，或对现在有影响的经历，常与 since then 连用。"
+     }
+    ],
+    "tips": [
+     "注意时间线：12岁搬家→爸爸建议攀岩→第一次上课→此后参加艰难攀岩，按顺序理解事件。",
+     "so...that 中 that 常省略，看到 so terrified I could hear... 要能识别结果关系。",
+     "the most fantastic playground I'd ever been to 中 to 不能丢，因为 be to 是固定搭配。",
+     "作者对攀岩的态度从“不看好”到“立刻打消疑虑”再到“热爱”，注意情感变化题。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "grew up",
+     "cn": "长大",
+     "pos": "phr."
+    },
+    {
+     "en": "move to",
+     "cn": "搬到",
+     "pos": "phr."
+    },
+    {
+     "en": "get used to",
+     "cn": "习惯于",
+     "pos": "phr."
+    },
+    {
+     "en": "school mates",
+     "cn": "同学",
+     "pos": "phr."
+    },
+    {
+     "en": "think much of",
+     "cn": "看好；重视",
+     "pos": "phr."
+    },
+    {
+     "en": "climbing centre",
+     "cn": "攀岩中心",
+     "pos": "phr."
+    },
+    {
+     "en": "keep safe",
+     "cn": "保持安全",
+     "pos": "phr."
+    },
+    {
+     "en": "hold on",
+     "cn": "抓住；坚持",
+     "pos": "phr."
+    },
+    {
+     "en": "spare moment",
+     "cn": "空闲时间",
+     "pos": "phr."
+    },
+    {
+     "en": "work out",
+     "cn": "锻炼",
+     "pos": "phr."
+    },
+    {
+     "en": "problem solving",
+     "cn": "解决问题",
+     "pos": "phr."
+    },
+    {
+     "en": "above all",
+     "cn": "最重要的是",
+     "pos": "phr."
+    },
+    {
+     "en": "loads of",
+     "cn": "许多",
+     "pos": "phr."
+    },
+    {
+     "en": "get to know",
+     "cn": "逐渐认识",
+     "pos": "phr."
+    },
+    {
+     "en": "group climbs",
+     "cn": "团队攀岩",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "a37ca0c3e6e5900f",
+   "kind": "信息匹配",
+   "analysis": {
+    "overview": "本文介绍六个地理网站，分别说明各网站关于沙漠、沙漠动植物、沙漠居民及化石等内容，属于PET阅读Part信息匹配类文本，句子以一般现在时为主，含较多定语从句和非谓语结构，难度中等。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Land facts Whizzkids：介绍世界各地沙漠的文章，说明沙漠中的人和动物如何生存。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Look here! Spaces：介绍沙漠形成时的天气、曾生活在沙漠中的恐龙及化石的发现，还有检测学习效果的谜题。"
+     },
+     {
+      "label": "第3段",
+      "cn": "Global Landscapes：介绍在沙漠中安家的人们如何生活，可向科学家提问，并获得做作业项目的建议。"
+     },
+     {
+      "label": "第4段",
+      "cn": "Geokids：介绍能在沙漠中生存的动物（从昆虫到骆驼），附地图和影片片段。"
+     },
+     {
+      "label": "第5段",
+      "cn": "Facts are us!：介绍沙漠人口及他们应对极端冷热的方式，还有测验帮助复习。"
+     },
+     {
+      "label": "第6段",
+      "cn": "See unusual close-up photos...：介绍仙人掌特写照片、科学家关于不同沙漠的发现，以及白天高温、夜间降温、沙尘暴等特征。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "This site explains what was hidden beneath desert sands long before people lived there.",
+      "type": "宾语从句+时间状语从句",
+      "analysis": "主句主语This site，谓语explains，宾语为what引导的宾语从句；beneath desert sands为介词短语作地点状语；long before people lived there为时间状语从句。",
+      "cn": "这个网站解释了在人类居住在那里很久之前，沙漠沙下埋藏着什么。"
+     },
+     {
+      "en": "During chat sessions, site users can also talk to some of the scientists who found these bones, and get advice on putting together data for homework.",
+      "type": "定语从句+并列谓语",
+      "analysis": "主句主语site users，情态动词can后接并列谓语talk to...和get advice；who found these bones为定语从句修饰scientists；on putting together data为介词短语作advice的后置定语。",
+      "cn": "在聊天时段，网站用户还可以与发现这些骨头的科学家交谈，并获得关于为作业整理数据的建议。"
+     },
+     {
+      "en": "This website includes specialised information about the human population of deserts right across our planet, and the ways they deal with the conditions there, such as by building homes that keep out the extreme heat and cold.",
+      "type": "定语从句+介词短语",
+      "analysis": "主句谓语includes，宾语为information about...and the ways...；they deal with the conditions there为省略关系词的定语从句修饰ways；such as by building homes为举例；that keep out...为定语从句修饰homes。",
+      "cn": "这个网站包含关于全球沙漠人口以及他们应对当地条件的方式的专业信息，例如建造能阻挡极端冷热的房屋。"
+     },
+     {
+      "en": "See unusual close-up photos of the strange cacti that manage to grow in deserts, many even producing flowers despite the difficult environment.",
+      "type": "定语从句+独立主格",
+      "analysis": "祈使句See后接宾语photos of the strange cacti；that manage to grow in deserts为定语从句修饰cacti；many even producing flowers为独立主格结构作伴随状语；despite the difficult environment为介词短语表让步。",
+      "cn": "看那些能在沙漠中生长的奇特仙人掌的罕见特写照片，许多甚至在恶劣环境中开花。"
+     },
+     {
+      "en": "Look at diagrams and pictures, and talk to scientists about the way deserts are created: for example, by wind and by the huge differences between day and night temperatures, which cause rocks to break and slowly turn into sand.",
+      "type": "并列祈使句+定语从句",
+      "analysis": "两个祈使句Look at...和talk to...并列；about the way deserts are created为介词短语，way后接省略关系词的定语从句；which cause rocks to break...为非限制性定语从句修饰temperatures。",
+      "cn": "看图表和图片，并与科学家谈论沙漠形成的方式：例如，风以及昼夜温差巨大，使岩石破裂并慢慢变成沙子。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时",
+      "example": "This site has great articles about different deserts around the world.",
+      "explain": "介绍网站内容时用一般现在时，表示客观事实和当前状态。"
+     },
+     {
+      "point": "定语从句（who/that/which）",
+      "example": "the scientists who found these bones",
+      "explain": "who指人，that/which指物，从句紧跟先行词，补充说明是“哪一类”人或物。"
+     },
+     {
+      "point": "宾语从句（what引导）",
+      "example": "This site explains what was hidden beneath desert sands.",
+      "explain": "what引导宾语从句，在从句中作主语，表示“……的东西/事情”。"
+     },
+     {
+      "point": "省略关系词的定语从句",
+      "example": "the ways they deal with the conditions there",
+      "explain": "way后常省略that/in which，考生看到the ways后直接跟主语+谓语，要能识别这是定语从句。"
+     },
+     {
+      "point": "非谓语动词（-ing作伴随/后置定语）",
+      "example": "many even producing flowers despite the difficult environment",
+      "explain": "-ing短语可作伴随状语或后置定语，逻辑主语与主句主语一致时常用这种结构。"
+     },
+     {
+      "point": "介词短语作后置定语",
+      "example": "advice on putting together data for homework",
+      "explain": "介词短语放在名词后修饰该名词，on表示“关于”，putting together为动名词。"
+     },
+     {
+      "point": "让步介词 despite",
+      "example": "despite the difficult environment",
+      "explain": "despite后接名词或动名词，表示“尽管”，不能直接接句子。"
+     },
+     {
+      "point": "情态动词 can 表能力/允许",
+      "example": "site users can also talk to some of the scientists",
+      "explain": "can后接动词原形，表示能够或可以做的事。"
+     }
+    ],
+    "tips": [
+     "信息匹配题先看每个网站的小标题和首句，快速判断主题（沙漠、动物、人、化石、地图等）。",
+     "注意同义替换：如 live in difficult conditions 与 survive in difficult desert conditions 对应。",
+     "遇到定语从句先找先行词，再判断从句补充的是“哪一类”信息，避免逐词翻译。",
+     "注意 such as、for example 后的举例内容，常是匹配题的关键细节。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "around the world",
+     "cn": "世界各地",
+     "pos": "phr."
+    },
+    {
+     "en": "all year round",
+     "cn": "全年，一年到头",
+     "pos": "phr."
+    },
+    {
+     "en": "manage to live",
+     "cn": "设法生存/生活",
+     "pos": "phr."
+    },
+    {
+     "en": "find out",
+     "cn": "查明，了解",
+     "pos": "phr."
+    },
+    {
+     "en": "weather conditions",
+     "cn": "天气状况",
+     "pos": "phr."
+    },
+    {
+     "en": "so many centuries later",
+     "cn": "许多世纪之后",
+     "pos": "phr."
+    },
+    {
+     "en": "make their homes",
+     "cn": "安家，定居",
+     "pos": "phr."
+    },
+    {
+     "en": "pick up useful tips",
+     "cn": "获得有用的建议",
+     "pos": "phr."
+    },
+    {
+     "en": "the human population",
+     "cn": "人口",
+     "pos": "phr."
+    },
+    {
+     "en": "close-up photos",
+     "cn": "特写照片",
+     "pos": "phr."
+    },
+    {
+     "en": "depending on their location",
+     "cn": "取决于它们的位置",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "ea698f7b24ed6867",
+   "kind": "七选五（句子还原）",
+   "analysis": {
+    "overview": "本文介绍凤头鹦鹉 Snowball 会随音乐跳舞的现象，并探讨动物是否具备这种能力及其原因，属于 PET 七选五说明文，句子结构中等偏难，含较多从句与非谓语。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍鹦鹉家族擅长模仿人类说话，但跳舞并非其已知技能。"
+     },
+     {
+      "label": "第2段",
+      "cn": "讲述 Snowball 展示舞技后上电视、走红网络，能做出多达14种舞步。"
+     },
+     {
+      "label": "第3段",
+      "cn": "研究者 Patel 提出跳舞并非人类文化专属，并研究“声音学习者”动物。"
+     },
+     {
+      "label": "第4段",
+      "cn": "说明并非所有声音学习者都擅长跳舞，还需能模仿复杂动作，而 Snowball 能自创舞步。"
+     },
+     {
+      "label": "第5段",
+      "cn": "对比主人有限的舞姿，说明 Snowball 的复杂舞蹈是自创的。"
+     },
+     {
+      "label": "第6段",
+      "cn": "Patel 想进一步研究 Snowball 是否会独自跳舞，并与人类行为作比较。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Birds from the parrot family, including cockatoos, are famous for copying what humans say.",
+      "type": "含宾语从句的简单句",
+      "analysis": "主语 Birds，谓语 are famous for，宾语 copying；what humans say 是宾语从句作 copying 的宾语；including cockatoos 为插入的非谓语。",
+      "cn": "鹦鹉科的鸟类，包括凤头鹦鹉，以模仿人类说话而闻名。"
+     },
+     {
+      "en": "So after a cockatoo called Snowball started showing off his dance moves to his owner, it wasn't long before the bird was appearing on TV.",
+      "type": "时间状语从句+固定句型",
+      "analysis": "after 引导时间状语从句，called Snowball 为过去分词作后置定语；主句用 it wasn't long before... 句型，before 引导时间从句。",
+      "cn": "所以，在一只叫 Snowball 的凤头鹦鹉开始向主人炫耀舞步后不久，这只鸟就上了电视。"
+     },
+     {
+      "en": "They loved watching Snowball performing dances on the back of an armchair at home.",
+      "type": "含非谓语结构的简单句",
+      "analysis": "主语 They，谓语 loved，宾语 watching；Snowball performing 为动名词复合结构作 watching 的宾语；on the back of an armchair 为地点状语。",
+      "cn": "他们喜欢看 Snowball 在家里的扶手椅背上跳舞。"
+     },
+     {
+      "en": "He proved he could do as many as 14 different dance moves -- which even many humans can't manage.",
+      "type": "宾语从句+非限制性定语从句",
+      "analysis": "he could do... 是 proved 的宾语从句；as many as 14 表数量；which 引导非限制性定语从句，指代前面14种舞步这件事。",
+      "cn": "他证明自己能做出多达14种不同的舞步——甚至许多人都做不到。"
+     },
+     {
+      "en": "It seems that dancing to music isn't purely a product of human culture,' says Aniruddh.",
+      "type": "主语从句+直接引语",
+      "analysis": "It seems that... 中 that 引导主语从句，it 为形式主语；dancing to music 为动名词短语作从句主语；says Aniruddh 为倒装引述。",
+      "cn": "“看来随音乐跳舞并不纯粹是人类文化的产物，”Aniruddh 说。"
+     },
+     {
+      "en": "That really caught Patel's attention: it also suggested that when Snowball heard music, he actually chose which dance to do.",
+      "type": "宾语从句+时间状语从句",
+      "analysis": "That 作主语，caught 作谓语；冒号后 it suggested that... 为宾语从句；when 引导时间状语从句；which dance to do 为疑问词+不定式作 chose 的宾语。",
+      "cn": "这确实引起了 Patel 的注意：它还表明，当 Snowball 听到音乐时，他实际上会选择跳哪种舞。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "动名词作宾语",
+      "example": "They loved watching Snowball performing dances.",
+      "explain": "love/enjoy/mind 等动词后常接动名词，表示喜欢做某事。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "He proved he could do as many as 14 different dance moves.",
+      "explain": "动词后接 that 从句作宾语，that 常可省略，从句用陈述语序。"
+     },
+     {
+      "point": "非限制性定语从句",
+      "example": "which even many humans can't manage",
+      "explain": "which 指代前面整件事或名词，用逗号隔开，补充说明。"
+     },
+     {
+      "point": "形式主语 It seems that...",
+      "example": "It seems that dancing to music isn't purely a product of human culture.",
+      "explain": "it 作形式主语，真正主语是 that 从句，常译为“似乎……”。"
+     },
+     {
+      "point": "疑问词+不定式",
+      "example": "he actually chose which dance to do",
+      "explain": "which/how/what+to do 可作宾语，相当于一个名词性从句。"
+     },
+     {
+      "point": "过去分词作后置定语",
+      "example": "a cockatoo called Snowball",
+      "explain": "called Snowball 修饰 a cockatoo，表示“被叫做 Snowball 的”。"
+     },
+     {
+      "point": "固定句型 it wasn't long before...",
+      "example": "it wasn't long before the bird was appearing on TV",
+      "explain": "表示“没过多久就……”，before 后接从句。"
+     },
+     {
+      "point": "比较结构 rather than",
+      "example": "people often want to do that with friends rather than play music in their living room",
+      "explain": "rather than 连接两个并列动作，表示“而不是”。"
+     }
+    ],
+    "tips": [
+     "注意七选五中代词指代：he/his 多指 Snowball，they/their 多指鸟或人们。",
+     "关注转折与因果信号词：But、So、however、also，帮助判断句子间逻辑。",
+     "区分事实与研究者观点：says、suggested、seems 后的内容常是重点。",
+     "遇到 which/that 从句时先找先行词，避免断句错误。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "copying what humans say",
+     "cn": "模仿人类说的话",
+     "pos": "phr."
+    },
+    {
+     "en": "until recently",
+     "cn": "直到最近",
+     "pos": "phr."
+    },
+    {
+     "en": "dance moves",
+     "cn": "舞步",
+     "pos": "phr."
+    },
+    {
+     "en": "it wasn't long before",
+     "cn": "没过多久就……",
+     "pos": "phr."
+    },
+    {
+     "en": "on the back of an armchair",
+     "cn": "在扶手椅背上",
+     "pos": "phr."
+    },
+    {
+     "en": "as many as",
+     "cn": "多达",
+     "pos": "phr."
+    },
+    {
+     "en": "dancing to music",
+     "cn": "随音乐跳舞",
+     "pos": "phr."
+    },
+    {
+     "en": "a product of human culture",
+     "cn": "人类文化的产物",
+     "pos": "phr."
+    },
+    {
+     "en": "in time to music",
+     "cn": "合着音乐的节拍",
+     "pos": "phr."
+    },
+    {
+     "en": "vocal learners",
+     "cn": "声音学习者",
+     "pos": "phr."
+    },
+    {
+     "en": "copy complicated actions",
+     "cn": "模仿复杂动作",
+     "pos": "phr."
+    },
+    {
+     "en": "rather than",
+     "cn": "而不是",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "6": {
+   "hash": "14a2bba90f12af1b",
+   "kind": "开放式完形（每空一词）",
+   "analysis": {
+    "overview": "本文是一篇约130词的记叙说明文，讲述作者和哥哥每周沿旧铁路线改建的自行车道骑行，并描述沿途的森林、山丘、桥、悬崖和隧道等景观。语言以一般现在时为主，含定语从句、状语从句和非谓语结构，难度适合PET B1。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍作者和哥哥喜欢骑行，每周至少四次，常走一条由旧铁路线改建的自行车道。"
+     },
+     {
+      "label": "第2段",
+      "cn": "描述路线全长不到15公里，但穿过多种不同的地貌。"
+     },
+     {
+      "label": "第3段",
+      "cn": "按骑行顺序描述沿途景观：森林中可能看到兔子，远处有山丘，桥上能看到悬崖边的稀有鸟类，最后要穿过一条黑暗的隧道，并提醒带车灯。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "We go cycling at least four times a week and often follow an amazing path which used to be a railway line.",
+      "type": "定语从句",
+      "analysis": "主句为 We go cycling... and often follow an amazing path；which used to be a railway line 是定语从句，修饰 path；used to 表示“过去曾经是”。",
+      "cn": "我们每周至少骑行四次，经常沿着一条很棒的、过去曾是铁路线的路线骑行。"
+     },
+     {
+      "en": "The whole route is less than 15 kilometres long but it goes through lots of different types of landscape.",
+      "type": "并列句",
+      "analysis": "由 but 连接两个分句；less than 表示“少于”；go through 表示“穿过”。",
+      "cn": "整条路线不到15公里长，但它穿过许多不同类型的地貌。"
+     },
+     {
+      "en": "For the first 5 kilometres, you cycle through a forest and this is where you might see wild animals, like rabbits.",
+      "type": "表语从句",
+      "analysis": "For the first 5 kilometres 是时间/范围状语；and 连接两个分句；where you might see wild animals 是表语从句，like rabbits 举例。",
+      "cn": "在前5公里，你会骑车穿过一片森林，在这里你可能看到野生动物，比如兔子。"
+     },
+     {
+      "en": "Further along, on a clear day you can see some amazing hills in the distance.",
+      "type": "简单句（含状语）",
+      "analysis": "Further along 和 on a clear day 都是状语；in the distance 表示“在远处”。",
+      "cn": "再往前，在晴朗的日子里，你能看到远处一些令人惊叹的山丘。"
+     },
+     {
+      "en": "Near the end of this path you go through a long, dark tunnel, which can be frightening if you don't have lights on your bike.",
+      "type": "非限制性定语从句+条件状语从句",
+      "analysis": "主句为 you go through a long, dark tunnel；which 引导非限制性定语从句修饰 tunnel；if you don't have lights on your bike 是条件状语从句。",
+      "cn": "在这条路接近终点的地方，你会穿过一条又长又暗的隧道，如果你自行车上没有灯，可能会很吓人。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时表习惯",
+      "example": "We go cycling at least four times a week.",
+      "explain": "表示经常性、习惯性的动作，常与 at least、often、always 等频率词连用。"
+     },
+     {
+      "point": "used to + 动词原形",
+      "example": "which used to be a railway line",
+      "explain": "表示“过去曾经是（现在不是了）”，后面接动词原形。"
+     },
+     {
+      "point": "which 引导定语从句",
+      "example": "an amazing path which used to be a railway line",
+      "explain": "which 指代前面的名词 path，在从句中作主语，考生要能判断先行词。"
+     },
+     {
+      "point": "where 引导表语从句",
+      "example": "this is where you might see wild animals",
+      "explain": "where 在这里表示“在这里”，引导表语从句，说明 this 指的地点。"
+     },
+     {
+      "point": "if 引导条件状语从句",
+      "example": "if you don't have lights on your bike",
+      "explain": "if 表示“如果”，从句用一般现在时，主句常用情态动词 can/may 等。"
+     },
+     {
+      "point": "非限制性定语从句",
+      "example": "a long, dark tunnel, which can be frightening",
+      "explain": "逗号后的 which 补充说明前面的 tunnel，不能用 that 替换。"
+     },
+     {
+      "point": "情态动词 might/can 表推测与能力",
+      "example": "you might see wild animals / you can see some amazing hills",
+      "explain": "might 表示“可能”，can 表示“能够”，后面都接动词原形。"
+     },
+     {
+      "point": "make sure + 从句",
+      "example": "I always make sure I remember to bring them.",
+      "explain": "make sure 后常接 that 从句（that 可省略），表示“确保……”。"
+     }
+    ],
+    "tips": [
+     "注意 used to 与 be used to 的区别：used to be 是“过去曾经是”，be used to doing 是“习惯于做”。",
+     "which 引导的定语从句要找准先行词，本句中 which 指 tunnel，不是 path。",
+     "if 条件句遵循“主将从现”原则，但本句主句用 can，仍接一般现在时从句。",
+     "阅读时按空间顺序（For the first 5 kilometres → Further along → Near the end）梳理路线，有助于做细节题。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "go cycling",
+     "cn": "去骑自行车",
+     "pos": "phr."
+    },
+    {
+     "en": "at least",
+     "cn": "至少",
+     "pos": "phr."
+    },
+    {
+     "en": "four times a week",
+     "cn": "每周四次",
+     "pos": "phr."
+    },
+    {
+     "en": "used to be",
+     "cn": "过去曾经是",
+     "pos": "phr."
+    },
+    {
+     "en": "railway line",
+     "cn": "铁路线",
+     "pos": "phr."
+    },
+    {
+     "en": "less than",
+     "cn": "少于",
+     "pos": "phr."
+    },
+    {
+     "en": "go through",
+     "cn": "穿过；经过",
+     "pos": "phr."
+    },
+    {
+     "en": "lots of",
+     "cn": "许多",
+     "pos": "phr."
+    },
+    {
+     "en": "different types of",
+     "cn": "不同类型的",
+     "pos": "phr."
+    },
+    {
+     "en": "for the first 5 kilometres",
+     "cn": "在前5公里",
+     "pos": "phr."
+    },
+    {
+     "en": "wild animals",
+     "cn": "野生动物",
+     "pos": "phr."
+    },
+    {
+     "en": "further along",
+     "cn": "再往前",
+     "pos": "phr."
+    },
+    {
+     "en": "on a clear day",
+     "cn": "在晴朗的日子里",
+     "pos": "phr."
+    },
+    {
+     "en": "in the distance",
+     "cn": "在远处",
+     "pos": "phr."
+    },
+    {
+     "en": "cross over",
+     "cn": "穿过；越过",
+     "pos": "phr."
+    },
+    {
+     "en": "on the side of",
+     "cn": "在……的一侧/边上",
+     "pos": "phr."
+    },
+    {
+     "en": "near the end of",
+     "cn": "在……接近终点处",
+     "pos": "phr."
+    },
+    {
+     "en": "make sure",
+     "cn": "确保",
+     "pos": "phr."
+    },
+    {
+     "en": "bring them",
+     "cn": "带上它们",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "9c19140b6d363c22",
+   "kind": "完形填空（三选一）",
+   "analysis": {
+    "overview": "本文是一则咖啡制作课程介绍，说明课程内容、目标、时长和费用。语言为一般现在时，含被动语态、不定式和动名词，整体难度为 PET B1 中等。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍课程目标：提供咖啡产品与制作技术的基础入门。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说明课程从咖啡豆的种植、烘焙和制备讲起。"
+     },
+     {
+      "label": "第3段",
+      "cn": "课程详细讲解咖啡馆里的各类咖啡制作设备。"
+     },
+     {
+      "label": "第4段",
+      "cn": "强调安全使用设备、制作高品质饮品，以及友善待客和与顾客沟通的重要性。"
+     },
+     {
+      "label": "第5段",
+      "cn": "说明课程结束后的学习成果、课程时长和费用，并提示费用可能上涨。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "It starts with how and where coffee beans are grown, and how they are roasted and prepared to be used in the drink.",
+      "type": "宾语从句+并列从句+被动语态",
+      "analysis": "主句为 It starts with...；with 后接两个并列的 how 引导的宾语从句；are grown、are roasted、are prepared 均为被动语态；to be used 为不定式被动，作 prepared 的目的/结果补充。",
+      "cn": "它从咖啡豆如何、在哪里种植讲起，以及咖啡豆如何被烘焙和制备以用于饮品。"
+     },
+     {
+      "en": "It then looks in detail at the wide range of coffee-making equipment found in cafes.",
+      "type": "过去分词作后置定语",
+      "analysis": "主句为 It looks at the wide range of equipment；in detail 为状语；found in cafes 为过去分词短语，后置修饰 equipment。",
+      "cn": "然后它详细讲解咖啡馆里常见的各种咖啡制作设备。"
+     },
+     {
+      "en": "Above all, it shows students how to use this equipment safely and to produce drinks of a high quality.",
+      "type": "疑问词+不定式作宾语+并列不定式",
+      "analysis": "主句为 it shows students...；how to use... 为宾语；and to produce... 与 to use 并列；safely 为副词修饰 use；of a high quality 为介词短语作后置定语修饰 drinks。",
+      "cn": "最重要的是，它教学生如何安全使用这些设备，并制作高品质的饮品。"
+     },
+     {
+      "en": "The course also covers the importance of being friendly, focusing on good communication with customers.",
+      "type": "动名词作介词宾语+现在分词作状语",
+      "analysis": "主句为 The course covers the importance；of being friendly 中 being 为动名词；focusing on... 为现在分词短语作伴随状语。",
+      "cn": "课程还涵盖友善待人的重要性，重点是与顾客良好沟通。"
+     },
+     {
+      "en": "At the end of the course, students will be able to...",
+      "type": "一般将来时+介词短语作时间状语",
+      "analysis": "At the end of the course 为时间状语；will be able to 后接动词原形，表示课程结束后的能力。",
+      "cn": "在课程结束时，学生将能够……"
+     },
+     {
+      "en": "The course lasts three hours and costs $20.",
+      "type": "一般现在时+并列谓语",
+      "analysis": "主语 The course 后接两个并列谓语 lasts 和 costs；three hours 和 $20 分别为持续时间和费用。",
+      "cn": "课程持续三小时，费用为20美元。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "被动语态",
+      "example": "how coffee beans are grown / how they are roasted and prepared",
+      "explain": "be + 过去分词表示“被……”，说明咖啡豆是“被种植、被烘焙、被制备”的。"
+     },
+     {
+      "point": "疑问词+不定式",
+      "example": "how to use this equipment safely",
+      "explain": "how/what/where + to do 可作宾语，意为“如何/什么/哪里做某事”，PET 常见结构。"
+     },
+     {
+      "point": "动名词作介词宾语",
+      "example": "the importance of being friendly",
+      "explain": "介词 of 后接动名词 being，表示“友善待人的重要性”。"
+     },
+     {
+      "point": "过去分词作后置定语",
+      "example": "equipment found in cafes",
+      "explain": "found in cafes 放在名词后，相当于 which is found in cafes，修饰 equipment。"
+     },
+     {
+      "point": "现在分词作伴随状语",
+      "example": "focusing on good communication with customers",
+      "explain": "focusing 引导的短语补充说明主句动作，表示“同时重点在于……”。"
+     },
+     {
+      "point": "并列不定式",
+      "example": "how to use this equipment safely and to produce drinks",
+      "explain": "and 连接两个不定式 to use 和 to produce，第二个 to 保留使结构更清楚。"
+     },
+     {
+      "point": "一般将来时",
+      "example": "students will be able to",
+      "explain": "will + 动词原形表示将来；be able to 表示“能够”，后接动词原形。"
+     },
+     {
+      "point": "介词短语作后置定语",
+      "example": "drinks of a high quality",
+      "explain": "of a high quality 放在名词后说明饮品的品质，相当于 high-quality drinks。"
+     }
+    ],
+    "tips": [
+     "注意被动语态的主语是 coffee beans，不要误读成主动种植。",
+     "how to use... and to produce... 中 and 连接两个不定式，to 不可省略理解。",
+     "of being friendly 中 being 是动名词，不是进行时。",
+     "费用 $20 后提到 might increase，注意 might 表示“可能”，不是确定涨价。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "aims to provide",
+     "cn": "旨在提供",
+     "pos": "phr."
+    },
+    {
+     "en": "a basic introduction to",
+     "cn": "对……的基础介绍",
+     "pos": "phr."
+    },
+    {
+     "en": "used in making coffee",
+     "cn": "用于制作咖啡的",
+     "pos": "phr."
+    },
+    {
+     "en": "starts with",
+     "cn": "从……开始",
+     "pos": "phr."
+    },
+    {
+     "en": "coffee beans",
+     "cn": "咖啡豆",
+     "pos": "phr."
+    },
+    {
+     "en": "are grown",
+     "cn": "被种植",
+     "pos": "phr."
+    },
+    {
+     "en": "are roasted",
+     "cn": "被烘焙",
+     "pos": "phr."
+    },
+    {
+     "en": "prepared to be used",
+     "cn": "被制备以用于",
+     "pos": "phr."
+    },
+    {
+     "en": "in detail",
+     "cn": "详细地",
+     "pos": "phr."
+    },
+    {
+     "en": "the wide range of",
+     "cn": "各种各样的；广泛的",
+     "pos": "phr."
+    },
+    {
+     "en": "coffee-making equipment",
+     "cn": "咖啡制作设备",
+     "pos": "phr."
+    },
+    {
+     "en": "found in cafes",
+     "cn": "咖啡馆里常见的",
+     "pos": "phr."
+    },
+    {
+     "en": "Above all",
+     "cn": "最重要的是",
+     "pos": "phr."
+    },
+    {
+     "en": "use this equipment safely",
+     "cn": "安全使用这些设备",
+     "pos": "phr."
+    },
+    {
+     "en": "drinks of a high quality",
+     "cn": "高品质饮品",
+     "pos": "phr."
+    },
+    {
+     "en": "the importance of",
+     "cn": "……的重要性",
+     "pos": "phr."
+    },
+    {
+     "en": "being friendly",
+     "cn": "友善待人",
+     "pos": "phr."
+    },
+    {
+     "en": "focusing on",
+     "cn": "重点在于；专注于",
+     "pos": "phr."
+    },
+    {
+     "en": "good communication with customers",
+     "cn": "与顾客的良好沟通",
+     "pos": "phr."
+    },
+    {
+     "en": "At the end of the course",
+     "cn": "在课程结束时",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

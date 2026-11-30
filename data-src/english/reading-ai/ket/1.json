@@ -1,0 +1,1005 @@
+{
+ "schema": 1,
+ "exam": "ket",
+ "test_no": 1,
+ "parts": {
+  "1": {
+   "hash": "a86d8ca93316b873",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文由五则短通知/告示组成，涉及课程调整、借书归还、公园规则、博物馆规定、学校出行倡议和披萨优惠，属于KET阅读Part的典型短文本理解题，整体难度为A2。",
+    "structure": [
+     {
+      "label": "第1则",
+      "cn": "通知足球课改到明天，因为Hall先生今天不在。"
+     },
+     {
+      "label": "第2则",
+      "cn": "Louise写信问Jane是否已用完借给她的书，因为弟弟做学校项目要用。"
+     },
+     {
+      "label": "第3则",
+      "cn": "野餐区告示：此处禁止球类游戏，请去公园另一边。"
+     },
+     {
+      "label": "第4则",
+      "cn": "博物馆12点开门，儿童必须由成人陪同。"
+     },
+     {
+      "label": "第5则",
+      "cn": "校长通知全体学生和家长：本周不要开车上学，步行健康又省时。"
+     },
+     {
+      "label": "第6则",
+      "cn": "Pedro披萨店优惠：同时买两个披萨，免费送第三个，仅限周一至周五。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "this afternoon's football class will be tomorrow instead, as Mr Hall is away today.",
+      "type": "原因状语从句",
+      "analysis": "主句为this afternoon's football class will be tomorrow instead，主语是this afternoon's football class，谓语will be，表语tomorrow；as引导原因状语从句，说明改期原因。",
+      "cn": "今天下午的足球课将改到明天，因为Hall先生今天不在。"
+     },
+     {
+      "en": "Have you finished with that book l lent you?",
+      "type": "现在完成时疑问句+定语从句",
+      "analysis": "Have you finished with that book为现在完成时疑问句；l lent you是省略关系代词that/which的定语从句，修饰book。",
+      "cn": "我借给你的那本书你看完了吗？"
+     },
+     {
+      "en": "It's just that my brother needs it for a school project.",
+      "type": "表语从句",
+      "analysis": "It's just that...为固定表达，that引导表语从句；从句主语my brother，谓语needs，宾语it，for a school project为目的状语。",
+      "cn": "只是我弟弟做学校项目需要用它。"
+     },
+     {
+      "en": "No ball games here - please use the other side of the park.",
+      "type": "祈使句",
+      "analysis": "No ball games here为省略句，表示禁止；破折号后为祈使句，please use为谓语，the other side of the park为宾语。",
+      "cn": "此处禁止球类游戏——请使用公园的另一边。"
+     },
+     {
+      "en": "Children must be with an adult.",
+      "type": "情态动词被动/系表结构",
+      "analysis": "主语Children，情态动词must表必须，be为系动词，with an adult为表语，表示必须由成人陪同。",
+      "cn": "儿童必须由成人陪同。"
+     },
+     {
+      "en": "Coming on foot is healthy and doesn't take much time.",
+      "type": "动名词作主语",
+      "analysis": "Coming on foot为动名词短语作主语，is healthy为系表结构；and连接并列谓语doesn't take much time。",
+      "cn": "步行上学很健康，而且不花太多时间。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般将来时 will",
+      "example": "will be tomorrow instead",
+      "explain": "will + 动词原形表示将来安排，这里说明课程改到明天。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "Have you finished with that book",
+      "explain": "have/has + 过去分词表示已经完成的动作，常与already、just、yet连用。"
+     },
+     {
+      "point": "原因状语从句 as",
+      "example": "as Mr Hall is away today",
+      "explain": "as可引导原因状语从句，表示“因为”，语气比because弱。"
+     },
+     {
+      "point": "省略关系代词的定语从句",
+      "example": "that book l lent you",
+      "explain": "先行词book后接定语从句，关系代词that/which在从句中作宾语时可省略。"
+     },
+     {
+      "point": "祈使句与否定祈使",
+      "example": "please use the other side of the park",
+      "explain": "祈使句以动词原形开头，表示请求或命令；否定形式用don't + 动词原形。"
+     },
+     {
+      "point": "情态动词 must",
+      "example": "Children must be with an adult",
+      "explain": "must表示“必须”，强调规定或义务。"
+     },
+     {
+      "point": "动名词作主语",
+      "example": "Coming on foot is healthy",
+      "explain": "动词-ing形式可作主语，谓语动词用单数。"
+     },
+     {
+      "point": "条件句 and 并列",
+      "example": "Buy two pizzas at the same time, and we'll give you a third one for free",
+      "explain": "祈使句 + and + 陈述句，表示“做……就会……”。"
+     }
+    ],
+    "tips": [
+     "注意通知中的时间、地点、人物和条件，如tomorrow、Mon-Fri only。",
+     "No ball games here表示禁止，不要理解成“没有球”。",
+     "must表示必须，for free表示免费，instead表示代替/改期。",
+     "阅读短文本时先看标题或开头，快速判断文本类型和目的。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "this afternoon's football class",
+     "cn": "今天下午的足球课",
+     "pos": "phr."
+    },
+    {
+     "en": "will be tomorrow instead",
+     "cn": "将改到明天",
+     "pos": "phr."
+    },
+    {
+     "en": "as Mr Hall is away today",
+     "cn": "因为Hall先生今天不在",
+     "pos": "phr."
+    },
+    {
+     "en": "Have you finished with",
+     "cn": "你用完……了吗",
+     "pos": "phr."
+    },
+    {
+     "en": "lent you",
+     "cn": "借给你的",
+     "pos": "phr."
+    },
+    {
+     "en": "for a school project",
+     "cn": "为了学校项目",
+     "pos": "phr."
+    },
+    {
+     "en": "No ball games here",
+     "cn": "此处禁止球类游戏",
+     "pos": "phr."
+    },
+    {
+     "en": "the other side of the park",
+     "cn": "公园的另一边",
+     "pos": "phr."
+    },
+    {
+     "en": "open from 12",
+     "cn": "12点开门",
+     "pos": "phr."
+    },
+    {
+     "en": "must be with an adult",
+     "cn": "必须由成人陪同",
+     "pos": "phr."
+    },
+    {
+     "en": "Head Teacher",
+     "cn": "校长",
+     "pos": "phr."
+    },
+    {
+     "en": "All Pupils and Parents",
+     "cn": "全体学生和家长",
+     "pos": "phr."
+    },
+    {
+     "en": "don't use the car",
+     "cn": "不要开车",
+     "pos": "phr."
+    },
+    {
+     "en": "Coming on foot",
+     "cn": "步行前来",
+     "pos": "phr."
+    },
+    {
+     "en": "doesn't take much time",
+     "cn": "不花太多时间",
+     "pos": "phr."
+    },
+    {
+     "en": "at the same time",
+     "cn": "同时",
+     "pos": "phr."
+    },
+    {
+     "en": "a third one for free",
+     "cn": "免费送第三个",
+     "pos": "phr."
+    },
+    {
+     "en": "Mon-Fri only",
+     "cn": "仅限周一至周五",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "0c98e9c5772f36d3",
+   "kind": "匹配",
+   "analysis": {
+    "overview": "本文介绍三家博物馆（Eureka!、Museum of Museums、Cinema Museum）的参观内容与特色，属于KET阅读匹配题素材，语言以一般现在时为主，含少量定语从句和状语从句，难度为A2。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Eureka!博物馆：可动手体验、购票后一年内可免费多次回访、紧邻火车站交通便利。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Museum of Museums：展品由全国其他博物馆出借，每次参观内容不同，有各种交通工具。"
+     },
+     {
+      "label": "第3段",
+      "cn": "Cinema Museum：创始人Ronald Grant在20世纪60年代收集倒闭电影院的物品，现可看到海报、座椅和制服。"
+     },
+     {
+      "label": "第4段",
+      "cn": "参观方式：需电话或邮件预约，因只能跟团参观，需安排导游。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Eureka! is a complete hands-on experience, which means that visitors can actually pick up any object in the museum.",
+      "type": "非限制性定语从句",
+      "analysis": "主句为Eureka! is a complete hands-on experience；which引导非限制性定语从句修饰前面整句，从句中that引导宾语从句作means的宾语，visitors为主语，can pick up为谓语，any object为宾语。",
+      "cn": "Eureka!是一次完整的手动体验，这意味着参观者实际上可以拿起博物馆里的任何物品。"
+     },
+     {
+      "en": "And when you buy an entry ticket, it allows you to come back as many times as you want for a whole year for no extra cost.",
+      "type": "时间状语从句+宾语补足语",
+      "analysis": "when引导时间状语从句；主句it allows you to come back...中allows sb to do sth结构，to come back为宾语补足语；as many times as you want为比较结构，for a whole year和for no extra cost为介词短语作状语。",
+      "cn": "而且当你买了一张门票，它允许你在整整一年内想回来多少次就回来多少次，无需额外费用。"
+     },
+     {
+      "en": "As Eureka! is right next to Halifax train station, it's very easy to get to from all over the country.",
+      "type": "原因状语从句",
+      "analysis": "As引导原因状语从句，意为“因为”；主句it's very easy to get to中it为形式主语，真正主语为to get to；from all over the country为地点状语。",
+      "cn": "因为Eureka!就在哈利法克斯火车站旁边，所以从全国各地过来都很方便。"
+     },
+     {
+      "en": "Every time you visit the Museum of Museums, you'll be able to see something different.",
+      "type": "时间状语从句",
+      "analysis": "Every time引导时间状语从句，相当于whenever；主句you'll be able to see something different中be able to表示能力，something different为不定代词+形容词后置定语。",
+      "cn": "每次你参观Museum of Museums，你都会看到不同的东西。"
+     },
+     {
+      "en": "And that's because the things you see there are actually lent by other museums around the country.",
+      "type": "表语从句+定语从句+被动语态",
+      "analysis": "that's because...中because引导表语从句；从句中the things为主语，you see there为省略关系代词that的定语从句修饰things；are lent为被动语态，by other museums为动作执行者。",
+      "cn": "那是因为你在那里看到的东西实际上是由全国其他博物馆出借的。"
+     },
+     {
+      "en": "Ronald Grant, who opened the Cinema Museum in the 1960s, travelled round the country and bought things from cinemas which were closing down.",
+      "type": "非限制性定语从句+限制性定语从句",
+      "analysis": "主句为Ronald Grant travelled round the country and bought things；who opened...为不限制性定语从句修饰Ronald Grant；which were closing down为限制性定语从句修饰cinemas；travelled和bought为并列谓语。",
+      "cn": "罗纳德·格兰特在20世纪60年代创办了Cinema Museum，他走遍全国，从当时正在倒闭的电影院购买物品。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时",
+      "example": "Eureka! is a complete hands-on experience.",
+      "explain": "介绍博物馆的现状和一般事实，用一般现在时；主语是第三人称单数时动词加-s。"
+     },
+     {
+      "point": "情态动词can表示能力/允许",
+      "example": "visitors can actually pick up any object",
+      "explain": "can后接动词原形，表示“能够、可以”；否定为can't。"
+     },
+     {
+      "point": "allow sb to do sth",
+      "example": "it allows you to come back",
+      "explain": "表示“允许某人做某事”，to后接动词原形，考试中常考allow的搭配。"
+     },
+     {
+      "point": "as...as结构",
+      "example": "as many times as you want",
+      "explain": "表示“和……一样多”，中间用形容词/副词原级；此处many times为数量表达。"
+     },
+     {
+      "point": "原因状语从句as",
+      "example": "As Eureka! is right next to Halifax train station",
+      "explain": "as引导原因状语从句，意为“因为”，语气比because弱，常置于句首。"
+     },
+     {
+      "point": "被动语态be+过去分词",
+      "example": "are actually lent by other museums",
+      "explain": "表示“被……出借”，by后接动作执行者；KET常考一般现在时被动语态。"
+     },
+     {
+      "point": "非限制性定语从句who/which",
+      "example": "Ronald Grant, who opened the Cinema Museum",
+      "explain": "who指人，which指物，用逗号与主句隔开，补充说明信息。"
+     },
+     {
+      "point": "be able to",
+      "example": "you'll be able to see something different",
+      "explain": "表示“能够”，可用于将来时等can无法使用的时态；后接动词原形。"
+     }
+    ],
+    "tips": [
+     "匹配题先抓每家博物馆的独特信息：Eureka!—hands-on/一年内免费重访/近火车站；Museum of Museums—展品出借/每次不同/交通工具；Cinema Museum—需预约/只能跟团。",
+     "注意which、who引导的定语从句，先找先行词再理解句意，不要被从句打断主句结构。",
+     "as many times as you want、for no extra cost等短语是理解句意的关键，平时要积累固定搭配。",
+     "Cinema Museum最后一段的Please let us know by phone or email是预约要求，匹配题中常作为区分条件。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "hands-on experience",
+     "cn": "动手体验",
+     "pos": "phr."
+    },
+    {
+     "en": "pick up",
+     "cn": "拿起；拾起",
+     "pos": "phr."
+    },
+    {
+     "en": "learn about",
+     "cn": "了解；学习关于……",
+     "pos": "phr."
+    },
+    {
+     "en": "entry ticket",
+     "cn": "门票；入场券",
+     "pos": "phr."
+    },
+    {
+     "en": "as many times as you want",
+     "cn": "想多少次就多少次",
+     "pos": "phr."
+    },
+    {
+     "en": "for no extra cost",
+     "cn": "无需额外费用",
+     "pos": "phr."
+    },
+    {
+     "en": "right next to",
+     "cn": "紧挨着；就在……旁边",
+     "pos": "phr."
+    },
+    {
+     "en": "get to",
+     "cn": "到达",
+     "pos": "phr."
+    },
+    {
+     "en": "from all over the country",
+     "cn": "来自全国各地",
+     "pos": "phr."
+    },
+    {
+     "en": "every time",
+     "cn": "每次",
+     "pos": "phr."
+    },
+    {
+     "en": "be able to",
+     "cn": "能够",
+     "pos": "phr."
+    },
+    {
+     "en": "lent by",
+     "cn": "由……出借",
+     "pos": "phr."
+    },
+    {
+     "en": "public transport",
+     "cn": "公共交通",
+     "pos": "phr."
+    },
+    {
+     "en": "used to",
+     "cn": "过去常常",
+     "pos": "phr."
+    },
+    {
+     "en": "find out about",
+     "cn": "了解；查明",
+     "pos": "phr."
+    },
+    {
+     "en": "closing down",
+     "cn": "倒闭；关闭",
+     "pos": "phr."
+    },
+    {
+     "en": "film posters",
+     "cn": "电影海报",
+     "pos": "phr."
+    },
+    {
+     "en": "cinema seating",
+     "cn": "电影院座椅",
+     "pos": "phr."
+    },
+    {
+     "en": "let us know",
+     "cn": "告诉我们",
+     "pos": "phr."
+    },
+    {
+     "en": "organised tour",
+     "cn": "有组织的参观；跟团游览",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "210259e4f734a7a9",
+   "kind": "长篇阅读",
+   "analysis": {
+    "overview": "本文是一篇博客，讲述Will和邻居们组织街道派对的过程与感受，语言以一般过去时为主，含少量宾语从句、定语从句和状语从句，整体难度为KET A2。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "爸爸提议办街道派对，并回忆1977年的派对，Will感到惊讶。"
+     },
+     {
+      "label": "第2段",
+      "cn": "大家开始组织派对，Will帮忙做网页，大家上传旧照片。"
+     },
+     {
+      "label": "第3段",
+      "cn": "妈妈担心邻居们不熟、没话聊，Will安慰她。"
+     },
+     {
+      "label": "第4段",
+      "cn": "派对很成功，Will和朋友喜欢听老太太Louisa讲故事，之后常和她聊天。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "This means that the street is closed so cars can't use it, and people put tables and chairs out in the street, then have a party!",
+      "type": "宾语从句+并列句",
+      "analysis": "主句This means后接that引导的宾语从句；从句中the street is closed与people put...and have...并列；so cars can't use it为结果状语从句。",
+      "cn": "这意味着街道被封起来，汽车不能通行，人们把桌椅摆到街上，然后开派对！"
+     },
+     {
+      "en": "Dad said there was one in 1977 and he still remembers it well.",
+      "type": "宾语从句+并列句",
+      "analysis": "Dad said后接两个并列宾语从句：there was one in 1977和he still remembers it well，第二个从句省略了that。",
+      "cn": "爸爸说1977年办过一次，他至今还记得很清楚。"
+     },
+     {
+      "en": "I couldn't believe that since 1977 they never had another one.",
+      "type": "宾语从句",
+      "analysis": "主句I couldn't believe后接that引导的宾语从句；从句中since 1977为时间状语，they never had another one为主谓宾结构。",
+      "cn": "我简直不敢相信自1977年以来他们再也没办过。"
+     },
+     {
+      "en": "There were some pictures of my dad when he was a kid, together with his friends, who have moved away from the street now.",
+      "type": "there be句型+时间状语从句+非限制性定语从句",
+      "analysis": "主句为There were some pictures；when he was a kid为时间状语从句；who have moved away...为非限制性定语从句，修饰his friends。",
+      "cn": "有一些我爸爸小时候的照片，还有他的朋友，他们现在已经搬离这条街了。"
+     },
+     {
+      "en": "She's 89 and was telling us about when she and her friends were our age.",
+      "type": "并列句+宾语从句",
+      "analysis": "She's 89与was telling us about...并列；about后接when引导的宾语从句，when she and her friends were our age。",
+      "cn": "她89岁，正给我们讲她和她朋友在我们这个年纪时的事。"
+     },
+     {
+      "en": "I didn't know who she was before, so I'm glad we had the party.",
+      "type": "宾语从句+原因状语从句",
+      "analysis": "I didn't know后接who引导的宾语从句；so连接结果分句I'm glad we had the party，其中we had the party为宾语从句。",
+      "cn": "我以前不知道她是谁，所以我很高兴我们办了这次派对。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "Dad said there was one in 1977 and he still remembers it well.",
+      "explain": "叙述过去发生的事，动词用过去式，如said、was、had、liked。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "I couldn't believe that since 1977 they never had another one.",
+      "explain": "动词后接that从句作宾语，that常可省略；从句用陈述语序。"
+     },
+     {
+      "point": "定语从句",
+      "example": "his friends, who have moved away from the street now",
+      "explain": "who引导定语从句修饰人，逗号隔开为非限制性定语从句，补充说明。"
+     },
+     {
+      "point": "时间状语从句",
+      "example": "when he was a kid",
+      "explain": "when引导时间状语从句，说明主句动作发生的时间。"
+     },
+     {
+      "point": "结果状语从句",
+      "example": "so cars can't use it",
+      "explain": "so连接结果状语从句，表示前面动作造成的结果。"
+     },
+     {
+      "point": "there be句型",
+      "example": "There were some pictures of my dad",
+      "explain": "表示某处有某物，be动词随后面名词的单复数变化。"
+     },
+     {
+      "point": "情态动词+动词原形",
+      "example": "cars can't use it",
+      "explain": "can't表示不能，后接动词原形，用于表达能力或可能性。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "the buildings on the street haven't changed at all",
+      "explain": "have/has+过去分词，表示过去发生并影响现在的情况。"
+     }
+    ],
+    "tips": [
+     "注意区分一般过去时和现在完成时：1977年的派对用过去时，建筑“至今未变”用现在完成时。",
+     "阅读时抓住时间线：提议→组织→担心→派对当天→之后的变化。",
+     "who引导的定语从句常修饰人，注意逗号后的非限制性定语从句只作补充。",
+     "答题时关注人物情感变化：surprised→worried→fantastic→glad。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "street party",
+     "cn": "街道派对",
+     "pos": "phr."
+    },
+    {
+     "en": "put tables and chairs out",
+     "cn": "把桌椅摆出来",
+     "pos": "phr."
+    },
+    {
+     "en": "couldn't believe",
+     "cn": "简直不敢相信",
+     "pos": "phr."
+    },
+    {
+     "en": "do it again",
+     "cn": "再做一次",
+     "pos": "phr."
+    },
+    {
+     "en": "together with",
+     "cn": "和……一起",
+     "pos": "phr."
+    },
+    {
+     "en": "make the web page",
+     "cn": "制作网页",
+     "pos": "phr."
+    },
+    {
+     "en": "post their old photos",
+     "cn": "上传他们的旧照片",
+     "pos": "phr."
+    },
+    {
+     "en": "when he was a kid",
+     "cn": "当他是个孩子的时候",
+     "pos": "phr."
+    },
+    {
+     "en": "a bit worried about",
+     "cn": "对……有点担心",
+     "pos": "phr."
+    },
+    {
+     "en": "each other",
+     "cn": "彼此",
+     "pos": "phr."
+    },
+    {
+     "en": "have anything to talk about",
+     "cn": "有可聊的话题",
+     "pos": "phr."
+    },
+    {
+     "en": "chat to",
+     "cn": "和……聊天",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "adb373042a8a7b04",
+   "kind": "完形填空",
+   "analysis": {
+    "overview": "本文介绍小熊猫的栖息地、生活习性与食物，并指出其数量下降的原因及全球保护行动。语言为A2说明文，含少量被动语态和宾语从句，整体难度适中。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍小熊猫的分布地区、树栖习性、夜行性及觅食时间。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说明小熊猫的主要食物（竹子）及其他食物来源。"
+     },
+     {
+      "label": "第3段",
+      "cn": "指出小熊猫数量减少的原因（森林变小）及各国正在采取保护措施。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Red pandas live in Nepal, Northern Myanmar, India and Bhutan, as well as in China.",
+      "type": "简单句（含并列介词短语）",
+      "analysis": "主语Red pandas + 谓语live + 介词短语in...作地点状语；as well as连接并列地点，句末in China与前文并列。",
+      "cn": "小熊猫生活在尼泊尔、缅甸北部、印度和不丹，以及中国。"
+     },
+     {
+      "en": "They spend a lot of their time in trees and are very good at climbing.",
+      "type": "并列句（and连接两个谓语）",
+      "analysis": "主语They + 谓语1 spend + 宾语a lot of their time + 状语in trees；and + 谓语2 are + 表语very good + 介词短语at climbing作状语。",
+      "cn": "它们很多时间待在树上，而且非常擅长爬树。"
+     },
+     {
+      "en": "They are more active during the night than the day, and they usually look for food in the evening and early in the morning.",
+      "type": "并列句（含比较结构）",
+      "analysis": "前半句主语They + be + 比较级more active + 时间状语during the night + than the day；and连接后半句，主语they + 副词usually + 谓语look for + 宾语food + 时间状语。",
+      "cn": "它们夜间比白天更活跃，通常傍晚和清晨觅食。"
+     },
+     {
+      "en": "In fact, a female red panda can eat 20,000 bamboo leaves in a day!",
+      "type": "简单句（含情态动词）",
+      "analysis": "状语In fact + 主语a female red panda + 情态动词can + 谓语eat + 宾语20,000 bamboo leaves + 时间状语in a day。",
+      "cn": "事实上，一只雌性小熊猫一天能吃掉两万片竹叶！"
+     },
+     {
+      "en": "Scientists believe that the number of red pandas in the world is much smaller because the forests where they live are getting smaller.",
+      "type": "复合句（宾语从句+原因状语从句+定语从句）",
+      "analysis": "主句Scientists believe + that引导宾语从句；从句主语the number of red pandas + 系动词is + 表语much smaller；because引导原因状语从句，其中the forests后接where引导的定语从句where they live，谓语are getting smaller。",
+      "cn": "科学家认为，世界上的小熊猫数量少得多，因为它们生活的森林正在变小。"
+     },
+     {
+      "en": "But much is being done in countries around the world to help this amazing animal.",
+      "type": "简单句（被动语态+不定式目的状语）",
+      "analysis": "连词But + 主语much + 谓语is being done（现在进行时被动语态）+ 地点状语in countries around the world + 目的状语to help this amazing animal。",
+      "cn": "但世界各国正在做很多工作来帮助这种神奇的动物。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时",
+      "example": "Red pandas live in Nepal...",
+      "explain": "描述客观事实、习性时用一般现在时；主语是复数，动词用原形。"
+     },
+     {
+      "point": "比较级 more...than",
+      "example": "They are more active during the night than the day.",
+      "explain": "多音节形容词变比较级加more，用than引出比较对象，表示“比……更……”。"
+     },
+     {
+      "point": "be good at + 动名词",
+      "example": "are very good at climbing",
+      "explain": "表示“擅长做某事”，at后接名词或动词-ing形式。"
+     },
+     {
+      "point": "宾语从句 that...",
+      "example": "Scientists believe that the number of red pandas... is much smaller",
+      "explain": "believe后接that引导的宾语从句，从句要用陈述语序。"
+     },
+     {
+      "point": "原因状语从句 because",
+      "example": "because the forests where they live are getting smaller",
+      "explain": "because引导原因状语从句，说明主句情况发生的原因。"
+     },
+     {
+      "point": "定语从句 where",
+      "example": "the forests where they live",
+      "explain": "where引导定语从句修饰地点名词forests，where在从句中作地点状语。"
+     },
+     {
+      "point": "现在进行时被动语态",
+      "example": "much is being done",
+      "explain": "is being done表示“正在被做”，强调动作正在进行且主语是动作承受者。"
+     },
+     {
+      "point": "不定式表目的",
+      "example": "to help this amazing animal",
+      "explain": "动词不定式to help在句末作目的状语，表示“为了帮助……”。"
+     }
+    ],
+    "tips": [
+     "注意as well as表示“以及”，连接并列成分，不要漏读后面的地点。",
+     "more active...than是比较级结构，than前后比较对象要对等。",
+     "the number of + 复数名词表示“……的数量”，谓语动词用单数。",
+     "where they live是定语从句，修饰forests，阅读时先抓主句再处理从句。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "live in",
+     "cn": "居住在",
+     "pos": "phr."
+    },
+    {
+     "en": "a lot of",
+     "cn": "许多",
+     "pos": "phr."
+    },
+    {
+     "en": "more active",
+     "cn": "更活跃",
+     "pos": "phr."
+    },
+    {
+     "en": "during the night",
+     "cn": "在夜间",
+     "pos": "phr."
+    },
+    {
+     "en": "in the evening",
+     "cn": "在傍晚",
+     "pos": "phr."
+    },
+    {
+     "en": "early in the morning",
+     "cn": "清晨",
+     "pos": "phr."
+    },
+    {
+     "en": "favourite food",
+     "cn": "最喜欢的食物",
+     "pos": "phr."
+    },
+    {
+     "en": "in fact",
+     "cn": "事实上",
+     "pos": "phr."
+    },
+    {
+     "en": "in a day",
+     "cn": "一天之内",
+     "pos": "phr."
+    },
+    {
+     "en": "small birds",
+     "cn": "小鸟",
+     "pos": "phr."
+    },
+    {
+     "en": "the number of",
+     "cn": "……的数量",
+     "pos": "phr."
+    },
+    {
+     "en": "in the world",
+     "cn": "在世界上",
+     "pos": "phr."
+    },
+    {
+     "en": "around the world",
+     "cn": "全世界",
+     "pos": "phr."
+    },
+    {
+     "en": "this amazing animal",
+     "cn": "这种神奇的动物",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "82352d0290e7ea61",
+   "kind": "开放式完形",
+   "analysis": {
+    "overview": "这是一封 Giles 写给 Aunt Nel 的感谢信，感谢她寄来的书，并谈到自己的兴趣和即将返校的情况。语言为 A2 水平，以一般现在时和一般将来时为主，含少量定语从句。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "称呼：Dear Aunt Nel"
+     },
+     {
+      "label": "第2段",
+      "cn": "感谢对方寄书，并说明自己对太空旅行类书籍很感兴趣"
+     },
+     {
+      "label": "第3段",
+      "cn": "说明假期快结束、下周返校，以及还有两年要读、需要决定未来做什么"
+     },
+     {
+      "label": "第4段",
+      "cn": "再次感谢礼物并署名"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Thank you very much for the book you sent me.",
+      "type": "定语从句",
+      "analysis": "主句为 Thank you very much for the book；you sent me 是省略关系代词 that/which 的定语从句，修饰 the book。",
+      "cn": "非常感谢你寄给我的那本书。"
+     },
+     {
+      "en": "It was very kind of you.",
+      "type": "固定句型",
+      "analysis": "It 作形式主语，真正含义是“你真好”；kind of you 是固定搭配。",
+      "cn": "你真是太好了。"
+     },
+     {
+      "en": "Actually, History of Space Travel sounds like a brilliant title.",
+      "type": "主系表结构",
+      "analysis": "主语 History of Space Travel，系动词 sounds，介词短语 like a brilliant title 作表语；Actually 为副词作状语。",
+      "cn": "其实，《太空旅行史》听起来是个很棒的书名。"
+     },
+     {
+      "en": "I'm really interested in that kind of thing-exploring space and learning about the moon.",
+      "type": "介词短语+动名词",
+      "analysis": "主句 I'm really interested in that kind of thing；破折号后 exploring space and learning about the moon 是动名词短语，进一步解释 that kind of thing。",
+      "cn": "我对那类事情真的很感兴趣——探索太空和了解月球。"
+     },
+     {
+      "en": "I'll start it after I finish the one I'm reading now, which is about how cars are made.",
+      "type": "时间状语从句+定语从句+宾语从句",
+      "analysis": "主句 I'll start it；after I finish the one I'm reading now 是时间状语从句，其中 I'm reading now 是省略关系代词的定语从句修饰 the one；which is about how cars are made 是非限制性定语从句，修饰 the one；how cars are made 是介词 about 的宾语从句。",
+      "cn": "我读完现在这本就开始读它，我现在读的这本是关于汽车是如何制造的。"
+     },
+     {
+      "en": "Then I've only got two more years of school, so I need to decide what to do next!",
+      "type": "并列句+宾语从句",
+      "analysis": "so 连接两个并列分句；I've only got two more years of school 为第一分句；I need to decide what to do next 为第二分句，其中 what to do next 是“疑问词+不定式”作 decide 的宾语。",
+      "cn": "然后我只剩两年学校时光了，所以我需要决定接下来做什么！"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时表将来",
+      "example": "I go back to school next week.",
+      "explain": "表示按计划或安排将要发生的动作，常与 next week 等将来时间状语连用。"
+     },
+     {
+      "point": "一般将来时 will",
+      "example": "I'll start it after I finish the one I'm reading now.",
+      "explain": "will + 动词原形表示将来；时间状语从句中用一般现在时表将来。"
+     },
+     {
+      "point": "定语从句（省略关系代词）",
+      "example": "the book you sent me",
+      "explain": "先行词 the book 后接定语从句，关系代词 that/which 作宾语时可省略。"
+     },
+     {
+      "point": "非限制性定语从句 which",
+      "example": "which is about how cars are made",
+      "explain": "which 指代前面整个名词短语 the one，补充说明其内容，前面用逗号隔开。"
+     },
+     {
+      "point": "宾语从句（疑问词引导）",
+      "example": "how cars are made",
+      "explain": "疑问词 how 引导宾语从句，从句用陈述语序，作介词 about 的宾语。"
+     },
+     {
+      "point": "疑问词+不定式",
+      "example": "what to do next",
+      "explain": "what to do 相当于名词短语，作 decide 的宾语，意为“做什么”。"
+     },
+     {
+      "point": "动名词作介词宾语/同位语",
+      "example": "exploring space and learning about the moon",
+      "explain": "介词后接动名词；此处两个动名词短语并列，解释前面的 that kind of thing。"
+     },
+     {
+      "point": "固定句型 It is + adj. + of sb.",
+      "example": "It was very kind of you.",
+      "explain": "用于评价某人的行为，意为“你真是太好了”，of 后接人。"
+     }
+    ],
+    "tips": [
+     "注意 thank you for 后接名词或动名词，不接动词原形。",
+     "定语从句中关系代词作宾语时可以省略，阅读时要能识别省略后的结构。",
+     "时间状语从句中不能用 will 表将来，要用一般现在时。",
+     "注意 interested in 后接名词或动名词，不接动词原形。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "the book you sent me",
+     "cn": "你寄给我的那本书",
+     "pos": "phr."
+    },
+    {
+     "en": "It was very kind of you",
+     "cn": "你真是太好了",
+     "pos": "phr."
+    },
+    {
+     "en": "sounds like",
+     "cn": "听起来像",
+     "pos": "phr."
+    },
+    {
+     "en": "a brilliant title",
+     "cn": "一个很棒的书名",
+     "pos": "phr."
+    },
+    {
+     "en": "that kind of thing",
+     "cn": "那类事情",
+     "pos": "phr."
+    },
+    {
+     "en": "exploring space",
+     "cn": "探索太空",
+     "pos": "phr."
+    },
+    {
+     "en": "learning about the moon",
+     "cn": "了解月球",
+     "pos": "phr."
+    },
+    {
+     "en": "start it",
+     "cn": "开始读它",
+     "pos": "phr."
+    },
+    {
+     "en": "after I finish",
+     "cn": "在我完成……之后",
+     "pos": "phr."
+    },
+    {
+     "en": "the one I'm reading now",
+     "cn": "我现在正在读的那本",
+     "pos": "phr."
+    },
+    {
+     "en": "how cars are made",
+     "cn": "汽车是如何制造的",
+     "pos": "phr."
+    },
+    {
+     "en": "The holidays are nearly finished",
+     "cn": "假期快结束了",
+     "pos": "phr."
+    },
+    {
+     "en": "go back to school",
+     "cn": "返校",
+     "pos": "phr."
+    },
+    {
+     "en": "next week",
+     "cn": "下周",
+     "pos": "phr."
+    },
+    {
+     "en": "two more years of school",
+     "cn": "还有两年学校时光",
+     "pos": "phr."
+    },
+    {
+     "en": "decide what to do next",
+     "cn": "决定接下来做什么",
+     "pos": "phr."
+    },
+    {
+     "en": "Thanks again for the present",
+     "cn": "再次感谢这份礼物",
+     "pos": "phr."
+    },
+    {
+     "en": "Best wishes",
+     "cn": "致以最美好的祝愿",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

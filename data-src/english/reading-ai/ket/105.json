@@ -1,0 +1,988 @@
+{
+ "schema": 1,
+ "exam": "ket",
+ "test_no": 105,
+ "parts": {
+  "1": {
+   "hash": "b9d83c432c984d32",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文是KET阅读Part 1的短文本集合，包含泳池通知、学校旅行邮件、药品说明、公园介绍、活动告示和失物招领邮件，均为A2基础难度，以一般现在时和祈使句为主。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "泳池水温异常通知"
+     },
+     {
+      "label": "第2段",
+      "cn": "老师关于学校旅行使用酒店泳池的邮件"
+     },
+     {
+      "label": "第3段",
+      "cn": "头痛药的服用说明"
+     },
+     {
+      "label": "第4段",
+      "cn": "Victoria Park公园介绍"
+     },
+     {
+      "label": "第5段",
+      "cn": "活动入场告示"
+     },
+     {
+      "label": "第6段",
+      "cn": "Jake寻找校服夹克的邮件"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "The pool temperature is much lower than normal.",
+      "type": "比较句",
+      "analysis": "主系表结构；much修饰比较级lower，than normal作比较对象。",
+      "cn": "泳池水温比正常低很多。"
+     },
+     {
+      "en": "You may use the hotel pool most days, but if you don't want to, that's no problem - just let me know.",
+      "type": "并列句+条件状语从句",
+      "analysis": "but连接两个分句；if引导条件状语从句，don't want to后省略use the pool；that's no problem为主系表；just let me know为祈使句。",
+      "cn": "大多数日子你可以使用酒店泳池，但如果你不想用，也没问题——告诉我就行。"
+     },
+     {
+      "en": "Do not take if you have heart problems.",
+      "type": "祈使句+条件状语从句",
+      "analysis": "Do not take为否定祈使句，省略宾语it；if引导条件从句，主语you。",
+      "cn": "如果你有心脏问题，请勿服用。"
+     },
+     {
+      "en": "It has a huge playground and a brilliant area for skateboarding.",
+      "type": "简单句",
+      "analysis": "主谓宾结构；has后接两个并列宾语a huge playground和a brilliant area；for skateboarding作后置定语。",
+      "cn": "它有一个巨大的游乐场和一个很棒的滑板区。"
+     },
+     {
+      "en": "If you know where it is, please let me know.",
+      "type": "条件状语从句+宾语从句+祈使句",
+      "analysis": "if引导条件从句；where it is为know的宾语从句；主句为祈使句please let me know。",
+      "cn": "如果你知道它在哪儿，请告诉我。"
+     },
+     {
+      "en": "It's expensive and I need it!",
+      "type": "并列句",
+      "analysis": "and连接两个分句；It's为It is的缩写，主系表；I need it为主谓宾。",
+      "cn": "它很贵，而且我需要它！"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "比较级",
+      "example": "much lower than normal",
+      "explain": "比较级前可用much、a lot等表示程度；than后接比较对象。"
+     },
+     {
+      "point": "条件状语从句",
+      "example": "if you don't want to",
+      "explain": "if表示“如果”，从句用一般现在时，主句常用一般现在时或祈使句。"
+     },
+     {
+      "point": "否定祈使句",
+      "example": "Do not take",
+      "explain": "用Do not+动词原形表示“不要做某事”，常用于说明和告示。"
+     },
+     {
+      "point": "祈使句",
+      "example": "just let me know",
+      "explain": "以动词原形开头，表示请求、建议或命令，主语you通常省略。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "where it is",
+      "explain": "where引导的从句作know的宾语，从句用陈述语序。"
+     },
+     {
+      "point": "省略",
+      "example": "if you don't want to",
+      "explain": "to后省略了重复的动词短语use the hotel pool，避免重复。"
+     },
+     {
+      "point": "介词短语作后置定语",
+      "example": "a brilliant area for skateboarding",
+      "explain": "for skateboarding放在名词area后，说明其用途。"
+     },
+     {
+      "point": "缩写形式",
+      "example": "It's / that's",
+      "explain": "It's=It is，that's=that is，口语和非正式书面语中常见。"
+     }
+    ],
+    "tips": [
+     "注意通知类文本中的否定祈使句，如Do not take，表示禁止。",
+     "if条件句要分清条件和结果，注意主句常用祈使句。",
+     "比较级前的much表示程度，不要漏看。",
+     "邮件类文本注意From/To/Subject信息，帮助理解写作对象和目的。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "Be careful",
+     "cn": "小心",
+     "pos": "phr."
+    },
+    {
+     "en": "much lower than",
+     "cn": "比……低得多",
+     "pos": "phr."
+    },
+    {
+     "en": "be repaired",
+     "cn": "被修理",
+     "pos": "phr."
+    },
+    {
+     "en": "School trip",
+     "cn": "学校旅行",
+     "pos": "phr."
+    },
+    {
+     "en": "most days",
+     "cn": "大多数日子",
+     "pos": "phr."
+    },
+    {
+     "en": "let me know",
+     "cn": "告诉我",
+     "pos": "phr."
+    },
+    {
+     "en": "For help with",
+     "cn": "为帮助解决……",
+     "pos": "phr."
+    },
+    {
+     "en": "heart problems",
+     "cn": "心脏问题",
+     "pos": "phr."
+    },
+    {
+     "en": "after food",
+     "cn": "饭后",
+     "pos": "phr."
+    },
+    {
+     "en": "feel worse",
+     "cn": "感觉更糟",
+     "pos": "phr."
+    },
+    {
+     "en": "a huge playground",
+     "cn": "一个巨大的游乐场",
+     "pos": "phr."
+    },
+    {
+     "en": "a brilliant area for skateboarding",
+     "cn": "一个很棒的滑板区",
+     "pos": "phr."
+    },
+    {
+     "en": "delicious cakes",
+     "cn": "美味的蛋糕",
+     "pos": "phr."
+    },
+    {
+     "en": "Talk starts at 7 pm",
+     "cn": "讲座晚上7点开始",
+     "pos": "phr."
+    },
+    {
+     "en": "fully booked",
+     "cn": "订满",
+     "pos": "phr."
+    },
+    {
+     "en": "through back door",
+     "cn": "从后门",
+     "pos": "phr."
+    },
+    {
+     "en": "school jacket",
+     "cn": "校服夹克",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "0536de314a708f30",
+   "kind": "匹配",
+   "analysis": {
+    "overview": "文章介绍芬兰、英国和加拿大三个有趣的比赛：空气吉他、滚奶酪和冻发比赛，语言为KET A2 水平，以一般现在时为主，含少量定语从句和被动语态。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "总起：介绍来自世界各地的三个比赛。"
+     },
+     {
+      "label": "第2段",
+      "cn": "芬兰空气吉他比赛：起源、发展及适合摄影者观看。"
+     },
+     {
+      "label": "第3段",
+      "cn": "英国滚奶酪比赛：比赛过程、危险性和奖品。"
+     },
+     {
+      "label": "第4段",
+      "cn": "加拿大冻发比赛：地点、玩法及参赛要求。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "This festival is for people who love playing the guitar... but without actually having a real guitar in their hands!",
+      "type": "定语从句+介词短语",
+      "analysis": "主句 This festival is for people；who love playing the guitar 是定语从句修饰 people；but without... 为介词短语作补充说明；having 为动名词。",
+      "cn": "这个节日是给那些喜欢弹吉他……但手里其实并没有真吉他的人准备的！"
+     },
+     {
+      "en": "Every year it got bigger and bigger, and now there are even other air guitar festivals like it across Europe and Asia.",
+      "type": "并列句+比较级",
+      "analysis": "and 连接两个并列分句；got bigger and bigger 为比较级叠用表示“越来越……”；there are 为存在句；like it 为介词短语作定语。",
+      "cn": "它每年都变得越来越盛大，现在欧洲和亚洲甚至有其他类似的空气吉他节。"
+     },
+     {
+      "en": "It's fun, and it's perfect for photographers, especially if you get a place by the stage, because you'll have an amazing view of the performance.",
+      "type": "并列句+条件状语从句+原因状语从句",
+      "analysis": "and 连接两个并列分句；if you get a place by the stage 为条件状语从句；because you'll have... 为原因状语从句。",
+      "cn": "它很有趣，而且非常适合摄影师，尤其是如果你能在舞台旁边找到一个位置，因为你会对表演有绝佳的视野。"
+     },
+     {
+      "en": "Anyone who wants to must run as fast as they can down the hill behind it.",
+      "type": "定语从句+情态动词+比较状语",
+      "analysis": "Anyone 为主语；who wants to 为定语从句；must run 为谓语；as fast as they can 为比较状语；down the hill behind it 为地点状语。",
+      "cn": "任何想参加的人都必须尽可能快地跟在它后面跑下山。"
+     },
+     {
+      "en": "This is not easy, and many fall and hurt themselves running down the hill - every year, some are even taken to hospital.",
+      "type": "并列句+现在分词+被动语态",
+      "analysis": "and 连接并列分句；running down the hill 为现在分词作状语；are taken 为一般现在时被动语态。",
+      "cn": "这并不容易，很多人在跑下山时摔倒受伤——每年甚至有人被送往医院。"
+     },
+     {
+      "en": "In winter, visitors get into the water, put their head under for a second, and then wait for their wet hair to become ice.",
+      "type": "并列谓语+不定式",
+      "analysis": "三个并列谓语 get into, put, wait for；for a second 为时间状语；to become ice 为不定式作宾语补足语。",
+      "cn": "冬天，游客进入水中，把头浸入水中一秒钟，然后等待湿头发结冰。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时",
+      "example": "This festival is for people who love playing the guitar.",
+      "explain": "描述经常发生的事、事实或习惯，本文介绍比赛常用一般现在时。"
+     },
+     {
+      "point": "定语从句 who",
+      "example": "Anyone who wants to must run as fast as they can.",
+      "explain": "who 引导定语从句，修饰人，who 在从句中作主语。"
+     },
+     {
+      "point": "比较级叠用",
+      "example": "It got bigger and bigger.",
+      "explain": "“比较级+and+比较级”表示“越来越……”，如 bigger and bigger。"
+     },
+     {
+      "point": "被动语态",
+      "example": "some are even taken to hospital",
+      "explain": "be + 过去分词表示被动，are taken 意为“被送往”。"
+     },
+     {
+      "point": "动名词作宾语",
+      "example": "love playing the guitar",
+      "explain": "love/enjoy/finish 等动词后常接动名词（-ing）作宾语。"
+     },
+     {
+      "point": "条件状语从句 if",
+      "example": "especially if you get a place by the stage",
+      "explain": "if 引导条件从句，表示“如果……”，主句常用一般将来时。"
+     },
+     {
+      "point": "不定式作目的/补语",
+      "example": "wait for their wet hair to become ice",
+      "explain": "wait for sb/sth to do sth 表示“等待某人/某物做某事”。"
+     },
+     {
+      "point": "介词短语作定语/状语",
+      "example": "down the hill behind it",
+      "explain": "介词短语可放在名词后作定语，也可修饰动词作状语。"
+     }
+    ],
+    "tips": [
+     "注意 who 引导的定语从句：先找先行词（人），再看从句缺什么成分。",
+     "看到 be + 过去分词要想到被动语态，翻译成“被……”。",
+     "比较级叠用 bigger and bigger 表示“越来越……”，不要逐字翻译。",
+     "阅读匹配题先抓每段主题词（air guitar / cheese / frozen hair），再定位细节。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "around the world",
+     "cn": "世界各地",
+     "pos": "phr."
+    },
+    {
+     "en": "Air Guitar Competition",
+     "cn": "空气吉他比赛",
+     "pos": "phr."
+    },
+    {
+     "en": "love playing the guitar",
+     "cn": "喜欢弹吉他",
+     "pos": "phr."
+    },
+    {
+     "en": "in their hands",
+     "cn": "在他们手里",
+     "pos": "phr."
+    },
+    {
+     "en": "every year",
+     "cn": "每年",
+     "pos": "phr."
+    },
+    {
+     "en": "bigger and bigger",
+     "cn": "越来越大",
+     "pos": "phr."
+    },
+    {
+     "en": "across Europe and Asia",
+     "cn": "遍布欧洲和亚洲",
+     "pos": "phr."
+    },
+    {
+     "en": "by the stage",
+     "cn": "在舞台旁边",
+     "pos": "phr."
+    },
+    {
+     "en": "an amazing view of",
+     "cn": "……的绝佳视野",
+     "pos": "phr."
+    },
+    {
+     "en": "Cheese Rolling Competition",
+     "cn": "滚奶酪比赛",
+     "pos": "phr."
+    },
+    {
+     "en": "in the English countryside",
+     "cn": "在英国乡村",
+     "pos": "phr."
+    },
+    {
+     "en": "a large piece of round cheese",
+     "cn": "一大块圆形奶酪",
+     "pos": "phr."
+    },
+    {
+     "en": "down a big hill",
+     "cn": "沿大山坡向下",
+     "pos": "phr."
+    },
+    {
+     "en": "as fast as they can",
+     "cn": "尽可能快地",
+     "pos": "phr."
+    },
+    {
+     "en": "fall and hurt themselves",
+     "cn": "摔倒并受伤",
+     "pos": "phr."
+    },
+    {
+     "en": "taken to hospital",
+     "cn": "被送往医院",
+     "pos": "phr."
+    },
+    {
+     "en": "the first one to get to the bottom",
+     "cn": "第一个到达底部的人",
+     "pos": "phr."
+    },
+    {
+     "en": "Frozen Hair Competition",
+     "cn": "冻发比赛",
+     "pos": "phr."
+    },
+    {
+     "en": "wait for",
+     "cn": "等待",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "ec1d26e5d3684096",
+   "kind": "开放式完形",
+   "analysis": {
+    "overview": "这是一封 Emily 写给妈妈报平安的简短留言，属于 KET 开放式完形文本，语言简单、以一般现在时和现在进行时为主，难度为 A2。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Emily 向妈妈报平安，说已到达营地，并说明坐巴士两个多小时但不无聊，因为一直和同学聊天。"
+     },
+     {
+      "label": "第2段",
+      "cn": "介绍营地有很多有趣的活动，例如在湖里游泳和打沙滩排球。"
+     },
+     {
+      "label": "第3段",
+      "cn": "表达今晚睡帐篷的兴奋，同时庆幸明早不用早起；说明明天下午老师会带大家走森林小路，并表达期待。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "This is just a quick message to let you know that we've arrived at the campsite.",
+      "type": "宾语从句 + 不定式作目的状语",
+      "analysis": "主句 This is just a quick message；to let you know 为不定式短语作目的/后置修饰；let you know 后接 that 引导的宾语从句 we've arrived at the campsite，其中 we've = we have，现在完成时。",
+      "cn": "这只是一条简短的留言，想让你知道我们已经到达营地了。"
+     },
+     {
+      "en": "The bus journey took more than two hours, but I didn't get bored because I was chatting with my school friends.",
+      "type": "并列句 + 原因状语从句 + 过去进行时",
+      "analysis": "前半句主语 The bus journey，谓语 took，宾语 more than two hours；but 连接后半句 I didn't get bored；because 引导原因状语从句 I was chatting with my school friends，用过去进行时表示当时持续的动作。",
+      "cn": "坐巴士花了两个多小时，但我没有觉得无聊，因为我在和学校的朋友们聊天。"
+     },
+     {
+      "en": "There are lots of fun activities to do here!",
+      "type": "There be 句型 + 不定式作后置定语",
+      "analysis": "There are 为 there be 句型，主语 lots of fun activities；to do here 为不定式短语作后置定语，修饰 activities。",
+      "cn": "这里有很多有趣的活动可以做！"
+     },
+     {
+      "en": "For example, we can go swimming in the lake, as well as play beach volleyball.",
+      "type": "情态动词 + 并列结构",
+      "analysis": "we 为主语，can 为情态动词，go swimming 为固定搭配；as well as 连接并列的 play beach volleyball，与 go swimming 并列，都受 can 支配。",
+      "cn": "例如，我们可以在湖里游泳，还可以打沙滩排球。"
+     },
+     {
+      "en": "I'm really excited about sleeping in my tent tonight!",
+      "type": "形容词 + 介词 + 动名词",
+      "analysis": "主语 I，系动词 am，表语 excited；about 为介词，后接动名词短语 sleeping in my tent tonight 作宾语；really 修饰 excited。",
+      "cn": "我真的很期待今晚睡在帐篷里！"
+     },
+     {
+      "en": "Tomorrow afternoon, our teacher is taking us for a long walk on some forest paths.",
+      "type": "现在进行时表将来 + 介词短语",
+      "analysis": "时间状语 Tomorrow afternoon 置于句首；主语 our teacher，谓语 is taking，宾语 us，for a long walk 表示目的/活动；on some forest paths 为地点状语。",
+      "cn": "明天下午，老师会带我们在一些森林小路上长时间散步。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "现在完成时",
+      "example": "we've arrived at the campsite",
+      "explain": "have/has + 过去分词，表示已经完成的动作，常与 already、just、yet 等连用；这里告诉妈妈“已经到达”。"
+     },
+     {
+      "point": "一般过去时",
+      "example": "The bus journey took more than two hours",
+      "explain": "描述过去发生的动作，动词用过去式；took 是 take 的过去式。"
+     },
+     {
+      "point": "过去进行时",
+      "example": "I was chatting with my school friends",
+      "explain": "was/were + 动词-ing，表示过去某一时间正在进行的动作；这里说明当时一直在聊天。"
+     },
+     {
+      "point": "There be 句型",
+      "example": "There are lots of fun activities to do here",
+      "explain": "表示“某地有某物”，be 动词与后面的名词在数上保持一致；activities 是复数，所以用 are。"
+     },
+     {
+      "point": "情态动词 can",
+      "example": "we can go swimming in the lake",
+      "explain": "can + 动词原形，表示能力或许可；go swimming 是固定搭配，表示“去游泳”。"
+     },
+     {
+      "point": "形容词 + 介词 + 动名词",
+      "example": "I'm really excited about sleeping in my tent",
+      "explain": "excited about 后接名词或动名词，表示“对……感到兴奋”；介词后动词要用 -ing 形式。"
+     },
+     {
+      "point": "现在进行时表将来",
+      "example": "our teacher is taking us for a long walk",
+      "explain": "表示按计划或安排即将发生的动作，常与将来时间状语连用；这里说明明天下午的安排。"
+     },
+     {
+      "point": "不定式作后置定语",
+      "example": "lots of fun activities to do here",
+      "explain": "to do 放在名词后修饰该名词，表示“可以做的活动”；KET 中常见结构。"
+     }
+    ],
+    "tips": [
+     "注意时态：已到达用现在完成时，巴士旅程用一般过去时，聊天用过去进行时，明天安排用现在进行时表将来。",
+     "as well as 连接并列成分，后面动词形式要与前面一致；这里 play 与 go 并列，都受 can 支配。",
+     "excited about 后接动名词，不要误用动词原形；类似搭配还有 good at、interested in。",
+     "阅读留言类文本时先抓时间线和事件顺序：已到达—活动介绍—今晚/明天安排。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "a quick message",
+     "cn": "一条简短的留言",
+     "pos": "phr."
+    },
+    {
+     "en": "arrived at the campsite",
+     "cn": "到达营地",
+     "pos": "phr."
+    },
+    {
+     "en": "the bus journey",
+     "cn": "巴士旅程",
+     "pos": "phr."
+    },
+    {
+     "en": "more than two hours",
+     "cn": "两个多小时",
+     "pos": "phr."
+    },
+    {
+     "en": "get bored",
+     "cn": "觉得无聊",
+     "pos": "phr."
+    },
+    {
+     "en": "chatting with my school friends",
+     "cn": "和学校的朋友们聊天",
+     "pos": "phr."
+    },
+    {
+     "en": "lots of fun activities",
+     "cn": "很多有趣的活动",
+     "pos": "phr."
+    },
+    {
+     "en": "go swimming",
+     "cn": "去游泳",
+     "pos": "phr."
+    },
+    {
+     "en": "in the lake",
+     "cn": "在湖里",
+     "pos": "phr."
+    },
+    {
+     "en": "as well as",
+     "cn": "以及；还",
+     "pos": "phr."
+    },
+    {
+     "en": "play beach volleyball",
+     "cn": "打沙滩排球",
+     "pos": "phr."
+    },
+    {
+     "en": "really excited about",
+     "cn": "对……真的很兴奋",
+     "pos": "phr."
+    },
+    {
+     "en": "sleeping in my tent",
+     "cn": "睡在我的帐篷里",
+     "pos": "phr."
+    },
+    {
+     "en": "get up early",
+     "cn": "早起",
+     "pos": "phr."
+    },
+    {
+     "en": "in the morning",
+     "cn": "在早上",
+     "pos": "phr."
+    },
+    {
+     "en": "Tomorrow afternoon",
+     "cn": "明天下午",
+     "pos": "phr."
+    },
+    {
+     "en": "on some forest paths",
+     "cn": "在一些森林小路上",
+     "pos": "phr."
+    },
+    {
+     "en": "I can't wait",
+     "cn": "我等不及了；我非常期待",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "483b1ba6069d4cea",
+   "kind": "长篇阅读",
+   "analysis": {
+    "overview": "这是一篇科学记者的个人经历短文，讲述她因童年偶像而选择科学传播职业、在网上写作的原则、帮助自然的困难以及学校野生动物教育的建议。语言以一般现在时和一般过去时为主，含少量定语从句、宾语从句和不定式结构，整体难度为 KET A2 偏上。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍童年偶像 Steve Irwin，以及他对自己职业选择的影响。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说明自己学地球科学已在实际运用，并做科学自然类影片和写作。"
+     },
+     {
+      "label": "第3段",
+      "cn": "讲自己在网上写想探究的话题，并坦诚说明不确定之处。"
+     },
+     {
+      "label": "第4段",
+      "cn": "谈帮助自然的简单方法其实并不容易，举例说明。"
+     },
+     {
+      "label": "第5段",
+      "cn": "肯定学校讲野生动物知识，并希望学校多组织捡垃圾等实践活动。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "When I was a child, my hero was the Australian journalist Steve Irwin.",
+      "type": "时间状语从句",
+      "analysis": "When 引导时间状语从句，主句为主系表结构：my hero（主语）+ was（系动词）+ the Australian journalist Steve Irwin（表语），Steve Irwin 作同位语补充说明身份。",
+      "cn": "我小时候的偶像是澳大利亚记者史蒂夫·欧文。"
+     },
+     {
+      "en": "His films were amazing, and made me choose a career like his.",
+      "type": "并列句 + 使役结构",
+      "analysis": "and 连接两个并列谓语 were 和 made；made me choose 为 make + 宾语 + 动词原形（省略 to）的使役结构；like his 为介词短语作定语，his 指 his career。",
+      "cn": "他的电影很精彩，让我选择了像他那样的职业。"
+     },
+     {
+      "en": "When I said I wanted to study Earth Science at university, people said 'What will you do with your life after studying that?'",
+      "type": "时间状语从句 + 宾语从句 + 直接引语",
+      "analysis": "When 引导时间状语从句，其中 said 后接省略 that 的宾语从句 I wanted to study...；主句 people said 后接直接引语，引语中 after studying that 为介词短语作时间状语。",
+      "cn": "当我说想在大学学地球科学时，人们说：“学完那个你以后要做什么？”"
+     },
+     {
+      "en": "Schools now spend more time telling pupils about wildlife, which I'm happy about.",
+      "type": "非限制性定语从句",
+      "analysis": "主句为 Schools spend time telling sb about sth 结构，spend 后接时间名词 + 动名词；which 引导非限制性定语从句，指代前面整件事，about 后置介词。",
+      "cn": "学校现在花更多时间给学生讲野生动物知识，我对此很高兴。"
+     },
+     {
+      "en": "I'd like more schools to actually do activities, for example taking kids out to pick up rubbish near their school, to make the world safer for them.",
+      "type": "不定式复合结构 + 目的状语",
+      "analysis": "would like sb to do sth 为不定式复合结构；for example 后 taking kids out... 为动名词短语作举例说明；句末 to make the world safer 为目的状语，safer 为比较级。",
+      "cn": "我希望更多学校真正开展活动，比如带孩子去学校附近捡垃圾，让世界对他们更安全。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "When I was a child, my hero was the Australian journalist Steve Irwin.",
+      "explain": "描述童年时的事实或状态，用 was/were 或动词过去式。"
+     },
+     {
+      "point": "make + 宾语 + 动词原形",
+      "example": "His films were amazing, and made me choose a career like his.",
+      "explain": "make 表示“使……做某事”，后接宾语和动词原形，不加 to。"
+     },
+     {
+      "point": "宾语从句（省略 that）",
+      "example": "When I said I wanted to study Earth Science at university...",
+      "explain": "said 后接完整句子作宾语，口语中常省略 that。"
+     },
+     {
+      "point": "spend time doing sth",
+      "example": "Schools now spend more time telling pupils about wildlife...",
+      "explain": "spend 后接时间名词，再用动名词表示“花时间做某事”。"
+     },
+     {
+      "point": "非限制性定语从句 which",
+      "example": "...which I'm happy about.",
+      "explain": "which 指代前面整句话的内容，逗号后补充说明，不能换成 that。"
+     },
+     {
+      "point": "would like sb to do sth",
+      "example": "I'd like more schools to actually do activities...",
+      "explain": "would like 后接“人 + 不定式”，表示“希望某人做某事”。"
+     },
+     {
+      "point": "动名词作介词宾语",
+      "example": "...after studying that?",
+      "explain": "介词 after 后接动名词 studying，不能接动词原形。"
+     },
+     {
+      "point": "不定式表目的",
+      "example": "...to make the world safer for them.",
+      "explain": "to + 动词原形放在句末，说明做前面动作的目的。"
+     }
+    ],
+    "tips": [
+     "注意 make me choose 中 choose 前不加 to，这是 KET 常考使役结构。",
+     "which 引导的非限制性定语从句指代整件事，阅读时要往前看一整句，不要只找最近的名词。",
+     "spend time telling 中 telling 是动名词，不能写成 tell。",
+     "would like sb to do 与 would like to do 意思不同，注意区分“希望别人做”和“自己想做”。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "as a child",
+     "cn": "小时候",
+     "pos": "phr."
+    },
+    {
+     "en": "a three-page article",
+     "cn": "一篇三页的文章",
+     "pos": "phr."
+    },
+    {
+     "en": "work with animals",
+     "cn": "与动物打交道",
+     "pos": "phr."
+    },
+    {
+     "en": "choose a career",
+     "cn": "选择职业",
+     "pos": "phr."
+    },
+    {
+     "en": "at university",
+     "cn": "在大学",
+     "pos": "phr."
+    },
+    {
+     "en": "write about",
+     "cn": "写关于……的内容",
+     "pos": "phr."
+    },
+    {
+     "en": "find out about",
+     "cn": "了解，查明",
+     "pos": "phr."
+    },
+    {
+     "en": "simple ways to help nature",
+     "cn": "帮助自然的简单方法",
+     "pos": "phr."
+    },
+    {
+     "en": "for example",
+     "cn": "例如",
+     "pos": "phr."
+    },
+    {
+     "en": "spend more time",
+     "cn": "花更多时间",
+     "pos": "phr."
+    },
+    {
+     "en": "pick up rubbish",
+     "cn": "捡垃圾",
+     "pos": "phr."
+    },
+    {
+     "en": "make the world safer",
+     "cn": "让世界更安全",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "6456c4414efb0234",
+   "kind": "完形填空",
+   "analysis": {
+    "overview": "本文是一篇KET完形填空短文，讲述Miller一家从伦敦搬回美国纳什维尔时，宠物狗Bluebell因运输公司失误被误送到沙特阿拉伯，三天后才回到主人身边的新闻故事。文章以一般过去时为主，含被动语态、宾语从句等A2核心语法，整体难度适中。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "概括事件：一家人飞往美国，但他们的狗被送到了沙特阿拉伯。"
+     },
+     {
+      "label": "第2段",
+      "cn": "介绍背景：狗Bluebell与Miller一家住在伦敦，主人决定回美国纳什维尔，并付钱给运输公司运狗。"
+     },
+     {
+      "label": "第3段",
+      "cn": "讲述失误：工作人员弄错，Bluebell被送上错误的飞机，被送到沙特阿拉伯利雅得。"
+     },
+     {
+      "label": "第4段",
+      "cn": "后续发展：利雅得机场员工照顾Bluebell，三天后她回到纳什维尔，主人到机场接她；员工说不清原因，主人不满并索赔。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Bluebell was living in London with an American family, Madison and James Miller, when the Millers decided to go home to Nashville, Tennessee, USA.",
+      "type": "时间状语从句+过去进行时",
+      "analysis": "主句为Bluebell was living in London with an American family，Madison and James Miller是family的同位语；when引导时间状语从句，从句主语the Millers，谓语decided，后接不定式to go home作宾语，to Nashville, Tennessee, USA为地点状语。",
+      "cn": "Bluebell和一对美国家庭——麦迪逊和詹姆斯·米勒——住在伦敦，当时米勒一家决定回美国田纳西州的纳什维尔的家。"
+     },
+     {
+      "en": "They paid a transport company $2,100 to fly their pet from London to Nashville.",
+      "type": "不定式作目的状语",
+      "analysis": "主语They，谓语paid，宾语a transport company，$2,100为宾语补足/双宾结构中的直接宾语；to fly their pet from London to Nashville为不定式短语作目的状语。",
+      "cn": "他们付给一家运输公司2100美元，把宠物从伦敦空运到纳什维尔。"
+     },
+     {
+      "en": "Unfortunately, staff made a mistake, and Bluebell was put on the wrong plane.",
+      "type": "并列句+一般过去时被动语态",
+      "analysis": "由and连接两个并列分句。第一分句staff made a mistake为主谓宾结构；第二分句Bluebell was put on the wrong plane为一般过去时的被动语态，主语Bluebell是动作承受者。",
+      "cn": "不幸的是，工作人员犯了个错误，Bluebell被送上了错误的飞机。"
+     },
+     {
+      "en": "Instead of flying to Nashville, Bluebell was sent to Riyadh in Saudi Arabia.",
+      "type": "介词短语作状语+被动语态",
+      "analysis": "Instead of flying to Nashville为介词短语作状语，表示“而不是”；主句Bluebell was sent to Riyadh in Saudi Arabia为一般过去时被动语态，to Riyadh为方向状语，in Saudi Arabia为地点定语。",
+      "cn": "Bluebell没有飞往纳什维尔，而是被送到了沙特阿拉伯的利雅得。"
+     },
+     {
+      "en": "Airline staff in Riyadh looked after Bluebell and gave her food and water.",
+      "type": "并列谓语+双宾语",
+      "analysis": "主语Airline staff in Riyadh，两个并列谓语looked after和gave；looked after的宾语是Bluebell；gave后接双宾语her（间接宾语）和food and water（直接宾语）。",
+      "cn": "利雅得的航空公司员工照顾Bluebell，给她食物和水。"
+     },
+     {
+      "en": "However, the Millers are unhappy, and have asked the transport company responsible for organizing the flight for $10,000.",
+      "type": "并列句+现在完成时+形容词短语作后置定语",
+      "analysis": "However为转折副词；and连接两个并列分句，主语均为the Millers。第一分句are unhappy为系表结构；第二分句have asked为现在完成时，宾语the transport company后接形容词短语responsible for organizing the flight作后置定语，for $10,000为状语表示索赔金额。",
+      "cn": "然而，米勒一家很不高兴，已经向负责组织这次航班的运输公司索赔1万美元。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "The Millers decided to go home to Nashville.",
+      "explain": "描述过去发生的动作，KET阅读中最常见的时态，注意动词过去式形式。"
+     },
+     {
+      "point": "过去进行时",
+      "example": "Bluebell was living in London with an American family.",
+      "explain": "表示过去某段时间正在进行的动作，结构为was/were+动词-ing。"
+     },
+     {
+      "point": "一般过去时被动语态",
+      "example": "Bluebell was put on the wrong plane.",
+      "explain": "主语是动作的承受者时用被动语态，结构为was/were+过去分词。"
+     },
+     {
+      "point": "时间状语从句（when）",
+      "example": "...when the Millers decided to go home...",
+      "explain": "when引导时间状语从句，说明主句动作发生的时间，从句用陈述语序。"
+     },
+     {
+      "point": "不定式作目的状语",
+      "example": "They paid a transport company $2,100 to fly their pet.",
+      "explain": "to+动词原形可表示“为了做某事”，说明动作的目的。"
+     },
+     {
+      "point": "双宾语结构",
+      "example": "...gave her food and water.",
+      "explain": "give sb sth结构中，sb为间接宾语，sth为直接宾语，可转换为give sth to sb。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "...have asked the transport company...",
+      "explain": "表示过去发生的动作对现在造成影响，结构为have/has+过去分词。"
+     },
+     {
+      "point": "形容词短语作后置定语",
+      "example": "the transport company responsible for organizing the flight",
+      "explain": "responsible for...修饰company，放在名词后作定语，说明公司的职责。"
+     }
+    ],
+    "tips": [
+     "完形填空先通读全文抓大意，再逐空选择，注意上下文的时态一致性。",
+     "注意被动语态的判断：主语是动作承受者时用be+过去分词。",
+     "留意固定搭配，如pay money to do sth、look after、be responsible for等。",
+     "数字和专有名词（如17,000 kilometres、Nashville、Riyadh）不影响填空，但有助于理解故事地点变化。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "an international journey",
+     "cn": "一次国际旅程",
+     "pos": "phr."
+    },
+    {
+     "en": "living in London",
+     "cn": "住在伦敦",
+     "pos": "phr."
+    },
+    {
+     "en": "a transport company",
+     "cn": "一家运输公司",
+     "pos": "phr."
+    },
+    {
+     "en": "fly their pet",
+     "cn": "空运他们的宠物",
+     "pos": "phr."
+    },
+    {
+     "en": "instead of",
+     "cn": "而不是",
+     "pos": "phr."
+    },
+    {
+     "en": "sent to Riyadh",
+     "cn": "被送到利雅得",
+     "pos": "phr."
+    },
+    {
+     "en": "gave her food and water",
+     "cn": "给她食物和水",
+     "pos": "phr."
+    },
+    {
+     "en": "three days later",
+     "cn": "三天后",
+     "pos": "phr."
+    },
+    {
+     "en": "arrived in Nashville",
+     "cn": "到达纳什维尔",
+     "pos": "phr."
+    },
+    {
+     "en": "collected her from the airport",
+     "cn": "从机场接回她",
+     "pos": "phr."
+    },
+    {
+     "en": "responsible for",
+     "cn": "对……负责",
+     "pos": "phr."
+    },
+    {
+     "en": "organizing the flight",
+     "cn": "组织这次航班",
+     "pos": "phr."
+    },
+    {
+     "en": "asked the transport company",
+     "cn": "要求运输公司",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

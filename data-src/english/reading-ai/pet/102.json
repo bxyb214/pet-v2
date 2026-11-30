@@ -1,0 +1,1113 @@
+{
+ "schema": 1,
+ "exam": "pet",
+ "test_no": 102,
+ "parts": {
+  "1": {
+   "hash": "679f4312a2c34cce",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文是PET阅读Part 1的短文本理解材料，包含天气通知、图书交换、短信、教练留言和咖啡馆菜单等真实生活文本，整体难度为B1基础，重点考查考生抓取关键信息的能力。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "天气通知：夜间大雪，公交火车可能延误，提醒常查网站，部分学校公司明天可能关闭。"
+     },
+     {
+      "label": "第2段",
+      "cn": "图书交换通知：把读过的书周五带来交换，别的学生可能喜欢。"
+     },
+     {
+      "label": "第3段",
+      "cn": "Sophie给Billy的短信：问Joanna电话，约10分钟后电影院见，但爸爸开车进城遇堵车。"
+     },
+     {
+      "label": "第4段",
+      "cn": "教练给橄榄球队的留言：感谢球员和球迷，虽未夺冠但表现不错，鼓励下次赢回来。"
+     },
+     {
+      "label": "第5段",
+      "cn": "咖啡馆菜单告示：常规菜看下面，今日特餐进店看柜台旁的板子。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Have you got books you've already read?",
+      "type": "省略that的定语从句",
+      "analysis": "主句Have you got books为疑问句；books后接省略关系代词that/which的定语从句you've already read，you've=you have。",
+      "cn": "你有已经读过的书吗？"
+     },
+     {
+      "en": "I'm supposed to meet her at the cinema in 10 minutes, but Dad's driving me into town and we're in a huge traffic jam!",
+      "type": "并列句+be supposed to",
+      "analysis": "由but连接两个并列分句；be supposed to表示“应该、按计划要”；Dad's driving为现在进行时表将来；in 10 minutes表示“10分钟后”。",
+      "cn": "我本应10分钟后在电影院见她，但爸爸正开车送我进城，我们堵在严重的堵车中！"
+     },
+     {
+      "en": "Just wanted to thank players in Saturday's match, and their support people who supported them.",
+      "type": "省略主语+定语从句",
+      "analysis": "句首省略I，完整为I just wanted to；thank后接并列宾语players和support people；who supported them为定语从句修饰people。",
+      "cn": "只是想感谢周六比赛中的球员，以及支持他们的球迷。"
+     },
+     {
+      "en": "We were league winners, so all wasn't bad-but next time let's beat them!",
+      "type": "并列句+祈使句",
+      "analysis": "so连接两个分句表因果；all wasn't bad意为“整体还不算差”；破折号后let's beat them为祈使句，表示建议。",
+      "cn": "我们曾是联赛冠军，所以整体还不算差——但下次咱们要打败他们！"
+     },
+     {
+      "en": "See below for our regular dishes - or for today's 'specials' go inside to see the board by the counter!",
+      "type": "祈使句+并列结构",
+      "analysis": "See below为祈使句；or连接两个选择；for today's 'specials'为目的状语；go inside to see the board为祈使句+不定式表目的；by the counter为地点状语。",
+      "cn": "常规菜品见下方——或者想看今日“特餐”，就进店看柜台旁的板子！"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "省略关系代词that/which的定语从句",
+      "example": "books you've already read",
+      "explain": "books后省略了that/which，考生要能看出you've already read是修饰books的定语从句。"
+     },
+     {
+      "point": "be supposed to do",
+      "example": "I'm supposed to meet her",
+      "explain": "表示“按计划/规定应该做某事”，常含“本应但可能没做到”的意味。"
+     },
+     {
+      "point": "现在进行时表将来",
+      "example": "Dad's driving me into town",
+      "explain": "用现在进行时表示已安排好的近期将来动作，常与时间状语连用。"
+     },
+     {
+      "point": "who引导的定语从句",
+      "example": "people who supported them",
+      "explain": "who指人，在定语从句中作主语，修饰前面的people。"
+     },
+     {
+      "point": "so连接的因果并列句",
+      "example": "We were league winners, so all wasn't bad",
+      "explain": "so表示“所以”，连接两个分句，前因后果。"
+     },
+     {
+      "point": "let's+动词原形",
+      "example": "let's beat them",
+      "explain": "let's后接动词原形，表示提出建议或邀请，包括说话人和听话人。"
+     },
+     {
+      "point": "祈使句+不定式表目的",
+      "example": "go inside to see the board",
+      "explain": "祈使句go inside后接to see the board，说明进店的目的。"
+     },
+     {
+      "point": "介词短语作地点/时间状语",
+      "example": "by the counter / in 10 minutes",
+      "explain": "by the counter表示“在柜台旁”；in 10 minutes表示“10分钟后”，注意in与将来时连用。"
+     }
+    ],
+    "tips": [
+     "Part 1短文本要先看问题再定位关键词，如时间、地点、人物和动作。",
+     "注意省略结构（如省略that/which、省略主语I），不要因句子不完整而读不懂。",
+     "短信和留言中常有口语缩写（I'm、Dad's、let's），要熟悉其完整形式。",
+     "菜单类文本注意“below”和“inside/by the counter”等方位词，它们决定信息位置。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "heavy snow",
+     "cn": "大雪",
+     "pos": "phr."
+    },
+    {
+     "en": "train and bus delays",
+     "cn": "火车和公交延误",
+     "pos": "phr."
+    },
+    {
+     "en": "check websites regularly",
+     "cn": "定期查看网站",
+     "pos": "phr."
+    },
+    {
+     "en": "be closed",
+     "cn": "关闭",
+     "pos": "phr."
+    },
+    {
+     "en": "book exchange",
+     "cn": "图书交换",
+     "pos": "phr."
+    },
+    {
+     "en": "traffic jam",
+     "cn": "交通堵塞",
+     "pos": "phr."
+    },
+    {
+     "en": "in 10 minutes",
+     "cn": "10分钟后",
+     "pos": "phr."
+    },
+    {
+     "en": "league winners",
+     "cn": "联赛冠军",
+     "pos": "phr."
+    },
+    {
+     "en": "next time",
+     "cn": "下次",
+     "pos": "phr."
+    },
+    {
+     "en": "regular dishes",
+     "cn": "常规菜品",
+     "pos": "phr."
+    },
+    {
+     "en": "go inside",
+     "cn": "进店；到里面去",
+     "pos": "phr."
+    },
+    {
+     "en": "by the counter",
+     "cn": "在柜台旁",
+     "pos": "phr."
+    },
+    {
+     "en": "apart from",
+     "cn": "除了……之外",
+     "pos": "phr."
+    },
+    {
+     "en": "on the menu",
+     "cn": "在菜单上",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "5971c525cab44431",
+   "kind": "信息匹配",
+   "analysis": {
+    "overview": "本文是一篇介绍六家电影制片厂/影城参观信息的通知类材料，属于PET阅读Part信息匹配题。文章以一般现在时为主，介绍各影城的特色、参观方式和注意事项，整体难度为B1，长句较多但结构清晰。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Grand Studios Movieworld：介绍该影城有特效展示、互动视频、怪物化妆和恐龙模型等，建议提前网上订票。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Waverley Studios：影城很大，展示著名电影的场景和舞台，可自由安排参观时间，需查看网站了解详情。"
+     },
+     {
+      "label": "第3段",
+      "cn": "West Ways Film Fun：需提前网上购票以避免排队，适合喜欢40年代电影的人，还出售电影纪念品。"
+     },
+     {
+      "label": "第4段",
+      "cn": "Star Studios：可先在线360°参观，现场可乘坐老电影中的巴士游览伦敦和巴黎街景，还可试穿服装。"
+     },
+     {
+      "label": "第5段",
+      "cn": "Screen World：许多上世纪著名电影在此拍摄，可看到原版服装和布景，可购买数字导览快速游览。"
+     },
+     {
+      "label": "第6段",
+      "cn": "Film Park：有老汽车收藏和明星原版服装，游客可乘车游览城市街景，离开时可获免费照片。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "And our friendly guides around the studios are ready to help direct you to the most interesting sights.",
+      "type": "简单句（含不定式作宾语补足语）",
+      "analysis": "主语our friendly guides，系动词are，表语ready，后接不定式to help作状语；help后接direct you to...，direct为不带to的不定式作宾语补足语。",
+      "cn": "我们影城内友好的导游随时准备帮助指引您前往最有趣的景点。"
+     },
+     {
+      "en": "These studios are huge, with plenty of space for displaying the scenery and stages where big stars acted in scenes from famous films.",
+      "type": "复合句（含with复合结构+定语从句）",
+      "analysis": "主句These studios are huge；with plenty of space for displaying...为with复合结构作伴随状语；where引导定语从句修饰the scenery and stages。",
+      "cn": "这些影城很大，有充足的空间展示著名电影中明星表演的场景和舞台。"
+     },
+     {
+      "en": "And because you're not shown around in groups, you can spend as much time there as you want!",
+      "type": "复合句（原因状语从句+比较结构）",
+      "analysis": "because引导原因状语从句，主句为you can spend as much time there as you want，其中as...as引导比较结构。",
+      "cn": "而且因为不是分组参观，你想在那里待多久就待多久！"
+     },
+     {
+      "en": "To visit this studio, get tickets in advance through the website, to avoid long queues - it's very popular with people who love top movies from the 40s, many of which were filmed here.",
+      "type": "长难句（不定式状语+定语从句）",
+      "analysis": "To visit this studio为目的状语；get tickets为祈使句主句；to avoid long queues为目的状语；who引导定语从句修饰people；many of which引导非限制性定语从句修饰movies。",
+      "cn": "要参观这个影城，请提前通过网站购票以避免排长队——它非常受喜欢40年代热门电影的人欢迎，其中许多电影就是在这里拍摄的。"
+     },
+     {
+      "en": "The tour also includes a bus ride to places in the surrounding area which have appeared in films, with a staff member to tell you whatever you'd like to know.",
+      "type": "复合句（定语从句+with复合结构+宾语从句）",
+      "analysis": "主句The tour includes a bus ride；which引导定语从句修饰places；with a staff member to tell you...为with复合结构；whatever引导宾语从句作tell的宾语。",
+      "cn": "游览还包括乘车前往周边地区曾出现在电影中的地方，并有工作人员告诉您任何您想知道的事情。"
+     },
+     {
+      "en": "Film Park has an amazing collection of old cars once used in films - and they still work!",
+      "type": "简单句（含过去分词作后置定语）",
+      "analysis": "主句Film Park has an amazing collection of old cars；once used in films为过去分词短语作后置定语修饰old cars；and连接并列分句they still work。",
+      "cn": "电影公园收藏了大量曾在电影中使用过的老汽车——而且它们还能开！"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时表介绍与事实",
+      "example": "These studios have been the home of special effects for years!",
+      "explain": "介绍影城特色和客观信息时常用一般现在时；have been为现在完成时，表示从过去持续到现在。"
+     },
+     {
+      "point": "被动语态",
+      "example": "actors are turned into on-screen monsters",
+      "explain": "be+过去分词表示被动，强调动作承受者；PET阅读中常见于介绍制作过程。"
+     },
+     {
+      "point": "定语从句（who/which/where）",
+      "example": "people who love top movies / places which have appeared in films / stages where big stars acted",
+      "explain": "who指人，which指物，where指地点，在从句中作主语或状语，是PET高频语法。"
+     },
+     {
+      "point": "不定式作目的状语",
+      "example": "To visit this studio, get tickets in advance",
+      "explain": "不定式放句首常表示目的，可译为“为了……”。"
+     },
+     {
+      "point": "with复合结构",
+      "example": "with plenty of space for displaying the scenery / with a staff member to tell you",
+      "explain": "with+名词+介词短语/不定式，表示伴随情况，使句子信息更紧凑。"
+     },
+     {
+      "point": "as...as比较结构",
+      "example": "you can spend as much time there as you want",
+      "explain": "as+形容词/副词原级+as，表示“和……一样”，此处表示时间多少由自己决定。"
+     },
+     {
+      "point": "过去分词作后置定语",
+      "example": "old cars once used in films / the costumes worn in them",
+      "explain": "过去分词短语放在名词后作定语，表示被动或完成的动作。"
+     },
+     {
+      "point": "祈使句",
+      "example": "Use the interactive videos on our computers / Check the website",
+      "explain": "以动词原形开头，表示建议或指令，通知类文本中很常见。"
+     }
+    ],
+    "tips": [
+     "注意区分各影城的“参观方式”：有的需提前网上订票，有的可自由安排时间，有的提供数字导览，匹配题常考这些细节。",
+     "留意否定和限定信息，如not shown around in groups、in advance、free photos等，容易成为干扰点。",
+     "长句中先找主句主谓宾，再看with结构、定语从句等附加成分，避免被修饰语干扰。",
+     "短语题要逐字回原文核对，如in advance、on sale、try on等，注意介词和副词搭配。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "allow lots of time",
+     "cn": "留出大量时间",
+     "pos": "phr."
+    },
+    {
+     "en": "in advance",
+     "cn": "提前",
+     "pos": "phr."
+    },
+    {
+     "en": "interactive videos",
+     "cn": "互动视频",
+     "pos": "phr."
+    },
+    {
+     "en": "make-up",
+     "cn": "化妆；化妆品",
+     "pos": "n."
+    },
+    {
+     "en": "as though",
+     "cn": "好像；仿佛",
+     "pos": "phr."
+    },
+    {
+     "en": "plenty of",
+     "cn": "大量的；充足的",
+     "pos": "phr."
+    },
+    {
+     "en": "in groups",
+     "cn": "分组地",
+     "pos": "phr."
+    },
+    {
+     "en": "avoid long queues",
+     "cn": "避免排长队",
+     "pos": "phr."
+    },
+    {
+     "en": "on sale",
+     "cn": "出售；上市",
+     "pos": "phr."
+    },
+    {
+     "en": "try on",
+     "cn": "试穿",
+     "pos": "phr."
+    },
+    {
+     "en": "digital displays",
+     "cn": "数字显示屏",
+     "pos": "phr."
+    },
+    {
+     "en": "find your way",
+     "cn": "找到路；认路",
+     "pos": "phr."
+    },
+    {
+     "en": "surrounding area",
+     "cn": "周边地区",
+     "pos": "phr."
+    },
+    {
+     "en": "a collection of",
+     "cn": "一批；收藏的",
+     "pos": "phr."
+    },
+    {
+     "en": "free photos",
+     "cn": "免费照片",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "d5b52ee7e139f564",
+   "kind": "长文理解",
+   "analysis": {
+    "overview": "本文是一篇关于14岁女孩Lily参加coasteering（海岸攀岩/海岸探险）活动的记叙文，属于PET阅读Part长文理解。文章语言难度适中（B1），包含较多定语从句、状语从句和非谓语结构，重点考查细节理解和推理判断。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Lily的父母为她14岁生日找到并报名了coasteering课程。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Lily对coasteering的兴趣来源及她邀请爸爸同行。"
+     },
+     {
+      "label": "第3段",
+      "cn": "Lily和爸爸到达Porthdean参加培训并体验活动的经过。"
+     },
+     {
+      "label": "第4段",
+      "cn": "Lily对活动体力要求的感受及对这段经历的珍视。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "So when her parents heard about an activity called coasteering - exploring rocks along the coast by climbing and swimming - they thought Lily would love it.",
+      "type": "时间状语从句+宾语从句+同位语",
+      "analysis": "when引导时间状语从句；called coasteering为过去分词短语作后置定语；破折号之间为同位语解释coasteering；they thought后接省略that的宾语从句Lily would love it。",
+      "cn": "所以当她的父母听说一种叫coasteering的活动——通过攀爬和游泳探索海岸边的岩石——他们觉得Lily会喜欢它。"
+     },
+     {
+      "en": "They found a course offered at an activity centre called Porthdean, just along the coast from the family home, which was perfect.",
+      "type": "定语从句+非谓语",
+      "analysis": "offered at...为过去分词短语作后置定语修饰course；called Porthdean为过去分词短语修饰centre；which引导非限制性定语从句，指代前面整个情况。",
+      "cn": "他们找到了一个在叫Porthdean的活动中心开设的课程，就在离家不远的海岸边，非常合适。"
+     },
+     {
+      "en": "But then she discovered that on courses at Porthdean, there'd also be people her age jumping from rocks into the sea, and also exploring caves - which she was never normally allowed to do, so she really wanted to go.",
+      "type": "宾语从句+非谓语+定语从句+结果状语从句",
+      "analysis": "that引导宾语从句；there'd be为there would be的缩写；jumping和exploring为现在分词短语作后置定语修饰people her age；which引导非限制性定语从句；so引导结果状语从句。",
+      "cn": "但后来她发现在Porthdean的课程上，也会有和她同龄的人从岩石上跳进海里，还有探索洞穴——这是她平时从来不被允许做的事，所以她真的很想去。"
+     },
+     {
+      "en": "But she still asked her dad to go along too and, although he wondered whether he'd like coasteering himself, he knew how much Lily wanted someone to accompany her, so he agreed.",
+      "type": "让步状语从句+宾语从句+结果状语从句",
+      "analysis": "although引导让步状语从句；whether引导宾语从句作wondered的宾语；how much引导宾语从句作knew的宾语；so引导结果状语从句。",
+      "cn": "但她还是让爸爸也一起去，虽然爸爸不确定自己是否会喜欢coasteering，但他知道Lily多么希望有人陪她，所以他同意了。"
+     },
+     {
+      "en": "Lily and her dad drove to Porthdean, where they attended a session with their instructors to learn basic safety and techniques and be given helmets and special wetsuits to keep the cold out.",
+      "type": "非限制性定语从句+不定式",
+      "analysis": "where引导非限制性定语从句修饰Porthdean；to learn和be given为不定式短语作目的状语；to keep the cold out为不定式作目的状语。",
+      "cn": "Lily和爸爸开车到Porthdean，在那里他们和教练一起上了一节课，学习基本安全和技巧，并领取了头盔和保暖的专用潜水服。"
+     },
+     {
+      "en": "The group they joined was quite small, which meant they got lots of individual attention.",
+      "type": "定语从句+非限制性定语从句",
+      "analysis": "they joined为省略关系词的定语从句修饰group；which引导非限制性定语从句指代前面整个句子。",
+      "cn": "他们加入的小组人数很少，这意味着他们得到了很多个别关注。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "非限制性定语从句（which指代整句）",
+      "example": "which was perfect / which meant they got lots of individual attention",
+      "explain": "which可以指代前面整个句子的内容，译为“这/这一点”，是PET阅读中常见的推理线索。"
+     },
+     {
+      "point": "过去分词作后置定语",
+      "example": "a course offered at an activity centre called Porthdean",
+      "explain": "过去分词短语放在名词后表示被动，相当于定语从句的省略形式，如a course (that was) offered..."
+     },
+     {
+      "point": "现在分词作后置定语",
+      "example": "people her age jumping from rocks into the sea",
+      "explain": "现在分词短语修饰前面的名词，表示主动或正在进行的动作。"
+     },
+     {
+      "point": "让步状语从句（although）",
+      "example": "although he wondered whether he'd like coasteering himself",
+      "explain": "although意为“虽然”，引导让步状语从句，注意英语中although不能与but连用。"
+     },
+     {
+      "point": "宾语从句（whether/how much）",
+      "example": "he wondered whether he'd like coasteering / he knew how much Lily wanted someone",
+      "explain": "whether引导“是否”的宾语从句；how much引导感叹程度的宾语从句，注意从句用陈述语序。"
+     },
+     {
+      "point": "不定式作目的状语",
+      "example": "to learn basic safety and techniques / to keep the cold out",
+      "explain": "to do sth.放在句末或句中表示目的，回答“为什么做某事”。"
+     },
+     {
+      "point": "结果状语从句（so）",
+      "example": "so he agreed / so she really wanted to go",
+      "explain": "so连接结果状语从句，表示前面原因导致的结果，注意与because区分。"
+     },
+     {
+      "point": "there be句型将来时",
+      "example": "there'd also be people her age",
+      "explain": "there'd be = there would be，表示“将会有”，注意there be句型中be动词的单复数取决于后面的名词。"
+     }
+    ],
+    "tips": [
+     "注意which引导的非限制性定语从句常指代整句，是推断题的重要线索。",
+     "although与but不能同时使用，是PET语法常考点。",
+     "people her age是“和她同龄的人”，her age前省略了of，属于固定表达。",
+     "阅读时注意区分事实信息与人物感受（如Lily对活动的评价），有助于回答推理题。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "had no idea",
+     "cn": "不知道，毫无头绪",
+     "pos": "phr."
+    },
+    {
+     "en": "to do with",
+     "cn": "与……有关",
+     "pos": "phr."
+    },
+    {
+     "en": "along the coast",
+     "cn": "沿着海岸",
+     "pos": "phr."
+    },
+    {
+     "en": "take part",
+     "cn": "参加",
+     "pos": "phr."
+    },
+    {
+     "en": "go along",
+     "cn": "一起去",
+     "pos": "phr."
+    },
+    {
+     "en": "keep the cold out",
+     "cn": "保暖，御寒",
+     "pos": "phr."
+    },
+    {
+     "en": "individual attention",
+     "cn": "个别关注，单独指导",
+     "pos": "phr."
+    },
+    {
+     "en": "keep the memories",
+     "cn": "保留记忆",
+     "pos": "phr."
+    },
+    {
+     "en": "loads of",
+     "cn": "大量的，许多",
+     "pos": "phr."
+    },
+    {
+     "en": "be given",
+     "cn": "被给予，获得",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "e08aa62155c79cc8",
+   "kind": "完形填空（三选一）",
+   "analysis": {
+    "overview": "本文介绍了一项关于羊识别面孔能力的研究，说明羊比人们想象的更聪明，能通过训练从照片中识别名人和同类面孔。文章为PET完形填空正文，语言难度B1，含被动语态、定语从句、动名词等结构。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "引出话题：羊可能比我们想象的更聪明，并能被训练识别照片中的人脸。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说明识别面孔是人类重要的社交技能，而羊也是能识别同类和人类面孔的社交动物。"
+     },
+     {
+      "label": "第3段",
+      "cn": "描述实验过程：训练八只羊识别名人照片，接近正确照片可得食物，错误则无奖励。"
+     },
+     {
+      "label": "第4段",
+      "cn": "说明训练结果：羊学会了将食物与名人照片联系起来，正确率高达八成。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "But in fact, to new research, they may be cleverer than we think.",
+      "type": "比较结构+宾语从句",
+      "analysis": "主句为they may be cleverer than we think，其中than we think为比较状语从句；to new research为介词短语作状语（原文此处有缺失，应为according to）。",
+      "cn": "但事实上，根据新研究，它们可能比我们想象的更聪明。"
+     },
+     {
+      "en": "However, it seems that sheep are also social animals that can recognise other sheep as well as humans.",
+      "type": "主语从句+定语从句",
+      "analysis": "it seems that...为形式主语结构，that引导主语从句；that can recognise...为定语从句修饰social animals；as well as连接other sheep和humans。",
+      "cn": "然而，羊似乎也是社交动物，它们不仅能识别人类，还能识别其他羊。"
+     },
+     {
+      "en": "In experiments, researchers trained eight sheep to recognise the faces of celebrities from photographs.",
+      "type": "简单句+不定式作宾补",
+      "analysis": "主语researchers，谓语trained，宾语eight sheep，to recognise...为不定式作宾语补足语；from photographs为介词短语作状语。",
+      "cn": "在实验中，研究人员训练八只羊从照片中识别名人的面孔。"
+     },
+     {
+      "en": "Training involved getting the sheep to make decisions about the photos they saw.",
+      "type": "动名词作宾语+定语从句",
+      "analysis": "主语Training，谓语involved，getting...为动名词作宾语；to make decisions为不定式作宾补；they saw为省略关系词的定语从句修饰photos。",
+      "cn": "训练包括让羊对它们看到的照片做出决定。"
+     },
+     {
+      "en": "At one end of a room, they would see two different photographs, and would receive a of food for approaching the photograph of the celebrity.",
+      "type": "并列句+介词短语作状语",
+      "analysis": "两个would并列；for approaching...为介词短语表原因/条件；of the celebrity为介词短语修饰photograph。",
+      "cn": "在房间的一端，它们会看到两张不同的照片，接近名人照片就能得到食物。"
+     },
+     {
+      "en": "Over time, they learned to connect getting food with the celebrity's photograph.",
+      "type": "动名词作宾语",
+      "analysis": "learned to connect为不定式作宾语；getting food为动名词作connect的宾语；connect...with...为固定搭配。",
+      "cn": "随着时间的推移，它们学会了把获得食物与名人的照片联系起来。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "被动语态",
+      "example": "sheep can actually be trained to recognise human faces",
+      "explain": "can be trained为情态动词+被动语态，表示“能够被训练”，强调羊是接受训练的对象。"
+     },
+     {
+      "point": "比较级",
+      "example": "they may be cleverer than we think",
+      "explain": "cleverer为clever的比较级，than引导比较对象，表示“比我们想象的更聪明”。"
+     },
+     {
+      "point": "形式主语it",
+      "example": "it seems that sheep are also social animals",
+      "explain": "it为形式主语，真正主语是that从句；seem表示“似乎”，常用于it seems that结构。"
+     },
+     {
+      "point": "定语从句",
+      "example": "social animals that can recognise other sheep",
+      "explain": "that引导定语从句修饰animals，说明羊能识别其他羊；定语从句紧跟先行词。"
+     },
+     {
+      "point": "不定式作宾补",
+      "example": "trained eight sheep to recognise the faces",
+      "explain": "train sb to do sth表示“训练某人做某事”，to recognise为不定式作宾语补足语。"
+     },
+     {
+      "point": "动名词作宾语",
+      "example": "Training involved getting the sheep to make decisions",
+      "explain": "involve后接动名词，表示“包括做某事”；get sb to do sth表示“让某人做某事”。"
+     },
+     {
+      "point": "介词短语作状语",
+      "example": "for approaching the photograph of the celebrity",
+      "explain": "for+动名词表示原因或条件，说明得到食物的条件；of the celebrity修饰photograph。"
+     },
+     {
+      "point": "固定搭配connect...with...",
+      "example": "connect getting food with the celebrity's photograph",
+      "explain": "connect A with B表示“把A和B联系起来”，此处A为动名词短语getting food。"
+     }
+    ],
+    "tips": [
+     "注意被动语态can be trained的识别，不要误读为主动含义。",
+     "it seems that结构中it是形式主语，真正主语在that从句中。",
+     "connect...with...是固定搭配，完形填空常考介词with。",
+     "注意动名词作宾语的情况，如involve doing、for doing，动词形式不要选错。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "in fact",
+     "cn": "事实上",
+     "pos": "phr."
+    },
+    {
+     "en": "be cleverer than",
+     "cn": "比……更聪明",
+     "pos": "phr."
+    },
+    {
+     "en": "for example",
+     "cn": "例如",
+     "pos": "phr."
+    },
+    {
+     "en": "be trained to",
+     "cn": "被训练去做……",
+     "pos": "phr."
+    },
+    {
+     "en": "human faces",
+     "cn": "人脸",
+     "pos": "phr."
+    },
+    {
+     "en": "social skill",
+     "cn": "社交技能",
+     "pos": "phr."
+    },
+    {
+     "en": "social animals",
+     "cn": "社交动物",
+     "pos": "phr."
+    },
+    {
+     "en": "as well as",
+     "cn": "以及；和……一样",
+     "pos": "phr."
+    },
+    {
+     "en": "in experiments",
+     "cn": "在实验中",
+     "pos": "phr."
+    },
+    {
+     "en": "the faces of celebrities",
+     "cn": "名人的面孔",
+     "pos": "phr."
+    },
+    {
+     "en": "at one end of",
+     "cn": "在……的一端",
+     "pos": "phr."
+    },
+    {
+     "en": "over time",
+     "cn": "随着时间的推移",
+     "pos": "phr."
+    },
+    {
+     "en": "eight times out of ten",
+     "cn": "十次中有八次；八成",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "6": {
+   "hash": "f658bd6cdeb1d184",
+   "kind": "开放式完形（每空一词）",
+   "analysis": {
+    "overview": "本文是一篇关于学院时装设计展的校园报道，介绍了学生一年来的参与、模特与服装亮点、舞台布景以及设计系主任的评价。整体为B1叙事说明文，含定语从句、被动语态和非谓语结构，难度中等。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍时装专业学生全年参与的项目，并向家长和朋友展示成果，观众印象深刻。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说明模特就是学生本人，穿着自己设计的服装，并举例说明创意服装和艺术系学生制作的舞台布景。"
+     },
+     {
+      "label": "第3段",
+      "cn": "设计系主任Jackson夫人对学生作品给予高度肯定。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "The models that took part in the show were actually the students themselves, wearing their own clothes designs.",
+      "type": "定语从句+非谓语",
+      "analysis": "主句主语 The models，谓语 were，表语 the students themselves；that took part in the show 为定语从句修饰 models；wearing their own clothes designs 为现在分词短语作伴随状语。",
+      "cn": "参加表演的模特其实就是学生本人，他们穿着自己设计的服装。"
+     },
+     {
+      "en": "There were some amazingly creative clothes on show, such as a dress made of recycled materials, and a coat that included every colour you could possibly think of!",
+      "type": "There be句型+非谓语+定语从句",
+      "analysis": "There were 为存在句；such as 引出举例；made of recycled materials 为过去分词短语作后置定语修饰 a dress；that included every colour 为定语从句修饰 a coat，其中 you could possibly think of 为省略关系词的定语从句修饰 colour。",
+      "cn": "展会上有一些极具创意的服装，比如一件用回收材料制成的连衣裙，还有一件包含你能想到的所有颜色的外套！"
+     },
+     {
+      "en": "And the scenery, created by the students in the Art Department, was really spectacular too.",
+      "type": "非谓语作定语",
+      "analysis": "主句主语 the scenery，谓语 was，表语 spectacular；created by the students in the Art Department 为过去分词短语作后置定语修饰 scenery。",
+      "cn": "而由艺术系学生制作的舞台布景也真的很壮观。"
+     },
+     {
+      "en": "There's absolutely no doubt in my mind that all these students...",
+      "type": "同位语从句",
+      "analysis": "There's no doubt 为固定句式；that 引导同位语从句，解释 doubt 的内容；in my mind 为插入的介词短语。",
+      "cn": "在我心里毫无疑问，所有这些学生……"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "定语从句（that/which/省略关系词）",
+      "example": "The models that took part in the show",
+      "explain": "that 在从句中作主语，指代 models；PET阅读中常见，先找先行词再判断从句缺什么成分。"
+     },
+     {
+      "point": "过去分词作后置定语",
+      "example": "a dress made of recycled materials",
+      "explain": "made of... 修饰 a dress，表示被动/完成；可理解为“被制作的连衣裙”。"
+     },
+     {
+      "point": "现在分词作伴随状语",
+      "example": "wearing their own clothes designs",
+      "explain": "wearing 的逻辑主语是 the students，表示伴随动作，不是谓语。"
+     },
+     {
+      "point": "There be 存在句",
+      "example": "There were some amazingly creative clothes on show",
+      "explain": "表示“某处有某物”，主语在 be 后，注意单复数与 be 一致。"
+     },
+     {
+      "point": "被动语态",
+      "example": "was really spectacular / created by the students",
+      "explain": "created by 表示“由……制作”，强调动作承受者；阅读中注意 by 后是动作发出者。"
+     },
+     {
+      "point": "同位语从句",
+      "example": "no doubt that all these students...",
+      "explain": "that 从句说明 doubt 的具体内容，that 不作成分，不能换成 which。"
+     },
+     {
+      "point": "such as 举例",
+      "example": "such as a dress made of recycled materials",
+      "explain": "such as 后接名词/名词短语，用来列举例子，不接完整句子。"
+     },
+     {
+      "point": "形容词最高级/强调",
+      "example": "amazingly creative",
+      "explain": "副词 amazingly 修饰形容词 creative，加强语气；阅读中注意副词+形容词的搭配。"
+     }
+    ],
+    "tips": [
+     "先通读全文抓主旨：校园时装展+学生作品+主任评价，再处理细节。",
+     "遇到 that 先判断是定语从句还是同位语从句：看 that 在从句中是否作成分。",
+     "注意非谓语（made of / wearing / created by）修饰谁，避免把分词误当谓语。",
+     "完形填空每空一词，优先考虑介词、冠词、连词、关系词等高频虚词。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "been involved in",
+     "cn": "参与；卷入",
+     "pos": "phr."
+    },
+    {
+     "en": "all year",
+     "cn": "一整年",
+     "pos": "phr."
+    },
+    {
+     "en": "here at the college",
+     "cn": "在这所学院里",
+     "pos": "phr."
+    },
+    {
+     "en": "it was clear to us",
+     "cn": "我们很清楚",
+     "pos": "phr."
+    },
+    {
+     "en": "were impressed by",
+     "cn": "对……印象深刻",
+     "pos": "phr."
+    },
+    {
+     "en": "took part in",
+     "cn": "参加",
+     "pos": "phr."
+    },
+    {
+     "en": "the students themselves",
+     "cn": "学生本人",
+     "pos": "phr."
+    },
+    {
+     "en": "clothes designs",
+     "cn": "服装设计",
+     "pos": "phr."
+    },
+    {
+     "en": "on show",
+     "cn": "在展出；在展示",
+     "pos": "phr."
+    },
+    {
+     "en": "such as",
+     "cn": "例如",
+     "pos": "phr."
+    },
+    {
+     "en": "made of",
+     "cn": "由……制成",
+     "pos": "phr."
+    },
+    {
+     "en": "recycled materials",
+     "cn": "回收材料",
+     "pos": "phr."
+    },
+    {
+     "en": "think of",
+     "cn": "想到",
+     "pos": "phr."
+    },
+    {
+     "en": "in the Art Department",
+     "cn": "在艺术系",
+     "pos": "phr."
+    },
+    {
+     "en": "Head of Design",
+     "cn": "设计系主任",
+     "pos": "phr."
+    },
+    {
+     "en": "no doubt",
+     "cn": "毫无疑问",
+     "pos": "phr."
+    },
+    {
+     "en": "in my mind",
+     "cn": "在我看来；在我心里",
+     "pos": "phr."
+    },
+    {
+     "en": "all these students",
+     "cn": "所有这些学生",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "9ba19ad0d97ccd01",
+   "kind": "七选五（句子还原）",
+   "analysis": {
+    "overview": "本文讲述加拿大女子Mary丢失订婚戒指13年后，戒指竟在一根胡萝卜中奇迹般被找到的故事。文章为记叙文，语言难度适中，含少量定语从句、时间状语从句和被动语态，适合PET B1水平阅读训练。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "引出话题：你是否丢过珍贵的东西？引出Mary Grams丢戒指的故事。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Mary戴了五十多年的订婚戒指在花园干活时丢失，找了几天后放弃。"
+     },
+     {
+      "label": "第3段",
+      "cn": "Mary决定不告诉家人（除儿子外），用便宜戒指替代，家人竟未发现。"
+     },
+     {
+      "label": "第4段",
+      "cn": "故事有圆满结局：13年后儿媳Colleen在同一花园发现了戒指。"
+     },
+     {
+      "label": "第5段",
+      "cn": "戒指上长着一根胡萝卜，样子与以往不同。"
+     },
+     {
+      "label": "第6段",
+      "cn": "Colleen一看便知主人是谁，因为农场属于这个家族100多年，戒指物归原主。"
+     },
+     {
+      "label": "第7段",
+      "cn": "Mary把戒指从胡萝卜上取下、清洗后重新戴上，尺寸依然合适。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Have you ever lost something that was precious to you, and thought you'd never see it again?",
+      "type": "定语从句+宾语从句",
+      "analysis": "主句为Have you ever lost...and thought...；something后接that引导的定语从句that was precious to you；thought后接省略that的宾语从句you'd never see it again。",
+      "cn": "你有没有丢过对你来说很珍贵、以为再也见不到的东西？"
+     },
+     {
+      "en": "Mary had worn her engagement ring for more than half a century when she suddenly lost it.",
+      "type": "时间状语从句+过去完成时",
+      "analysis": "主句Mary had worn...for more than half a century用过去完成时表示丢失前已持续的动作；when引导时间状语从句，lost为过去式。",
+      "cn": "Mary戴她的订婚戒指已经五十多年了，这时她突然把它弄丢了。"
+     },
+     {
+      "en": "One day Mary's daughter-in-law Colleen was working in the same garden where Mary had been all those years ago.",
+      "type": "定语从句+过去进行时",
+      "analysis": "主句用过去进行时was working；where引导定语从句修饰the same garden，从句用过去完成时had been表示更早的时间。",
+      "cn": "一天，Mary的儿媳Colleen正在当年Mary待过的同一个花园里干活。"
+     },
+     {
+      "en": "So when Colleen discovered the story of the lost ring it became clear there was only one person it could possibly have belonged to.",
+      "type": "时间状语从句+主语从句+定语从句",
+      "analysis": "when引导时间状语从句；主句it became clear后接there was...宾语/主语从句；one person后接省略关系词的定语从句it could possibly have belonged to。",
+      "cn": "所以当Colleen得知这枚丢失戒指的故事时，很明显它只可能属于一个人。"
+     },
+     {
+      "en": "Mary decided to remove her ring from the carrot and wear it again.",
+      "type": "不定式作宾语",
+      "analysis": "decided后接不定式to remove...and wear...，两个不定式由and并列；remove...from...表示从……取下。",
+      "cn": "Mary决定把戒指从胡萝卜上取下来，重新戴上。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "现在完成时",
+      "example": "Have you ever lost something...?",
+      "explain": "have/has+过去分词，表示过去发生但与现在有关的经历，常与ever、never连用。"
+     },
+     {
+      "point": "过去完成时",
+      "example": "Mary had worn her engagement ring for more than half a century",
+      "explain": "had+过去分词，表示过去某一时间之前已完成的动作，常与for+时间段连用。"
+     },
+     {
+      "point": "定语从句（that/where）",
+      "example": "something that was precious to you / the same garden where Mary had been",
+      "explain": "that指物作主语；where指地点作状语，先行词为地点名词。"
+     },
+     {
+      "point": "时间状语从句（when）",
+      "example": "when she suddenly lost it",
+      "explain": "when引导时间状语从句，表示当……时候，注意主从句时态搭配。"
+     },
+     {
+      "point": "过去进行时",
+      "example": "Colleen was working in the same garden",
+      "explain": "was/were+动词-ing，表示过去某一时刻正在进行的动作。"
+     },
+     {
+      "point": "被动语态",
+      "example": "the ring was returned to Mary",
+      "explain": "be+过去分词，表示主语是动作的承受者，此处强调戒指被归还。"
+     },
+     {
+      "point": "不定式作宾语",
+      "example": "decided to remove her ring",
+      "explain": "decide、hope、want等动词后常接不定式作宾语。"
+     },
+     {
+      "point": "介词短语作状语",
+      "example": "apart from her son / after it was lost",
+      "explain": "apart from表示除……之外；after引导时间状语，注意后接从句或名词。"
+     }
+    ],
+    "tips": [
+     "注意时间线：戒指丢失（过去）→戴了五十多年（过去完成）→13年后找到（过去），理清先后顺序有助理解。",
+     "关注代词指代：it、them、one person等需回上文找所指，七选五题常考衔接。",
+     "留意转折与结果信号词：But、So、As soon as、In fact，帮助判断句子间逻辑关系。",
+     "短语搭配要整体记忆，如give up、apart from、belong to，避免逐词翻译。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "the story of the carrot and the ring",
+     "cn": "胡萝卜与戒指的故事",
+     "pos": "phr."
+    },
+    {
+     "en": "more than half a century",
+     "cn": "半个多世纪",
+     "pos": "phr."
+    },
+    {
+     "en": "apart from",
+     "cn": "除……之外",
+     "pos": "phr."
+    },
+    {
+     "en": "replace it with",
+     "cn": "用……替换它",
+     "pos": "phr."
+    },
+    {
+     "en": "a much cheaper ring",
+     "cn": "一枚便宜得多的戒指",
+     "pos": "phr."
+    },
+    {
+     "en": "from a jeweller's",
+     "cn": "从珠宝店",
+     "pos": "phr."
+    },
+    {
+     "en": "in fact",
+     "cn": "事实上",
+     "pos": "phr."
+    },
+    {
+     "en": "a happy ending",
+     "cn": "圆满的结局",
+     "pos": "phr."
+    },
+    {
+     "en": "all those years ago",
+     "cn": "多年前",
+     "pos": "phr."
+    },
+    {
+     "en": "right through the middle of it",
+     "cn": "正好穿过它的中间",
+     "pos": "phr."
+    },
+    {
+     "en": "as soon as",
+     "cn": "一……就……",
+     "pos": "phr."
+    },
+    {
+     "en": "put it back on her finger",
+     "cn": "把它重新戴回手指上",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

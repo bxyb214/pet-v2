@@ -1,0 +1,1115 @@
+{
+ "schema": 1,
+ "exam": "pet",
+ "test_no": 5,
+ "parts": {
+  "1": {
+   "hash": "24aec84497dc059b",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文由五则 PET 阅读 Part 1 风格的短消息/通知组成，话题贴近学生生活（学校旅行报告、朋友留宿、电影俱乐部、借自行车、给妈妈买生日礼物）。句子以一般现在时、祈使句和简单从句为主，难度为 B1 入门，重点在读懂写信目的和具体细节。",
+    "structure": [
+     {
+      "label": "第1则",
+      "cn": "Carston 老师通知学生周三前把旅行报告和照片上传到在线文件夹，遇到问题去找她。"
+     },
+     {
+      "label": "第2则",
+      "cn": "Marcus 给 Lenny 发消息，说不用带被子了，还提到自己准备了零食，希望电影不吓人。"
+     },
+     {
+      "label": "第3则",
+      "cn": "Cinema Club 广告：免费加入，可享受票价优惠和免费零食，点击链接了解详情。"
+     },
+     {
+      "label": "第4则",
+      "cn": "Sam 告诉 Jamie：因为你的车胎瘪了，妈妈让我骑你的自行车；提醒 Jamie 晚饭后要骑车去乐队练习，并说可以帮忙修车。"
+     },
+     {
+      "label": "第5则",
+      "cn": "奶奶给 Amanda 发邮件，想买《Silver Rose》这本书送给她妈妈，让 Amanda 悄悄确认书架上有没有。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Students need to contact Mrs Carston if they want to attend an event on Wednesday.",
+      "type": "条件状语从句",
+      "analysis": "主句 Students need to contact Mrs Carston；if 引导条件状语从句，从句主语 they 指 students，want to attend 为 want + 不定式结构。",
+      "cn": "如果学生想参加周三的活动，需要联系 Carston 老师。"
+     },
+     {
+      "en": "Add your trip reports to the online folder by Wednesday.",
+      "type": "祈使句",
+      "analysis": "省略主语 you 的祈使句，谓语 Add，宾语 your trip reports，to the online folder 为方向状语，by Wednesday 为时间状语。",
+      "cn": "周三之前把你们的旅行报告添加到在线文件夹里。"
+     },
+     {
+      "en": "I'm making a presentation to show parents!",
+      "type": "现在进行时表将来",
+      "analysis": "主语 I，谓语 am making，宾语 a presentation；to show parents 为不定式作目的状语。",
+      "cn": "我正在做一个演示文稿给家长们看！"
+     },
+     {
+      "en": "It'll be fun having you to stay!",
+      "type": "形式主语 it",
+      "analysis": "It 为形式主语，真正主语是动名词短语 having you to stay；will be 表将来，fun 作表语。",
+      "cn": "你能来住一定会很有趣！"
+     },
+     {
+      "en": "I found an extra duvet, so forget what I said about bringing one.",
+      "type": "并列句 + 宾语从句",
+      "analysis": "前半句 I found an extra duvet 为一般过去时；so 连接结果；forget 后接 what I said about bringing one 作宾语从句。",
+      "cn": "我找到了一床多余的被子，所以忘了我之前说的要带被子的事吧。"
+     },
+     {
+      "en": "Mum said you've taken my bike because of your flat tyre.",
+      "type": "宾语从句 + 原因状语",
+      "analysis": "主句 Mum said；从句 you've taken my bike 为现在完成时；because of your flat tyre 为介词短语作原因状语。",
+      "cn": "妈妈说因为你的车胎瘪了，你骑走了我的自行车。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "if 引导的条件状语从句",
+      "example": "Students need to contact Mrs Carston if they want to attend an event on Wednesday.",
+      "explain": "if 表示“如果”，从句用一般现在时，主句常用 need to / will 等；注意不要用 if...will 表示将来条件。"
+     },
+     {
+      "point": "祈使句",
+      "example": "Add your trip reports to the online folder by Wednesday.",
+      "explain": "祈使句省略主语 you，动词用原形，常用来发出通知、指令或建议。"
+     },
+     {
+      "point": "现在进行时表将来安排",
+      "example": "I'm making a presentation to show parents!",
+      "explain": "现在进行时可表示已安排好的近期将来动作，常与时间安排有关。"
+     },
+     {
+      "point": "形式主语 it",
+      "example": "It'll be fun having you to stay!",
+      "explain": "It 作形式主语，真正主语是后面的动名词短语；常见结构 It is/was + 形容词 + doing sth."
+     },
+     {
+      "point": "so 连接结果",
+      "example": "I found an extra duvet, so forget what I said about bringing one.",
+      "explain": "so 表示“所以”，连接两个分句，前因后果；口语消息中很常见。"
+     },
+     {
+      "point": "because of + 名词短语",
+      "example": "Mum said you've taken my bike because of your flat tyre.",
+      "explain": "because of 后接名词、代词或动名词，表示原因；because 后则接完整句子。"
+     },
+     {
+      "point": "不定式作目的状语",
+      "example": "I'm making a presentation to show parents!",
+      "explain": "to + 动词原形可表示目的，回答“为什么做某事”。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "Can you look on the bookshelf to make sure she hasn't got it?",
+      "explain": "make sure 后接 that 引导的宾语从句（that 可省略），从句用陈述语序，这里用现在完成时表示“是否已经有了”。"
+     }
+    ],
+    "tips": [
+     "Part 1 短文本题先看“谁写给谁”，再找写信目的（通知、提醒、请求、广告），不要逐字翻译。",
+     "注意时间词 by Wednesday、straight after dinner、tomorrow 等，它们常决定答案。",
+     "消息中常有口语省略和缩写（I'll、you've、it'll），阅读时要还原完整形式。",
+     "广告类文本注意 No fee、money off、free 等优惠表达，区分“免费”和“打折”。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "contact Mrs Carston",
+     "cn": "联系 Carston 老师",
+     "pos": "phr."
+    },
+    {
+     "en": "attend an event",
+     "cn": "参加一个活动",
+     "pos": "phr."
+    },
+    {
+     "en": "trip reports",
+     "cn": "旅行报告",
+     "pos": "phr."
+    },
+    {
+     "en": "online folder",
+     "cn": "在线文件夹",
+     "pos": "phr."
+    },
+    {
+     "en": "by Wednesday",
+     "cn": "周三之前",
+     "pos": "phr."
+    },
+    {
+     "en": "an extra duvet",
+     "cn": "一床多余的被子",
+     "pos": "phr."
+    },
+    {
+     "en": "forget what I said",
+     "cn": "忘了我说的",
+     "pos": "phr."
+    },
+    {
+     "en": "while the film's on",
+     "cn": "电影播放期间",
+     "pos": "phr."
+    },
+    {
+     "en": "Cinema Club",
+     "cn": "电影俱乐部",
+     "pos": "phr."
+    },
+    {
+     "en": "No fee to join",
+     "cn": "加入免费",
+     "pos": "phr."
+    },
+    {
+     "en": "free snacks of your choice",
+     "cn": "自选免费零食",
+     "pos": "phr."
+    },
+    {
+     "en": "click here for further details",
+     "cn": "点击此处了解更多详情",
+     "pos": "phr."
+    },
+    {
+     "en": "flat tyre",
+     "cn": "瘪了的车胎",
+     "pos": "phr."
+    },
+    {
+     "en": "band practice",
+     "cn": "乐队练习",
+     "pos": "phr."
+    },
+    {
+     "en": "straight after dinner",
+     "cn": "晚饭后马上",
+     "pos": "phr."
+    },
+    {
+     "en": "look on the bookshelf",
+     "cn": "在书架上找",
+     "pos": "phr."
+    },
+    {
+     "en": "make sure",
+     "cn": "确认，确保",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "351e013c4cd516ec",
+   "kind": "信息匹配",
+   "analysis": {
+    "overview": "这是一组城市游览项目的宣传介绍，属于PET阅读Part信息匹配题。文章语言难度B1，以一般现在时和将来时为主，包含条件句、定语从句和非谓语结构，重点考查考生快速定位各游览项目细节信息的能力。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Fanton Tours：港口历史游览，可看渔船归来并选午餐，需预订且每团最多十人。"
+     },
+     {
+      "label": "第2段",
+      "cn": "ExcelTours：乘船前往最古老最小的家庭厨房，品尝百年秘方柠檬奶油蛋糕。"
+     },
+     {
+      "label": "第3段",
+      "cn": "Sally's Tours：每日小巴游，可下车探索小说中的小巷和咖啡馆，团限五人。"
+     },
+     {
+      "label": "第4段",
+      "cn": "Newton Guides：参观音乐厅、明星豪宅，最后到创意区看艺术家作画。"
+     },
+     {
+      "label": "第5段",
+      "cn": "City Explorer：雕塑小径，导游推荐传统美食和娱乐场所。"
+     },
+     {
+      "label": "第6段",
+      "cn": "Billy's Tours：巴士、船或步行游，导游讲趣闻，含午餐或集市停留。"
+     },
+     {
+      "label": "第7段",
+      "cn": "Big Day Out：城市博物馆互动游戏，公园咖啡，探索老城小画廊。"
+     },
+     {
+      "label": "第8段",
+      "cn": "GK Tours：随上随下巴士，可看非公开展品和4D电影，路线覆盖主要博物馆。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Our guides will show you around the harbour, and if you're lucky, you'll be there when the fishing boats come in - choose something for lunch!",
+      "type": "并列句+条件状语从句+时间状语从句",
+      "analysis": "主句Our guides will show you around the harbour为一般将来时；and连接并列句；if引导条件状语从句；when引导时间状语从句，修饰be there。",
+      "cn": "我们的导游会带你们参观港口，如果运气好，渔船进港时你们正好在场——挑点东西当午餐吧！"
+     },
+     {
+      "en": "Booking essential as each guide can only take a maximum of ten.",
+      "type": "原因状语从句（省略句）",
+      "analysis": "Booking essential为省略句，完整为Booking is essential；as引导原因状语从句，each guide为主语，can take为谓语，a maximum of ten为宾语。",
+      "cn": "必须预订，因为每位导游最多只能带十人。"
+     },
+     {
+      "en": "You'll have the chance to get out and explore tiny streets or cafes you'll recognise from some well-known novels, then relax in air-conditioned comfort as guides take you to the next stop, showing you beautiful parts of the city.",
+      "type": "并列谓语+省略关系词的定语从句+as时间状语从句+现在分词作伴随状语",
+      "analysis": "主句主语You，谓语have、relax并列；to get out and explore为不定式作定语修饰chance；you'll recognise from some well-known novels为省略that/which的定语从句修饰streets or cafes；as引导时间状语从句；showing为现在分词作伴随状语。",
+      "cn": "你有机会下车探索那些你在一些著名小说里见过的小街或咖啡馆，然后在空调的舒适中放松，导游会带你去下一站，向你展示城市美丽的地方。"
+     },
+     {
+      "en": "See the most famous places in the city, from the concert hall where the world's best musicians have performed, to mansions belonging to film stars and famous writers!",
+      "type": "祈使句+where定语从句+现在分词作定语",
+      "analysis": "See为祈使句谓语；from...to...连接两个地点；where引导定语从句修饰concert hall，用现在完成时；belonging to...为现在分词短语作后置定语修饰mansions。",
+      "cn": "参观城市最著名的地方，从世界顶级音乐家演出过的音乐厅，到电影明星和著名作家的豪宅！"
+     },
+     {
+      "en": "As you walk around the various locations, our guides can give suggestions on the best places for traditional food or where to go for fun entertainment, including live bands.",
+      "type": "as时间状语从句+宾语从句（where to go）+介词短语作定语",
+      "analysis": "As引导时间状语从句；主句our guides can give suggestions；on the best places...为介词短语作定语修饰suggestions；where to go为疑问词+不定式结构作介词宾语；including live bands为介词短语补充说明。",
+      "cn": "当你走过各个地点时，我们的导游可以建议最好的传统美食去处，或去哪里享受有趣的娱乐，包括现场乐队。"
+     },
+     {
+      "en": "Tickets give access to exhibits which aren't on public display in some attractions and also entry to a 4 D cinema.",
+      "type": "which引导的定语从句",
+      "analysis": "主句Tickets give access to exhibits and also entry to a 4 D cinema；which aren't on public display in some attractions为定语从句修饰exhibits，用否定形式。",
+      "cn": "门票可以让你参观一些景点中不公开展出的展品，还可以进入4D影院。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般将来时 will + 动词原形",
+      "example": "Our guides will show you around the harbour.",
+      "explain": "表示将来会发生的动作，常用于介绍行程安排。考生要注意will后接动词原形。"
+     },
+     {
+      "point": "if 引导的条件状语从句",
+      "example": "if you're lucky, you'll be there",
+      "explain": "if表示“如果”，从句用一般现在时，主句常用将来时，即“主将从现”。"
+     },
+     {
+      "point": "as 引导的原因状语从句",
+      "example": "Booking essential as each guide can only take a maximum of ten.",
+      "explain": "as在此表示“因为”，引导原因状语从句，语气比because弱。"
+     },
+     {
+      "point": "as 引导的时间状语从句",
+      "example": "As you walk around the various locations",
+      "explain": "as表示“当……时”，强调两个动作同时进行。"
+     },
+     {
+      "point": "省略关系词的定语从句",
+      "example": "cafes you'll recognise from some well-known novels",
+      "explain": "定语从句修饰cafes，关系代词that/which在从句中作宾语时可省略。"
+     },
+     {
+      "point": "where 引导的定语从句",
+      "example": "the concert hall where the world's best musicians have performed",
+      "explain": "where引导定语从句修饰地点名词，在从句中作地点状语。"
+     },
+     {
+      "point": "现在分词作后置定语",
+      "example": "mansions belonging to film stars",
+      "explain": "belonging to...为现在分词短语，放在名词后作定语，相当于which belong to..."
+     },
+     {
+      "point": "疑问词 + 不定式",
+      "example": "where to go for fun entertainment",
+      "explain": "where to go意为“去哪里”，可作介词宾语或主语，是B1常见结构。"
+     },
+     {
+      "point": "情态动词 can 表能力/允许",
+      "example": "each guide can only take a maximum of ten",
+      "explain": "can表示能力或允许，only强调限制，maximum of ten意为“最多十人”。"
+     }
+    ],
+    "tips": [
+     "信息匹配题先读题干圈出关键词（如人数、时间、食物、活动），再回原文逐项定位，不要逐字通读。",
+     "注意同义替换：如 a maximum of ten 对应“最多十人”，air-conditioned comfort 对应“空调舒适”，不要只找原词。",
+     "留意否定和限制信息：如 won't tell、aren't on public display、only locals know about，这些常是区分选项的关键。",
+     "各游览项目名称是定位路标，先看标题再读细节，可节省时间。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "come and learn about",
+     "cn": "来了解",
+     "pos": "phr."
+    },
+    {
+     "en": "show you around",
+     "cn": "带你参观",
+     "pos": "phr."
+    },
+    {
+     "en": "if you're lucky",
+     "cn": "如果你运气好",
+     "pos": "phr."
+    },
+    {
+     "en": "come in",
+     "cn": "进港；进来",
+     "pos": "phr."
+    },
+    {
+     "en": "a maximum of",
+     "cn": "最多",
+     "pos": "phr."
+    },
+    {
+     "en": "for a different experience",
+     "cn": "为了不同的体验",
+     "pos": "phr."
+    },
+    {
+     "en": "have the chance to",
+     "cn": "有机会做",
+     "pos": "phr."
+    },
+    {
+     "en": "get out",
+     "cn": "下车；出去",
+     "pos": "phr."
+    },
+    {
+     "en": "well-known",
+     "cn": "著名的",
+     "pos": "adj."
+    },
+    {
+     "en": "air-conditioned comfort",
+     "cn": "空调带来的舒适",
+     "pos": "phr."
+    },
+    {
+     "en": "the latest attraction",
+     "cn": "最新景点",
+     "pos": "phr."
+    },
+    {
+     "en": "give suggestions on",
+     "cn": "就……给出建议",
+     "pos": "phr."
+    },
+    {
+     "en": "live bands",
+     "cn": "现场乐队",
+     "pos": "phr."
+    },
+    {
+     "en": "interactive games",
+     "cn": "互动游戏",
+     "pos": "phr."
+    },
+    {
+     "en": "by the river",
+     "cn": "在河边",
+     "pos": "phr."
+    },
+    {
+     "en": "jump on and off",
+     "cn": "随上随下",
+     "pos": "phr."
+    },
+    {
+     "en": "give access to",
+     "cn": "允许进入；可使用",
+     "pos": "phr."
+    },
+    {
+     "en": "mustn't miss",
+     "cn": "绝不能错过",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "3e56f5444ee395c3",
+   "kind": "长文理解",
+   "analysis": {
+    "overview": "本文是一篇学生游记，讲述班级去Harston森林进行科学课实地考察的经历，包括行前准备、观察鸟类、做植物实验和了解动物栖息地。文章为B1长文理解，含较多从句和非谓语结构，整体难度中等。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍班级去Harston森林的科学课活动及行前准备（查资料、想问题）。"
+     },
+     {
+      "label": "第2段",
+      "cn": "描述在森林中跟随向导听鸟鸣、辨别鸟声的经历。"
+     },
+     {
+      "label": "第3段",
+      "cn": "分组做植物实验：测量样方、记录植物。"
+     },
+     {
+      "label": "第4段",
+      "cn": "野餐后观察树洞，猜测动物及其生存方式。"
+     },
+     {
+      "label": "第5段",
+      "cn": "老师要求制作展示板与家人分享所学。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Because the books in our library aren't very modern, we accessed online nature sites instead, with links Mr Jones gave us.",
+      "type": "原因状语从句+介词短语",
+      "analysis": "Because引导原因状语从句；主句we accessed online nature sites；instead为副词；with links...为介词短语作伴随状语，Mr Jones gave us为省略that的定语从句修饰links。",
+      "cn": "因为我们图书馆的书不太新，我们改用了在线自然网站，链接是Jones先生给我们的。"
+     },
+     {
+      "en": "He also said to consider some questions to ask at the visitor centre, as guides were giving a talk and could provide answers.",
+      "type": "宾语从句+原因状语从句",
+      "analysis": "主句He also said to consider...，to consider为不定式作宾语；to ask at the visitor centre为不定式作后置定语修饰questions；as引导原因状语从句，guides were giving...and could provide...为并列谓语。",
+      "cn": "他还说要考虑一些在游客中心问的问题，因为向导们要做讲座并能提供答案。"
+     },
+     {
+      "en": "On a previous family visit, my dad forgot a map, and I remember how relieved we were to find the car again!",
+      "type": "并列句+宾语从句",
+      "analysis": "On a previous family visit为时间状语；and连接两个并列分句；how relieved we were为感叹句式的宾语从句作remember的宾语；to find the car again为不定式作原因/方面状语。",
+      "cn": "之前一次家庭出游时，我爸爸忘了带地图，我记得我们再次找到车时有多欣慰！"
+     },
+     {
+      "en": "Our guides knew what each one was, and before long I did too, which was great - everything sounded so similar before.",
+      "type": "宾语从句+非限制性定语从句",
+      "analysis": "what each one was为宾语从句作knew的宾语；I did too中did替代knew；which was great为非限制性定语从句指代前面整件事；破折号后为补充说明。",
+      "cn": "我们的向导知道每种声音是什么，不久我也知道了，这很棒——以前一切听起来都那么相似。"
+     },
+     {
+      "en": "We put stones down so we knew where to work, and recorded the plants inside that area.",
+      "type": "目的/结果状语从句+宾语从句",
+      "analysis": "so引导目的/结果状语从句；where to work为疑问词+不定式作knew的宾语；and连接并列谓语put和recorded。",
+      "cn": "我们放下石头以便知道在哪里工作，并记录了那个区域内的植物。"
+     },
+     {
+      "en": "After a picnic -- we avoided barbecues as they could cause fires and damage the forest--we were shown holes in trees.",
+      "type": "时间状语+原因状语从句+被动语态",
+      "analysis": "After a picnic为时间状语；破折号内为插入语，as引导原因状语从句；主句we were shown holes in trees为一般过去时被动语态。",
+      "cn": "野餐之后——我们避免烧烤，因为可能引起火灾并破坏森林——有人带我们看了树上的洞。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "原因状语从句",
+      "example": "Because the books in our library aren't very modern, we accessed online nature sites instead.",
+      "explain": "because/as引导原因，说明主句动作的原因；注意because后接完整句子。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "Our guides knew what each one was.",
+      "explain": "what引导的从句作knew的宾语，注意用陈述语序，不用疑问语序。"
+     },
+     {
+      "point": "非限制性定语从句",
+      "example": "...which was great.",
+      "explain": "which指代前面整句话，用逗号隔开，补充说明，不能换成that。"
+     },
+     {
+      "point": "不定式作后置定语",
+      "example": "some questions to ask at the visitor centre",
+      "explain": "to ask...修饰questions，表示“要问的问题”，放在名词后。"
+     },
+     {
+      "point": "被动语态",
+      "example": "we were shown holes in trees",
+      "explain": "be+过去分词表示被动，强调“我们被带领看”，执行者不明显时常用被动。"
+     },
+     {
+      "point": "疑问词+不定式",
+      "example": "where to work",
+      "explain": "where/how/what+to do可作宾语，相当于一个名词性从句，简洁表达。"
+     },
+     {
+      "point": "并列谓语",
+      "example": "guides were giving a talk and could provide answers",
+      "explain": "and连接两个谓语动词，共享主语guides，注意时态一致。"
+     },
+     {
+      "point": "插入语",
+      "example": "-- we avoided barbecues as they could cause fires and damage the forest--",
+      "explain": "破折号之间为补充说明，阅读时可先跳过，抓住主句we were shown holes in trees。"
+     }
+    ],
+    "tips": [
+     "阅读时先抓每段主旨：行前准备→听鸟→植物实验→树洞观察→做展示，便于定位细节。",
+     "注意破折号和插入语，它们常是补充信息，主句往往在破折号外。",
+     "被动语态（were shown）和定语从句（which/that）是PET常考点，注意识别主语和修饰关系。",
+     "题干常考细节，如实验方法、避免烧烤的原因，回原文逐字核对，不要凭常识作答。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "as part of",
+     "cn": "作为……的一部分",
+     "pos": "phr."
+    },
+    {
+     "en": "online nature sites",
+     "cn": "在线自然网站",
+     "pos": "phr."
+    },
+    {
+     "en": "provide answers",
+     "cn": "提供答案",
+     "pos": "phr."
+    },
+    {
+     "en": "family visit",
+     "cn": "家庭出游",
+     "pos": "phr."
+    },
+    {
+     "en": "at first",
+     "cn": "起初",
+     "pos": "phr."
+    },
+    {
+     "en": "the range of sounds",
+     "cn": "声音的范围/种类",
+     "pos": "phr."
+    },
+    {
+     "en": "before long",
+     "cn": "不久以后",
+     "pos": "phr."
+    },
+    {
+     "en": "put us into groups",
+     "cn": "把我们分成小组",
+     "pos": "phr."
+    },
+    {
+     "en": "do an experiment",
+     "cn": "做实验",
+     "pos": "phr."
+    },
+    {
+     "en": "cause fires",
+     "cn": "引起火灾",
+     "pos": "phr."
+    },
+    {
+     "en": "make their homes",
+     "cn": "安家，筑巢",
+     "pos": "phr."
+    },
+    {
+     "en": "local species",
+     "cn": "本地物种",
+     "pos": "phr."
+    },
+    {
+     "en": "create displays",
+     "cn": "制作展示板",
+     "pos": "phr."
+    },
+    {
+     "en": "share what we learned",
+     "cn": "分享我们所学到的",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "ed6c15b694d54eaf",
+   "kind": "七选五（句子还原）",
+   "analysis": {
+    "overview": "本文介绍年轻女飞行员Zara Rutherford独自驾驶微型飞机环游世界的经历，包括她的家庭背景、飞行准备、途中困难与最终成就。文章为B1难度人物传记类阅读，含较多定语从句、状语从句和非谓语结构。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍Zara是最年轻的独自环游世界女飞行员，并说明她2022年完成52,000公里飞行及所用微型飞机的特点。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说明此前纪录由Shaesta Waiz保持，并介绍Zara的父母是飞行员，她从小接触飞机并萌生环游世界的想法。"
+     },
+     {
+      "label": "第3段",
+      "cn": "讲述她完成准备后从比利时出发的路线，以及途中遇到的气候变化、低温和沙尘暴等挑战。"
+     },
+     {
+      "label": "第4段",
+      "cn": "总结她完成旅程后的自豪感，并希望激励他人。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Zara Rutherford is currently the youngest female pilot to fly around the world alone.",
+      "type": "不定式作定语",
+      "analysis": "主系表结构；the youngest female pilot是表语，to fly around the world alone为不定式短语作后置定语，修饰pilot。",
+      "cn": "Zara Rutherford目前是最年轻的独自驾驶飞机环游世界的女飞行员。"
+     },
+     {
+      "en": "In 2022, when she was These conditions meant she often had to land and wait for longer than planned. , Zara completed her 52,000-kilometre flight in a microlight, a type of plane that is small but very fast.",
+      "type": "时间状语从句+同位语+定语从句",
+      "analysis": "In 2022为时间状语；when引导时间状语从句；主句Zara completed her flight；in a microlight为方式状语；a type of plane作microlight的同位语；that is small but very fast为定语从句修饰plane。",
+      "cn": "2022年，当她……时，Zara驾驶一架微型飞机完成了52,000公里的飞行，这种飞机体积小但速度很快。"
+     },
+     {
+      "en": "It was one that took her through five continents and 31 countries.",
+      "type": "定语从句",
+      "analysis": "主句It was one；that took her through...为定语从句修饰one；through five continents and 31 countries为介词短语作状语。",
+      "cn": "这是一次带她穿越五大洲和31个国家的旅程。"
+     },
+     {
+      "en": "One of the biggest issues was that on a round-the-world flight, conditions change depending on location.",
+      "type": "表语从句+非谓语",
+      "analysis": "主句One of the biggest issues was that...；that引导表语从句；on a round-the-world flight为状语；depending on location为现在分词短语作状语。",
+      "cn": "最大的问题之一是，在环球飞行中，天气状况会因地点而变化。"
+     },
+     {
+      "en": "The mild climate in Belgium hadn't provided opportunities to practise in different weather.",
+      "type": "不定式作定语",
+      "analysis": "主谓宾结构；The mild climate in Belgium为主语；hadn't provided为谓语；opportunities为宾语；to practise in different weather为不定式作后置定语修饰opportunities。",
+      "cn": "比利时温和的气候没有提供在不同天气中练习的机会。"
+     },
+     {
+      "en": "After completing her preparations, she started from Belgium, flying west over countries including the UK and Russia.",
+      "type": "介词+动名词+现在分词",
+      "analysis": "After completing her preparations为介词短语作时间状语；主句she started from Belgium；flying west over...为现在分词短语作伴随状语；including the UK and Russia为介词短语作定语。",
+      "cn": "完成准备工作后，她从比利时出发，向西飞越包括英国和俄罗斯在内的国家。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "不定式作后置定语",
+      "example": "the youngest female pilot to fly around the world alone",
+      "explain": "不定式放在名词后修饰该名词，说明这个飞行员要做什么。PET阅读中常见，注意翻译成“做……的……”。"
+     },
+     {
+      "point": "定语从句（that/which/who）",
+      "example": "a type of plane that is small but very fast",
+      "explain": "that引导定语从句修饰前面的名词plane，从句说明plane的特点。先找先行词，再看从句缺什么成分。"
+     },
+     {
+      "point": "表语从句",
+      "example": "One of the biggest issues was that conditions change depending on location.",
+      "explain": "was后面用that引导完整句子作表语，说明主语内容。注意that不能省略时句子结构更清楚。"
+     },
+     {
+      "point": "时间状语从句",
+      "example": "when she was ...",
+      "explain": "when引导时间状语从句，表示“当……时”。主从句时态要搭配合理。"
+     },
+     {
+      "point": "现在分词作状语",
+      "example": "flying west over countries including the UK and Russia",
+      "explain": "现在分词短语说明主句动作伴随发生的情况，逻辑主语与主句主语一致。"
+     },
+     {
+      "point": "介词+动名词",
+      "example": "After completing her preparations",
+      "explain": "介词after后接动名词短语作时间状语，不能接动词原形。"
+     },
+     {
+      "point": "被动语态",
+      "example": "the record was held by Shaesta Waiz",
+      "explain": "was held为一般过去时被动语态，强调纪录被谁保持。注意by后接动作执行者。"
+     },
+     {
+      "point": "比较结构",
+      "example": "longer than planned",
+      "explain": "longer than planned表示“比计划的时间更长”，than后接省略结构，比较对象要一致。"
+     }
+    ],
+    "tips": [
+     "七选五句子还原题要先读空格前后句，抓住代词（she/it/these）和连接词（however/in addition/therefore）的线索。",
+     "注意文中时间线和地点路线：Belgium→UK/Russia→south east Asia/India/Middle East→Belgium，有助于判断空格句是否讲途中困难。",
+     "遇到长句先找主谓宾，再把从句和非谓语部分拆开理解，不要逐词硬译。",
+     "注意同义替换：如conditions change quickly与different weather、huge challenges与freezing temperatures/sand storms之间的对应。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "fly around the world",
+     "cn": "环游世界",
+     "pos": "phr."
+    },
+    {
+     "en": "alone",
+     "cn": "独自",
+     "pos": "adv."
+    },
+    {
+     "en": "a type of",
+     "cn": "一种",
+     "pos": "phr."
+    },
+    {
+     "en": "at the age of",
+     "cn": "在……岁时",
+     "pos": "phr."
+    },
+    {
+     "en": "from an early age",
+     "cn": "从很小的时候起",
+     "pos": "phr."
+    },
+    {
+     "en": "It wasn't long before",
+     "cn": "不久就……",
+     "pos": "phr."
+    },
+    {
+     "en": "For one thing",
+     "cn": "一方面；首先",
+     "pos": "phr."
+    },
+    {
+     "en": "a lot",
+     "cn": "很多",
+     "pos": "phr."
+    },
+    {
+     "en": "the time was right",
+     "cn": "时机合适",
+     "pos": "phr."
+    },
+    {
+     "en": "depending on",
+     "cn": "取决于",
+     "pos": "phr."
+    },
+    {
+     "en": "in different weather",
+     "cn": "在不同天气中",
+     "pos": "phr."
+    },
+    {
+     "en": "longer than planned",
+     "cn": "比计划更长",
+     "pos": "phr."
+    },
+    {
+     "en": "in addition",
+     "cn": "此外",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "c22fecc611c9ff86",
+   "kind": "完形填空（三选一）",
+   "analysis": {
+    "overview": "本文介绍亨利·福特制造汽车的经历：他简化设计、降低成本，并发明流水线提高产量。文章为B1完形填空，句子结构以一般过去时为主，含少量定语从句、宾语从句和非谓语结构，难度中等。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍福特开始造车并成立福特汽车公司，早期汽车只有富人买得起。"
+     },
+     {
+      "label": "第2段",
+      "cn": "福特简化Model T设计以降低价格，1908年售价850美元，虽贵但很受欢迎。"
+     },
+     {
+      "label": "第3段",
+      "cn": "因需求大、产量不足，福特发明流水线，工人分工装配，最终完成整车。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "While this was a lot for ordinary people, the Model T cars were still incredibly popular.",
+      "type": "让步状语从句",
+      "analysis": "While引导让步状语从句，意为“虽然”；主句为主系表结构the Model T cars were popular，still和incredibly作状语修饰popular。",
+      "cn": "虽然这对普通人来说是一大笔钱，但Model T汽车仍然非常受欢迎。"
+     },
+     {
+      "en": "In fact, Ford was finding it difficult to make enough of them, so he developed a new, quicker system to use in his factory.",
+      "type": "并列句+形式宾语",
+      "analysis": "so连接两个并列分句；前一分句用find it difficult to do sth.结构，it为形式宾语，真正宾语是to make enough of them；后一分句to use in his factory为不定式作后置定语修饰system。",
+      "cn": "事实上，福特发现很难生产出足够多的车，所以他开发了一套新的、更快的系统用于工厂。"
+     },
+     {
+      "en": "Workers added the same part to each car that passed by, finishing with a completed car at the end.",
+      "type": "定语从句+现在分词作状语",
+      "analysis": "that passed by为定语从句修饰each car；finishing with...为现在分词短语作伴随/结果状语，逻辑主语是workers。",
+      "cn": "工人们给经过的每辆车加上相同的零件，最后完成一辆整车。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "He started producing them in 1896, and set up the Ford Motor Company in 1903.",
+      "explain": "叙述过去发生的事用一般过去时；start/set up等动词的过去式要记牢。"
+     },
+     {
+      "point": "while引导让步状语从句",
+      "example": "While this was a lot for ordinary people, the Model T cars were still incredibly popular.",
+      "explain": "while在此表示“虽然、尽管”，前后意思相反；注意主句不能用but。"
+     },
+     {
+      "point": "find it + adj. + to do sth.",
+      "example": "Ford was finding it difficult to make enough of them.",
+      "explain": "it是形式宾语，真正的宾语是后面的不定式；形容词difficult作宾语补足语。"
+     },
+     {
+      "point": "定语从句（that/which）",
+      "example": "each car that passed by",
+      "explain": "that引导定语从句修饰前面的名词car，that在从句中作主语，不能省略。"
+     }
+    ],
+    "tips": [
+     "完形填空先通读全文抓主线：福特造车→降价→流水线，再逐空选择。",
+     "注意while表“虽然”时前后逻辑相反，不要误选成“当……时候”。",
+     "看到it + adj. + to do结构，要识别it是形式宾语，真正宾语在后面。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "best known for",
+     "cn": "因……而最出名",
+     "pos": "phr."
+    },
+    {
+     "en": "set up",
+     "cn": "建立；成立",
+     "pos": "phr."
+    },
+    {
+     "en": "at the time",
+     "cn": "当时",
+     "pos": "phr."
+    },
+    {
+     "en": "the very wealthy",
+     "cn": "非常富有的人",
+     "pos": "phr."
+    },
+    {
+     "en": "afford a vehicle",
+     "cn": "买得起一辆车",
+     "pos": "phr."
+    },
+    {
+     "en": "of any sort",
+     "cn": "任何种类的",
+     "pos": "phr."
+    },
+    {
+     "en": "as simple as possible",
+     "cn": "尽可能简单",
+     "pos": "phr."
+    },
+    {
+     "en": "a lot for ordinary people",
+     "cn": "对普通人来说是一大笔钱",
+     "pos": "phr."
+    },
+    {
+     "en": "incredibly popular",
+     "cn": "非常受欢迎",
+     "pos": "phr."
+    },
+    {
+     "en": "in fact",
+     "cn": "事实上",
+     "pos": "phr."
+    },
+    {
+     "en": "make enough of them",
+     "cn": "生产足够多的它们",
+     "pos": "phr."
+    },
+    {
+     "en": "along a line of people",
+     "cn": "沿着一排人",
+     "pos": "phr."
+    },
+    {
+     "en": "at the end",
+     "cn": "在最后",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "6": {
+   "hash": "0d81f5b2aa053d98",
+   "kind": "开放式完形（每空一词）",
+   "analysis": {
+    "overview": "本文是一篇关于作者参加跑步俱乐部经历的短文，属于PET阅读开放式完形填空材料。文章语言难度适中（B1），主要涉及现在完成时、被动语态、定语从句和状语从句等语法结构。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍作者的新爱好——跑步，以及几个月前加入跑步俱乐部的经历。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说明教练的帮助：改进跑步技巧并提供装备建议，强调好鞋重要但昂贵，建议购买前咨询。"
+     },
+     {
+      "label": "第3段",
+      "cn": "讲述最近一次课程提到几周后的比赛，作者犹豫是否参加，并提到获得跑步计划以提升速度。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Since then, I have already been on lots of longer runs with the group.",
+      "type": "现在完成时+时间状语",
+      "analysis": "主句为'I have been on lots of longer runs'，'Since then'作时间状语，'with the group'为伴随状语。'have been on'表示'参加过'，现在完成时强调从过去到现在的经历。",
+      "cn": "从那以后，我已经和团队一起参加了很多次长跑。"
+     },
+     {
+      "en": "As well as helping us improve our running technique, the coaches also give lots of really useful information about different types of kit.",
+      "type": "介词短语作状语+并列谓语",
+      "analysis": "'As well as helping...'为介词短语作状语，'helping'为动名词；主句主语'the coaches'，谓语'give'，宾语'information'，'about different types of kit'为介词短语作后置定语。",
+      "cn": "除了帮助我们改进跑步技巧，教练们还提供了很多关于不同类型装备的非常有用的信息。"
+     },
+     {
+      "en": "In fact, I was given a running plan last week which should help me get quicker.",
+      "type": "被动语态+定语从句",
+      "analysis": "主句为'I was given a running plan'，一般过去时被动语态；'which should help me get quicker'为定语从句修饰'a running plan'，'help sb. do sth.'结构。",
+      "cn": "事实上，上周我得到了一份跑步计划，它应该能帮助我跑得更快。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "现在完成时",
+      "example": "I have already been on lots of longer runs with the group.",
+      "explain": "表示从过去某一时间开始一直延续到现在的动作或经历，常与'since'、'already'等连用。考生需注意'have/has + 过去分词'的结构。"
+     },
+     {
+      "point": "被动语态",
+      "example": "I was given a running plan last week.",
+      "explain": "当主语是动作的承受者时使用被动语态，结构为'be + 过去分词'。此处'was given'表示'被给予'，强调接受计划这一事实。"
+     },
+     {
+      "point": "定语从句（which引导）",
+      "example": "...a running plan last week which should help me get quicker.",
+      "explain": "'which'引导定语从句修饰前面的名词'a running plan'，在从句中作主语。考生需注意先行词为物时用'which'或'that'。"
+     },
+     {
+      "point": "状语从句（even if引导）",
+      "example": "It will be good experience, even if I come last!",
+      "explain": "'even if'引导让步状语从句，表示'即使'。主句用一般将来时，从句用一般现在时表将来。"
+     }
+    ],
+    "tips": [
+     "注意现在完成时与一般过去时的区别：现在完成时强调对现在的影响或经历，一般过去时强调过去发生的动作。",
+     "被动语态中注意主语与动词的被动关系，以及时态的一致性。",
+     "阅读时关注连接词（如since, as well as, even if）所表达的邏辑关系，有助于理解句意和填空。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "joined a running club",
+     "cn": "加入跑步俱乐部",
+     "pos": "phr."
+    },
+    {
+     "en": "a few months ago",
+     "cn": "几个月前",
+     "pos": "phr."
+    },
+    {
+     "en": "Since then",
+     "cn": "从那以后",
+     "pos": "phr."
+    },
+    {
+     "en": "lots of longer runs",
+     "cn": "很多次长跑",
+     "pos": "phr."
+    },
+    {
+     "en": "As well as",
+     "cn": "除了……之外",
+     "pos": "phr."
+    },
+    {
+     "en": "running technique",
+     "cn": "跑步技巧",
+     "pos": "phr."
+    },
+    {
+     "en": "lots of really useful information",
+     "cn": "很多非常有用的信息",
+     "pos": "phr."
+    },
+    {
+     "en": "different types of kit",
+     "cn": "不同类型的装备",
+     "pos": "phr."
+    },
+    {
+     "en": "cost a lot of money",
+     "cn": "花费很多钱",
+     "pos": "phr."
+    },
+    {
+     "en": "Last session",
+     "cn": "上次课程",
+     "pos": "phr."
+    },
+    {
+     "en": "a big race",
+     "cn": "一场大型比赛",
+     "pos": "phr."
+    },
+    {
+     "en": "whether or not",
+     "cn": "是否",
+     "pos": "phr."
+    },
+    {
+     "en": "plenty of time",
+     "cn": "充足的时间",
+     "pos": "phr."
+    },
+    {
+     "en": "improve my speed",
+     "cn": "提高我的速度",
+     "pos": "phr."
+    },
+    {
+     "en": "In fact",
+     "cn": "事实上",
+     "pos": "phr."
+    },
+    {
+     "en": "a running plan",
+     "cn": "一份跑步计划",
+     "pos": "phr."
+    },
+    {
+     "en": "get quicker",
+     "cn": "变得更快",
+     "pos": "phr."
+    },
+    {
+     "en": "good experience",
+     "cn": "好的经历",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

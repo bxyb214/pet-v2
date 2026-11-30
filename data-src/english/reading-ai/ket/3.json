@@ -1,0 +1,977 @@
+{
+ "schema": 1,
+ "exam": "ket",
+ "test_no": 3,
+ "parts": {
+  "1": {
+   "hash": "33d5392c24353931",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文是KET阅读Part 1的短文本理解材料，包含五则通知/留言（足球训练改期、校园读书节讲座、博物馆参观购票、找围巾、借球拍及代课通知），语言为日常校园生活场景，难度为A2。",
+    "structure": [
+     {
+      "label": "第1则",
+      "cn": "Adam留言告诉John足球训练改到周四。"
+     },
+     {
+      "label": "第2则",
+      "cn": "学校读书节通知：Ralph Sparks谈写作灵感，周四上午9点D31室。"
+     },
+     {
+      "label": "第3则",
+      "cn": "下周五科学博物馆参观，票价4美元，找Goss先生。"
+     },
+     {
+      "label": "第4则",
+      "cn": "Lizzie留言问Jenny是否见到她落在公寓的围巾。"
+     },
+     {
+      "label": "第5则",
+      "cn": "Mike说网球拍坏了，想借Dave的，并问作业难不难。"
+     },
+     {
+      "label": "第6则",
+      "cn": "Gregson先生今天不在，3班9点去7C室和4班一起上地理课。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "You know I said that football practice will be on Wednesday ... Well, it isn't - it's on Thursday.",
+      "type": "宾语从句+转折",
+      "analysis": "主句You know后接省略that的宾语从句I said，said后又接that引导的宾语从句football practice will be on Wednesday；Well后it isn't为省略表达（it isn't on Wednesday），破折号后it's on Thursday补充正确时间。",
+      "cn": "你知道我说过足球训练在周三……嗯，其实不是——是在周四。"
+     },
+     {
+      "en": "Hear how he got ideas for his books, including History of Exploring the New World.",
+      "type": "祈使句+宾语从句+介词短语",
+      "analysis": "祈使句以动词Hear开头，后接how引导的宾语从句how he got ideas for his books；including为介词，引出书名作补充说明。",
+      "cn": "来听听他为自己的书（包括《探索新世界史》）获取灵感的过程。"
+     },
+     {
+      "en": "Tickets are available for $4 (for coach transport to the museum, and for museum entry).",
+      "type": "被动/形容词短语+介词短语",
+      "analysis": "主系表结构Tickets are available，for $4表示价格；括号内两个for短语说明费用用途：coach transport to the museum和museum entry。",
+      "cn": "票价4美元（用于往返博物馆的大巴交通和博物馆门票）。"
+     },
+     {
+      "en": "I think I left my scarf in your flat after the party.",
+      "type": "宾语从句",
+      "analysis": "主句I think后接省略that的宾语从句I left my scarf in your flat after the party，in your flat为地点状语，after the party为时间状语。",
+      "cn": "我想聚会后我把围巾落在你的公寓了。"
+     },
+     {
+      "en": "Can I use yours? I'll give it back in maths tomorrow.",
+      "type": "情态动词疑问句+一般将来时",
+      "analysis": "Can I use yours?为情态动词引导的一般疑问句，yours为名词性物主代词，指your racket；I'll give it back为一般将来时，give back为动宾+副词结构，it指球拍。",
+      "cn": "我可以用你的吗？我明天数学课上还给你。"
+     },
+     {
+      "en": "Class 3, at 9 am, please go and join Class 4 in Room 7 C for geography.",
+      "type": "祈使句+并列谓语+介词短语",
+      "analysis": "祈使句以please go and join开头，go和join为并列谓语；at 9 am为时间状语，in Room 7 C为地点状语，for geography表示目的。",
+      "cn": "3班同学上午9点请到7C室和4班一起上地理课。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "宾语从句（that/省略that）",
+      "example": "I think I left my scarf in your flat.",
+      "explain": "think、say、know等动词后常接that从句，口语中that常省略；从句要用陈述语序。"
+     },
+     {
+      "point": "宾语从句（how引导）",
+      "example": "Hear how he got ideas for his books.",
+      "explain": "how引导的从句作hear的宾语，表示“如何……”，从句用陈述语序。"
+     },
+     {
+      "point": "一般将来时 will",
+      "example": "football practice will be on Wednesday",
+      "explain": "will+动词原形表示将来；be on表示“举行、进行”。"
+     },
+     {
+      "point": "名词性物主代词",
+      "example": "Can I use yours?",
+      "explain": "yours=your racket，避免重复名词；类似的有mine、hers、theirs。"
+     },
+     {
+      "point": "介词for表示用途/价格",
+      "example": "Tickets are available for $4",
+      "explain": "for可表示价格或用途，如for coach transport表示“用于大巴交通”。"
+     },
+     {
+      "point": "祈使句",
+      "example": "please go and join Class 4",
+      "explain": "祈使句以动词原形开头，表示请求或指令；please使语气更礼貌。"
+     },
+     {
+      "point": "现在完成时疑问句",
+      "example": "Have you seen it?",
+      "explain": "have/has+过去分词，询问过去动作对现在的影响；常与already、yet连用。"
+     },
+     {
+      "point": "动宾+副词结构 give back",
+      "example": "I'll give it back in maths tomorrow.",
+      "explain": "代词宾语要放在动词与副词之间：give it back，不能说give back it。"
+     }
+    ],
+    "tips": [
+     "Part 1短文本要快速抓取关键信息：时间、地点、人物、价格、变化（如周三改周四）。",
+     "注意否定与更正表达：it isn't - it's on Thursday，别只看前半句。",
+     "留意代词指代：yours=your racket，it=the racket，another one=another scarf。",
+     "通知类文本常含目的状语for...，读题时注意区分价格与用途。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "football practice",
+     "cn": "足球训练",
+     "pos": "phr."
+    },
+    {
+     "en": "See you there.",
+     "cn": "在那儿见。",
+     "pos": "phr."
+    },
+    {
+     "en": "got ideas for",
+     "cn": "为……获得灵感",
+     "pos": "phr."
+    },
+    {
+     "en": "Science Museum trip",
+     "cn": "科学博物馆参观",
+     "pos": "phr."
+    },
+    {
+     "en": "next Friday",
+     "cn": "下周五",
+     "pos": "phr."
+    },
+    {
+     "en": "coach transport",
+     "cn": "大巴交通",
+     "pos": "phr."
+    },
+    {
+     "en": "museum entry",
+     "cn": "博物馆门票/入场",
+     "pos": "phr."
+    },
+    {
+     "en": "If you're interested",
+     "cn": "如果你感兴趣",
+     "pos": "phr."
+    },
+    {
+     "en": "after the party",
+     "cn": "聚会之后",
+     "pos": "phr."
+    },
+    {
+     "en": "buy another one",
+     "cn": "再买一个",
+     "pos": "phr."
+    },
+    {
+     "en": "tennis racket",
+     "cn": "网球拍",
+     "pos": "phr."
+    },
+    {
+     "en": "give it back",
+     "cn": "把它还回去",
+     "pos": "phr."
+    },
+    {
+     "en": "in maths",
+     "cn": "在数学课上",
+     "pos": "phr."
+    },
+    {
+     "en": "By the way",
+     "cn": "顺便说一下",
+     "pos": "phr."
+    },
+    {
+     "en": "is away",
+     "cn": "不在（外出）",
+     "pos": "phr."
+    },
+    {
+     "en": "at 9 am",
+     "cn": "上午9点",
+     "pos": "phr."
+    },
+    {
+     "en": "join Class 4",
+     "cn": "加入4班",
+     "pos": "phr."
+    },
+    {
+     "en": "be back",
+     "cn": "回来",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "b87d1bcbd100f9b7",
+   "kind": "匹配",
+   "analysis": {
+    "overview": "本文介绍三位青少年体育明星（游泳、网球、体操）的成就与经历，属于KET匹配题阅读材料，整体为一般过去时和一般现在时混合的人物介绍，难度A2。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍尼泊尔游泳运动员Gaurika Singh参加2016奥运会及在英国训练的情况。"
+     },
+     {
+      "label": "第2段",
+      "cn": "介绍美国网球运动员Tracy Austin少年成名、成为职业选手并赚到百万美元的经历。"
+     },
+     {
+      "label": "第3段",
+      "cn": "介绍罗马尼亚体操运动员Nadia Comaneci在1976奥运会上获得满分并推动体操运动发展。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Gaurika is from Nepal, and she was the only under-14-year-old to take part in the 2016 Olympics in Rio de Janeiro.",
+      "type": "并列句+不定式作定语",
+      "analysis": "主句1：Gaurika is from Nepal（主系表）；and连接主句2：she was the only under-14-year-old（主系表），to take part in...为不定式作后置定语修饰under-14-year-old。",
+      "cn": "Gaurika来自尼泊尔，她是2016年里约奥运会唯一一位14岁以下的参赛者。"
+     },
+     {
+      "en": "She swam the 100 metres backstroke for Nepal.",
+      "type": "简单句",
+      "analysis": "主语She，谓语swam（过去式），宾语the 100 metres backstroke，for Nepal为介词短语作状语。",
+      "cn": "她代表尼泊尔参加了100米仰泳比赛。"
+     },
+     {
+      "en": "Home for Gaurika these days is in the UK, and she trains at the Copthall Swimming Club, where the coaches have trained other world-class swimmers.",
+      "type": "并列句+非限制性定语从句",
+      "analysis": "主句1：Home...is in the UK（主系表）；and连接主句2：she trains at the Copthall Swimming Club（主谓+地点状语）；where引导非限制性定语从句修饰Club，从句为现在完成时the coaches have trained other world-class swimmers。",
+      "cn": "如今Gaurika的家在英国，她在Copthall游泳俱乐部训练，那里的教练培养过其他世界级游泳选手。"
+     },
+     {
+      "en": "When Tracy Austin was given a car as a prize in a tennis competition in Stuttgart, Germany, she was 15 and still too young to drive, but she was already a professional tennis player.",
+      "type": "时间状语从句+并列句",
+      "analysis": "When引导时间状语从句，从句为被动语态was given a car；主句为she was 15 and still too young to drive（主系表，too...to结构）；but连接并列分句she was already a professional tennis player。",
+      "cn": "当Tracy Austin在德国斯图加特的一场网球比赛中获得一辆汽车作为奖品时，她15岁，还太小不能开车，但她已经是一名职业网球选手了。"
+     },
+     {
+      "en": "Then, at the age of 17, the American became the youngest ever sports person to earn a million dollars.",
+      "type": "简单句+不定式作定语",
+      "analysis": "主语the American，谓语became，表语the youngest ever sports person，to earn a million dollars为不定式作后置定语。",
+      "cn": "然后，在17岁时，这位美国人成为有史以来最年轻的赚到一百万美元的运动员。"
+     },
+     {
+      "en": "She did so well that she helped large numbers of people become interested in gymnastics.",
+      "type": "so...that结果状语从句",
+      "analysis": "主句She did so well；that引导结果状语从句she helped large numbers of people (to) become interested in gymnastics，help后接宾语+不带to的不定式。",
+      "cn": "她表现得太出色了，以至于帮助许多人开始对体操产生兴趣。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "She swam the 100 metres backstroke for Nepal.",
+      "explain": "描述过去发生的动作或经历，KET人物介绍中常用。"
+     },
+     {
+      "point": "被动语态（一般过去时）",
+      "example": "When Tracy Austin was given a car as a prize...",
+      "explain": "was/were+过去分词，强调动作的承受者，此处说明奖品被给予。"
+     },
+     {
+      "point": "非限制性定语从句（where）",
+      "example": "...at the Copthall Swimming Club, where the coaches have trained other world-class swimmers.",
+      "explain": "where指代地点，引导定语从句补充说明俱乐部的情况，前面常有逗号。"
+     },
+     {
+      "point": "不定式作后置定语",
+      "example": "the only under-14-year-old to take part in the 2016 Olympics",
+      "explain": "to do放在名词后修饰该名词，说明其具体内容或动作。"
+     },
+     {
+      "point": "too...to结构",
+      "example": "she was 15 and still too young to drive",
+      "explain": "too+形容词+to do表示“太……而不能……”，是KET常见搭配。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "the coaches have trained other world-class swimmers",
+      "explain": "have/has+过去分词，表示过去动作对现在的影响或经历。"
+     },
+     {
+      "point": "so...that结果状语从句",
+      "example": "She did so well that she helped large numbers of people become interested in gymnastics.",
+      "explain": "so+形容词/副词+that从句，表示“如此……以至于……”。"
+     },
+     {
+      "point": "help sb (to) do sth",
+      "example": "she helped large numbers of people become interested in gymnastics",
+      "explain": "help后接宾语和动词原形（可带to），表示“帮助某人做某事”。"
+     }
+    ],
+    "tips": [
+     "注意文中三个人物的国籍、项目和年龄等细节，匹配题常考这些信息。",
+     "注意时间表达：at the age of 17、in 1976、these days等，帮助定位信息。",
+     "too...to和so...that是常见易混结构，注意区分含义。",
+     "阅读时关注被动语态和定语从句，它们常包含关键信息。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "take part in",
+     "cn": "参加",
+     "pos": "phr."
+    },
+    {
+     "en": "the 2016 Olympics",
+     "cn": "2016年奥运会",
+     "pos": "phr."
+    },
+    {
+     "en": "in Rio de Janeiro",
+     "cn": "在里约热内卢",
+     "pos": "phr."
+    },
+    {
+     "en": "these days",
+     "cn": "如今；现在",
+     "pos": "phr."
+    },
+    {
+     "en": "at the Copthall Swimming Club",
+     "cn": "在Copthall游泳俱乐部",
+     "pos": "phr."
+    },
+    {
+     "en": "world-class swimmers",
+     "cn": "世界级游泳选手",
+     "pos": "phr."
+    },
+    {
+     "en": "around the world",
+     "cn": "世界各地",
+     "pos": "phr."
+    },
+    {
+     "en": "a tennis competition",
+     "cn": "网球比赛",
+     "pos": "phr."
+    },
+    {
+     "en": "too young to drive",
+     "cn": "太小不能开车",
+     "pos": "phr."
+    },
+    {
+     "en": "a professional tennis player",
+     "cn": "职业网球选手",
+     "pos": "phr."
+    },
+    {
+     "en": "at the age of 17",
+     "cn": "在17岁时",
+     "pos": "phr."
+    },
+    {
+     "en": "the youngest ever sports person",
+     "cn": "有史以来最年轻的运动员",
+     "pos": "phr."
+    },
+    {
+     "en": "earn a million dollars",
+     "cn": "赚一百万美元",
+     "pos": "phr."
+    },
+    {
+     "en": "before long",
+     "cn": "不久以后",
+     "pos": "phr."
+    },
+    {
+     "en": "the world's number one player",
+     "cn": "世界排名第一的选手",
+     "pos": "phr."
+    },
+    {
+     "en": "talking about tennis matches",
+     "cn": "谈论网球比赛",
+     "pos": "phr."
+    },
+    {
+     "en": "major competitions",
+     "cn": "重大比赛",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "914f7908e824c0e0",
+   "kind": "长篇阅读",
+   "analysis": {
+    "overview": "本文介绍年轻女孩Isabella Rose Taylor从小学习设计服装、把兴趣发展成事业并兼顾学业的故事，属于A2长篇阅读人物介绍类文章，整体难度中等。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "引出话题：很多人年少时擅长某事并知道未来职业方向，但并非人人都会开公司，Isabella却做到了。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说明她八岁开始设计服装，当时爱画画，常用红蓝黄三色帮助构思新衣服。"
+     },
+     {
+      "label": "第3段",
+      "cn": "讲述她起初只为乐趣做衣服，因设计受欢迎而网上售卖，如今有生意、参加时装秀，并在家里办公和制作衣服。"
+     },
+     {
+      "label": "第4段",
+      "cn": "介绍她完成学业、获得大学学位，网上有众多粉丝，已有人为她工作，并深知时尚界成功所需。"
+     },
+     {
+      "label": "第5段",
+      "cn": "引用她的话：既能追梦又能做青少年，觉得自己很幸运。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "But not everyone opens their own company.",
+      "type": "部分否定句",
+      "analysis": "But连接转折；not everyone是部分否定，意为“并非每个人都”，不是“每个人都不”；opens为一般现在时第三人称单数，their own company作宾语。",
+      "cn": "但并不是每个人都会开自己的公司。"
+     },
+     {
+      "en": "She used a lot of reds, blues and yellows, and these colours helped her to think of new clothes which she could make.",
+      "type": "并列句+定语从句",
+      "analysis": "前半句主谓宾She used a lot of reds, blues and yellows；and连接后半句these colours helped her to think of new clothes；which she could make是定语从句修饰new clothes，which作make的宾语。help sb to do sth为固定结构。",
+      "cn": "她用了很多红色、蓝色和黄色，这些颜色帮助她构思出自己能做的新衣服。"
+     },
+     {
+      "en": "She runs her business from the family home, where she has made one room into an office, and another into a studio where the clothes are made.",
+      "type": "定语从句（嵌套）",
+      "analysis": "主句She runs her business from the family home；where引导非限制性定语从句修饰the family home；make one room into an office意为“把一个房间改成办公室”；and another into a studio为省略结构（made another into a studio）；第二个where引导定语从句修饰a studio，the clothes are made为被动语态。",
+      "cn": "她在家里经营生意，把一间房改成办公室，把另一间改成制作衣服的工作室。"
+     },
+     {
+      "en": "She's intelligent, and she has thousands of followers online who love her stuff.",
+      "type": "并列句+定语从句",
+      "analysis": "She's intelligent为主系表结构；and连接she has thousands of followers online；who love her stuff为定语从句修饰followers，who作主语。thousands of表示“成千上万的”。",
+      "cn": "她很聪明，网上有成千上万喜欢她作品的粉丝。"
+     },
+     {
+      "en": "It's brilliant that she already has people who work for her.",
+      "type": "主语从句+定语从句",
+      "analysis": "It为形式主语，that she already has people为真正主语从句；who work for her为定语从句修饰people，who作主语；work for sb意为“为某人工作”。",
+      "cn": "她已经有人为她工作，这真是太棒了。"
+     },
+     {
+      "en": "The way I see it is I get to follow my dream and be a teenager at the same time.",
+      "type": "表语从句+省略关系词",
+      "analysis": "The way I see it中省略了关系词that/in which，意为“在我看来”；is后接表语从句I get to follow my dream and be a teenager at the same time，省略了that；get to do sth意为“得以做某事”；at the same time意为“同时”。",
+      "cn": "在我看来，我既能追逐梦想，又能同时做个青少年。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时与一般过去时",
+      "example": "She started designing clothes when she was eight years old. / Now she has a business.",
+      "explain": "描述过去经历用一般过去时（started, was, used, liked）；描述现在状态用一般现在时（has, runs, knows）。考生要注意时间词判断时态。"
+     },
+     {
+      "point": "定语从句（who/which/where）",
+      "example": "new clothes which she could make / followers online who love her stuff / a studio where the clothes are made",
+      "explain": "which指物，who指人，where指地点，在从句中作相应成分。KET阶段要能识别从句修饰哪个名词。"
+     },
+     {
+      "point": "被动语态",
+      "example": "where the clothes are made",
+      "explain": "be + 过去分词表示被动，衣服是“被制作”的。注意主语与动词的关系判断主动还是被动。"
+     },
+     {
+      "point": "形式主语It",
+      "example": "It's brilliant that she already has people who work for her.",
+      "explain": "It作形式主语，真正主语是that从句，避免主语过长。常见句型It is + adj. + that..."
+     },
+     {
+      "point": "部分否定",
+      "example": "But not everyone opens their own company.",
+      "explain": "not everyone = 并非每个人都，表示部分否定；不要理解成“每个人都不”。类似还有not all。"
+     },
+     {
+      "point": "省略结构",
+      "example": "and another into a studio",
+      "explain": "并列句中重复的动词made被省略，完整为made another into a studio。阅读时可根据前文补全意思。"
+     },
+     {
+      "point": "固定搭配 help sb to do sth",
+      "example": "these colours helped her to think of new clothes",
+      "explain": "help sb (to) do sth意为“帮助某人做某事”，to可省略。think of意为“想出、构思”。"
+     },
+     {
+      "point": "get to do sth",
+      "example": "I get to follow my dream",
+      "explain": "get to do sth表示“有机会/得以做某事”，口语中常见，表达一种幸运或机会。"
+     }
+    ],
+    "tips": [
+     "注意not everyone是部分否定，别误读成“每个人都不”。",
+     "遇到where/who/which引导的从句，先找先行词（被修饰的名词），再理解从句意思。",
+     "make one room into an office中make...into...意为“把……改成……”，是常见搭配。",
+     "阅读人物介绍类文章时，注意时间线：过去（八岁开始）→现在（做生意、有粉丝）→将来（相信她会成功）。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "become good at",
+     "cn": "擅长",
+     "pos": "phr."
+    },
+    {
+     "en": "a lot of",
+     "cn": "许多",
+     "pos": "phr."
+    },
+    {
+     "en": "at the time",
+     "cn": "当时",
+     "pos": "phr."
+    },
+    {
+     "en": "think of",
+     "cn": "想出；构思",
+     "pos": "phr."
+    },
+    {
+     "en": "for fun",
+     "cn": "为了乐趣",
+     "pos": "phr."
+    },
+    {
+     "en": "fashion shows",
+     "cn": "时装秀",
+     "pos": "phr."
+    },
+    {
+     "en": "finish school",
+     "cn": "完成学业",
+     "pos": "phr."
+    },
+    {
+     "en": "get a college degree",
+     "cn": "获得大学学位",
+     "pos": "phr."
+    },
+    {
+     "en": "thousands of followers",
+     "cn": "成千上万的粉丝",
+     "pos": "phr."
+    },
+    {
+     "en": "work for her",
+     "cn": "为她工作",
+     "pos": "phr."
+    },
+    {
+     "en": "above all",
+     "cn": "最重要的是",
+     "pos": "phr."
+    },
+    {
+     "en": "succeed in",
+     "cn": "在……方面成功",
+     "pos": "phr."
+    },
+    {
+     "en": "at the same time",
+     "cn": "同时",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "5f80d10360ad0df4",
+   "kind": "完形填空",
+   "analysis": {
+    "overview": "这是一篇关于苏格兰小岛学生Jordan Basford每天乘渡轮上学的短文，语言难度为A2，句子以一般现在时为主，含少量原因状语从句和不定式结构。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍大多数学生步行或坐车上学，但Jordan情况不同，他住在Egilsay岛。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说明岛上学校因没有其他学生而关闭，最近的学校在海对岸的Rousay。"
+     },
+     {
+      "label": "第3段",
+      "cn": "说明家里有船但太小，坏天气需要更大的船，所以Jordan每天乘渡轮上学。"
+     },
+     {
+      "label": "第4段",
+      "cn": "说明他通常回家，但有时打电话说在朋友家过夜，并表示不介意长途上学。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Most pupils go to school each day on foot or by car, but Jordan Basford is different.",
+      "type": "并列句",
+      "analysis": "Most pupils为主语，go为谓语，to school each day on foot or by car为状语；but连接第二个分句，Jordan Basford为主语，is为系动词，different为表语。",
+      "cn": "大多数学生每天步行或坐车上学，但Jordan Basford不一样。"
+     },
+     {
+      "en": "There, the school had to close because there weren't any other pupils.",
+      "type": "原因状语从句",
+      "analysis": "the school为主语，had to close为谓语；because引导原因状语从句，there weren't any other pupils为there be句型否定式。",
+      "cn": "在那里，学校不得不关闭，因为没有任何其他学生了。"
+     },
+     {
+      "en": "His family have a boat, but it is small, and they can only use it in good weather.",
+      "type": "并列句",
+      "analysis": "三个分句由but和and连接；His family have a boat为主谓宾；it is small为主系表；they can only use it in good weather为主谓宾加状语。",
+      "cn": "他家有一条船，但船很小，他们只能在好天气使用。"
+     },
+     {
+      "en": "So every day, Jordan has to catch the ferry across the sea to go to school.",
+      "type": "简单句（含不定式）",
+      "analysis": "Jordan为主语，has to catch为谓语，the ferry为宾语；across the sea和to go to school为状语，to go为不定式表目的。",
+      "cn": "所以每天Jordan必须乘渡轮过海去上学。"
+     },
+     {
+      "en": "He usually comes back home afterwards, but sometimes he phones home to say that he's staying the night at a friend's house instead.",
+      "type": "并列句含宾语从句",
+      "analysis": "He为主语，comes back为谓语；but连接第二分句，he为主语，phones为谓语，home为宾语；to say that...为不定式作目的状语，that引导宾语从句，he's staying为谓语。",
+      "cn": "他通常之后回家，但有时他打电话回家说他在朋友家过夜。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时",
+      "example": "Most pupils go to school each day on foot or by car.",
+      "explain": "表示经常性、习惯性的动作，主语为复数时动词用原形。"
+     },
+     {
+      "point": "have to / has to 表示必须",
+      "example": "Jordan has to catch the ferry across the sea to go to school.",
+      "explain": "表示客观需要“不得不”，第三人称单数用has to，后接动词原形。"
+     },
+     {
+      "point": "there be 句型",
+      "example": "there weren't any other pupils",
+      "explain": "表示“有/没有”，否定形式在be后加not，any用于否定句。"
+     },
+     {
+      "point": "because 引导原因状语从句",
+      "example": "the school had to close because there weren't any other pupils",
+      "explain": "because后接完整句子，说明主句动作的原因。"
+     },
+     {
+      "point": "不定式表目的",
+      "example": "to go to school",
+      "explain": "to + 动词原形可表示目的，意为“为了……”。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "he phones home to say that he's staying the night at a friend's house",
+      "explain": "that引导宾语从句，从句用陈述语序，that可省略。"
+     },
+     {
+      "point": "情态动词can",
+      "example": "they can only use it in good weather",
+      "explain": "can表示能力或允许，后接动词原形，only放在can之后。"
+     }
+    ],
+    "tips": [
+     "注意区分on foot（步行）和by car（坐车）等交通方式表达。",
+     "have to表示客观必须，注意第三人称单数形式has to。",
+     "because引导原因从句，后面必须接完整句子，不能只接名词。",
+     "阅读时注意but、so等连接词，它们帮助理解句子之间的转折和因果关系。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "go to school",
+     "cn": "去上学",
+     "pos": "phr."
+    },
+    {
+     "en": "on foot",
+     "cn": "步行",
+     "pos": "phr."
+    },
+    {
+     "en": "by car",
+     "cn": "坐车",
+     "pos": "phr."
+    },
+    {
+     "en": "each day",
+     "cn": "每天",
+     "pos": "phr."
+    },
+    {
+     "en": "had to close",
+     "cn": "不得不关闭",
+     "pos": "phr."
+    },
+    {
+     "en": "any other",
+     "cn": "任何其他的",
+     "pos": "phr."
+    },
+    {
+     "en": "across the sea",
+     "cn": "过海；在海对岸",
+     "pos": "phr."
+    },
+    {
+     "en": "in good weather",
+     "cn": "在好天气里",
+     "pos": "phr."
+    },
+    {
+     "en": "in bad weather",
+     "cn": "在坏天气里",
+     "pos": "phr."
+    },
+    {
+     "en": "every day",
+     "cn": "每天",
+     "pos": "phr."
+    },
+    {
+     "en": "has to",
+     "cn": "不得不",
+     "pos": "phr."
+    },
+    {
+     "en": "at a friend's house",
+     "cn": "在朋友家",
+     "pos": "phr."
+    },
+    {
+     "en": "a long way",
+     "cn": "很远的路",
+     "pos": "phr."
+    },
+    {
+     "en": "don't mind",
+     "cn": "不介意",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "3d0498b14724326d",
+   "kind": "开放式完形",
+   "analysis": {
+    "overview": "这是一封Jake写给朋友们的度假明信片，介绍酒店美食和活动，并表达想再来的愿望。语言为A2日常表达，整体难度较低，但含少量从句和非谓语结构。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "问候并总述这是最棒的假期，称赞地点美丽。"
+     },
+     {
+      "label": "第2段",
+      "cn": "介绍酒店餐饮，早餐可随意吃，常吃酸奶加水果。"
+     },
+     {
+      "label": "第3段",
+      "cn": "说明家人都各有活动可做，大家都很享受。"
+     },
+     {
+      "label": "第4段",
+      "cn": "说明明天将第一次尝试风帆冲浪，既兴奋又有点紧张。"
+     },
+     {
+      "label": "第5段",
+      "cn": "表达非常喜欢这里，希望明年再来，并道别。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "This is best holiday ever!",
+      "type": "省略冠词的固定表达",
+      "analysis": "主系表结构：This（主语）+ is（系动词）+ best holiday ever（表语）。best前省略the，ever加强语气，表示“有史以来最……”。",
+      "cn": "这是有史以来最棒的假期！"
+     },
+     {
+      "en": "The meals in the hotel are fantastic.",
+      "type": "介词短语作后置定语",
+      "analysis": "主语The meals + 后置定语in the hotel + 系动词are + 表语fantastic。in the hotel修饰meals，说明是哪里的餐食。",
+      "cn": "酒店里的饭菜棒极了。"
+     },
+     {
+      "en": "For breakfast, you can have as much as you want.",
+      "type": "as...as比较结构",
+      "analysis": "For breakfast为状语；主语you + 情态动词can + 动词have + 宾语as much as you want。as much as you want表示“想吃多少就吃多少”。",
+      "cn": "早餐你想吃多少就吃多少。"
+     },
+     {
+      "en": "There's lots for everyone in my family to do, so we're all enjoying it.",
+      "type": "There be句型+不定式+so连接并列句",
+      "analysis": "前半句There's lots for everyone in my family to do为There be句型，to do作定语修饰lots；so连接结果分句we're all enjoying it，用现在进行时表当前状态。",
+      "cn": "我家里每个人都有很多事可做，所以我们都很享受。"
+     },
+     {
+      "en": "Tomorrow I'm going to try windsurfing for the first time.",
+      "type": "be going to表将来+动名词作宾语",
+      "analysis": "Tomorrow为时间状语；主语I + be going to + 动词try + 动名词windsurfing作宾语 + for the first time作状语。",
+      "cn": "明天我将第一次尝试风帆冲浪。"
+     },
+     {
+      "en": "I'm really excited because I have never done it before, but dad says it's easy.",
+      "type": "原因状语从句+宾语从句+并列句",
+      "analysis": "主句I'm really excited；because引导原因状语从句I have never done it before（现在完成时表经历）；but连接并列分句dad says (that) it's easy，其中it's easy为宾语从句。",
+      "cn": "我真的很兴奋，因为我以前从没做过，但爸爸说这很简单。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "形容词最高级",
+      "example": "best holiday ever",
+      "explain": "best是good的最高级，表示“最好的”；ever加强语气，意为“有史以来”。口语中最高级前常省略the。"
+     },
+     {
+      "point": "as...as结构",
+      "example": "as much as you want",
+      "explain": "as + 形容词/副词 + as表示“和……一样”，此处as much as you want意为“想要多少就多少”。"
+     },
+     {
+      "point": "There be句型",
+      "example": "There's lots for everyone in my family to do",
+      "explain": "There be表示“有”，be动词与后面名词一致；此处lots为复数概念，口语中常用There's。"
+     },
+     {
+      "point": "be going to表将来",
+      "example": "I'm going to try windsurfing",
+      "explain": "be going to + 动词原形表示计划或打算要做的事，常与将来时间状语连用。"
+     },
+     {
+      "point": "现在完成时表经历",
+      "example": "I have never done it before",
+      "explain": "have/has + 过去分词表示到目前为止的经历；never表示“从未”，before常放句末。"
+     },
+     {
+      "point": "动名词作宾语",
+      "example": "try windsurfing",
+      "explain": "动词后接另一动词时，常用动名词形式作宾语，如try/enjoy/like + doing。"
+     },
+     {
+      "point": "原因状语从句",
+      "example": "because I have never done it before",
+      "explain": "because引导原因状语从句，说明主句动作或情绪的原因，不能与so同时使用。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "dad says it's easy",
+      "explain": "say后接that引导的宾语从句，口语中that常省略；从句用陈述语序。"
+     }
+    ],
+    "tips": [
+     "注意最高级前冠词的省略现象，口语中best holiday ever很常见。",
+     "as much as you want是固定表达，注意much修饰不可数概念，不要换成many。",
+     "because和so不能在同一句中同时使用，中文习惯“因为……所以……”但英文只用一个。",
+     "现在完成时have never done常与before连用，表示“以前从未做过”。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "best holiday ever",
+     "cn": "有史以来最棒的假期",
+     "pos": "phr."
+    },
+    {
+     "en": "such a beautiful place",
+     "cn": "如此美丽的地方",
+     "pos": "phr."
+    },
+    {
+     "en": "in the hotel",
+     "cn": "在酒店里",
+     "pos": "phr."
+    },
+    {
+     "en": "For breakfast",
+     "cn": "至于早餐",
+     "pos": "phr."
+    },
+    {
+     "en": "as much as you want",
+     "cn": "想要多少就多少",
+     "pos": "phr."
+    },
+    {
+     "en": "lots of fruit",
+     "cn": "许多水果",
+     "pos": "phr."
+    },
+    {
+     "en": "in my family",
+     "cn": "在我家里",
+     "pos": "phr."
+    },
+    {
+     "en": "enjoying it",
+     "cn": "享受它",
+     "pos": "phr."
+    },
+    {
+     "en": "for the first time",
+     "cn": "第一次",
+     "pos": "phr."
+    },
+    {
+     "en": "really excited",
+     "cn": "真的很兴奋",
+     "pos": "phr."
+    },
+    {
+     "en": "have never done it before",
+     "cn": "以前从未做过",
+     "pos": "phr."
+    },
+    {
+     "en": "In fact",
+     "cn": "事实上",
+     "pos": "phr."
+    },
+    {
+     "en": "come back",
+     "cn": "回来",
+     "pos": "phr."
+    },
+    {
+     "en": "next year",
+     "cn": "明年",
+     "pos": "phr."
+    },
+    {
+     "en": "See you soon",
+     "cn": "很快见",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

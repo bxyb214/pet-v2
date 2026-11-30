@@ -1,0 +1,1173 @@
+{
+ "schema": 1,
+ "exam": "pet",
+ "test_no": 204,
+ "parts": {
+  "1": {
+   "hash": "529b0abe43e77ffb",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文由五则校园短通知/留言组成，涉及约见、着装规定、志愿者招募、二手自行车出售和乐团排练通知，整体为B1基础难度，句子短但含被动语态、定语从句和条件句。",
+    "structure": [
+     {
+      "label": "第1则",
+      "cn": "Kira留言：在校外食堂等了Julia 20分钟，催她快来，否则没午饭了。"
+     },
+     {
+      "label": "第2则",
+      "cn": "学校告示：教室内不得穿运动鞋，运动课后须换回普通鞋再回教室。"
+     },
+     {
+      "label": "第3则",
+      "cn": "招募学生志愿者：每周1-4小时帮助学习有困难的同学，联系秘书。"
+     },
+     {
+      "label": "第4则",
+      "cn": "出售二手山地车：车况好，联系邮箱索取照片。"
+     },
+     {
+      "label": "第5则",
+      "cn": "乐团排练本周开始，如有换教室或取消会在学校网站通知，请常查看。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "I've waited for you outside the school canteen for 20 minutes-where are you?",
+      "type": "现在完成时+并列句",
+      "analysis": "主句为I've waited for you，outside the school canteen为地点状语，for 20 minutes为时间状语；破折号后where are you为并列疑问句。",
+      "cn": "我在学校食堂外面等了你20分钟——你在哪儿？"
+     },
+     {
+      "en": "Trainers must not be worn in classrooms.",
+      "type": "情态动词被动语态",
+      "analysis": "主语Trainers，情态动词must not + be + 过去分词worn构成被动，in classrooms为地点状语。",
+      "cn": "教室内不得穿运动鞋。"
+     },
+     {
+      "en": "Please remove them and change back into normal shoes after sports lessons before you go back to your classroom.",
+      "type": "祈使句+时间状语从句",
+      "analysis": "两个祈使动词remove和change back into并列；after sports lessons为时间状语，before you go back to your classroom为时间状语从句。",
+      "cn": "请把它们脱掉，运动课后换回普通鞋，再回教室。"
+     },
+     {
+      "en": "Volunteers needed to work with other students for between one and four hours per week on course work they're finding difficult.",
+      "type": "过去分词短语作定语+省略关系词的定语从句",
+      "analysis": "needed to work...为过去分词短语修饰Volunteers；for between one and four hours per week为时间状语；on course work为状语；they're finding difficult为省略that/which的定语从句修饰course work。",
+      "cn": "招募志愿者，每周用1到4小时帮助其他同学完成他们觉得困难的课程作业。"
+     },
+     {
+      "en": "If you're willing to help, contact the school secretary.",
+      "type": "条件状语从句+祈使句",
+      "analysis": "If引导条件状语从句，主句为祈使句contact the school secretary。",
+      "cn": "如果你愿意帮忙，请联系学校秘书。"
+     },
+     {
+      "en": "If we have to move rooms or cancel any of the sessions, we will let you know on the school website-so please check it regularly.",
+      "type": "条件状语从句+宾语从句",
+      "analysis": "If引导条件状语从句，含have to move or cancel并列；主句we will let you know on the school website；so后为祈使句check it regularly。",
+      "cn": "如果我们必须换教室或取消任何场次，会在学校网站上通知你们——所以请经常查看。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "现在完成时",
+      "example": "I've waited for you ... for 20 minutes",
+      "explain": "have/has+过去分词，表示动作从过去持续到现在，常与for+时间段连用。"
+     },
+     {
+      "point": "情态动词的被动语态",
+      "example": "Trainers must not be worn in classrooms.",
+      "explain": "must not be+过去分词表示“禁止被……”，注意be不能省略。"
+     },
+     {
+      "point": "祈使句",
+      "example": "Please remove them and change back into normal shoes.",
+      "explain": "用动词原形开头表示命令、请求或建议，多个动作可用and并列。"
+     },
+     {
+      "point": "过去分词作后置定语",
+      "example": "Volunteers needed to work with other students",
+      "explain": "过去分词短语放在名词后，相当于定语从句，表示被动或动作。"
+     },
+     {
+      "point": "省略关系词的定语从句",
+      "example": "course work they're finding difficult",
+      "explain": "先行词course work后省略了that/which，从句中they作主语。"
+     },
+     {
+      "point": "条件状语从句",
+      "example": "If you're willing to help, contact the school secretary.",
+      "explain": "if引导条件，主句可用祈使句；遵循“主将从现”原则。"
+     },
+     {
+      "point": "时间状语从句",
+      "example": "before you go back to your classroom",
+      "explain": "before/after引导时间从句，从句用一般现在时表示将来。"
+     },
+     {
+      "point": "let sb know",
+      "example": "we will let you know on the school website",
+      "explain": "let+宾语+动词原形，know后接通知内容，是常见通知用语。"
+     }
+    ],
+    "tips": [
+     "注意通知类文本中的被动语态和祈使句，它们常表达规定与要求。",
+     "must not表示“禁止”，不要与don't have to（不必）混淆。",
+     "阅读时先抓每则通知的目的（约人、规定、招募、出售、通知），再找细节。",
+     "条件句If...中，主句常用祈使句或will结构，注意主将从现。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "outside the school canteen",
+     "cn": "在学校食堂外面",
+     "pos": "phr."
+    },
+    {
+     "en": "stop serving food",
+     "cn": "停止供应食物",
+     "pos": "phr."
+    },
+    {
+     "en": "make sure",
+     "cn": "确保",
+     "pos": "phr."
+    },
+    {
+     "en": "must not be worn",
+     "cn": "不得被穿",
+     "pos": "phr."
+    },
+    {
+     "en": "change back into",
+     "cn": "换回",
+     "pos": "phr."
+    },
+    {
+     "en": "normal shoes",
+     "cn": "普通鞋",
+     "pos": "phr."
+    },
+    {
+     "en": "after sports lessons",
+     "cn": "体育课后",
+     "pos": "phr."
+    },
+    {
+     "en": "student volunteers",
+     "cn": "学生志愿者",
+     "pos": "phr."
+    },
+    {
+     "en": "work with other students",
+     "cn": "和其他学生一起工作/合作",
+     "pos": "phr."
+    },
+    {
+     "en": "per week",
+     "cn": "每周",
+     "pos": "phr."
+    },
+    {
+     "en": "course work",
+     "cn": "课程作业",
+     "pos": "phr."
+    },
+    {
+     "en": "contact the school secretary",
+     "cn": "联系学校秘书",
+     "pos": "phr."
+    },
+    {
+     "en": "excellent condition",
+     "cn": "极好的状况",
+     "pos": "phr."
+    },
+    {
+     "en": "move rooms",
+     "cn": "换教室",
+     "pos": "phr."
+    },
+    {
+     "en": "let you know",
+     "cn": "通知你们",
+     "pos": "phr."
+    },
+    {
+     "en": "check it regularly",
+     "cn": "经常查看",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "96cb67de0f2c18c7",
+   "kind": "信息匹配",
+   "analysis": {
+    "overview": "本文是一篇PET阅读Part信息匹配题，包含8个冰淇淋工厂/农场的介绍，每个介绍都涉及参观活动、特色产品和历史背景。文章为B1难度，句子结构以简单句和并列句为主，穿插定语从句、非谓语动词和被动语态，词汇涉及旅游、食品和生产等话题。",
+    "structure": [
+     {
+      "label": "第1段（A）",
+      "cn": "Frida农场：以优质冰淇淋和自制蛋糕闻名，游客可亲手制作冰淇淋，适合生日活动，有室内游乐场。"
+     },
+     {
+      "label": "第2段（B）",
+      "cn": "Henry's：沿用50年传统方法制作一流冰淇淋和庆典蛋糕，位于古老农舍，有历史事件背景，可参观奶牛并了解环保计划。"
+     },
+     {
+      "label": "第3段（C）",
+      "cn": "Denton's：自1900年起制作冰淇淋，参观包括创业和发展讲座，商店有礼品，咖啡馆有奇特口味如豌豆和蓝纹奶酪。"
+     },
+     {
+      "label": "第4段（D）",
+      "cn": "Horley's：百年来制作方法不变，游客可帮忙烤蛋糕、录制DVD广告，参观18世纪农舍并接触奶牛。"
+     },
+     {
+      "label": "第5段（E）",
+      "cn": "Carswell's：有大花园和儿童动物角，工厂可品尝多种口味，商店有纪念品和免费冰淇淋。"
+     },
+     {
+      "label": "第6段（F）",
+      "cn": "Giulio's：以美丽花园和儿童活动闻名，可观看冰淇淋制作全过程，庆典可定制冰淇淋蛋糕。"
+     },
+     {
+      "label": "第7段（G）",
+      "cn": "Vascombe's：百年历史，可观看从照顾动物到生产冰淇淋的全过程，品尝蛋糕冰淇淋并获赠T恤。"
+     },
+     {
+      "label": "第8段（H）",
+      "cn": "Jacobson's：位于旧棉纺厂，完全风力发电，获回收奖，可参观实验室并尝试自制冰淇淋。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Have a go at making ice cream yourself, adding whatever you fancy, from chocolate to vegetables!",
+      "type": "祈使句+非谓语动词",
+      "analysis": "主句为祈使句Have a go at making ice cream yourself；adding...为现在分词作伴随状语；whatever you fancy为宾语从句作adding的宾语；from...to...为介词短语举例。",
+      "cn": "亲自尝试制作冰淇淋吧，加入任何你喜欢的东西，从巧克力到蔬菜都可以！"
+     },
+     {
+      "en": "Based in an old country farm house, the building was the site of several interesting historical events.",
+      "type": "过去分词作状语",
+      "analysis": "Based in...为过去分词短语作状语，逻辑主语为the building；主句为主系表结构the building was the site of...。",
+      "cn": "这座建筑位于一座古老的乡村农舍中，曾是几件有趣历史事件的发生地。"
+     },
+     {
+      "en": "The tour includes a talk about how Denton's was set up and how the business has developed over the years.",
+      "type": "宾语从句",
+      "analysis": "主句为The tour includes a talk；about后接两个并列的宾语从句how Denton's was set up和how the business has developed over the years，均由how引导。",
+      "cn": "参观包括一个关于Denton's如何创立以及该生意多年来如何发展的讲座。"
+     },
+     {
+      "en": "At Horley's, we still make ice cream and cakes the same way it's been done for a hundred years.",
+      "type": "方式状语从句",
+      "analysis": "主句为we still make ice cream and cakes；the same way后接省略了that/in which的方式状语从句it's been done for a hundred years，从句用现在完成时被动语态。",
+      "cn": "在Horley's，我们仍然用一百年来不变的方式制作冰淇淋和蛋糕。"
+     },
+     {
+      "en": "See machines turn it into ice cream, and finally, eat some!",
+      "type": "并列祈使句+动词不定式",
+      "analysis": "两个并列祈使句See...和eat...；see sb./sth. do sth.结构中turn为省略to的不定式作宾语补足语。",
+      "cn": "观看机器把它变成冰淇淋，最后，品尝一些！"
+     },
+     {
+      "en": "The factory now operates completely on wind power, and has won prizes for its recycling methods.",
+      "type": "并列谓语",
+      "analysis": "主语The factory后接两个并列谓语operates和has won；completely on wind power为方式状语；for its recycling methods为原因/方面状语。",
+      "cn": "该工厂现在完全依靠风力发电运营，并因其回收方法而获奖。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "祈使句",
+      "example": "Have a go at making ice cream yourself.",
+      "explain": "祈使句以动词原形开头，表示建议、邀请或命令，主语you通常省略。PET阅读中常见于活动介绍。"
+     },
+     {
+      "point": "现在分词作伴随状语",
+      "example": "adding whatever you fancy",
+      "explain": "现在分词短语可作伴随状语，表示与主句动作同时发生或补充说明，逻辑主语与主句主语一致。"
+     },
+     {
+      "point": "过去分词作状语",
+      "example": "Based in an old country farm house",
+      "explain": "过去分词短语作状语时，逻辑主语是主句主语，且与主语构成被动关系，可置于句首。"
+     },
+     {
+      "point": "宾语从句（how引导）",
+      "example": "how Denton's was set up and how the business has developed",
+      "explain": "how引导宾语从句，表示“如何”，从句用陈述语序；多个从句可用and并列。"
+     },
+     {
+      "point": "方式状语从句",
+      "example": "the same way it's been done for a hundred years",
+      "explain": "the same way后常接省略that/in which的方式状语从句，说明动作方式。"
+     },
+     {
+      "point": "现在完成时被动语态",
+      "example": "it's been done for a hundred years",
+      "explain": "现在完成时被动语态结构为have/has been + 过去分词，表示从过去持续到现在的被动动作。"
+     },
+     {
+      "point": "see + 宾语 + 动词原形",
+      "example": "See machines turn it into ice cream",
+      "explain": "see sb./sth. do sth.表示看到某人/某物做某事（强调全过程），do前省略to。"
+     },
+     {
+      "point": "并列谓语",
+      "example": "operates completely on wind power, and has won prizes",
+      "explain": "同一主语后可用and连接两个或多个谓语动词，时态可根据意义不同。"
+     }
+    ],
+    "tips": [
+     "注意每个工厂介绍中的“特色活动”和“独特卖点”，信息匹配题常考细节对应。",
+     "留意数字、年份和地点等具体信息，如since 1900、100 years、18th-century等，便于快速定位。",
+     "注意否定或限制性表达，如isn't only famous for、including some free ice cream，避免匹配时遗漏。",
+     "遇到生词如souvenir、architect、recycling，可根据上下文猜测词义，不必逐词翻译。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "isn't only famous for",
+     "cn": "不仅以……闻名",
+     "pos": "phr."
+    },
+    {
+     "en": "home-made cakes",
+     "cn": "自制蛋糕",
+     "pos": "phr."
+    },
+    {
+     "en": "a range of",
+     "cn": "一系列",
+     "pos": "phr."
+    },
+    {
+     "en": "have a go at",
+     "cn": "尝试做",
+     "pos": "phr."
+    },
+    {
+     "en": "from chocolate to vegetables",
+     "cn": "从巧克力到蔬菜",
+     "pos": "phr."
+    },
+    {
+     "en": "birthday activity",
+     "cn": "生日活动",
+     "pos": "phr."
+    },
+    {
+     "en": "first-class",
+     "cn": "一流的",
+     "pos": "adj."
+    },
+    {
+     "en": "celebration cakes",
+     "cn": "庆典蛋糕",
+     "pos": "phr."
+    },
+    {
+     "en": "based in",
+     "cn": "位于；总部设在",
+     "pos": "phr."
+    },
+    {
+     "en": "historical events",
+     "cn": "历史事件",
+     "pos": "phr."
+    },
+    {
+     "en": "environmentally friendly",
+     "cn": "环保的",
+     "pos": "phr."
+    },
+    {
+     "en": "souvenir",
+     "cn": "纪念品",
+     "pos": "n."
+    },
+    {
+     "en": "wind power",
+     "cn": "风力发电",
+     "pos": "phr."
+    },
+    {
+     "en": "recycling methods",
+     "cn": "回收方法",
+     "pos": "phr."
+    },
+    {
+     "en": "food scientists",
+     "cn": "食品科学家",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "544cf93f679bb63a",
+   "kind": "长文理解",
+   "analysis": {
+    "overview": "本文是一篇15岁少年Kyle Washington以第一人称讲述自己参加National Youth Challenge（NYC）的经历与收获的记叙文，属于PET阅读Part长文理解。语言难度B1，以一般过去时和现在完成时为主，含较多宾语从句、原因状语从句和非谓语结构，整体理解难度中等。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍Kyle加入NYC的原因、NYC的活动内容、等级制度与证书。"
+     },
+     {
+      "label": "第2段",
+      "cn": "讲述第一个挑战：在当地儿童俱乐部帮忙组织活动，以及他起初的犹豫和童年不愉快的经历。"
+     },
+     {
+      "label": "第3段",
+      "cn": "说明他逐渐爱上儿童俱乐部的志愿工作，并因表现好被允许继续留任。"
+     },
+     {
+      "label": "第4段",
+      "cn": "讲述这段经历让他决定将来做青年工作者，并总结自己在NYC的收获。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "I joined the National Youth Challenge (NYC) last year because I knew they went camping and sailing and taught skills like public speaking, and these were things I'd never done before.",
+      "type": "原因状语从句+宾语从句+并列句",
+      "analysis": "主句为I joined the National Youth Challenge last year；because引导原因状语从句，从句谓语knew后接省略that的宾语从句they went camping and sailing and taught skills like public speaking；and连接并列分句these were things I'd never done before，其中I'd never done before是省略关系代词that的定语从句修饰things。",
+      "cn": "我去年加入了全国青年挑战赛（NYC），因为我知道他们会去露营、航海，还会教授像公开演讲这样的技能，而这些事我以前从未做过。"
+     },
+     {
+      "en": "When I first joined, my leader suggested that my first challenge should be helping to organise activities at a local children's club for two hours a week.",
+      "type": "时间状语从句+宾语从句+动名词作表语",
+      "analysis": "When I first joined为时间状语从句；主句my leader suggested that...中that引导宾语从句，从句主语my first challenge，系动词should be，表语为动名词短语helping to organise activities...，其中for two hours a week作时间状语。",
+      "cn": "我刚加入时，我的领队建议我的第一个挑战应该是每周花两小时帮助当地一家儿童俱乐部组织活动。"
+     },
+     {
+      "en": "And when I finished the challenge, the NYC leader let me keep on volunteering at the club because I'd built up some great relationships with the children.",
+      "type": "时间状语从句+原因状语从句+let sb do结构",
+      "analysis": "And连接句子；when I finished the challenge为时间状语从句；主句the NYC leader let me keep on volunteering at the club中let后接宾语me和省略to的不定式keep on volunteering作宾补；because引导原因状语从句，用过去完成时had built up表示在let之前已完成的动作。",
+      "cn": "而当我完成这个挑战时，NYC的领队让我继续在俱乐部做志愿者，因为我已经和孩子们建立了一些很好的关系。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时与现在完成时对比",
+      "example": "I joined the National Youth Challenge (NYC) last year ... I've improved my own communication skills",
+      "explain": "一般过去时表示过去某个时间发生的动作（last year），现在完成时表示过去发生并对现在有影响的动作或经历（I've improved），PET阅读中常需根据时间词判断时态含义。"
+     },
+     {
+      "point": "宾语从句（that引导，可省略）",
+      "example": "I knew they went camping and sailing ... my leader suggested that my first challenge should be helping",
+      "explain": "动词know、suggest等后常接that引导的宾语从句，口语中that常省略；注意从句要用陈述语序，不要用疑问语序。"
+     },
+     {
+      "point": "原因状语从句 because",
+      "example": "I joined ... because I knew they went camping ... because I'd built up some great relationships",
+      "explain": "because引导原因状语从句，说明主句动作的原因；考试中常考because与so不能同时使用，以及because后接完整句子。"
+     },
+     {
+      "point": "let sb do sth（不带to的不定式作宾补）",
+      "example": "the NYC leader let me keep on volunteering at the club",
+      "explain": "let、make等使役动词后接宾语+动词原形（不带to），如let me go；这里keep on doing表示“继续做某事”，是固定搭配。"
+     }
+    ],
+    "tips": [
+     "注意文中时间线：去年加入→第一个挑战→现在每周四小时→三年后想上大学，理清先后顺序有助于做细节题。",
+     "留意转折与态度变化信号词：I wasn't sure ... though ... Soon, however ...，这些词常对应人物情感或观点题。",
+     "区分事实与打算：I've decided that when I finish school in three years' time I want to go to college 是未来计划，不是已发生的事，选项常在此设陷阱。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "in his free time",
+     "cn": "在他的空闲时间",
+     "pos": "phr."
+    },
+    {
+     "en": "public speaking",
+     "cn": "公开演讲",
+     "pos": "phr."
+    },
+    {
+     "en": "challenge yourself",
+     "cn": "挑战你自己",
+     "pos": "phr."
+    },
+    {
+     "en": "from beginner to advanced",
+     "cn": "从初级到高级",
+     "pos": "phr."
+    },
+    {
+     "en": "adult volunteers",
+     "cn": "成年志愿者",
+     "pos": "phr."
+    },
+    {
+     "en": "complete each level",
+     "cn": "完成每个等级",
+     "pos": "phr."
+    },
+    {
+     "en": "helping to organise activities",
+     "cn": "帮助组织活动",
+     "pos": "phr."
+    },
+    {
+     "en": "a local children's club",
+     "cn": "当地一家儿童俱乐部",
+     "pos": "phr."
+    },
+    {
+     "en": "make friends",
+     "cn": "交朋友",
+     "pos": "phr."
+    },
+    {
+     "en": "friendship groups",
+     "cn": "朋友圈子",
+     "pos": "phr."
+    },
+    {
+     "en": "take up the challenge",
+     "cn": "接受挑战",
+     "pos": "phr."
+    },
+    {
+     "en": "spend all my free time",
+     "cn": "花掉我所有的空闲时间",
+     "pos": "phr."
+    },
+    {
+     "en": "meant a lot more to me",
+     "cn": "对我来说意义大得多",
+     "pos": "phr."
+    },
+    {
+     "en": "keep on volunteering",
+     "cn": "继续做志愿服务",
+     "pos": "phr."
+    },
+    {
+     "en": "built up some great relationships",
+     "cn": "建立了一些很好的关系",
+     "pos": "phr."
+    },
+    {
+     "en": "look forward to going",
+     "cn": "期待去（做某事）",
+     "pos": "phr."
+    },
+    {
+     "en": "a qualified youth worker",
+     "cn": "一名合格的青年工作者",
+     "pos": "phr."
+    },
+    {
+     "en": "entered my mind",
+     "cn": "进入我的脑海（想到过）",
+     "pos": "phr."
+    },
+    {
+     "en": "improved my own communication skills",
+     "cn": "提高了我自己的沟通技巧",
+     "pos": "phr."
+    },
+    {
+     "en": "helping others",
+     "cn": "帮助他人",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "edd9f9e621a1498e",
+   "kind": "七选五（句子还原）",
+   "analysis": {
+    "overview": "本文讨论青少年大量发消息对生活的影响，包括与父母的关系、睡眠问题以及发消息的好处，整体难度为B1中等。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "引出杂志研究：青少年每天平均发100条消息，可能对生活产生重大影响，尤其是与父母的关系。"
+     },
+     {
+      "label": "第2段",
+      "cn": "研究显示一些青少年每天给父母发多达15次消息，有人认为这太依赖父母，但作者觉得保持联系很好。"
+     },
+     {
+      "label": "第3段",
+      "cn": "作者担心的是：很多人睡前不关手机，新消息的光会打扰睡眠，导致早上脾气不好。"
+     },
+     {
+      "label": "第4段",
+      "cn": "作者承认文章内容有些负面，但发消息也有很多好处，比如对害羞的人是一种替代交流方式。"
+     },
+     {
+      "label": "第5段",
+      "cn": "作者总结：只要不过度，发消息是保持联系的好方法，并邀请读者留言。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "I've just read some interesting research in a magazine article about the amount of messaging that teenagers do.",
+      "type": "定语从句",
+      "analysis": "主句为I've just read some interesting research；in a magazine article为地点状语；about the amount of messaging为后置定语；that teenagers do为定语从句修饰messaging。",
+      "cn": "我刚在一篇杂志文章里读到一些关于青少年发消息数量的有趣研究。"
+     },
+     {
+      "en": "It seems that we send an average of 100 messages a day - that's 3,400 every month!",
+      "type": "主语从句/同位语",
+      "analysis": "It seems that...中it为形式主语，that引导主语从句；破折号后that's 3,400 every month补充说明前面的数量。",
+      "cn": "似乎我们平均每天发100条消息——那就是每月3400条！"
+     },
+     {
+      "en": "The researchers say that this is very likely to have some big effects on parts of our lives.",
+      "type": "宾语从句",
+      "analysis": "主句The researchers say；that引导宾语从句；be likely to do表示“很可能做”；have effects on为固定搭配。",
+      "cn": "研究人员说这很可能对我们生活的某些方面产生重大影响。"
+     },
+     {
+      "en": "That's because if, like me, you keep the phone on after going to bed, the light shows when a new message comes in.",
+      "type": "表语从句/条件状语从句/时间状语从句",
+      "analysis": "That's because引导表语从句；if引导条件状语从句；like me为插入语；after going to bed为时间状语；when引导时间状语从句。",
+      "cn": "那是因为如果你像我一样睡前不关手机，新消息来时屏幕的光就会亮起。"
+     },
+     {
+      "en": "This disturbs our sleep, and even though we're not completely awake, we'll often read the message and even reply.",
+      "type": "让步状语从句",
+      "analysis": "and连接两个分句；even though引导让步状语从句；主句为we'll often read the message and even reply。",
+      "cn": "这会打扰我们的睡眠，而且即使我们没有完全清醒，也常常会读消息甚至回复。"
+     },
+     {
+      "en": "One advantage is that if you're feeling a bit shy, messaging can be a good alternative.",
+      "type": "表语从句/条件状语从句",
+      "analysis": "One advantage is that...中that引导表语从句；从句内含if引导的条件状语从句；主句为messaging can be a good alternative。",
+      "cn": "一个好处是，如果你感到有点害羞，发消息可以是一个不错的替代方式。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "定语从句 that teenagers do",
+      "example": "the amount of messaging that teenagers do",
+      "explain": "that引导定语从句修饰前面的名词messaging，that在从句中作do的宾语。"
+     },
+     {
+      "point": "形式主语 It seems that...",
+      "example": "It seems that we send an average of 100 messages a day.",
+      "explain": "it作形式主语，真正的主语是that从句，表示“似乎……”。"
+     },
+     {
+      "point": "be likely to do",
+      "example": "this is very likely to have some big effects",
+      "explain": "表示“很可能做某事”，后接动词原形，是PET常见搭配。"
+     },
+     {
+      "point": "have effects on",
+      "example": "have some big effects on parts of our lives",
+      "explain": "表示“对……产生影响”，effect常用复数，介词用on。"
+     },
+     {
+      "point": "表语从句 That's because...",
+      "example": "That's because if you keep the phone on...",
+      "explain": "because引导表语从句，说明原因；注意because后接句子。"
+     },
+     {
+      "point": "让步状语从句 even though",
+      "example": "even though we're not completely awake",
+      "explain": "even though表示“即使、尽管”，引导让步状语从句，语气比though强。"
+     },
+     {
+      "point": "条件状语从句 if...",
+      "example": "if you're feeling a bit shy, messaging can be a good alternative",
+      "explain": "if引导条件状语从句，主句常用情态动词can/may等；注意主将从现规则。"
+     },
+     {
+      "point": "as long as 引导条件",
+      "example": "as long as we don't do it too much",
+      "explain": "as long as表示“只要”，引导条件状语从句，相当于if。"
+     }
+    ],
+    "tips": [
+     "注意代词指代：they/them/this/it等在上下文中指代前文的名词或整句话，七选五常考。",
+     "关注逻辑连接词：However, As a result, Of course, One advantage等帮助判断句子间关系。",
+     "注意否定与转折：not all bad news表示“不全是坏消息”，不要理解成“全都不坏”。",
+     "时间与条件状语从句中注意主将从现：if/as long as从句用一般现在时，主句用will/can等。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "too much",
+     "cn": "太多",
+     "pos": "phr."
+    },
+    {
+     "en": "magazine article",
+     "cn": "杂志文章",
+     "pos": "phr."
+    },
+    {
+     "en": "the amount of",
+     "cn": "……的数量",
+     "pos": "phr."
+    },
+    {
+     "en": "an average of",
+     "cn": "平均",
+     "pos": "phr."
+    },
+    {
+     "en": "grow up",
+     "cn": "长大",
+     "pos": "phr."
+    },
+    {
+     "en": "up to",
+     "cn": "多达",
+     "pos": "phr."
+    },
+    {
+     "en": "depend on",
+     "cn": "依靠",
+     "pos": "phr."
+    },
+    {
+     "en": "stay in touch",
+     "cn": "保持联系",
+     "pos": "phr."
+    },
+    {
+     "en": "go out",
+     "cn": "熄灭",
+     "pos": "phr."
+    },
+    {
+     "en": "even though",
+     "cn": "即使；尽管",
+     "pos": "phr."
+    },
+    {
+     "en": "as a result",
+     "cn": "结果",
+     "pos": "phr."
+    },
+    {
+     "en": "end up",
+     "cn": "最终变得",
+     "pos": "phr."
+    },
+    {
+     "en": "bad-tempered",
+     "cn": "脾气不好的",
+     "pos": "adj."
+    },
+    {
+     "en": "despite the fact that",
+     "cn": "尽管",
+     "pos": "phr."
+    },
+    {
+     "en": "plenty of",
+     "cn": "大量的",
+     "pos": "phr."
+    },
+    {
+     "en": "as long as",
+     "cn": "只要",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "6": {
+   "hash": "25e4817baad17bd0",
+   "kind": "开放式完形（每空一词）",
+   "analysis": {
+    "overview": "这是一篇学生日记式短文，讲述班级外出看莎士比亚戏剧《哈姆雷特》的经历和感受。语言以一般过去时为主，含宾语从句、定语从句和非谓语结构，难度适合PET B1。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "交代今天班级外出看《哈姆雷特》，朋友已提前讲过故事。"
+     },
+     {
+      "label": "第2段",
+      "cn": "简述剧情：哈姆雷特发现家庭秘密却难以决定怎么做，并说明不想剧透。"
+     },
+     {
+      "label": "第3段",
+      "cn": "表达不满：演出长达四小时、座位不舒服。"
+     },
+     {
+      "label": "第4段",
+      "cn": "妈妈问是否还会看别的莎剧，作者说会，但要带坐垫。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "A friend of mine, who has always been really into Shakespeare, had already told me the story.",
+      "type": "定语从句+过去完成时",
+      "analysis": "主句主语 A friend of mine，谓语 had already told，宾语 the story；who 引导非限制性定语从句修饰 friend，从句用现在完成时 has been into。",
+      "cn": "我的一个朋友一直非常喜欢莎士比亚，他已经给我讲过这个故事了。"
+     },
+     {
+      "en": "Basically, Hamlet discovers a terrible secret about his family, but he can't decide what to do about it.",
+      "type": "并列句+宾语从句",
+      "analysis": "but 连接两个分句；第二分句中 can't decide 后接 what to do about it，为疑问词+不定式作宾语。",
+      "cn": "大致来说，哈姆雷特发现了关于他家庭的一个可怕秘密，但他无法决定该怎么办。"
+     },
+     {
+      "en": "I won't say any more about the story, in case you decide to go and see it as well.",
+      "type": "状语从句",
+      "analysis": "主句 I won't say any more about the story；in case 引导条件/目的状语从句，从句 you decide to go and see it as well，to go and see 为不定式并列。",
+      "cn": "关于剧情我不会再多说了，以防你也决定去看。"
+     },
+     {
+      "en": "The only thing I didn't like about the play was the fact that it lasted four hours.",
+      "type": "定语从句+同位语从句",
+      "analysis": "主句主语 The only thing，后接省略关系词的定语从句 I didn't like about the play；谓语 was，表语 the fact，that 引导同位语从句说明 fact 的内容。",
+      "cn": "这部戏我唯一不喜欢的地方是它长达四个小时。"
+     },
+     {
+      "en": "Afterwards, my mum asked me if I'd go and see another Shakespeare play.",
+      "type": "宾语从句+间接引语",
+      "analysis": "主句 my mum asked me；if 引导宾语从句，I'd = I would，go and see 为并列不定式。",
+      "cn": "之后，妈妈问我是否还会去看另一部莎士比亚戏剧。"
+     },
+     {
+      "en": "I said yes, I probably would, but I'd take a cushion next time!",
+      "type": "省略+并列句",
+      "analysis": "said 后省略 that；yes 后为省略回答 I probably would（would go and see）；but 连接 I'd take a cushion next time，would 表意愿。",
+      "cn": "我说会，我大概会去，但下次我要带个坐垫！"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "We went on a theatre trip to see Shakespeare's play Hamlet.",
+      "explain": "叙述过去发生的经历，动词用过去式 went。"
+     },
+     {
+      "point": "过去完成时",
+      "example": "had already told me the story",
+      "explain": "表示在过去某时间之前已完成的动作，结构 had + 过去分词。"
+     },
+     {
+      "point": "非限制性定语从句",
+      "example": "A friend of mine, who has always been really into Shakespeare, ...",
+      "explain": "who 指人，用逗号隔开，补充说明先行词，不限制范围。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "my mum asked me if I'd go and see another Shakespeare play",
+      "explain": "if 引导宾语从句，表示“是否”，从句用陈述语序。"
+     },
+     {
+      "point": "同位语从句",
+      "example": "the fact that it lasted four hours",
+      "explain": "that 引导从句解释 fact 的具体内容，that 不作句子成分。"
+     },
+     {
+      "point": "疑问词+不定式",
+      "example": "what to do about it",
+      "explain": "what/how 等后可接不定式，相当于一个名词性从句，作宾语。"
+     },
+     {
+      "point": "in case 引导状语从句",
+      "example": "in case you decide to go and see it as well",
+      "explain": "in case 表示“以防、万一”，后接从句，用一般现在时表将来。"
+     },
+     {
+      "point": "省略与替代",
+      "example": "I said yes, I probably would",
+      "explain": "would 后省略重复的动词短语，避免啰嗦，考生需根据上文补全意思。"
+     }
+    ],
+    "tips": [
+     "注意 in case 后从句用现在时表将来，不要误用 will。",
+     "the fact that 是同位语从句，that 不能换成 which。",
+     "I'd 在文中是 I would，不是 I had，要根据语境判断。",
+     "阅读时抓住时间线和转折词 but，理解作者对戏剧的整体评价。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "a class day out",
+     "cn": "班级外出活动日",
+     "pos": "phr."
+    },
+    {
+     "en": "a friend of mine",
+     "cn": "我的一个朋友",
+     "pos": "phr."
+    },
+    {
+     "en": "a terrible secret",
+     "cn": "可怕的秘密",
+     "pos": "phr."
+    },
+    {
+     "en": "decide what to do",
+     "cn": "决定做什么",
+     "pos": "phr."
+    },
+    {
+     "en": "say any more about",
+     "cn": "再多说关于……",
+     "pos": "phr."
+    },
+    {
+     "en": "in case",
+     "cn": "以防；万一",
+     "pos": "phr."
+    },
+    {
+     "en": "go and see",
+     "cn": "去看",
+     "pos": "phr."
+    },
+    {
+     "en": "as well",
+     "cn": "也；还",
+     "pos": "phr."
+    },
+    {
+     "en": "spoil it for you",
+     "cn": "给你剧透；破坏你的兴致",
+     "pos": "phr."
+    },
+    {
+     "en": "the only thing",
+     "cn": "唯一的事情",
+     "pos": "phr."
+    },
+    {
+     "en": "the fact that",
+     "cn": "……这一事实",
+     "pos": "phr."
+    },
+    {
+     "en": "far too long",
+     "cn": "实在太长",
+     "pos": "phr."
+    },
+    {
+     "en": "next time",
+     "cn": "下次",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "816c17604631da62",
+   "kind": "完形填空（三选一）",
+   "analysis": {
+    "overview": "本文介绍一种开花罕见、气味难闻的植物：它开花时会散发恶臭并产生热量，但这种气味能吸引昆虫远距离前来，帮助植物完成授粉。文章为PET完形填空说明文，句子含定语从句、原因状语从句和非谓语结构，难度中等。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "说明这种植物开花时气味极其难闻，人们不愿靠近，并称这是他们闻过的最难闻的气味。"
+     },
+     {
+      "label": "第2段",
+      "cn": "介绍这种植物能长到100多厘米高，并能产生热量；热量产生时恶臭也随之形成，而这种气味有吸引昆虫远距离来访的作用。"
+     },
+     {
+      "label": "第3段",
+      "cn": "说明这种花因为很少开花而总是引起很大兴趣，并提到想研究它的科学家需要忍受难闻气味。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "when it does, the smell is so disgusting that most people say they can't stand being near the flower, unless they hold their noses.",
+      "type": "结果状语从句+条件状语从句+宾语从句+动名词",
+      "analysis": "主句为 the smell is so disgusting that...，so...that...引导结果状语从句；most people say 后接宾语从句 they can't stand being near the flower；being near the flower 是动名词作 stand 的宾语；unless they hold their noses 是条件状语从句。",
+      "cn": "当它开花时，气味非常难闻，以至于大多数人都说除非捂住鼻子，否则无法忍受靠近这朵花。"
+     },
+     {
+      "en": "They say that it's the worst smell they have ever experienced",
+      "type": "宾语从句+定语从句",
+      "analysis": "They say 后接 that 引导的宾语从句；it's the worst smell 为主系表结构；they have ever experienced 是省略关系代词 that 的定语从句，修饰 the worst smell。",
+      "cn": "他们说这是他们闻过的最难闻的气味。"
+     },
+     {
+      "en": "The plant, which can grow to over 100 cm tall, is able to produce heat.",
+      "type": "非限制性定语从句",
+      "analysis": "主句为 The plant is able to produce heat；which can grow to over 100 cm tall 是非限制性定语从句，补充说明 the plant；be able to 表示能力。",
+      "cn": "这种植物能长到100多厘米高，并且能够产生热量。"
+     },
+     {
+      "en": "As this happens, the bad smell is created.",
+      "type": "时间状语从句+被动语态",
+      "analysis": "As this happens 是时间状语从句；主句 the bad smell is created 为一般现在时被动语态，表示气味被产生。",
+      "cn": "当这种情况发生时，难闻的气味就产生了。"
+     },
+     {
+      "en": "It's intended to encourage all kinds of insects to travel long distances to visit the flowers.",
+      "type": "被动语态+不定式作宾语补足语",
+      "analysis": "It's intended to... 为被动结构，表示“它的目的是……”；encourage sb to do sth 中 to travel long distances 作宾语补足语；to visit the flowers 表示目的。",
+      "cn": "它的目的是鼓励各种昆虫远距离飞行来访问这些花。"
+     },
+     {
+      "en": "The flowers always attract a lot of interest because they are produced so rarely",
+      "type": "原因状语从句+被动语态",
+      "analysis": "主句 The flowers always attract a lot of interest；because they are produced so rarely 是原因状语从句，使用被动语态，so rarely 表示频率极低。",
+      "cn": "这些花总是引起很大的兴趣，因为它们很少被开出。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "so...that... 结果状语从句",
+      "example": "the smell is so disgusting that most people say...",
+      "explain": "so + 形容词/副词 + that 从句，表示“如此……以至于……”。PET阅读中常用来表达程度和结果。"
+     },
+     {
+      "point": "unless 条件状语从句",
+      "example": "unless they hold their noses",
+      "explain": "unless = if not，表示“除非……；如果不……”。注意从句用一般现在时表将来。"
+     },
+     {
+      "point": "非限制性定语从句 which",
+      "example": "The plant, which can grow to over 100 cm tall, is able to produce heat.",
+      "explain": "which 指代前面的 the plant，用逗号隔开，补充说明信息；不能换成 that。"
+     },
+     {
+      "point": "省略关系代词的定语从句",
+      "example": "the worst smell they have ever experienced",
+      "explain": "先行词 the worst smell 后省略了关系代词 that；they have ever experienced 修饰 the worst smell。"
+     },
+     {
+      "point": "动名词作宾语",
+      "example": "can't stand being near the flower",
+      "explain": "stand 表示“忍受”时后接动名词；being near the flower 是动名词短语作宾语。"
+     },
+     {
+      "point": "被动语态",
+      "example": "the bad smell is created / they are produced so rarely",
+      "explain": "be + 过去分词表示被动。说明文中常用被动语态客观描述事物。"
+     },
+     {
+      "point": "be intended to do",
+      "example": "It's intended to encourage all kinds of insects...",
+      "explain": "be intended to do 表示“目的是做某事；被设计用来做某事”。"
+     },
+     {
+      "point": "encourage sb to do sth",
+      "example": "encourage all kinds of insects to travel long distances",
+      "explain": "encourage + 宾语 + to do，表示“鼓励某人做某事”；to travel 作宾语补足语。"
+     }
+    ],
+    "tips": [
+     "完形填空先通读全文抓主旨：这种植物气味难闻但有吸引昆虫的作用，不要只凭“disgusting”就选负面词。",
+     "注意 so...that... 和 unless 的逻辑关系：气味难闻是结果，除非捂住鼻子是条件。",
+     "定语从句 which 前有逗号时是非限制性定语从句，只补充信息，不能选 that。",
+     "遇到 be intended to、encourage sb to do 等固定搭配，先看介词和不定式符号 to 是否完整。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "when it does",
+     "cn": "当它（开花）时",
+     "pos": "phr."
+    },
+    {
+     "en": "the smell is so disgusting",
+     "cn": "气味如此难闻",
+     "pos": "phr."
+    },
+    {
+     "en": "most people say",
+     "cn": "大多数人说",
+     "pos": "phr."
+    },
+    {
+     "en": "can't stand",
+     "cn": "无法忍受",
+     "pos": "phr."
+    },
+    {
+     "en": "being near the flower",
+     "cn": "靠近这朵花",
+     "pos": "phr."
+    },
+    {
+     "en": "hold their noses",
+     "cn": "捂住鼻子",
+     "pos": "phr."
+    },
+    {
+     "en": "the worst smell",
+     "cn": "最难闻的气味",
+     "pos": "phr."
+    },
+    {
+     "en": "have ever experienced",
+     "cn": "曾经经历过",
+     "pos": "phr."
+    },
+    {
+     "en": "grow to over 100 cm tall",
+     "cn": "长到100多厘米高",
+     "pos": "phr."
+    },
+    {
+     "en": "produce heat",
+     "cn": "产生热量",
+     "pos": "phr."
+    },
+    {
+     "en": "the bad smell is created",
+     "cn": "难闻的气味被产生",
+     "pos": "phr."
+    },
+    {
+     "en": "have a purpose",
+     "cn": "有目的",
+     "pos": "phr."
+    },
+    {
+     "en": "all kinds of insects",
+     "cn": "各种昆虫",
+     "pos": "phr."
+    },
+    {
+     "en": "travel long distances",
+     "cn": "长途旅行；远距离飞行",
+     "pos": "phr."
+    },
+    {
+     "en": "visit the flowers",
+     "cn": "访问这些花",
+     "pos": "phr."
+    },
+    {
+     "en": "attract a lot of interest",
+     "cn": "引起很大兴趣",
+     "pos": "phr."
+    },
+    {
+     "en": "wanting to study the plant",
+     "cn": "想要研究这种植物",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

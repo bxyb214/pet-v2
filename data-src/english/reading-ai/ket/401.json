@@ -1,0 +1,1037 @@
+{
+ "schema": 1,
+ "exam": "ket",
+ "test_no": 401,
+ "parts": {
+  "1": {
+   "hash": "d21c25b3de8171a1",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文由六则KET短文本组成，包括社团招新、借物短信、告示、邮件、留言和通知，话题贴近校园与日常生活，整体为A2基础难度，主要考查一般现在时、情态动词、条件句和常见通知用语的理解。",
+    "structure": [
+     {
+      "label": "第1则",
+      "cn": "国际象棋社招新：时间、地点与邀请"
+     },
+     {
+      "label": "第2则",
+      "cn": "Zoe发短信向Tilda借运动T恤"
+     },
+     {
+      "label": "第3则",
+      "cn": "告示：面包不适合喂鸭子，游客中心有鸟食"
+     },
+     {
+      "label": "第4则",
+      "cn": "Wilson老师给Josh的邮件：生病缺赛要尽快告知"
+     },
+     {
+      "label": "第5则",
+      "cn": "妈妈留言：4点公交延误，可能搭车或走路回家"
+     },
+     {
+      "label": "第6则",
+      "cn": "Brown老师通知已报名未交费的学生交15英镑"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Have you got an extra T-shirt I can borrow for gym class?",
+      "type": "省略关系代词定语从句+一般疑问句",
+      "analysis": "Have you got 是英式口语中 have 的现在完成/拥有用法；an extra T-shirt 作宾语；I can borrow for gym class 是省略 that/which 的定语从句，修饰 T-shirt。",
+      "cn": "你有多余的T恤可以借我上体育课吗？"
+     },
+     {
+      "en": "I've forgotten mine and it's too late to go back home.",
+      "type": "并列句+不定式结构",
+      "analysis": "I've forgotten mine 为现在完成时，mine=my T-shirt；and 连接 it's too late to go back home，其中 it 为形式主语，真正主语是 to go back home。",
+      "cn": "我忘带我的了，而且现在回家太晚了。"
+     },
+     {
+      "en": "If you aren't able to play in the big match next week, let me know soon.",
+      "type": "if 条件状语从句+祈使句",
+      "analysis": "If 引导条件从句，aren't able to 等于 can't；主句 let me know soon 为祈使句，表示请求。",
+      "cn": "如果你下周不能参加重要比赛，请尽快告诉我。"
+     },
+     {
+      "en": "The 4 p.m. bus is delayed and won't arrive for another hour.",
+      "type": "并列句+一般将来时否定",
+      "analysis": "The 4 p.m. bus 作主语，is delayed 为被动结构表状态；and 连接 won't arrive for another hour，表示还要一小时才到。",
+      "cn": "下午4点的公交车晚点了，还要再等一小时才到。"
+     },
+     {
+      "en": "If I can't get a lift with anyone, I'll walk home.",
+      "type": "if 条件句+一般将来时",
+      "analysis": "If 从句用一般现在时 can't get 表将来条件；主句用 will walk 表结果；get a lift with sb 意为搭某人的车。",
+      "cn": "如果我不能搭到任何人的车，我就走回家。"
+     },
+     {
+      "en": "Anyone who's already on the list for this trip but hasn't paid, please give me 15.00 by 3 p.m.",
+      "type": "who 引导定语从句+祈使句",
+      "analysis": "Anyone 为呼语对象，who's already on the list...but hasn't paid 是 who 引导的定语从句，含并列谓语；please give me 15.00 by 3 p.m. 为祈使句，by 表示截止时间。",
+      "cn": "已经报名这次旅行但还没交费的同学，请在下午3点前给我15英镑。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时表安排",
+      "example": "Fridays @ 16.00 in room 16.",
+      "explain": "通知中常用一般现在时或省略句列出时间地点，@ 表示 at。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "I've forgotten mine",
+      "explain": "have/has+过去分词表示过去动作对现在的影响，这里指现在没带T恤。"
+     },
+     {
+      "point": "情态动词 can 表能力/许可",
+      "example": "I can borrow for gym class",
+      "explain": "can 表示能够或可以；否定 can't 表示不能。"
+     },
+     {
+      "point": "be able to",
+      "example": "you aren't able to play",
+      "explain": "be able to 与 can 意思相近，表示有能力做某事，否定为 be not able to。"
+     },
+     {
+      "point": "if 条件句（主将从现）",
+      "example": "If I can't get a lift with anyone, I'll walk home.",
+      "explain": "if 从句用一般现在时，主句用 will 表将来结果。"
+     },
+     {
+      "point": "祈使句",
+      "example": "Join us at chess club!",
+      "explain": "动词原形开头表示邀请、命令或请求，通知中很常见。"
+     },
+     {
+      "point": "被动语态",
+      "example": "The 4 p.m. bus is delayed",
+      "explain": "be+过去分词表示被动或状态，这里指公交被延误。"
+     },
+     {
+      "point": "who 引导定语从句",
+      "example": "Anyone who's already on the list",
+      "explain": "who 指人，在从句中作主语，修饰前面的 Anyone。"
+     }
+    ],
+    "tips": [
+     "通知类文本先看标题、时间和地点，快速抓住目的。",
+     "注意缩写：I've=I have，it's=it is，who's=who is，aren't=are not，won't=will not。",
+     "条件句 If... 要区分条件与结果，主句常用 will 或祈使句。",
+     "by 3 p.m. 表示“不迟于下午3点”，不要理解成“3点之后”。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "Bored with",
+     "cn": "对……感到厌倦",
+     "pos": "phr."
+    },
+    {
+     "en": "computer games",
+     "cn": "电脑游戏",
+     "pos": "n."
+    },
+    {
+     "en": "Looking for",
+     "cn": "寻找",
+     "pos": "phr."
+    },
+    {
+     "en": "different hobby",
+     "cn": "不同的爱好",
+     "pos": "n."
+    },
+    {
+     "en": "Join us",
+     "cn": "加入我们",
+     "pos": "phr."
+    },
+    {
+     "en": "chess club",
+     "cn": "国际象棋俱乐部",
+     "pos": "n."
+    },
+    {
+     "en": "an extra T-shirt",
+     "cn": "一件多余的T恤",
+     "pos": "n."
+    },
+    {
+     "en": "borrow for",
+     "cn": "为……借",
+     "pos": "phr."
+    },
+    {
+     "en": "gym class",
+     "cn": "体育课",
+     "pos": "n."
+    },
+    {
+     "en": "too late",
+     "cn": "太晚",
+     "pos": "phr."
+    },
+    {
+     "en": "go back home",
+     "cn": "回家",
+     "pos": "phr."
+    },
+    {
+     "en": "Bird food",
+     "cn": "鸟食",
+     "pos": "n."
+    },
+    {
+     "en": "visitor centre",
+     "cn": "游客中心",
+     "pos": "n."
+    },
+    {
+     "en": "Sorry to hear",
+     "cn": "听到……很遗憾",
+     "pos": "phr."
+    },
+    {
+     "en": "the big match",
+     "cn": "重要比赛",
+     "pos": "n."
+    },
+    {
+     "en": "let me know",
+     "cn": "告诉我",
+     "pos": "phr."
+    },
+    {
+     "en": "is delayed",
+     "cn": "延误",
+     "pos": "phr."
+    },
+    {
+     "en": "get a lift",
+     "cn": "搭便车",
+     "pos": "phr."
+    },
+    {
+     "en": "on the list",
+     "cn": "在名单上",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "f52a67e10683ef04",
+   "kind": "匹配",
+   "analysis": {
+    "overview": "本文是三位青少年谈论学习外语的匹配类阅读材料，语言以一般现在时、现在完成时和一般过去时为主，含少量定语从句、原因状语从句和宾语从句，整体难度为 KET A2。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "标题与引言：三位青少年谈论学习一门新语言。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Frank 学阿拉伯语的原因、学习方式和进步感受。"
+     },
+     {
+      "label": "第3段",
+      "cn": "Marc 因父亲工作在多国生活、学多门语言的经历及继续学泰语的方式。"
+     },
+     {
+      "label": "第4段",
+      "cn": "Ivan 因母亲是俄罗斯人而决定学俄语，以及课程体验。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "At the moment, I'm learning Arabic because I'd like to be a journalist one day, and being able to speak other languages is important for this job.",
+      "type": "原因状语从句 + 动名词作主语",
+      "analysis": "主句为 I'm learning Arabic，because 引导原因状语从句 I'd like to be a journalist one day；and 连接并列分句，being able to speak other languages 为动名词短语作主语，is 为谓语，important 为表语。",
+      "cn": "目前我在学阿拉伯语，因为有一天我想当记者，而会说其他语言对这份工作很重要。"
+     },
+     {
+      "en": "It wasn't possible to learn Arabic at school, but a friend of mine knew a woman who could give me lessons and now she comes to my house twice a week.",
+      "type": "并列句 + 定语从句",
+      "analysis": "It 为形式主语，真正主语是 to learn Arabic at school；but 连接并列分句；a friend of mine 为主语，knew 为谓语；who could give me lessons 为定语从句修饰 a woman；and 连接另一个并列分句 now she comes to my house twice a week。",
+      "cn": "在学校没法学阿拉伯语，但我的一位朋友认识一位能给我上课的女士，现在她每周来我家两次。"
+     },
+     {
+      "en": "It was difficult at first because I was a complete beginner.",
+      "type": "原因状语从句",
+      "analysis": "主句 It was difficult at first 为主系表结构；because 引导原因状语从句 I was a complete beginner，主系表结构。",
+      "cn": "一开始很难，因为我完全是个初学者。"
+     },
+     {
+      "en": "But I worked hard and after just six months I was able to speak and write the language quite well, which I'm really happy about.",
+      "type": "并列句 + 非限制性定语从句",
+      "analysis": "But 连接并列分句 I worked hard；after just six months 为时间状语；I was able to speak and write 为主谓结构；which 引导非限制性定语从句，指代前面整件事，I'm really happy about 为主系表结构。",
+      "cn": "但我很努力，仅仅六个月后我就能相当好地说和写这门语言了，我对此真的很高兴。"
+     },
+     {
+      "en": "I've lived in lots of different countries because of my dad's career, so I've had to learn several different languages.",
+      "type": "现在完成时 + 原因状语 + 结果分句",
+      "analysis": "I've lived 为现在完成时；because of my dad's career 为介词短语作原因状语；so 连接结果分句 I've had to learn several different languages，have to 表示客观需要。",
+      "cn": "因为我爸爸的职业，我在很多不同的国家生活过，所以我不得不学好几门不同的语言。"
+     },
+     {
+      "en": "I'm still studying the language so I can continue to chat with my Thai classmates now I'm back in my home country.",
+      "type": "目的状语从句 + 时间状语从句",
+      "analysis": "I'm still studying the language 为现在进行时；so 引导目的状语从句 I can continue to chat with my Thai classmates；now I'm back in my home country 为时间状语从句，now 相当于 now that。",
+      "cn": "我还在学这门语言，这样我现在回到祖国后还能继续和泰国同学聊天。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "现在完成时",
+      "example": "I've lived in lots of different countries",
+      "explain": "have/has + 过去分词，表示过去经历对现在的影响或持续到现在的状态。"
+     },
+     {
+      "point": "现在完成时 + have to",
+      "example": "I've had to learn several different languages",
+      "explain": "have to 表示“不得不”，完成式为 have/has had to + 动词原形。"
+     },
+     {
+      "point": "动名词作主语",
+      "example": "being able to speak other languages is important",
+      "explain": "动词 ing 形式可作主语，谓语动词用单数。"
+     },
+     {
+      "point": "定语从句 who",
+      "example": "a woman who could give me lessons",
+      "explain": "who 引导定语从句，修饰表示人的先行词，在从句中作主语。"
+     },
+     {
+      "point": "非限制性定语从句 which",
+      "example": "which I'm really happy about",
+      "explain": "which 指代前面整句话的内容，前面用逗号隔开。"
+     },
+     {
+      "point": "原因状语从句 because",
+      "example": "because I was a complete beginner",
+      "explain": "because 引导原因状语从句，说明主句动作或状态的原因。"
+     },
+     {
+      "point": "目的状语从句 so",
+      "example": "so I can continue to chat with my Thai classmates",
+      "explain": "so 引导目的状语从句，常与 can/could 连用，表示“以便”。"
+     },
+     {
+      "point": "be able to",
+      "example": "I was able to speak and write the language quite well",
+      "explain": "be able to + 动词原形，表示“能够”，可用于各种时态。"
+     }
+    ],
+    "tips": [
+     "注意区分 because 引导原因状语从句和 because of 接名词短语。",
+     "which 引导非限制性定语从句时指代前面整件事，不要误认为只指代某个名词。",
+     "now I'm back 中的 now 相当于 now that，表示“既然/现在”，帮助理解时间关系。",
+     "阅读匹配题要抓住每个人学语言的原因、方式和感受，不要被题干选项干扰。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "at the moment",
+     "cn": "目前；此刻",
+     "pos": "phr."
+    },
+    {
+     "en": "one day",
+     "cn": "有一天",
+     "pos": "phr."
+    },
+    {
+     "en": "at school",
+     "cn": "在学校",
+     "pos": "phr."
+    },
+    {
+     "en": "a friend of mine",
+     "cn": "我的一位朋友",
+     "pos": "phr."
+    },
+    {
+     "en": "twice a week",
+     "cn": "每周两次",
+     "pos": "phr."
+    },
+    {
+     "en": "at first",
+     "cn": "起初",
+     "pos": "phr."
+    },
+    {
+     "en": "work hard",
+     "cn": "努力工作/学习",
+     "pos": "phr."
+    },
+    {
+     "en": "lots of",
+     "cn": "许多",
+     "pos": "phr."
+    },
+    {
+     "en": "because of",
+     "cn": "因为；由于",
+     "pos": "phr."
+    },
+    {
+     "en": "continue to",
+     "cn": "继续做",
+     "pos": "phr."
+    },
+    {
+     "en": "chat with",
+     "cn": "与……聊天",
+     "pos": "phr."
+    },
+    {
+     "en": "can't wait to",
+     "cn": "迫不及待要",
+     "pos": "phr."
+    },
+    {
+     "en": "during the school holidays",
+     "cn": "在学校假期期间",
+     "pos": "phr."
+    },
+    {
+     "en": "when I was little",
+     "cn": "我小时候",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "428745d2700b6732",
+   "kind": "完形填空",
+   "analysis": {
+    "overview": "本文介绍美国作家马克·吐温的童年、早期工作和写作灵感来源，语言为A2常见叙事，含时间状语从句、定语从句和非谓语结构。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍马克·吐温出生年份及童年搬家到密西西比河边的汉尼拔，常与河上工人聊天听故事。"
+     },
+     {
+      "label": "第2段",
+      "cn": "讲述他11岁开始挣钱养家，在印刷公司工作、写文章，但真正想当河船船长，并努力学习考执照后在河上工作多年。"
+     },
+     {
+      "label": "第3段",
+      "cn": "说明他最著名的书《哈克贝利·费恩历险记》的许多想法来自密西西比河上的生活。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "When he was a child, he spent most of his free time chatting to the people who worked on the river.",
+      "type": "时间状语从句+定语从句+非谓语",
+      "analysis": "主句为he spent most of his free time chatting...；When引导时间状语从句；spend time doing sth.中chatting作宾语补足语；who worked on the river为定语从句修饰the people。",
+      "cn": "小时候，他把大部分空闲时间用来和河上工作的人聊天。"
+     },
+     {
+      "en": "He worked in a printing company and wrote articles for the local newspaper, but what he really wanted to do was to become a river boat captain.",
+      "type": "并列句+主语从句+表语不定式",
+      "analysis": "前两个分句由and连接；but连接转折分句；what he really wanted to do为主语从句，was为系动词，to become...作表语。",
+      "cn": "他在一家印刷公司工作，并为当地报纸写文章，但他真正想做的是成为一名河船船长。"
+     },
+     {
+      "en": "He studied hard for his licence and then worked for many years on the river.",
+      "type": "并列谓语",
+      "analysis": "主语He；studied和worked为并列谓语；for his licence和for many years on the river为介词短语作状语。",
+      "cn": "他努力学习考取执照，然后在这条河上工作了很多年。"
+     },
+     {
+      "en": "Lots of the ideas for Twain's most famous book, The Adventures of Huckleberry Finn, came from his life on the Mississippi.",
+      "type": "同位语+介词短语",
+      "analysis": "主语Lots of the ideas；for Twain's most famous book为后置定语；书名作同位语；came from为谓语；his life on the Mississippi为介词宾语。",
+      "cn": "吐温最著名的书《哈克贝利·费恩历险记》的许多想法来自他在密西西比河上的生活。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "The American writer Mark Twain was born in 1835.",
+      "explain": "叙述过去发生的事，KET阅读中常见传记类文章多用一般过去时。"
+     },
+     {
+      "point": "When引导的时间状语从句",
+      "example": "When he was a child, he spent most of his free time chatting...",
+      "explain": "When表示“当……时”，从句用过去时，主句也用过去时。"
+     },
+     {
+      "point": "spend time doing sth.",
+      "example": "he spent most of his free time chatting to the people",
+      "explain": "spend+时间+doing表示“花时间做某事”，doing不能换成to do。"
+     },
+     {
+      "point": "who引导的定语从句",
+      "example": "the people who worked on the river",
+      "explain": "who指人，在从句中作主语，修饰前面的the people。"
+     },
+     {
+      "point": "what引导的主语从句",
+      "example": "what he really wanted to do was to become a river boat captain",
+      "explain": "what=the thing(s) that，在从句中作宾语，整个从句作主语。"
+     },
+     {
+      "point": "不定式作表语",
+      "example": "was to become a river boat captain",
+      "explain": "be to do可表示“想要/计划做”，此处说明他真正想做的事。"
+     },
+     {
+      "point": "并列句与转折连词but",
+      "example": "He worked in a printing company..., but what he really wanted to do was...",
+      "explain": "but连接两个分句，表示前后意思转折，阅读时注意but后的重点信息。"
+     },
+     {
+      "point": "介词短语作后置定语",
+      "example": "the ideas for Twain's most famous book",
+      "explain": "for...说明ideas所属或相关对象，放在名词后修饰。"
+     }
+    ],
+    "tips": [
+     "完形填空先通读全文，把握时间线：1835年出生→4岁搬家→童年聊天→11岁挣钱→学执照→河上工作→写书灵感。",
+     "注意spend time doing、want to do、be born等固定搭配，选项常考动词形式。",
+     "看到who、what、when等连接词要判断从句类型，帮助理解长句。",
+     "书名和专有名词不影响做题，可先跳过，抓住主语和谓语。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "was born",
+     "cn": "出生",
+     "pos": "phr."
+    },
+    {
+     "en": "At the age of four",
+     "cn": "在四岁时",
+     "pos": "phr."
+    },
+    {
+     "en": "on the Mississippi River",
+     "cn": "在密西西比河上",
+     "pos": "phr."
+    },
+    {
+     "en": "When he was a child",
+     "cn": "当他是个孩子时",
+     "pos": "phr."
+    },
+    {
+     "en": "spent most of his free time",
+     "cn": "花了他大部分空闲时间",
+     "pos": "phr."
+    },
+    {
+     "en": "chatting to the people",
+     "cn": "和人们聊天",
+     "pos": "phr."
+    },
+    {
+     "en": "worked on the river",
+     "cn": "在河上工作",
+     "pos": "phr."
+    },
+    {
+     "en": "hearing the stories",
+     "cn": "听故事",
+     "pos": "phr."
+    },
+    {
+     "en": "began earning money",
+     "cn": "开始挣钱",
+     "pos": "phr."
+    },
+    {
+     "en": "for his family",
+     "cn": "为了他的家庭",
+     "pos": "phr."
+    },
+    {
+     "en": "worked in a printing company",
+     "cn": "在一家印刷公司工作",
+     "pos": "phr."
+    },
+    {
+     "en": "wrote articles",
+     "cn": "写文章",
+     "pos": "phr."
+    },
+    {
+     "en": "for the local newspaper",
+     "cn": "为当地报纸",
+     "pos": "phr."
+    },
+    {
+     "en": "what he really wanted to do",
+     "cn": "他真正想做的事",
+     "pos": "phr."
+    },
+    {
+     "en": "become a river boat captain",
+     "cn": "成为一名河船船长",
+     "pos": "phr."
+    },
+    {
+     "en": "studied hard",
+     "cn": "努力学习",
+     "pos": "phr."
+    },
+    {
+     "en": "for his licence",
+     "cn": "为了他的执照",
+     "pos": "phr."
+    },
+    {
+     "en": "for many years",
+     "cn": "很多年",
+     "pos": "phr."
+    },
+    {
+     "en": "Lots of the ideas",
+     "cn": "许多想法",
+     "pos": "phr."
+    },
+    {
+     "en": "came from his life",
+     "cn": "来自他的生活",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "5d5d5c97532a685e",
+   "kind": "开放式完形",
+   "analysis": {
+    "overview": "本文是一篇博客博文，博主介绍并推荐电脑游戏 Maths Fun，说明其玩法、喜欢它的两个理由以及对自己的帮助。语言为 A2 水平，句子较短，以一般现在时为主，含少量一般过去时和条件句。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "打招呼并说明博客每周介绍最新电脑游戏，今天介绍 Maths Fun。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说明游戏玩法简单，包含练习和小测验。"
+     },
+     {
+      "label": "第3段",
+      "cn": "给出喜欢该游戏的两个理由：可独自或与朋友玩；任何水平都能玩。"
+     },
+     {
+      "label": "第4段",
+      "cn": "说明游戏对自己的帮助，并建议读者也尝试。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Each week, I give you my opinion about the latest computer game that I've tried.",
+      "type": "定语从句",
+      "analysis": "主句为 I give you my opinion about the latest computer game；that I've tried 是定语从句修饰 computer game，that 作 tried 的宾语；Each week 作时间状语。",
+      "cn": "每周，我都会告诉你我对最新玩过的电脑游戏的看法。"
+     },
+     {
+      "en": "Today's post is about a brilliant game called Maths Fun.",
+      "type": "过去分词作定语",
+      "analysis": "主系表结构：Today's post is about a brilliant game；called Maths Fun 是过去分词短语作后置定语，修饰 game。",
+      "cn": "今天的博文是关于一个叫 Maths Fun 的精彩游戏。"
+     },
+     {
+      "en": "There are two reasons why I like this computer game.",
+      "type": "There be 句型 + 定语从句",
+      "analysis": "There are two reasons 是 there be 句型；why I like this computer game 是定语从句修饰 reasons，why 作原因状语。",
+      "cn": "我喜欢这个电脑游戏有两个原因。"
+     },
+     {
+      "en": "First, I can choose to play alone or with friends.",
+      "type": "情态动词 + 不定式",
+      "analysis": "主语 I + 情态动词 can + 动词 choose + 不定式 to play；alone or with friends 作方式状语，or 连接两个并列成分。",
+      "cn": "第一，我可以选择独自玩或和朋友一起玩。"
+     },
+     {
+      "en": "Second, any level of player, from beginner to advanced, can play.",
+      "type": "插入语 + 情态动词",
+      "analysis": "主语 any level of player + 情态动词 can + 动词 play；from beginner to advanced 是插入的介词短语，补充说明 player 的范围。",
+      "cn": "第二，任何水平的玩家，从初学者到高级玩家，都能玩。"
+     },
+     {
+      "en": "If you want to improve too, you should try this game.",
+      "type": "条件状语从句",
+      "analysis": "If you want to improve too 是条件状语从句，主句为 you should try this game；主句用情态动词 should 表建议。",
+      "cn": "如果你也想提高，你应该试试这个游戏。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时",
+      "example": "Each week, I give you my opinion about the latest computer game.",
+      "explain": "表示经常性、习惯性的动作，常与 each week 等时间状语连用。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "the latest computer game that I've tried",
+      "explain": "have/has + 过去分词，表示过去发生但与现在有关的动作；此处指“到目前为止尝试过的”。"
+     },
+     {
+      "point": "There be 句型",
+      "example": "There are two reasons why I like this computer game.",
+      "explain": "表示“有”，be 动词单复数由后面的名词决定，此处 reasons 为复数，用 are。"
+     },
+     {
+      "point": "定语从句（that/why）",
+      "example": "the game that I've tried / two reasons why I like this computer game",
+      "explain": "that 引导定语从句修饰物，在从句中作宾语；why 引导定语从句修饰 reasons，表示原因。"
+     },
+     {
+      "point": "过去分词作后置定语",
+      "example": "a brilliant game called Maths Fun",
+      "explain": "called Maths Fun 相当于 which is called Maths Fun，放在名词后修饰名词。"
+     },
+     {
+      "point": "情态动词 can/should",
+      "example": "I can choose to play alone or with friends. / you should try this game.",
+      "explain": "can 表示能力或可能性；should 表示建议，后接动词原形。"
+     },
+     {
+      "point": "条件状语从句",
+      "example": "If you want to improve too, you should try this game.",
+      "explain": "if 引导条件从句，表示“如果……”，主句常用情态动词或将来时。"
+     },
+     {
+      "point": "一般过去时与过去进行时",
+      "example": "A month ago, I wasn't getting good marks at school, but now I am.",
+      "explain": "wasn't getting 是过去进行时否定式，表示过去一段时间内的情况；now I am 中 am 后省略了 getting good marks。"
+     }
+    ],
+    "tips": [
+     "注意 each week、a month ago、now 等时间状语，它们提示句子该用什么时态。",
+     "that I've tried 中 that 不能换成 what，因为先行词是物且从句缺宾语。",
+     "called Maths Fun 是过去分词短语，不要误认为谓语动词。",
+     "阅读时抓住 First、Second 等信号词，快速找到作者的理由。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "Welcome my blog",
+     "cn": "欢迎来到我的博客",
+     "pos": "phr."
+    },
+    {
+     "en": "Each week",
+     "cn": "每周",
+     "pos": "phr."
+    },
+    {
+     "en": "give you my opinion",
+     "cn": "告诉你我的看法",
+     "pos": "phr."
+    },
+    {
+     "en": "the latest computer game",
+     "cn": "最新的电脑游戏",
+     "pos": "phr."
+    },
+    {
+     "en": "Today's post",
+     "cn": "今天的博文",
+     "pos": "phr."
+    },
+    {
+     "en": "a brilliant game",
+     "cn": "一个精彩的游戏",
+     "pos": "phr."
+    },
+    {
+     "en": "called Maths Fun",
+     "cn": "叫 Maths Fun 的",
+     "pos": "phr."
+    },
+    {
+     "en": "easy to play",
+     "cn": "容易玩",
+     "pos": "phr."
+    },
+    {
+     "en": "includes exercises and quizzes",
+     "cn": "包含练习和小测验",
+     "pos": "phr."
+    },
+    {
+     "en": "two reasons why",
+     "cn": "……的两个原因",
+     "pos": "phr."
+    },
+    {
+     "en": "choose to play",
+     "cn": "选择玩",
+     "pos": "phr."
+    },
+    {
+     "en": "play alone or with friends",
+     "cn": "独自玩或和朋友一起玩",
+     "pos": "phr."
+    },
+    {
+     "en": "any level of player",
+     "cn": "任何水平的玩家",
+     "pos": "phr."
+    },
+    {
+     "en": "from beginner to advanced",
+     "cn": "从初学者到高级",
+     "pos": "phr."
+    },
+    {
+     "en": "helped me a lot",
+     "cn": "帮了我很多",
+     "pos": "phr."
+    },
+    {
+     "en": "A month ago",
+     "cn": "一个月前",
+     "pos": "phr."
+    },
+    {
+     "en": "getting good marks",
+     "cn": "取得好成绩",
+     "pos": "phr."
+    },
+    {
+     "en": "at school",
+     "cn": "在学校",
+     "pos": "phr."
+    },
+    {
+     "en": "want to improve",
+     "cn": "想要提高",
+     "pos": "phr."
+    },
+    {
+     "en": "try this game",
+     "cn": "试试这个游戏",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "cf0cfb15b70b9746",
+   "kind": "长篇阅读",
+   "analysis": {
+    "overview": "本文是一篇家庭旅行记叙文，讲述作者第一次去美国好莱坞旅行的经历，按时间顺序介绍了几天的活动。语言为A2水平，以一般过去时为主，含少量定语从句和结果状语从句。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍作者Jelica Shaw谈论全家去洛杉矶度假，以及她对这座城市的熟悉。"
+     },
+     {
+      "label": "第2段",
+      "cn": "介绍星光大道上刻有名人名字的金属星星，很受游客欢迎。"
+     },
+     {
+      "label": "第3段",
+      "cn": "第二天参观环球影城，看到演员工作的地方并体验游乐设施，最喜欢看电影拍摄地。"
+     },
+     {
+      "label": "第4段",
+      "cn": "第三天参加罗迪欧大道巴士游，看名人住宅，虽然房子被树和门挡住，但导游很有趣。"
+     },
+     {
+      "label": "第5段",
+      "cn": "最后一晚在好莱坞露天剧场看电影《音乐之声》，惊讶于有那么多观众，难忘的经历。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "This is a film studio where famous actors work, and it also has some exciting rides.",
+      "type": "定语从句+并列句",
+      "analysis": "主句This is a film studio；where引导定语从句修饰studio，where在从句中作地点状语；and连接第二个并列分句it also has some exciting rides，主语it指代film studio。",
+      "cn": "这是一个著名演员工作的电影制片厂，里面还有一些刺激的游乐设施。"
+     },
+     {
+      "en": "The rides were good, but visiting the places where movies such as Jurassic Park were made was my favourite part of the tour.",
+      "type": "动名词作主语+定语从句",
+      "analysis": "but连接两个分句；第二分句中visiting the places...是动名词短语作主语，was是谓语；where引导定语从句修饰places，such as Jurassic Park是插入举例。",
+      "cn": "游乐设施不错，但参观《侏罗纪公园》等电影的拍摄地是我这次旅行最喜欢的部分。"
+     },
+     {
+      "en": "Actually, most of the homes were a really long way from the road or behind trees or gates, which is a pity.",
+      "type": "非限制性定语从句",
+      "analysis": "主句most of the homes were a really long way from the road or behind trees or gates；which引导非限制性定语从句，指代前面整句话的内容，is a pity作从句谓语。",
+      "cn": "其实，大多数房子离马路很远，或者被树木或大门挡住，这很遗憾。"
+     },
+     {
+      "en": "But the guide was so funny that I still enjoyed myself and the time went by very quickly.",
+      "type": "so...that结果状语从句",
+      "analysis": "so...that引导结果状语从句；主句the guide was so funny；that从句中and连接两个并列分句I still enjoyed myself和the time went by very quickly。",
+      "cn": "但导游太有趣了，所以我仍然玩得很开心，时间过得飞快。"
+     },
+     {
+      "en": "The Sound of Music is my dad's favourite film so I know the story and songs quite well, but I couldn't believe 17,500 other people wanted to watch it too.",
+      "type": "并列句+宾语从句",
+      "analysis": "so连接因果分句；but连接转折分句；couldn't believe后接宾语从句17,500 other people wanted to watch it too，省略了that。",
+      "cn": "《音乐之声》是我爸爸最喜欢的电影，所以我对故事和歌曲都很熟悉，但我简直不敢相信还有17500个其他人也想看。"
+     },
+     {
+      "en": "It was certainly an experience I'll never forget.",
+      "type": "定语从句（省略关系代词）",
+      "analysis": "主句It was certainly an experience；I'll never forget是定语从句修饰experience，关系代词that/which被省略。",
+      "cn": "这当然是一次我永远不会忘记的经历。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "we went on a tour at Universal Studios",
+      "explain": "叙述过去发生的旅行经历，动词用过去式，如went、were、was、enjoyed。"
+     },
+     {
+      "point": "where引导的定语从句",
+      "example": "a film studio where famous actors work",
+      "explain": "where指代地点，在从句中作地点状语，前面名词是地点时常用where。"
+     },
+     {
+      "point": "动名词作主语",
+      "example": "visiting the places ... was my favourite part",
+      "explain": "动词ing形式可作主语，谓语动词用单数，如was。"
+     },
+     {
+      "point": "so...that结果状语从句",
+      "example": "the guide was so funny that I still enjoyed myself",
+      "explain": "so+形容词/副词+that从句，表示“如此……以至于……”。"
+     },
+     {
+      "point": "非限制性定语从句which",
+      "example": "..., which is a pity",
+      "explain": "which前有逗号，指代前面整句话内容，从句谓语用单数is。"
+     },
+     {
+      "point": "省略关系代词的定语从句",
+      "example": "an experience I'll never forget",
+      "explain": "先行词experience在从句中作forget的宾语，关系代词that/which可省略。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "I couldn't believe 17,500 other people wanted to watch it too",
+      "explain": "believe后接that引导的宾语从句，口语中that常省略。"
+     },
+     {
+      "point": "并列连词and/but/so",
+      "example": "The rides were good, but visiting...",
+      "explain": "and表并列，but表转折，so表结果，注意前后分句结构完整。"
+     }
+    ],
+    "tips": [
+     "注意时间顺序词：The second day、On the third day、For our final night，帮助定位信息。",
+     "so...that和such...that易混：so后接形容词/副词，such后接名词。",
+     "which引导非限制性定语从句时，前面必须有逗号，指代前面内容。",
+     "阅读时注意转折词but和actually，后面常是作者真实感受或重要信息。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "talks about",
+     "cn": "谈论；谈及",
+     "pos": "phr."
+    },
+    {
+     "en": "family holiday",
+     "cn": "家庭假期",
+     "pos": "phr."
+    },
+    {
+     "en": "metal stars",
+     "cn": "金属星星",
+     "pos": "phr."
+    },
+    {
+     "en": "famous actors",
+     "cn": "著名演员",
+     "pos": "phr."
+    },
+    {
+     "en": "went on a tour",
+     "cn": "参加游览",
+     "pos": "phr."
+    },
+    {
+     "en": "film studio",
+     "cn": "电影制片厂",
+     "pos": "phr."
+    },
+    {
+     "en": "exciting rides",
+     "cn": "刺激的游乐设施",
+     "pos": "phr."
+    },
+    {
+     "en": "my favourite part",
+     "cn": "我最喜欢的部分",
+     "pos": "phr."
+    },
+    {
+     "en": "a really long way from",
+     "cn": "离……很远",
+     "pos": "phr."
+    },
+    {
+     "en": "behind trees or gates",
+     "cn": "在树后或大门后",
+     "pos": "phr."
+    },
+    {
+     "en": "enjoyed myself",
+     "cn": "玩得开心",
+     "pos": "phr."
+    },
+    {
+     "en": "went by very quickly",
+     "cn": "过得飞快",
+     "pos": "phr."
+    },
+    {
+     "en": "outdoor theatre",
+     "cn": "露天剧场",
+     "pos": "phr."
+    },
+    {
+     "en": "quite well",
+     "cn": "相当好",
+     "pos": "phr."
+    },
+    {
+     "en": "couldn't believe",
+     "cn": "无法相信",
+     "pos": "phr."
+    },
+    {
+     "en": "had no idea",
+     "cn": "不知道",
+     "pos": "phr."
+    },
+    {
+     "en": "never forget",
+     "cn": "永远不会忘记",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

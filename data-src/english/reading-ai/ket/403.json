@@ -1,0 +1,1015 @@
+{
+ "schema": 1,
+ "exam": "ket",
+ "test_no": 403,
+ "parts": {
+  "1": {
+   "hash": "6089f2a912ba0aca",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文由一则绘画应用广告、四条手机留言/通知和一条校内通知组成，属于KET阅读Part短文本理解题。整体为A2基础难度，主要考查学生快速获取时间、地点、人物和请求等关键信息的能力。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "绘画应用广告：适合初学者，前8周免费，之后每月3英镑。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Mark留言：今晚要完成美术作业，不能去打羽毛球，下周可以。"
+     },
+     {
+      "label": "第3段",
+      "cn": "学校通知：参加博物馆参观的学校团体须在此等候，由老师去接待处。"
+     },
+     {
+      "label": "第4段",
+      "cn": "Isabel留言：提议明天早上一起去湖边游泳，妈妈可以送，晚饭前回来，让对方问妈妈后回电话。"
+     },
+     {
+      "label": "第5段",
+      "cn": "Patrick留言：已看完借来的书，问现在归还还是可以借给弟弟。"
+     },
+     {
+      "label": "第6段",
+      "cn": "Mr Boyd通知音乐学生：工人周五放学后刷完音乐室，周一可以乐队排练。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "I've got to finish my art project for Mrs Green tonight so I can't go to badminton club.",
+      "type": "原因状语从句+情态动词",
+      "analysis": "主句I've got to finish...tonight（have got to=必须）；so引导结果状语从句I can't go to badminton club，说明不能去的原因。",
+      "cn": "我今晚必须完成格林夫人的美术作业，所以不能去羽毛球俱乐部了。"
+     },
+     {
+      "en": "School groups booked on museum tours must wait here while their teachers see receptionist.",
+      "type": "过去分词作定语+时间状语从句",
+      "analysis": "主句School groups...must wait here；booked on museum tours为过去分词短语作后置定语修饰groups；while引导时间状语从句，表示“当……的时候”。",
+      "cn": "预订了博物馆参观的学校团体必须在这里等候，同时他们的老师去见接待员。"
+     },
+     {
+      "en": "How about swimming at the lake tomorrow morning?",
+      "type": "提建议句型",
+      "analysis": "How about + 动名词（swimming），用于提出建议；at the lake和tomorrow morning分别为地点和时间状语。",
+      "cn": "明天早上去湖边游泳怎么样？"
+     },
+     {
+      "en": "I've finished that book I borrowed from you.",
+      "type": "省略关系词的定语从句",
+      "analysis": "主句I've finished that book；I borrowed from you为定语从句修饰book，关系代词that/which被省略。",
+      "cn": "我已经看完了从你那里借的那本书。"
+     },
+     {
+      "en": "Workers will finish painting the music room on Friday after school, so we can have band practice there on Monday.",
+      "type": "一般将来时+结果状语从句",
+      "analysis": "主句Workers will finish painting...；finish doing sth表示“完成做某事”；so引导结果状语从句we can have band practice there on Monday。",
+      "cn": "工人们将在周五放学后刷完音乐室，所以我们周一可以在那里进行乐队排练。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "have got to 表示“必须”",
+      "example": "I've got to finish my art project.",
+      "explain": "have got to = must，表示“必须、不得不”，口语中常用；后接动词原形。"
+     },
+     {
+      "point": "so 引导结果状语从句",
+      "example": "so I can't go to badminton club",
+      "explain": "so连接两个句子，表示“所以”，前面是原因，后面是结果。"
+     },
+     {
+      "point": "过去分词作后置定语",
+      "example": "School groups booked on museum tours",
+      "explain": "booked on museum tours是过去分词短语，放在名词groups后修饰它，相当于who are booked on museum tours。"
+     },
+     {
+      "point": "while 引导时间状语从句",
+      "example": "while their teachers see receptionist",
+      "explain": "while表示“当……的时候”，强调两个动作同时进行。"
+     },
+     {
+      "point": "How about + 动名词",
+      "example": "How about swimming at the lake",
+      "explain": "How about doing sth? 用来提建议，about是介词，后面动词要用-ing形式。"
+     },
+     {
+      "point": "省略关系词的定语从句",
+      "example": "that book I borrowed from you",
+      "explain": "先行词book后接定语从句I borrowed from you，关系代词that/which在从句中作宾语，可以省略。"
+     },
+     {
+      "point": "finish doing sth",
+      "example": "finish painting the music room",
+      "explain": "finish后接动名词，表示“完成做某事”，不能接不定式。"
+     },
+     {
+      "point": "一般将来时 will + 动词原形",
+      "example": "Workers will finish painting...",
+      "explain": "will表示将来会发生的事，后接动词原形；常用于通知和计划。"
+     }
+    ],
+    "tips": [
+     "做短文本题时先看问题关键词（时间、地点、人物、请求），再回原文定位，不要逐词翻译。",
+     "注意留言中的否定和转折：can't、but、or等词往往决定答案方向。",
+     "注意时间表达：tonight、tomorrow morning、on Friday after school、on Monday等，区分动作发生的时间。",
+     "广告中的价格信息要看清条件：First 8 weeks free, then 3 per month，注意“免费”只限前8周。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "Learn to draw and paint",
+     "cn": "学习画画和涂色",
+     "pos": "phr."
+    },
+    {
+     "en": "Perfect for beginners",
+     "cn": "非常适合初学者",
+     "pos": "phr."
+    },
+    {
+     "en": "First 8 weeks free",
+     "cn": "前8周免费",
+     "pos": "phr."
+    },
+    {
+     "en": "art project",
+     "cn": "美术作业/项目",
+     "pos": "phr."
+    },
+    {
+     "en": "go to badminton club",
+     "cn": "去羽毛球俱乐部",
+     "pos": "phr."
+    },
+    {
+     "en": "Next week will be fine",
+     "cn": "下周可以",
+     "pos": "phr."
+    },
+    {
+     "en": "School groups",
+     "cn": "学校团体",
+     "pos": "phr."
+    },
+    {
+     "en": "museum tours",
+     "cn": "博物馆参观",
+     "pos": "phr."
+    },
+    {
+     "en": "wait here",
+     "cn": "在这里等候",
+     "pos": "phr."
+    },
+    {
+     "en": "How about",
+     "cn": "……怎么样（提建议）",
+     "pos": "phr."
+    },
+    {
+     "en": "at the lake",
+     "cn": "在湖边",
+     "pos": "phr."
+    },
+    {
+     "en": "tomorrow morning",
+     "cn": "明天早上",
+     "pos": "phr."
+    },
+    {
+     "en": "ring me",
+     "cn": "给我打电话",
+     "pos": "phr."
+    },
+    {
+     "en": "borrowed from you",
+     "cn": "从你那里借的",
+     "pos": "phr."
+    },
+    {
+     "en": "return it now",
+     "cn": "现在归还它",
+     "pos": "phr."
+    },
+    {
+     "en": "lend it to my brother",
+     "cn": "把它借给我弟弟",
+     "pos": "phr."
+    },
+    {
+     "en": "Music students",
+     "cn": "音乐学生",
+     "pos": "phr."
+    },
+    {
+     "en": "after school",
+     "cn": "放学后",
+     "pos": "phr."
+    },
+    {
+     "en": "band practice",
+     "cn": "乐队排练",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "3a9134d3e6ee9cd1",
+   "kind": "匹配",
+   "analysis": {
+    "overview": "本文是三则关于法国假期的个人经历短文（KET Part 匹配题），语言为一般过去时为主的口语化叙述，整体难度为 A2。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Marco 介绍去年六月全家去法国南部露营，因海滩拥挤而常去营地泳池，并结识法国孩子，意识到要学好法语。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Jing 讲述去法国北部城市 Caen 的经历：海滩、室内市场，最棒的是参加一日烹饪课。"
+     },
+     {
+      "label": "第3段",
+      "cn": "Tommy 讲述全家在法国南部 Arles 附近海滩露营，喜欢游泳、购物时用法语，并参观了梵高博物馆。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "There was a beach not too far away but it was very crowded so I spent nearly all my time at the campsite pool, which was much nicer.",
+      "type": "并列句+定语从句",
+      "analysis": "There was... 是 there be 句型；but 连接并列分句；so 连接结果分句；which 引导非限制性定语从句，修饰 the campsite pool。",
+      "cn": "不远处有个海滩，但非常拥挤，所以我几乎全部时间都待在营地泳池，那里好多了。"
+     },
+     {
+      "en": "I met some French kids there and we had a great time together.",
+      "type": "并列句",
+      "analysis": "and 连接两个一般过去时的并列分句；have a great time 为固定搭配。",
+      "cn": "我在那里遇到了一些法国孩子，我们一起玩得很开心。"
+     },
+     {
+      "en": "I really need to work hard on my French though, so that next time it will be easier to talk to people.",
+      "type": "目的状语从句",
+      "analysis": "主句 I need to work hard on my French；though 为副词作插入语；so that 引导目的状语从句，从句用 will 表将来。",
+      "cn": "不过我真的需要努力学法语，这样下次和人交谈会更容易。"
+     },
+     {
+      "en": "I'd always wanted to visit France, so I was really excited when my parents told me we were going to the city of Caen in the north of the country.",
+      "type": "时间状语从句+宾语从句",
+      "analysis": "I'd always wanted 为过去完成时；so 连接结果分句；when 引导时间状语从句；told me 后接宾语从句 we were going to...，用过去进行时表过去将来。",
+      "cn": "我一直想去法国，所以当父母告诉我我们要去法国北部城市卡昂时，我非常兴奋。"
+     },
+     {
+      "en": "However, the best thing we did was a one-day cooking course.",
+      "type": "定语从句+表语",
+      "analysis": "the best thing 后接省略 that 的定语从句 we did；was 后接表语 a one-day cooking course。",
+      "cn": "然而，我们做的最棒的事是一日烹饪课。"
+     },
+     {
+      "en": "Because my mum and dad are artists, they wanted to visit a museum about the painter, Van Gogh.",
+      "type": "原因状语从句",
+      "analysis": "Because 引导原因状语从句；主句 they wanted to visit a museum；about the painter 为介词短语作后置定语。",
+      "cn": "因为我爸妈是艺术家，他们想参观一个关于画家梵高的博物馆。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "Last June my family and I went to France for our summer holiday.",
+      "explain": "叙述过去发生的旅行经历，动词用过去式（went, spent, met, had 等）。"
+     },
+     {
+      "point": "there be 句型",
+      "example": "There was a beach not too far away.",
+      "explain": "表示“某地有某物”，be 动词随后面名词的单复数变化。"
+     },
+     {
+      "point": "非限制性定语从句 which",
+      "example": "...the campsite pool, which was much nicer.",
+      "explain": "which 指代前面整个名词或情况，补充说明，前面常有逗号。"
+     },
+     {
+      "point": "so that 引导目的状语从句",
+      "example": "...so that next time it will be easier to talk to people.",
+      "explain": "表示“以便、为了”，从句常含 can/will 等情态动词或将来时。"
+     },
+     {
+      "point": "过去完成时",
+      "example": "I'd always wanted to visit France.",
+      "explain": "had + 过去分词，表示在过去某时间之前已完成的动作或愿望。"
+     },
+     {
+      "point": "when 引导时间状语从句",
+      "example": "...when my parents told me we were going to the city of Caen...",
+      "explain": "when 表示“当……时”，从句用一般过去时，主句也用过去时。"
+     },
+     {
+      "point": "省略关系代词 that 的定语从句",
+      "example": "the best thing we did was a one-day cooking course",
+      "explain": "先行词 the best thing 后省略 that，从句 we did 修饰它。"
+     },
+     {
+      "point": "Because 引导原因状语从句",
+      "example": "Because my mum and dad are artists, they wanted to visit a museum...",
+      "explain": "Because 表示原因，可放句首或句中，回答 why 的问题。"
+     }
+    ],
+    "tips": [
+     "注意三篇文章都围绕“法国假期”，匹配题要抓人物、地点、活动和感受等关键信息。",
+     "留意时态信号词：Last June, last year 等提示用一般过去时。",
+     "which 引导的定语从句常考指代对象，要看清它修饰前面的哪个名词。",
+     "so that 表目的，不要与 so（所以）混淆。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "summer holiday",
+     "cn": "暑假",
+     "pos": "phr."
+    },
+    {
+     "en": "spent two weeks",
+     "cn": "度过两周",
+     "pos": "phr."
+    },
+    {
+     "en": "not too far away",
+     "cn": "不太远",
+     "pos": "phr."
+    },
+    {
+     "en": "spent nearly all my time",
+     "cn": "几乎把所有时间都花在……",
+     "pos": "phr."
+    },
+    {
+     "en": "had a great time",
+     "cn": "玩得很开心",
+     "pos": "phr."
+    },
+    {
+     "en": "work hard on",
+     "cn": "努力学/钻研",
+     "pos": "phr."
+    },
+    {
+     "en": "talk to people",
+     "cn": "与人交谈",
+     "pos": "phr."
+    },
+    {
+     "en": "was really excited",
+     "cn": "非常兴奋",
+     "pos": "phr."
+    },
+    {
+     "en": "not far from",
+     "cn": "离……不远",
+     "pos": "phr."
+    },
+    {
+     "en": "one-day cooking course",
+     "cn": "一日烹饪课",
+     "pos": "phr."
+    },
+    {
+     "en": "in the south of France",
+     "cn": "在法国南部",
+     "pos": "phr."
+    },
+    {
+     "en": "on a beach",
+     "cn": "在海滩上",
+     "pos": "phr."
+    },
+    {
+     "en": "swimming in the sea",
+     "cn": "在海里游泳",
+     "pos": "phr."
+    },
+    {
+     "en": "went shopping",
+     "cn": "去购物",
+     "pos": "phr."
+    },
+    {
+     "en": "at the local market",
+     "cn": "在当地市场",
+     "pos": "phr."
+    },
+    {
+     "en": "would be amazed",
+     "cn": "会感到惊讶",
+     "pos": "phr."
+    },
+    {
+     "en": "visit a museum",
+     "cn": "参观博物馆",
+     "pos": "phr."
+    },
+    {
+     "en": "really interesting",
+     "cn": "真的很有趣",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "1333f3a25010a2bb",
+   "kind": "长篇阅读",
+   "analysis": {
+    "overview": "本文讲述两姐妹从喜欢浴球到自制并创业成功的故事，语言为A2级长篇阅读，以一般过去时叙事为主，含少量从句和非谓语结构。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍浴球流行及姐妹俩和朋友们喜欢使用浴球。"
+     },
+     {
+      "label": "第2段",
+      "cn": "姐妹俩上网学习制作浴球，不断练习并在浴球中心加入惊喜小礼物。"
+     },
+     {
+      "label": "第3段",
+      "cn": "她们定价后到当地市场试卖，几小时内全部售出。"
+     },
+     {
+      "label": "第4段",
+      "cn": "她们努力经营生意，向老师、企业主和父母求助，产品进入家乡各商店。"
+     },
+     {
+      "label": "第5段",
+      "cn": "生意持续增长并大获成功，姐妹俩认为成功源于浴球里的小礼物。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "When sisters Caroline and Isabel Bercaw were 11 and 12 years old, bath bombs (coloured balls that you add to your bath water to make it smell nice) suddenly became very popular.",
+      "type": "时间状语从句+定语从句",
+      "analysis": "When引导时间状语从句，主句主语为bath bombs，谓语became，popular作表语；括号内that引导定语从句修饰coloured balls，you add to your bath water为定语从句主谓宾，to make it smell nice为目的状语。",
+      "cn": "当卡罗琳和伊莎贝尔·贝尔考姐妹分别11岁和12岁时，浴球（加入洗澡水中使其散发香味的彩色球）突然变得非常流行。"
+     },
+     {
+      "en": "Caroline and Isabel often used them, especially after doing sports, and so did their friends.",
+      "type": "倒装结构",
+      "analysis": "主句为Caroline and Isabel used them，especially after doing sports为时间状语；so did their friends为倒装，表示“她们的朋友也如此”，did替代used them。",
+      "cn": "卡罗琳和伊莎贝尔经常使用它们，尤其是在运动之后，她们的朋友也是如此。"
+     },
+     {
+      "en": "Caroline and Isabel got so interested in bath bombs that they looked online and found some instructions for how to make their own.",
+      "type": "so...that结果状语从句",
+      "analysis": "主句主语Caroline and Isabel，谓语got，interested作表语；so...that引导结果状语从句，从句中looked和found并列作谓语，for how to make their own为介词短语作定语修饰instructions。",
+      "cn": "卡罗琳和伊莎贝尔对浴球如此感兴趣，以至于她们上网查找并找到了一些自制浴球的说明。"
+     },
+     {
+      "en": "Then they had the clever idea of adding a surprise in the centre of each one, such as a small toy or a piece of jewellery.",
+      "type": "介词短语+such as举例",
+      "analysis": "主句主谓宾为they had the idea；of adding...为介词短语作定语修饰idea，adding为动名词；such as引出举例，a small toy与a piece of jewellery并列。",
+      "cn": "然后她们有了一个聪明的想法：在每个浴球中心加入一个惊喜，比如一个小玩具或一件珠宝。"
+     },
+     {
+      "en": "When they had a big box of their new bath bombs, they agreed on a price, and then took them to a local market to find out if people wanted to buy them.",
+      "type": "时间状语从句+宾语从句",
+      "analysis": "When引导时间状语从句；主句主语they，谓语agreed on和took并列；to find out为目的状语，if引导宾语从句作find out的宾语。",
+      "cn": "当她们有一大盒新浴球时，她们商定了价格，然后带到当地市场看看人们是否想买。"
+     },
+     {
+      "en": "The girls couldn't believe it when they sold all the bombs in just a few hours.",
+      "type": "时间状语从句",
+      "analysis": "主句为The girls couldn't believe it，when引导时间状语从句，从句主语they，谓语sold，宾语all the bombs，in just a few hours为时间状语。",
+      "cn": "当她们在短短几小时内卖掉所有浴球时，女孩们简直不敢相信。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "Caroline and Isabel often used them.",
+      "explain": "叙述过去发生的动作或状态，KET阅读中常见叙事时态，注意动词过去式形式。"
+     },
+     {
+      "point": "so+助动词+主语倒装",
+      "example": "so did their friends",
+      "explain": "表示“某人/某物也如此”，用so+助动词+主语，助动词与前句时态一致。"
+     },
+     {
+      "point": "so...that结果状语从句",
+      "example": "got so interested in bath bombs that they looked online",
+      "explain": "so+形容词/副词+that从句，表示“如此……以至于……”，注意that后接完整从句。"
+     },
+     {
+      "point": "when引导时间状语从句",
+      "example": "When they had a big box of their new bath bombs",
+      "explain": "when表示“当……时”，从句可放句首或句末，注意主从句时态一致。"
+     },
+     {
+      "point": "动名词作介词宾语",
+      "example": "the idea of adding a surprise",
+      "explain": "介词of后接动词时用动名词形式adding，不能接动词原形。"
+     },
+     {
+      "point": "if引导宾语从句",
+      "example": "to find out if people wanted to buy them",
+      "explain": "if在此表示“是否”，引导宾语从句，注意从句用陈述语序。"
+     },
+     {
+      "point": "such as举例",
+      "example": "such as a small toy or a piece of jewellery",
+      "explain": "such as用于列举例子，后接名词或名词短语，不用逗号隔开整个句子。"
+     },
+     {
+      "point": "不定式作目的状语",
+      "example": "to find out if people wanted to buy them",
+      "explain": "to+动词原形可表示目的，意为“为了……”，阅读中注意识别动作目的。"
+     }
+    ],
+    "tips": [
+     "注意叙事文中一般过去时的动词形式，如became、used、found、sold等。",
+     "so did their friends是倒装，不要误理解为“朋友做了别的事”，意为“朋友也用了”。",
+     "such as后接具体例子，阅读题常考细节，注意例子与前面名词的对应关系。",
+     "if在find out后表示“是否”，不是条件“如果”，根据上下文判断。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "bath bombs",
+     "cn": "浴球",
+     "pos": "phr."
+    },
+    {
+     "en": "add to",
+     "cn": "加入",
+     "pos": "phr."
+    },
+    {
+     "en": "make it smell nice",
+     "cn": "使它闻起来好闻",
+     "pos": "phr."
+    },
+    {
+     "en": "after doing sports",
+     "cn": "运动之后",
+     "pos": "phr."
+    },
+    {
+     "en": "so did their friends",
+     "cn": "她们的朋友也是如此",
+     "pos": "phr."
+    },
+    {
+     "en": "make their own",
+     "cn": "制作他们自己的",
+     "pos": "phr."
+    },
+    {
+     "en": "in the centre of",
+     "cn": "在……的中心",
+     "pos": "phr."
+    },
+    {
+     "en": "such as",
+     "cn": "例如",
+     "pos": "phr."
+    },
+    {
+     "en": "a piece of jewellery",
+     "cn": "一件珠宝",
+     "pos": "phr."
+    },
+    {
+     "en": "agreed on a price",
+     "cn": "商定价格",
+     "pos": "phr."
+    },
+    {
+     "en": "a local market",
+     "cn": "当地市场",
+     "pos": "phr."
+    },
+    {
+     "en": "find out",
+     "cn": "查明；弄清楚",
+     "pos": "phr."
+    },
+    {
+     "en": "in just a few hours",
+     "cn": "在短短几小时内",
+     "pos": "phr."
+    },
+    {
+     "en": "work hard on",
+     "cn": "努力从事",
+     "pos": "phr."
+    },
+    {
+     "en": "business owners",
+     "cn": "企业主",
+     "pos": "phr."
+    },
+    {
+     "en": "all over their hometown",
+     "cn": "遍布他们的家乡",
+     "pos": "phr."
+    },
+    {
+     "en": "a big success",
+     "cn": "巨大的成功",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "bdb73c5cf99ce1a7",
+   "kind": "完形填空",
+   "analysis": {
+    "overview": "本文介绍瓦努阿图的海底邮局：游客如何制作并寄出防水明信片，以及潜水员每天下午3点收信；难度为 KET A2，句子以一般现在时为主，含少量定语从句和被动结构。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍瓦努阿图的位置，以及2003年在Mele Bay海底设立邮局。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说明游客使用海底邮局的步骤：写卡片、塑封、游到海底信箱寄出，潜水员每天下午3点收信。"
+     },
+     {
+      "label": "第3段",
+      "cn": "说明参观海底邮局可看海洋生物，并提到日本、挪威、马来西亚也有类似邮局。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Each year, thousands of tourists visit a small island country called Vanuatu.",
+      "type": "简单句（含过去分词短语作定语）",
+      "analysis": "主语 thousands of tourists；谓语 visit；宾语 a small island country；called Vanuatu 为过去分词短语后置修饰 country。Each year 作时间状语。",
+      "cn": "每年，成千上万的游客参观一个叫瓦努阿图的小岛国。"
+     },
+     {
+      "en": "It's in the South Pacific Ocean and is about 1,700 km east of Australia.",
+      "type": "并列句",
+      "analysis": "It 指 Vanuatu；两个并列谓语 is in... 和 is about... east of...；and 连接两个分句。",
+      "cn": "它位于南太平洋，在澳大利亚以东约1700公里处。"
+     },
+     {
+      "en": "In 2003, Vanuatu decided to an unusual post office three metres under the sea in Mele Bay, which has a popular beach.",
+      "type": "主句+非限制性定语从句",
+      "analysis": "主语 Vanuatu；谓语 decided；宾语为不定式 to an unusual post office（原文此处缺动词，应为 to open/build 等）；three metres under the sea in Mele Bay 作地点状语；which 引导非限制性定语从句，修饰 Mele Bay，从句谓语 has。",
+      "cn": "2003年，瓦努阿图决定在Mele Bay海底三米处设立一个不寻常的邮局，那里有一片受欢迎的海滩。"
+     },
+     {
+      "en": "People who want to use the underwater post office first write a message on a postcard.",
+      "type": "主句+限制性定语从句",
+      "analysis": "主语 People；who want to use the underwater post office 为定语从句修饰 People；主句谓语 write；宾语 a message；on a postcard 作地点状语；first 作状语。",
+      "cn": "想使用海底邮局的人首先在明信片上写一条信息。"
+     },
+     {
+      "en": "Then they use a start machine to cover their postcards in plastic.",
+      "type": "简单句（不定式作目的状语）",
+      "analysis": "主语 they；谓语 use；宾语 a start machine；to cover their postcards in plastic 为不定式短语作目的状语。",
+      "cn": "然后他们用一台机器把明信片用塑料包起来。"
+     },
+     {
+      "en": "All post is special, from the post office by a diver at 3 p.m. each day.",
+      "type": "简单句（含被动意义与介词短语）",
+      "analysis": "主语 All post；系动词 is；表语 special；from the post office by a diver at 3 p.m. each day 为介词短语，说明收取方式、地点和时间（原文此处结构不完整，应为 is collected from...）。",
+      "cn": "所有邮件都很特别，每天下午3点由潜水员从邮局取走。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时",
+      "example": "Each year, thousands of tourists visit...",
+      "explain": "表示经常性、习惯性动作或客观事实；KET 阅读中常用来介绍地点和日常活动。"
+     },
+     {
+      "point": "被动语态（含省略）",
+      "example": "All post is special, from the post office by a diver...",
+      "explain": "原文此处表达被动含义（邮件被潜水员取走）；考生要能识别 by + 执行者表示被动。"
+     },
+     {
+      "point": "定语从句 who/which",
+      "example": "People who want to use... / Mele Bay, which has a popular beach",
+      "explain": "who 指人，which 指物；从句紧跟先行词，帮助补充说明。"
+     },
+     {
+      "point": "不定式作目的状语",
+      "example": "to cover their postcards in plastic",
+      "explain": "to + 动词原形表示“为了……”，说明做某事的目的。"
+     },
+     {
+      "point": "过去分词作后置定语",
+      "example": "a small island country called Vanuatu",
+      "explain": "called Vanuatu 相当于 which is called Vanuatu，修饰前面的名词。"
+     },
+     {
+      "point": "介词短语作地点/时间状语",
+      "example": "in the South Pacific Ocean / at 3 p.m. each day",
+      "explain": "in 用于大地点，at 用于具体时间点；each day 表示频率。"
+     },
+     {
+      "point": "并列连词 and",
+      "example": "It's in the South Pacific Ocean and is about 1,700 km east of Australia.",
+      "explain": "and 连接两个并列的谓语或分句，前后结构应保持一致。"
+     }
+    ],
+    "tips": [
+     "注意时间与地点介词：in the ocean, at 3 p.m., on a postcard。",
+     "看到 who/which 要往前找先行词，判断从句修饰谁。",
+     "by a diver 表示“由潜水员（做）”，提示被动含义。",
+     "完形填空先通读全文抓主线（地点—做法—收信），再根据搭配选词。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "Each year",
+     "cn": "每年",
+     "pos": "phr."
+    },
+    {
+     "en": "thousands of",
+     "cn": "成千上万的",
+     "pos": "phr."
+    },
+    {
+     "en": "a small island country",
+     "cn": "一个小岛国",
+     "pos": "phr."
+    },
+    {
+     "en": "in the South Pacific Ocean",
+     "cn": "在南太平洋",
+     "pos": "phr."
+    },
+    {
+     "en": "east of Australia",
+     "cn": "澳大利亚以东",
+     "pos": "phr."
+    },
+    {
+     "en": "decided to",
+     "cn": "决定做……",
+     "pos": "phr."
+    },
+    {
+     "en": "under the sea",
+     "cn": "在海底",
+     "pos": "phr."
+    },
+    {
+     "en": "a popular beach",
+     "cn": "受欢迎的海滩",
+     "pos": "phr."
+    },
+    {
+     "en": "want to use",
+     "cn": "想要使用",
+     "pos": "phr."
+    },
+    {
+     "en": "write a message",
+     "cn": "写一条信息",
+     "pos": "phr."
+    },
+    {
+     "en": "on a postcard",
+     "cn": "在明信片上",
+     "pos": "phr."
+    },
+    {
+     "en": "After that",
+     "cn": "在那之后",
+     "pos": "phr."
+    },
+    {
+     "en": "swim to",
+     "cn": "游向",
+     "pos": "phr."
+    },
+    {
+     "en": "the underwater letter box",
+     "cn": "海底信箱",
+     "pos": "phr."
+    },
+    {
+     "en": "send their postcards home",
+     "cn": "把明信片寄回家",
+     "pos": "phr."
+    },
+    {
+     "en": "at 3 p.m. each day",
+     "cn": "每天下午3点",
+     "pos": "phr."
+    },
+    {
+     "en": "local sea life",
+     "cn": "当地海洋生物",
+     "pos": "phr."
+    },
+    {
+     "en": "have a lot of fun",
+     "cn": "玩得很开心",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "27cdee9325a2a1f7",
+   "kind": "开放式完形",
+   "analysis": {
+    "overview": "这是一篇13岁中国学生Jiaxin的自我介绍与交友帖，语言为A2基础水平，以一般现在时为主，含少量定语从句和条件句。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "打招呼并自我介绍：姓名、年龄、来自中国，说明加入网站是为找笔友。"
+     },
+     {
+      "label": "第2段",
+      "cn": "介绍个人情况：住在北京，父母是学校老师，每天一起坐公交去学校。"
+     },
+     {
+      "label": "第3段",
+      "cn": "结尾邀请：如果想交朋友就尽快回信。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "I joined this website because I'm looking for a penfriend.",
+      "type": "原因状语从句",
+      "analysis": "主句I joined this website（主+谓+宾）；because引导原因状语从句，从句为I'm looking for a penfriend（主+谓+宾，现在进行时表当前状态）。",
+      "cn": "我加入这个网站是因为我在找一位笔友。"
+     },
+     {
+      "en": "I'd love to meet someone I can write to in English.",
+      "type": "定语从句（省略关系代词）",
+      "analysis": "主句I'd love to meet someone（主+谓+宾，would love to do表示意愿）；someone后接定语从句I can write to in English，关系代词whom被省略，介词to留在句末。",
+      "cn": "我很想认识一个我可以用英语写信的人。"
+     },
+     {
+      "en": "I live in Beijing, which is the capital city of China.",
+      "type": "非限制性定语从句",
+      "analysis": "主句I live in Beijing（主+谓+地点状语）；which引导非限制性定语从句，指代Beijing，在从句中作主语，结构为which is the capital city of China（主+系+表）。",
+      "cn": "我住在北京，它是中国的首都。"
+     },
+     {
+      "en": "My parents are both teachers in my school.",
+      "type": "简单句（主系表）",
+      "analysis": "主语My parents，系动词are，表语teachers，both作同位语强调“两人都”，in my school为地点状语。",
+      "cn": "我父母都是我学校的老师。"
+     },
+     {
+      "en": "We all travel there together every morning by bus.",
+      "type": "简单句（主谓+状语）",
+      "analysis": "主语We，all为同位语，谓语travel，there为地点副词，together方式状语，every morning时间状语，by bus方式状语。",
+      "cn": "我们每天早上一起坐公交车去那里。"
+     },
+     {
+      "en": "If you'd like to make friends with me, please write back soon.",
+      "type": "条件状语从句+祈使句",
+      "analysis": "If引导条件状语从句you'd like to make friends with me（主+谓+宾，'d like to do表示想要）；主句为祈使句please write back soon（动词原形+状语）。",
+      "cn": "如果你想和我交朋友，请尽快回信。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时",
+      "example": "I live in Beijing. / My parents are both teachers.",
+      "explain": "表示经常性、习惯性动作或客观事实；主语为I/we/you/they时动词用原形，be动词用are。"
+     },
+     {
+      "point": "一般过去时",
+      "example": "I joined this website.",
+      "explain": "表示过去发生的动作，join为规则动词，过去式加-ed。"
+     },
+     {
+      "point": "现在进行时",
+      "example": "I'm looking for a penfriend.",
+      "explain": "be动词+动词-ing，表示此刻正在进行的动作或当前阶段的状态。"
+     },
+     {
+      "point": "原因状语从句 because",
+      "example": "I joined this website because I'm looking for a penfriend.",
+      "explain": "because引导原因，后面接完整句子，回答“为什么”。"
+     },
+     {
+      "point": "非限制性定语从句 which",
+      "example": "I live in Beijing, which is the capital city of China.",
+      "explain": "which指代前面整个名词（Beijing），用逗号隔开，补充说明信息。"
+     },
+     {
+      "point": "省略关系代词的定语从句",
+      "example": "someone I can write to",
+      "explain": "先行词someone在从句中作介词to的宾语，关系代词whom可省略，介词to留在句末。"
+     },
+     {
+      "point": "条件状语从句 If",
+      "example": "If you'd like to make friends with me, please write back soon.",
+      "explain": "if引导条件，遵循“主将从现/主祈从现”：主句为祈使句，从句用一般现在时或'd like to。"
+     },
+     {
+      "point": "would like to do",
+      "example": "I'd love to meet someone. / you'd like to make friends",
+      "explain": "'d love to / 'd like to 表示“想要做某事”，后接动词原形，语气比want更礼貌。"
+     }
+    ],
+    "tips": [
+     "注意because后必须接完整句子，不能只接名词。",
+     "which引导非限制性定语从句时前面要有逗号，且不能换成that。",
+     "someone I can write to中to不能省略，介词留在句末是常见考点。",
+     "If条件句主句是祈使句时，从句用一般现在时，不要用will。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "Hi everyone",
+     "cn": "大家好",
+     "pos": "phr."
+    },
+    {
+     "en": "My name's",
+     "cn": "我的名字是",
+     "pos": "phr."
+    },
+    {
+     "en": "years old",
+     "cn": "……岁",
+     "pos": "phr."
+    },
+    {
+     "en": "write to",
+     "cn": "给……写信",
+     "pos": "phr."
+    },
+    {
+     "en": "in English",
+     "cn": "用英语",
+     "pos": "phr."
+    },
+    {
+     "en": "let me tell you",
+     "cn": "让我告诉你",
+     "pos": "phr."
+    },
+    {
+     "en": "some things about myself",
+     "cn": "关于我自己的一些事",
+     "pos": "phr."
+    },
+    {
+     "en": "live in",
+     "cn": "住在",
+     "pos": "phr."
+    },
+    {
+     "en": "capital city",
+     "cn": "首都",
+     "pos": "phr."
+    },
+    {
+     "en": "both teachers",
+     "cn": "都是老师",
+     "pos": "phr."
+    },
+    {
+     "en": "every morning",
+     "cn": "每天早上",
+     "pos": "phr."
+    },
+    {
+     "en": "by bus",
+     "cn": "坐公交车",
+     "pos": "phr."
+    },
+    {
+     "en": "make friends with",
+     "cn": "与……交朋友",
+     "pos": "phr."
+    },
+    {
+     "en": "write back",
+     "cn": "回信",
+     "pos": "phr."
+    },
+    {
+     "en": "soon",
+     "cn": "很快",
+     "pos": "adv."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

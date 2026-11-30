@@ -1,0 +1,1113 @@
+{
+ "schema": 1,
+ "exam": "pet",
+ "test_no": 106,
+ "parts": {
+  "2": {
+   "hash": "1a44ee9e1e3b4b10",
+   "kind": "信息匹配",
+   "analysis": {
+    "overview": "本文是 PET 阅读 Part 的信息匹配题，介绍八家百货商店的特色（商品、价格、建筑、餐饮、服务等），属于 B1 信息类说明文，句子以简单句和定语从句为主，难度中等。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Hallwick's：以灯光展示和天然棉服装闻名，店员礼貌。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Crozier's：新楼、玩具与桌游、楼下糕点与生鲜、屋顶花园。"
+     },
+     {
+      "label": "第3段",
+      "cn": "Stafford's：价格合理的优质运动服、手工糖果、新款服装。"
+     },
+     {
+      "label": "第4段",
+      "cn": "Barton's：1930年开业，玻璃门与橱窗，一楼儿童玩具，楼下生鲜。"
+     },
+     {
+      "label": "第5段",
+      "cn": "Gardener and Bell's：1950年开业，服装珠宝常更新，环保材料，运动用品价格高。"
+     },
+     {
+      "label": "第6段",
+      "cn": "Davidson's：1860年开业，高档时尚商品，男装推荐，珠宝区，屋顶餐厅。"
+     },
+     {
+      "label": "第7段",
+      "cn": "Ford and Madecroft's：咖啡馆餐食、巧克力与冷冻甜点、烘焙点心、玩具与桌游。"
+     },
+     {
+      "label": "第8段",
+      "cn": "Oldridge's：全城最佳客服，咖啡馆与最大冰淇淋、最好蛋糕。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "And it was the first to sell clothes made of pure, natural cotton, grown in conditions that avoid creating pollution.",
+      "type": "定语从句+非谓语",
+      "analysis": "主句 it was the first to sell clothes；made of... 为过去分词短语作后置定语修饰 clothes；grown in conditions 为过去分词短语修饰 cotton；that avoid creating pollution 为定语从句修饰 conditions。",
+      "cn": "它是第一家销售纯天然棉服装的商店，这些棉花在避免造成污染的条件下种植。"
+     },
+     {
+      "en": "This store is popular for its range of good-quality sportswear at very reasonable prices, which is hard to find elsewhere.",
+      "type": "非限制性定语从句",
+      "analysis": "主句 This store is popular for its range...；at very reasonable prices 作状语；which 引导非限制性定语从句，指代前面整件事。",
+      "cn": "这家店因价格非常合理的优质运动服而受欢迎，这在别处很难找到。"
+     },
+     {
+      "en": "The first floor is fantastic for children, as it's packed with things to play with - at reasonable prices.",
+      "type": "原因状语从句",
+      "analysis": "主句 The first floor is fantastic for children；as 引导原因状语从句 it's packed with things to play with；to play with 为不定式作后置定语。",
+      "cn": "一楼对孩子来说很棒，因为那里摆满了可玩的玩具，而且价格合理。"
+     },
+     {
+      "en": "This traditional-looking store opened in 1860, and still offers high-class, fashionable goods at reasonable prices, with many made from natural materials.",
+      "type": "并列句+with复合结构",
+      "analysis": "and 连接两个并列谓语 opened 和 offers；with many made from natural materials 为 with 复合结构作伴随状语。",
+      "cn": "这家外观传统的商店于1860年开业，至今仍以合理价格提供高档时尚商品，其中许多由天然材料制成。"
+     },
+     {
+      "en": "The customer service here is the best anywhere in the city, and staff will help you find what you're looking for, from jewellery to children's toys.",
+      "type": "并列句+宾语从句",
+      "analysis": "and 连接两个并列分句；what you're looking for 为宾语从句作 find 的宾语；from...to... 作举例状语。",
+      "cn": "这里的客服是全城最好的，员工会帮你找到你想要的东西，从珠宝到儿童玩具。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "定语从句 that/which",
+      "example": "conditions that avoid creating pollution",
+      "explain": "that/which 引导定语从句修饰前面的名词，从句说明该名词的特点。"
+     },
+     {
+      "point": "非限制性定语从句 which",
+      "example": "which is hard to find elsewhere",
+      "explain": "which 前有逗号，指代前面整句话或整个情况，不能换成 that。"
+     },
+     {
+      "point": "过去分词作后置定语",
+      "example": "clothes made of pure, natural cotton",
+      "explain": "made of... 放在名词后，相当于 which are made of...，表示被动。"
+     },
+     {
+      "point": "原因状语从句 as",
+      "example": "as it's packed with things to play with",
+      "explain": "as 表示“因为”，引导原因状语从句，语气比 because 弱。"
+     },
+     {
+      "point": "with 复合结构",
+      "example": "with many made from natural materials",
+      "explain": "with + 名词 + 过去分词，表示伴随情况，many 指 many goods。"
+     },
+     {
+      "point": "不定式作后置定语",
+      "example": "things to play with",
+      "explain": "to play with 修饰 things，表示“用来玩的东西”，介词 with 不能省略。"
+     },
+     {
+      "point": "现在完成时 since",
+      "example": "has been here since it opened in 1930",
+      "explain": "since + 过去时间点/从句，主句用现在完成时，表示从过去持续到现在。"
+     },
+     {
+      "point": "并列句 and",
+      "example": "The customer service here is the best..., and staff will help you...",
+      "explain": "and 连接两个地位平等的分句，阅读时注意前后信息对应。"
+     }
+    ],
+    "tips": [
+     "信息匹配题先读题干关键词，再回原文定位同义表达，如 reasonable prices = 价格合理。",
+     "注意商店名称与特色一一对应，避免把相邻商店的信息混淆。",
+     "关注 since 1930/1950/1860 等年份，常对应“历史悠久”类题目。",
+     "留意最高级 the best、the biggest 等，常是匹配题的关键信号。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "department stores",
+     "cn": "百货商店",
+     "pos": "phr."
+    },
+    {
+     "en": "board games",
+     "cn": "桌游",
+     "pos": "phr."
+    },
+    {
+     "en": "a huge variety of",
+     "cn": "各种各样的",
+     "pos": "phr."
+    },
+    {
+     "en": "help with any questions",
+     "cn": "帮助解答任何问题",
+     "pos": "phr."
+    },
+    {
+     "en": "at very reasonable prices",
+     "cn": "以非常合理的价格",
+     "pos": "phr."
+    },
+    {
+     "en": "hard to find elsewhere",
+     "cn": "在别处很难找到",
+     "pos": "phr."
+    },
+    {
+     "en": "new designs",
+     "cn": "新款设计",
+     "pos": "phr."
+    },
+    {
+     "en": "environmentally-friendly materials",
+     "cn": "环保材料",
+     "pos": "phr."
+    },
+    {
+     "en": "particularly recommended",
+     "cn": "特别推荐",
+     "pos": "phr."
+    },
+    {
+     "en": "nothing but",
+     "cn": "仅仅；只有",
+     "pos": "phr."
+    },
+    {
+     "en": "on fine days",
+     "cn": "在晴天",
+     "pos": "phr."
+    },
+    {
+     "en": "frozen desserts",
+     "cn": "冷冻甜点",
+     "pos": "phr."
+    },
+    {
+     "en": "to take away",
+     "cn": "带走；外带",
+     "pos": "phr."
+    },
+    {
+     "en": "the customer service",
+     "cn": "客户服务",
+     "pos": "phr."
+    },
+    {
+     "en": "one of the most attractive",
+     "cn": "最有吸引力的之一",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "1": {
+   "hash": "d2b89748098c3399",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文是PET阅读Part 1的短文本理解材料，包含便条、告示、通知和新闻简讯等多种实用文体，语言难度为B1，重点考查考生抓取具体信息（如写信目的、规定、时间地点、费用等）的能力。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Katie写给Erica的便条：刚读完Erica借给她的那本小说，非常喜欢，现在读完了感到失落，想问Erica有没有其他同样好看的书推荐。"
+     },
+     {
+      "label": "第2段",
+      "cn": "自行车停放告示：此入口仅供需要进入大楼的骑行者使用，请勿在此停放自行车；自行车停放处在楼后，昼夜开放。"
+     },
+     {
+      "label": "第3段",
+      "cn": "Davidson先生给学生的消息：感谢学生参加昨天的电影放映和导演的精彩讲座，并肯定学生提问和课后讨论表明他们认真思考了这部电影。"
+     },
+     {
+      "label": "第4段",
+      "cn": "16岁以下帆船俱乐部招募新会员的通知：名额有限，每周六活动，费用可按周或按月支付。"
+     },
+     {
+      "label": "第5段",
+      "cn": "流行乐队Melt的最新消息：尽管成员之间此前有过矛盾，乐队宣布今年晚些时候将进行巡回演出，门票即将通过票务代理出售，详情见网站。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "I've just read that novel you lent me - really enjoyed it, so I'm feeling sad I've finally finished it!",
+      "type": "省略句+定语从句+原因状语从句",
+      "analysis": "主句I've just read that novel为现在完成时；you lent me是省略关系代词that/which的定语从句修饰novel；really enjoyed it前省略了I，是口语化省略；so引导结果状语从句，其中I've finally finished it是宾语从句作feeling sad的原因补充。",
+      "cn": "我刚读完你借给我的那本小说——真的很喜欢，所以终于读完时反而觉得有点难过！"
+     },
+     {
+      "en": "Just wondering if you've got ideas for anything else I might like as much.",
+      "type": "省略句+宾语从句+定语从句",
+      "analysis": "Just wondering前省略I'm，是口语/便条常用省略；if引导宾语从句作wondering的宾语；I might like as much是省略关系代词that的定语从句修饰anything else。",
+      "cn": "就是想问问你有没有什么别的书我可能会同样喜欢。"
+     },
+     {
+      "en": "This entrance is only for use by cyclists who need to enter the building.",
+      "type": "定语从句",
+      "analysis": "主句This entrance is only for use by cyclists为系表结构；who need to enter the building是定语从句修饰cyclists；for use by意为“供……使用”。",
+      "cn": "此入口仅供需要进入大楼的骑行者使用。"
+     },
+     {
+      "en": "The questions you asked him, and the lively discussion in class afterwards, showed you'd really thought about the film.",
+      "type": "定语从句+宾语从句",
+      "analysis": "主语是The questions...and the lively discussion...；you asked him是省略关系代词的定语从句修饰questions；showed后接省略that的宾语从句you'd really thought about the film。",
+      "cn": "你们向他提的问题以及课后热烈的讨论，表明你们确实认真思考过这部电影。"
+     },
+     {
+      "en": "Despite previous difficulties between members, pop band Melt has just announced a concert tour later in the year.",
+      "type": "介词短语作让步状语+现在完成时",
+      "analysis": "Despite previous difficulties between members是介词短语作让步状语；主句主语pop band Melt，谓语has just announced，宾语a concert tour，later in the year为时间状语。",
+      "cn": "尽管成员之间此前有过矛盾，流行乐队Melt刚刚宣布今年晚些时候将进行巡回演出。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "现在完成时",
+      "example": "I've just read that novel you lent me.",
+      "explain": "have/has+过去分词，表示过去发生的事对现在有影响；常与just、already、yet连用。"
+     },
+     {
+      "point": "省略关系代词的定语从句",
+      "example": "that novel you lent me",
+      "explain": "先行词novel后接定语从句，关系代词that/which在从句中作宾语时可省略，考生要能识别出you lent me修饰的是novel。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "Just wondering if you've got ideas...",
+      "explain": "if/whether引导宾语从句，意为“是否”；注意从句用陈述语序，不用疑问语序。"
+     },
+     {
+      "point": "省略句（口语/便条）",
+      "example": "Really enjoyed it. / Just wondering...",
+      "explain": "便条和口语中常省略主语I或I'm，阅读时要根据上下文补全，不影响理解。"
+     },
+     {
+      "point": "介词短语作让步状语",
+      "example": "Despite previous difficulties between members",
+      "explain": "despite/in spite of后接名词或名词短语，表示“尽管”，不能直接接句子。"
+     },
+     {
+      "point": "被动语态",
+      "example": "Tickets on sale from ticket agents soon!",
+      "explain": "on sale意为“出售”；此处为省略句，完整可理解为Tickets will be on sale...，阅读告示时要注意省略be动词的写法。"
+     },
+     {
+      "point": "系表结构表目的/用途",
+      "example": "This entrance is only for use by cyclists.",
+      "explain": "be for use by...意为“供……使用”，for表用途，by引出使用者。"
+     },
+     {
+      "point": "时间状语表达",
+      "example": "later in the year / every Saturday",
+      "explain": "later in the year意为“今年晚些时候”；every Saturday表示频率，阅读通知时要快速定位时间信息。"
+     }
+    ],
+    "tips": [
+     "Part 1短文本要先看问题关键词，再回原文定位同义表达，如suggestions对应ideas for anything else。",
+     "注意告示中的否定和禁止表达，如PLEASE DO NOT LEAVE BICYCLES HERE，避免把“入口”误当成“停车处”。",
+     "便条类文本常省略主语，阅读时根据语境补全，不要因省略结构而误判句意。",
+     "通知类文本重点抓时间、地点、费用、对象等细节，如every Saturday、weekly or monthly、Under-16s。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "finally finished",
+     "cn": "终于完成/读完",
+     "pos": "phr."
+    },
+    {
+     "en": "just wondering",
+     "cn": "只是想问问",
+     "pos": "phr."
+    },
+    {
+     "en": "anything else",
+     "cn": "其他任何东西",
+     "pos": "phr."
+    },
+    {
+     "en": "as much",
+     "cn": "同样多/同样程度",
+     "pos": "phr."
+    },
+    {
+     "en": "for use by",
+     "cn": "供……使用",
+     "pos": "phr."
+    },
+    {
+     "en": "enter the building",
+     "cn": "进入大楼",
+     "pos": "phr."
+    },
+    {
+     "en": "please do not",
+     "cn": "请勿",
+     "pos": "phr."
+    },
+    {
+     "en": "night and day",
+     "cn": "昼夜",
+     "pos": "phr."
+    },
+    {
+     "en": "behind building",
+     "cn": "在楼后",
+     "pos": "phr."
+    },
+    {
+     "en": "thanks for attending",
+     "cn": "感谢参加",
+     "pos": "phr."
+    },
+    {
+     "en": "film show",
+     "cn": "电影放映",
+     "pos": "phr."
+    },
+    {
+     "en": "lively discussion",
+     "cn": "热烈的讨论",
+     "pos": "phr."
+    },
+    {
+     "en": "limited spaces",
+     "cn": "名额有限",
+     "pos": "phr."
+    },
+    {
+     "en": "on sale",
+     "cn": "出售/开售",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "34dae6ca857d583f",
+   "kind": "长文理解",
+   "analysis": {
+    "overview": "这是一篇15岁少年Jack讲述自己观鲸经历的记叙文，语言贴近生活、以一般过去时为主，含少量定语从句、状语从句和非谓语结构，整体难度适中，适合PET长文阅读训练。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "出发前：朋友Olivia讲述加拿大观鲸经历，Jack本也想分享自己在英国北海岸的观鲸计划，但看到差评后决定保密。"
+     },
+     {
+      "label": "第2段",
+      "cn": "出海等待：和爸爸乘船到鲸鱼常出没的地点，久等无果，别人误报看到鲸鱼，最后Jack终于看到一头小须鲸。"
+     },
+     {
+      "label": "第3段",
+      "cn": "近距离观察：鲸鱼巨大的背脊靠近船，导游介绍其体重和体长，它却轻松快速地游在船边；之后又看到三头鲸鱼，拍摄后它们消失。"
+     },
+     {
+      "label": "第4段",
+      "cn": "原因与结尾：近岸浅水区有大型鲸鱼和小须鲸觅食，小须鲸好奇易靠近游船，所以这次成功；后来在悬崖上找鲸鱼未果，但表示还会再来。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "A while ago, my friend Olivia was telling me about a whale-watching trip she'd been on, in Canada.",
+      "type": "定语从句",
+      "analysis": "主句为my friend Olivia was telling me about a whale-watching trip，过去进行时表示当时正在讲述；she'd been on是省略关系代词that/which的定语从句，修饰trip；in Canada为地点状语。",
+      "cn": "不久前，我的朋友Olivia跟我讲了她去加拿大参加的一次观鲸之旅。"
+     },
+     {
+      "en": "Whales had recently appeared there again, and my grandparents were convinced we'd see some - so I was sure my trip would be as good as Olivia's!",
+      "type": "并列句+宾语从句+比较结构",
+      "analysis": "由and和so连接的并列句；were convinced后接省略that的宾语从句we'd see some；as good as为同级比较；had appeared为过去完成时，表示在过去的过去已发生。",
+      "cn": "鲸鱼最近又在那里出现了，我的祖父母确信我们会看到一些——所以我确信我的旅行会和Olivia的一样棒！"
+     },
+     {
+      "en": "But then I saw some reviews of the trip my dad had booked for us, when no-one had seen any whales at all.",
+      "type": "定语从句+时间状语从句",
+      "analysis": "主句I saw some reviews of the trip；my dad had booked for us是省略关系代词的定语从句修饰trip，用过去完成时；when引导时间状语从句，no-one had seen any whales at all。",
+      "cn": "但后来我看到了爸爸为我们预订的那次旅行的一些评论，当时根本没有人看到任何鲸鱼。"
+     },
+     {
+      "en": "Travelling out to sea on the tour boat with our guide, we soon reached the spot where whales often appeared.",
+      "type": "非谓语作状语+定语从句",
+      "analysis": "Travelling out to sea...为现在分词短语作时间/伴随状语，逻辑主语是we；主句we soon reached the spot；where引导定语从句修饰spot。",
+      "cn": "和导游一起乘游船出海，我们很快就到了鲸鱼经常出现的地点。"
+     },
+     {
+      "en": "Yet, despite its size, it swam alongside us at speed, and with little effort.",
+      "type": "介词短语作让步状语",
+      "analysis": "despite its size为介词短语表让步；主句it swam alongside us at speed, and with little effort，两个with/at介词短语作方式状语。",
+      "cn": "然而，尽管它体型庞大，它却毫不费力地快速游在我们旁边。"
+     },
+     {
+      "en": "Sometimes sea birds diving into the water means whales are around, as they're stealing the whales' meal.",
+      "type": "动名词短语作主语+宾语从句+原因状语从句",
+      "analysis": "sea birds diving into the water为动名词复合结构作主语，means后接省略that的宾语从句whales are around；as引导原因状语从句，they指海鸟。",
+      "cn": "有时海鸟潜入水中意味着鲸鱼就在附近，因为它们在偷吃鲸鱼的食物。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "过去完成时",
+      "example": "my dad had booked for us / she'd been on",
+      "explain": "表示在过去某个时间点之前已经完成的动作，常出现在叙述过去的经历中，PET阅读中常见。"
+     },
+     {
+      "point": "省略关系代词的定语从句",
+      "example": "a whale-watching trip she'd been on / the trip my dad had booked for us",
+      "explain": "定语从句中关系代词作宾语时可省略，考生要能识别被修饰的名词并理解从句意思。"
+     },
+     {
+      "point": "现在分词作状语",
+      "example": "Travelling out to sea on the tour boat with our guide",
+      "explain": "分词短语的逻辑主语通常与主句主语一致，表示时间、原因或伴随动作。"
+     },
+     {
+      "point": "动名词复合结构作主语",
+      "example": "sea birds diving into the water means...",
+      "explain": "名词+动名词短语可作主语，谓语用单数；理解时先找主语再找谓语。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "my grandparents were convinced we'd see some / means whales are around",
+      "explain": "动词或形容词后接that从句作宾语，that常省略，要注意从句的时态和语序。"
+     },
+     {
+      "point": "让步介词短语",
+      "example": "despite its size",
+      "explain": "despite后接名词或名词短语，表示“尽管”，与although不同，不能直接接句子。"
+     },
+     {
+      "point": "同级比较",
+      "example": "as good as Olivia's",
+      "explain": "as + 形容词/副词原级 + as 表示“和……一样”，注意比较对象要一致。"
+     },
+     {
+      "point": "原因状语从句",
+      "example": "as they're stealing the whales' meal",
+      "explain": "as可引导原因状语从句，表示“因为”，语气比because弱。"
+     }
+    ],
+    "tips": [
+     "注意时间线：had appeared、had booked、had seen等过去完成时表示更早发生的事，理清先后顺序有助理解。",
+     "文中多次出现省略关系代词的定语从句，如trip she'd been on，阅读时先找先行词再理解从句。",
+     "注意转折与因果信号词：But、Yet、so、as、which was why，它们常是理解作者态度和事件原因的关键。",
+     "区分事实与猜测：were convinced、I was sure、turned out they were wrong等表达体现人物心理变化，是长文理解题常考点。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "a while ago",
+     "cn": "不久前",
+     "pos": "phr."
+    },
+    {
+     "en": "off the north coast of the UK",
+     "cn": "在英国北海岸附近",
+     "pos": "phr."
+    },
+    {
+     "en": "as good as",
+     "cn": "和……一样好",
+     "pos": "phr."
+    },
+    {
+     "en": "in the end",
+     "cn": "最后；终于",
+     "pos": "phr."
+    },
+    {
+     "en": "in case",
+     "cn": "以防；万一",
+     "pos": "phr."
+    },
+    {
+     "en": "set off",
+     "cn": "出发",
+     "pos": "phr."
+    },
+    {
+     "en": "out to sea",
+     "cn": "出海",
+     "pos": "phr."
+    },
+    {
+     "en": "at speed",
+     "cn": "快速地",
+     "pos": "phr."
+    },
+    {
+     "en": "with little effort",
+     "cn": "毫不费力地",
+     "pos": "phr."
+    },
+    {
+     "en": "some distance away",
+     "cn": "有一段距离",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "84d0b02d702b8fe0",
+   "kind": "完形填空（三选一）",
+   "analysis": {
+    "overview": "本文介绍现代苹果的起源与传播：苹果原产于亚洲哈萨克斯坦，经丝绸之路传入欧洲，并通过人们丢弃果核、种子落地生长以及农民培育，逐渐形成更多品种。文章为PET完形填空说明文，句子结构以定语从句、被动语态和目的/原因表达为主，难度中等。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "引出话题：人们容易以为苹果原本就来自某地。"
+     },
+     {
+      "label": "第2段",
+      "cn": "转折说明苹果经历了数百年的非凡旅程。"
+     },
+     {
+      "label": "第3段",
+      "cn": "说明现代苹果源自亚洲哈萨克斯坦，经丝绸之路传播到欧洲，并因人们丢弃果核、种子生长、农民培育而发展出更多品种。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "So it would be easy to imagine that's where they came from originally.",
+      "type": "宾语从句 + 表语从句",
+      "analysis": "主句为 it would be easy to imagine...，it 是形式主语，真正宾语是 to imagine 后的宾语从句 that's where they came from originally；其中 where they came from originally 是表语从句。",
+      "cn": "所以很容易想象它们最初就来自那里。"
+     },
+     {
+      "en": "In fact, though, the fruit we know today has been on an extraordinary journey over the centuries.",
+      "type": "定语从句 + 现在完成时",
+      "analysis": "主句主语 the fruit 后接省略关系代词 that/which 的定语从句 we know today；谓语 has been 为现在完成时，on a journey 表示“经历旅程”。",
+      "cn": "不过事实上，我们今天所知道的这种水果几个世纪以来经历了一段非凡的旅程。"
+     },
+     {
+      "en": "Research suggests modern apples originally came all the way from Kazakhstan in Asia, and ended up in Europe partly because of people carrying goods along the famous Silk Road, from western Europe all the way to China in the east.",
+      "type": "宾语从句 + 原因状语 + 现在分词短语",
+      "analysis": "Research suggests 后接宾语从句，从句谓语 came 和 ended up 并列；partly because of 引出原因；people carrying goods 是现在分词短语作后置定语，修饰 people。",
+      "cn": "研究表明，现代苹果最初来自亚洲的哈萨克斯坦，后来 partly 因为人们沿着著名的丝绸之路运送货物而传到欧洲，这条路从西欧一直延伸到东方的中国。"
+     },
+     {
+      "en": "This helped to spread apples in both directions People threw down their apples after they'd finished eating them, and the seeds entered the ground and produced new types of apple trees.",
+      "type": "时间状语从句 + 并列谓语",
+      "analysis": "第一句 This helped to spread... 中 to spread 作 helped 的宾语；after 引导时间状语从句，从句用过去完成时 they'd finished；主句谓语 threw down 与 entered、produced 构成并列动作。",
+      "cn": "这有助于苹果向两个方向传播。人们吃完苹果后把苹果扔下，种子进入土壤，长出了新型苹果树。"
+     },
+     {
+      "en": "Farmers were then able to start developing a much broader range of apples.",
+      "type": "be able to + 动名词",
+      "analysis": "主语 Farmers，谓语 were able to start，developing 作 start 的宾语；a much broader range of 表示“更广泛的品种范围”。",
+      "cn": "农民们随后能够开始培育品种更丰富的苹果。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "形式主语 it",
+      "example": "So it would be easy to imagine that's where they came from originally.",
+      "explain": "it 本身没有实际意义，真正的内容在后面；PET中常见 it is easy/hard/important to do 结构。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "Research suggests modern apples originally came all the way from Kazakhstan in Asia.",
+      "explain": "suggests 后接 that 引导的宾语从句，说明研究内容；从句用陈述语序。"
+     },
+     {
+      "point": "定语从句（省略关系词）",
+      "example": "the fruit we know today",
+      "explain": "the fruit 后省略了 that/which，we know today 修饰 the fruit；阅读时要能看出修饰关系。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "has been on an extraordinary journey over the centuries",
+      "explain": "has been 表示从过去持续到现在的状态，over the centuries 常与现在完成时连用。"
+     },
+     {
+      "point": "原因状语 because of + 名词/动名词",
+      "example": "partly because of people carrying goods along the famous Silk Road",
+      "explain": "because of 后不能接句子，只能接名词、代词或动名词；people carrying goods 是“人们运送货物”。"
+     },
+     {
+      "point": "现在分词作后置定语",
+      "example": "people carrying goods along the famous Silk Road",
+      "explain": "carrying goods 修饰 people，表示“运送货物的人们”，相当于 who carried goods。"
+     },
+     {
+      "point": "时间状语从句与过去完成时",
+      "example": "after they'd finished eating them",
+      "explain": "after 引导时间状语从句；had finished 表示“吃完”发生在“扔苹果”之前，体现先后顺序。"
+     },
+     {
+      "point": "be able to + 动词原形",
+      "example": "Farmers were then able to start developing a much broader range of apples.",
+      "explain": "be able to 表示“能够”，比 can 更常用于过去或将来；start doing 表示“开始做某事”。"
+     }
+    ],
+    "tips": [
+     "注意 In fact, though 的转折作用：前文说“容易想象”，后文才给出真正来源。",
+     "because of 后接名词或动名词，不能接完整句子；这是PET完形填空常见考点。",
+     "after they'd finished eating them 中 them 指 apples，阅读时要结合上下文理解代词。",
+     "both directions 指“两个方向”，即苹果沿丝绸之路向东、向西传播，不要理解成“两个国家”。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "in fact",
+     "cn": "事实上",
+     "pos": "phr."
+    },
+    {
+     "en": "over the centuries",
+     "cn": "几个世纪以来",
+     "pos": "phr."
+    },
+    {
+     "en": "all the way from",
+     "cn": "一路来自；远自",
+     "pos": "phr."
+    },
+    {
+     "en": "because of",
+     "cn": "因为；由于",
+     "pos": "phr."
+    },
+    {
+     "en": "along the famous Silk Road",
+     "cn": "沿着著名的丝绸之路",
+     "pos": "phr."
+    },
+    {
+     "en": "in both directions",
+     "cn": "向两个方向",
+     "pos": "phr."
+    },
+    {
+     "en": "new types of",
+     "cn": "新型的；新种类的",
+     "pos": "phr."
+    },
+    {
+     "en": "start developing",
+     "cn": "开始培育/开发",
+     "pos": "phr."
+    },
+    {
+     "en": "a much broader range of",
+     "cn": "范围广得多的；品种更丰富的",
+     "pos": "phr."
+    },
+    {
+     "en": "modern apples",
+     "cn": "现代苹果",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "86c4e5ff626505ba",
+   "kind": "七选五（句子还原）",
+   "analysis": {
+    "overview": "本文讨论学习音乐对儿童的多方面好处，包括提升学习表现、语言能力、数学能力、创造力与自信心，以及减压等。文章为B1说明文，含研究例证与因果、并列结构，整体难度中等。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "引出话题：学校音乐课的意义，音乐被认为有助于儿童学习其他科目。"
+     },
+     {
+      "label": "第2段",
+      "cn": "举例说明研究：听音乐做任务的小组表现更好，说明音乐能提升某些方面的表现。"
+     },
+     {
+      "label": "第3段",
+      "cn": "说明音乐训练有助语言发展，并提到与他人合作演奏时的作用。"
+     },
+     {
+      "label": "第4段",
+      "cn": "说明学音乐的孩子在数学等领域得分更高，并解释读谱与节奏和数学的联系。"
+     },
+     {
+      "label": "第5段",
+      "cn": "说明音乐能激发新想法、培养创造性思维、增强自信，并练习倾听能力。"
+     },
+     {
+      "label": "第6段",
+      "cn": "总结最大好处之一是减压，并提到音乐知识可能带来未来职业发展。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "For example, one research project looked at what happened when a class of children were divided into groups and given a simple task to do, with one group listening to music while completing it, and the other completing the task in silence.",
+      "type": "长难句（宾语从句+时间状语从句+with复合结构+while状语）",
+      "analysis": "主句为one research project looked at...；what happened为宾语从句；when引导时间状语从句，其中were divided into groups and given a simple task为并列被动结构；with one group listening... and the other completing...为with复合结构作伴随状语；while completing it为时间状语，省略主语和be动词。",
+      "cn": "例如，一个研究项目观察了当一个班的孩子被分成小组并给一个简单任务时会发生什么：一组在完成任务时听音乐，另一组则安静地完成任务。"
+     },
+     {
+      "en": "According to some studies, musical training can develop the part of your brain that's involved with language, so you can understand your own language better.",
+      "type": "定语从句+结果状语从句",
+      "analysis": "According to some studies为介词短语作状语；主句musical training can develop the part of your brain；that's involved with language为定语从句修饰the part of your brain；so引导结果状语从句。",
+      "cn": "根据一些研究，音乐训练可以开发你大脑中与语言有关的部分，因此你能更好地理解自己的语言。"
+     },
+     {
+      "en": "What's more, young people who've studied music also seem to score more highly in other areas such as maths.",
+      "type": "定语从句+宾语从句（省略that）",
+      "analysis": "What's more为连接副词短语；主句young people also seem to score more highly...；who've studied music为定语从句修饰young people；seem to score为不定式作宾语；such as maths举例。",
+      "cn": "此外，学过音乐的年轻人似乎在其他领域（如数学）得分也更高。"
+     },
+     {
+      "en": "For example, reading music includes learning about quarter and half notes, which are basically fractions, like in maths.",
+      "type": "非限制性定语从句",
+      "analysis": "主句reading music includes learning about quarter and half notes；which are basically fractions为非限制性定语从句，指代quarter and half notes；like in maths为介词短语作比较说明。",
+      "cn": "例如，读谱包括学习四分音符和二分音符，它们基本上就是分数，就像数学中一样。"
+     },
+     {
+      "en": "If you're learning the guitar, for example, it can be really exciting when you're able to start inventing your own pieces of music.",
+      "type": "条件状语从句+时间状语从句",
+      "analysis": "If you're learning the guitar为条件状语从句；主句it can be really exciting；when you're able to start inventing your own pieces of music为时间状语从句；be able to后接动词原形start，start后接动名词inventing作宾语。",
+      "cn": "例如，如果你在学吉他，当你能开始创作自己的乐曲时，那会非常令人兴奋。"
+     },
+     {
+      "en": "And when you do that, you're practising your listening skills because you have to listen carefully to the music you're making.",
+      "type": "时间状语从句+原因状语从句+定语从句",
+      "analysis": "when you do that为时间状语从句；主句you're practising your listening skills；because引导原因状语从句；the music you're making中省略关系代词that/which的定语从句修饰the music。",
+      "cn": "当你这样做时，你也在练习倾听能力，因为你必须仔细听自己正在创作的音乐。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "被动语态",
+      "example": "were divided into groups and given a simple task",
+      "explain": "be+过去分词表示被动；并列被动可共用be动词，如were divided...and given...。"
+     },
+     {
+      "point": "定语从句（that/which/who）",
+      "example": "the part of your brain that's involved with language",
+      "explain": "用that/which/who引导从句修饰前面的名词；that/which指物，who指人。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "looked at what happened",
+      "explain": "what引导宾语从句，作介词at的宾语；注意用陈述语序。"
+     },
+     {
+      "point": "时间状语从句",
+      "example": "when a class of children were divided into groups",
+      "explain": "when引导时间状语从句，说明主句动作发生的时间。"
+     },
+     {
+      "point": "条件状语从句",
+      "example": "If you're learning the guitar",
+      "explain": "if引导条件状语从句，主句常用情态动词或一般将来/现在表达结果。"
+     },
+     {
+      "point": "原因状语从句",
+      "example": "because you have to listen carefully",
+      "explain": "because引导原因状语从句，回答why的问题。"
+     },
+     {
+      "point": "with复合结构",
+      "example": "with one group listening to music",
+      "explain": "with+宾语+现在分词/过去分词/形容词等，作伴随状语，表示同时发生的情况。"
+     },
+     {
+      "point": "非谓语动词（动名词作宾语）",
+      "example": "includes learning about quarter and half notes",
+      "explain": "include后常接动名词作宾语；start后可接to do或doing，意思基本相同。"
+     }
+    ],
+    "tips": [
+     "七选五先看空格前后句的逻辑关系：举例（For example）、因果（So/because）、并列补充（What's more/also）常是线索。",
+     "注意代词指代：this/these/that等常指前一句内容，选项需与上文衔接自然。",
+     "留意转折与总结信号词（But/So/And/What's more），帮助判断句子应放在顺承还是对比位置。",
+     "文中研究类表达（it's thought that, seem to, suggest）语气较客观，选项若出现绝对化表达要谨慎。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "music classes",
+     "cn": "音乐课",
+     "pos": "phr."
+    },
+    {
+     "en": "help children with learning other subjects",
+     "cn": "帮助儿童学习其他科目",
+     "pos": "phr."
+    },
+    {
+     "en": "research project",
+     "cn": "研究项目",
+     "pos": "phr."
+    },
+    {
+     "en": "divided into groups",
+     "cn": "被分成小组",
+     "pos": "phr."
+    },
+    {
+     "en": "a simple task",
+     "cn": "一个简单的任务",
+     "pos": "phr."
+    },
+    {
+     "en": "listening to music",
+     "cn": "听音乐",
+     "pos": "phr."
+    },
+    {
+     "en": "in silence",
+     "cn": "安静地；无声地",
+     "pos": "phr."
+    },
+    {
+     "en": "performed better",
+     "cn": "表现更好",
+     "pos": "phr."
+    },
+    {
+     "en": "improve performance",
+     "cn": "提高表现",
+     "pos": "phr."
+    },
+    {
+     "en": "in certain areas",
+     "cn": "在某些方面/领域",
+     "pos": "phr."
+    },
+    {
+     "en": "musical training",
+     "cn": "音乐训练",
+     "pos": "phr."
+    },
+    {
+     "en": "performing with other people",
+     "cn": "与他人一起演奏/表演",
+     "pos": "phr."
+    },
+    {
+     "en": "score more highly",
+     "cn": "得分更高",
+     "pos": "phr."
+    },
+    {
+     "en": "reading music",
+     "cn": "读谱",
+     "pos": "phr."
+    },
+    {
+     "en": "quarter and half notes",
+     "cn": "四分音符和二分音符",
+     "pos": "phr."
+    },
+    {
+     "en": "a piece of music",
+     "cn": "一首乐曲",
+     "pos": "phr."
+    },
+    {
+     "en": "think in a creative way",
+     "cn": "以创造性的方式思考",
+     "pos": "phr."
+    },
+    {
+     "en": "gain in confidence",
+     "cn": "增强自信",
+     "pos": "phr."
+    },
+    {
+     "en": "be less stressed",
+     "cn": "压力更小；不那么紧张",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "6": {
+   "hash": "a9452f9d22cdccb5",
+   "kind": "开放式完形（每空一词）",
+   "analysis": {
+    "overview": "本文是一篇记叙文，讲述作者学游泳从屡屡失败到突然成功的经历，并借此鼓励读者不要放弃。语言为B1水平，含较多状语从句、非谓语和固定搭配，适合训练开放式完形。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "作者觉得学游泳对别人很容易，自己却怎么都学不会，尽管在学校和爸爸一起练了很多次。"
+     },
+     {
+      "label": "第2段",
+      "cn": "某天作者以为爸爸像往常一样托着自己，却突然发现爸爸并没有托，自己已经能独立游泳，还游了好几个泳池长度。"
+     },
+     {
+      "label": "第3段",
+      "cn": "作者由此得出结论：学东西遇到困难不要放弃，总有一天会成功。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Then one day, when I thought Dad was holding me up in the water as usual, I suddenly realised - he wasn't!",
+      "type": "时间状语从句+宾语从句",
+      "analysis": "主句为 I suddenly realised；when 引导时间状语从句，从句中 I thought 后接省略 that 的宾语从句 Dad was holding me up in the water as usual；破折号后 he wasn't 为省略表达，补充说明 realised 的内容。",
+      "cn": "然后有一天，当我以为爸爸像往常一样在水里托着我时，我突然意识到——他并没有托我！"
+     },
+     {
+      "en": "But in spite of all the practice I was getting, I still wasn't able to swim.",
+      "type": "介词短语+定语从句",
+      "analysis": "in spite of 为介词短语作让步状语，后接名词短语 all the practice；I was getting 为省略关系代词 that/which 的定语从句修饰 practice；主句为 I still wasn't able to swim。",
+      "cn": "但是尽管我得到了那么多练习，我还是不会游泳。"
+     },
+     {
+      "en": "Apart from all the lessons I had at school, I also went swimming with Dad every week.",
+      "type": "介词短语+定语从句",
+      "analysis": "Apart from 引导介词短语作状语；I had at school 为省略关系代词的定语从句修饰 lessons；主句为 I also went swimming with Dad every week，go swimming 为固定搭配。",
+      "cn": "除了在学校上的所有游泳课，我每周还和爸爸一起去游泳。"
+     },
+     {
+      "en": "And it wasn't as if I hadn't tried.",
+      "type": "表语从句+虚拟语气",
+      "analysis": "主句为 it wasn't；as if 引导表语从句，从句用过去完成时 hadn't tried 表示与过去事实相反的假设，强调“并不是我没努力过”。",
+      "cn": "而且并不是我没尝试过。"
+     },
+     {
+      "en": "So if you're having trouble learning something, don't give up.",
+      "type": "条件状语从句+祈使句",
+      "analysis": "if 引导条件状语从句，从句用现在进行时 are having trouble 表示当前状态，learning something 为动名词作状语搭配 have trouble doing；主句为祈使句 don't give up。",
+      "cn": "所以如果你学某样东西遇到困难，不要放弃。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "in spite of 让步介词短语",
+      "example": "in spite of all the practice I was getting",
+      "explain": "in spite of 后接名词或名词短语，表示“尽管”，不能直接接句子；接句子要用 although/though。"
+     },
+     {
+      "point": "apart from 表示“除了……还/都”",
+      "example": "Apart from all the lessons I had at school",
+      "explain": "apart from 可表示“除……之外还有”（包括）或“除……之外都”（排除），需根据上下文判断。"
+     },
+     {
+      "point": "省略关系代词的定语从句",
+      "example": "all the practice I was getting",
+      "explain": "先行词 practice 后省略了 that/which，考生要能识别 I was getting 是修饰 practice 的定语从句。"
+     },
+     {
+      "point": "as if 引导表语从句",
+      "example": "it wasn't as if I hadn't tried",
+      "explain": "as if 意为“好像”，常接从句；此处用过去完成时表示与过去事实相反，强调“并不是没努力”。"
+     },
+     {
+      "point": "have trouble doing sth",
+      "example": "if you're having trouble learning something",
+      "explain": "have trouble (in) doing sth 表示“做某事有困难”，trouble 后接动名词，不接 to do。"
+     },
+     {
+      "point": "be able to 表示能力",
+      "example": "I still wasn't able to swim",
+      "explain": "be able to 表示“能够”，可用于各种时态，比 can 更灵活；否定形式 wasn't able to 表示当时做不到。"
+     },
+     {
+      "point": "go swimming 固定搭配",
+      "example": "I also went swimming with Dad every week",
+      "explain": "go + doing 表示去做某项活动，如 go swimming/shopping/fishing，注意不要漏掉 -ing。"
+     },
+     {
+      "point": "否定疑问/强调结构 not as if",
+      "example": "And it wasn't as if I hadn't tried.",
+      "explain": "it wasn't as if... 是口语中常见的强调结构，意为“又不是……”，用来反驳对方的想法。"
+     }
+    ],
+    "tips": [
+     "注意 in spite of 后接名词短语，若后接句子则要用 although/though，这是开放式完形高频考点。",
+     "识别省略关系代词的定语从句（如 the practice I was getting），否则容易把从句谓语误认为主句谓语。",
+     "have trouble doing sth 中 trouble 后必须用动名词，不能填 to do。",
+     "阅读时注意转折词 But、Then、So 标记的时间与逻辑变化，帮助把握作者从失败到成功再到建议的结构。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "like an achievement",
+     "cn": "像一项成就",
+     "pos": "phr."
+    },
+    {
+     "en": "learn really easily",
+     "cn": "学得真的很容易",
+     "pos": "phr."
+    },
+    {
+     "en": "there was just no way",
+     "cn": "根本没有办法",
+     "pos": "phr."
+    },
+    {
+     "en": "manage it",
+     "cn": "做到它；应付它",
+     "pos": "phr."
+    },
+    {
+     "en": "as if",
+     "cn": "好像",
+     "pos": "phr."
+    },
+    {
+     "en": "apart from",
+     "cn": "除了……之外",
+     "pos": "phr."
+    },
+    {
+     "en": "at school",
+     "cn": "在学校",
+     "pos": "phr."
+    },
+    {
+     "en": "in spite of",
+     "cn": "尽管",
+     "pos": "phr."
+    },
+    {
+     "en": "as usual",
+     "cn": "像往常一样",
+     "pos": "phr."
+    },
+    {
+     "en": "on my own",
+     "cn": "独自；靠自己",
+     "pos": "phr."
+    },
+    {
+     "en": "without help",
+     "cn": "没有帮助",
+     "pos": "phr."
+    },
+    {
+     "en": "several lengths",
+     "cn": "好几个泳池长度",
+     "pos": "phr."
+    },
+    {
+     "en": "give up",
+     "cn": "放弃",
+     "pos": "phr."
+    },
+    {
+     "en": "one day",
+     "cn": "有一天",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

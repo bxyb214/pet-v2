@@ -1,0 +1,992 @@
+{
+ "schema": 1,
+ "exam": "ket",
+ "test_no": 5,
+ "parts": {
+  "1": {
+   "hash": "dc3b60c1b4bcea9c",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文是KET阅读Part 1的短文本理解材料，包含五则校园与生活类通知/留言，语言为A2日常交际用语，整体难度较低，重点在抓取时间、条件与请求等关键信息。",
+    "structure": [
+     {
+      "label": "第1则",
+      "cn": "学校唱歌练习本周开始，要求1:25前到、1:30准备好。"
+     },
+     {
+      "label": "第2则",
+      "cn": "未拆封的游戏可退货退款。"
+     },
+     {
+      "label": "第3则",
+      "cn": "读书俱乐部招新，想参加请联系Mr Sp。"
+     },
+     {
+      "label": "第4则",
+      "cn": "Davey给爸爸留言，想借钱给Sam买生日礼物。"
+     },
+     {
+      "label": "第5则",
+      "cn": "Honey Cafe因两名员工生病，明天9点才开门。"
+     },
+     {
+      "label": "第6则",
+      "cn": "电脑店回收旧笔记本电脑，购新机可减100。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Please don't arrive later than 1:25, as we must all be ready by 1:30.",
+      "type": "祈使句+原因状语从句",
+      "analysis": "主句为否定祈使句 Please don't arrive later than 1:25；as 引导原因状语从句，从句主语 we，情态动词 must + be ready，by 1:30 表截止时间。",
+      "cn": "请不要晚于1:25到达，因为我们必须在1:30前全部准备好。"
+     },
+     {
+      "en": "You may return games that aren't opened to the shop and get your money back.",
+      "type": "定语从句+并列谓语",
+      "analysis": "主句主语 You，情态动词 may 后接并列动词 return 和 get；that aren't opened 是定语从句修饰 games；return sth to the shop 为固定搭配。",
+      "cn": "你可以把未拆封的游戏退回商店并拿回你的钱。"
+     },
+     {
+      "en": "Do you enjoy discussing books with classmates?",
+      "type": "一般疑问句+动名词",
+      "analysis": "助动词 Do 引导一般疑问句，主语 you，谓语 enjoy，宾语为动名词短语 discussing books with classmates。",
+      "cn": "你喜欢和同学讨论书吗？"
+     },
+     {
+      "en": "To join, contact Mr Sp on forth.",
+      "type": "不定式作目的状语+祈使句",
+      "analysis": "To join 为不定式作目的状语，主句为祈使句 contact Mr Sp；on forth 表示联系方式（原文如此）。",
+      "cn": "要参加的话，请通过forth联系Sp先生。"
+     },
+     {
+      "en": "Could you lend me enough to get him something from the bookshop?",
+      "type": "情态动词请求句+不定式",
+      "analysis": "Could you lend me... 为委婉请求；enough 作宾语补足语，后接不定式 to get him something from the bookshop 作目的/结果说明。",
+      "cn": "你能借给我足够的钱，让我从书店给他买点东西吗？"
+     },
+     {
+      "en": "Bring us your old laptop when you get a new one from us and receive 100 off.",
+      "type": "时间状语从句+并列祈使句",
+      "analysis": "主句为祈使句 Bring us your old laptop；when 引导时间状语从句 you get a new one from us；and 连接并列祈使动词 receive 100 off。",
+      "cn": "当你从我们这里买新笔记本电脑时，把旧电脑带来，可减100。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "否定祈使句",
+      "example": "Please don't arrive later than 1:25.",
+      "explain": "表示“请不要……”，don't 后接动词原形，常用于通知中的要求。"
+     },
+     {
+      "point": "原因状语从句 as",
+      "example": "as we must all be ready by 1:30",
+      "explain": "as 表示“因为”，引导原因状语从句，语气比 because 弱。"
+     },
+     {
+      "point": "情态动词 may 表允许",
+      "example": "You may return games...",
+      "explain": "may 表示“可以”，用于告知许可或规则。"
+     },
+     {
+      "point": "定语从句 that",
+      "example": "games that aren't opened",
+      "explain": "that 引导定语从句修饰前面的名词，从句说明是哪类游戏。"
+     },
+     {
+      "point": "动名词作宾语",
+      "example": "enjoy discussing books",
+      "explain": "enjoy 后接动名词（-ing），不接不定式。"
+     },
+     {
+      "point": "不定式表目的",
+      "example": "To join, contact Mr Sp",
+      "explain": "To do 放句首常表示“为了做某事”，说明目的。"
+     },
+     {
+      "point": "委婉请求 Could you...",
+      "example": "Could you lend me enough...?",
+      "explain": "Could you + 动词原形，用于礼貌地请求别人帮忙。"
+     },
+     {
+      "point": "时间状语从句 when",
+      "example": "when you get a new one from us",
+      "explain": "when 表示“当……时”，从句用一般现在时表将来。"
+     }
+    ],
+    "tips": [
+     "通知类文本先看时间、地点、条件词（by, later than, when），这些常是题目考点。",
+     "注意否定与限制表达：don't arrive later than、must have at least、must still work。",
+     "留言类文本要判断说话人关系与目的，如 Davey 向 dad 借钱买礼物。",
+     "退货/优惠类通知注意条件：aren't opened、when you get a new one、must still work。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "singing practice",
+     "cn": "唱歌练习",
+     "pos": "phr."
+    },
+    {
+     "en": "later than",
+     "cn": "晚于",
+     "pos": "phr."
+    },
+    {
+     "en": "be ready",
+     "cn": "准备好",
+     "pos": "phr."
+    },
+    {
+     "en": "return games",
+     "cn": "退还游戏",
+     "pos": "phr."
+    },
+    {
+     "en": "get your money back",
+     "cn": "拿回你的钱",
+     "pos": "phr."
+    },
+    {
+     "en": "book club",
+     "cn": "读书俱乐部",
+     "pos": "phr."
+    },
+    {
+     "en": "come along",
+     "cn": "一起来，参加",
+     "pos": "phr."
+    },
+    {
+     "en": "contact Mr Sp",
+     "cn": "联系Sp先生",
+     "pos": "phr."
+    },
+    {
+     "en": "buy a present",
+     "cn": "买礼物",
+     "pos": "phr."
+    },
+    {
+     "en": "lend me",
+     "cn": "借给我",
+     "pos": "phr."
+    },
+    {
+     "en": "from the bookshop",
+     "cn": "从书店",
+     "pos": "phr."
+    },
+    {
+     "en": "at least",
+     "cn": "至少",
+     "pos": "phr."
+    },
+    {
+     "en": "open at 9 am",
+     "cn": "上午9点开门",
+     "pos": "phr."
+    },
+    {
+     "en": "computer store",
+     "cn": "电脑店",
+     "pos": "phr."
+    },
+    {
+     "en": "old laptop",
+     "cn": "旧笔记本电脑",
+     "pos": "phr."
+    },
+    {
+     "en": "get a new one",
+     "cn": "买一个新的",
+     "pos": "phr."
+    },
+    {
+     "en": "100 off",
+     "cn": "减100",
+     "pos": "phr."
+    },
+    {
+     "en": "must still work",
+     "cn": "必须仍能正常工作",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "8f9076b9a51ee4bb",
+   "kind": "完形填空",
+   "analysis": {
+    "overview": "这是一篇关于学校露营准备的说明文，语言难度为 KET（A2）水平，主要介绍露营频率、家长与孩子合作准备以及携带物品的建议。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "引出话题：Jody Walters 解释学校露营的准备。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说明学校露营的频率和时长。"
+     },
+     {
+      "label": "第3段",
+      "cn": "强调家长和孩子需合作确保顺利，并说明决定带什么很重要。"
+     },
+     {
+      "label": "第4段",
+      "cn": "给出具体建议：多带衣服、别忘牙刷和充电器。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Most pupils are really excited when they are taken on a school camping trip once a year.",
+      "type": "时间状语从句+被动语态",
+      "analysis": "主句 Most pupils are really excited；when 引导时间状语从句，从句主语 they 指 pupils，谓语 are taken 为被动语态，on a school camping trip 为介词短语作状语，once a year 为频率状语。",
+      "cn": "大多数学生在每年一次被带去参加学校露营旅行时都非常兴奋。"
+     },
+     {
+      "en": "It's usually just for one night, but it's sometimes little longer.",
+      "type": "并列句",
+      "analysis": "由 but 连接两个分句；前一分句 It's usually just for one night 为主系表结构；后一分句 it's sometimes little longer 中 little 修饰 longer，表示稍长一点。",
+      "cn": "通常只住一晚，但有时会稍长一点。"
+     },
+     {
+      "en": "Parents and children need to work together to make sure that everything goes well.",
+      "type": "宾语从句+不定式作目的状语",
+      "analysis": "主语 Parents and children，谓语 need to work together；to make sure 为不定式作目的状语；that 引导宾语从句，从句主语 everything，谓语 goes well。",
+      "cn": "家长和孩子需要合作以确保一切顺利。"
+     },
+     {
+      "en": "Part of this is deciding what to take—this is a really important decision.",
+      "type": "动名词作表语+宾语从句",
+      "analysis": "主句 Part of this is deciding...，deciding 为动名词作表语；what to take 为疑问词+不定式作 deciding 的宾语；破折号后 this is a really important decision 为补充说明。",
+      "cn": "其中一部分是决定带什么——这是一个非常重要的决定。"
+     },
+     {
+      "en": "It's a good idea to take more clothes than you think you will need.",
+      "type": "形式主语+比较状语从句",
+      "analysis": "It 为形式主语，真正主语为不定式 to take more clothes；than 引导比较状语从句 you think you will need，其中 you think 为插入语。",
+      "cn": "多带些衣服是个好主意，比你认为需要的还要多。"
+     },
+     {
+      "en": "So, if you're going for two nights, take three pairs of socks.",
+      "type": "条件状语从句+祈使句",
+      "analysis": "if 引导条件状语从句 you're going for two nights；主句为祈使句 take three pairs of socks，省略主语 you。",
+      "cn": "所以，如果你去两晚，就带三双袜子。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "被动语态",
+      "example": "when they are taken on a school camping trip",
+      "explain": "be + 过去分词表示被动，强调学生“被带去”露营，而不是自己主动去。"
+     },
+     {
+      "point": "时间状语从句",
+      "example": "when they are taken on a school camping trip",
+      "explain": "when 引导时间状语从句，说明主句动作发生的时间。"
+     },
+     {
+      "point": "不定式作目的状语",
+      "example": "to make sure that everything goes well",
+      "explain": "to + 动词原形可表示目的，意为“为了……”。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "that everything goes well",
+      "explain": "that 引导宾语从句，作 make sure 的宾语，that 在从句中不充当成分，口语中常省略。"
+     },
+     {
+      "point": "动名词作表语",
+      "example": "Part of this is deciding what to take",
+      "explain": "deciding 为动名词，放在 be 动词后作表语，说明主语的内容。"
+     },
+     {
+      "point": "疑问词+不定式",
+      "example": "what to take",
+      "explain": "what/how/where 等疑问词后接不定式，可作主语、宾语或表语，相当于一个名词性从句。"
+     },
+     {
+      "point": "形式主语 it",
+      "example": "It's a good idea to take more clothes",
+      "explain": "It 作形式主语，真正的主语是不定式短语 to take more clothes，避免头重脚轻。"
+     },
+     {
+      "point": "条件状语从句+祈使句",
+      "example": "if you're going for two nights, take three pairs of socks",
+      "explain": "if 引导条件从句，主句用祈使句给出建议，是常见的“如果……就……”结构。"
+     }
+    ],
+    "tips": [
+     "注意被动语态 are taken 的识别，不要误认为学生主动带东西。",
+     "make sure that 后的从句用一般现在时 goes，因为说的是普遍情况。",
+     "than you think you will need 中 you think 是插入语，阅读时可先跳过，抓住比较结构 more...than...。",
+     "祈使句 take three pairs of socks 省略了主语 you，表示建议或命令。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "Preparing to go camping",
+     "cn": "准备去露营",
+     "pos": "phr."
+    },
+    {
+     "en": "Most pupils",
+     "cn": "大多数学生",
+     "pos": "phr."
+    },
+    {
+     "en": "are really excited",
+     "cn": "非常兴奋",
+     "pos": "phr."
+    },
+    {
+     "en": "are taken on",
+     "cn": "被带去参加",
+     "pos": "phr."
+    },
+    {
+     "en": "once a year",
+     "cn": "每年一次",
+     "pos": "phr."
+    },
+    {
+     "en": "for one night",
+     "cn": "住一晚",
+     "pos": "phr."
+    },
+    {
+     "en": "work together",
+     "cn": "合作",
+     "pos": "phr."
+    },
+    {
+     "en": "goes well",
+     "cn": "顺利进行",
+     "pos": "phr."
+    },
+    {
+     "en": "Part of this",
+     "cn": "其中一部分",
+     "pos": "phr."
+    },
+    {
+     "en": "what to take",
+     "cn": "带什么",
+     "pos": "phr."
+    },
+    {
+     "en": "a good idea",
+     "cn": "一个好主意",
+     "pos": "phr."
+    },
+    {
+     "en": "more clothes than",
+     "cn": "比……更多的衣服",
+     "pos": "phr."
+    },
+    {
+     "en": "two nights",
+     "cn": "两晚",
+     "pos": "phr."
+    },
+    {
+     "en": "three pairs of socks",
+     "cn": "三双袜子",
+     "pos": "phr."
+    },
+    {
+     "en": "don't forget",
+     "cn": "不要忘记",
+     "pos": "phr."
+    },
+    {
+     "en": "a charger for your phone",
+     "cn": "手机充电器",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "7229cf00a19d45a1",
+   "kind": "匹配",
+   "analysis": {
+    "overview": "本文介绍三位青少年创业者（Noa、Mikaila、Jessie）的创业经历与想法，属于KET阅读匹配题的人物介绍类文本，语言以一般现在时和一般过去时为主，含少量定语从句和宾语从句，难度为A2。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "总标题：三位青少年创业者"
+     },
+     {
+      "label": "第2段",
+      "cn": "Noa Mintz：8岁办美术班不成功，如今经营替人找保姆的公司"
+     },
+     {
+      "label": "第3段",
+      "cn": "Mikaila Ulmer：创办Me and the Bees公司卖蜂蜜柠檬水，部分收入捐给自然组织，并教孩子赚钱点子"
+     },
+     {
+      "label": "第4段",
+      "cn": "Jessie Chong：听从父母建议做喜欢的事，制作并网上销售首饰"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "These days, she is sure that she knows what she's doing, as she has a business that finds staff to look after other people's children.",
+      "type": "宾语从句+原因状语从句+定语从句",
+      "analysis": "主句为she is sure that...，that引导宾语从句；宾语从句中knows后接what引导的宾语从句；as引导原因状语从句；a business后接that引导的定语从句，不定式to look after作staff的后置定语。",
+      "cn": "如今，她确信自己知道自己在做什么，因为她有一家公司，专门找人照看别人的孩子。"
+     },
+     {
+      "en": "It sells lemonade, which is made with local honey.",
+      "type": "非限制性定语从句",
+      "analysis": "主句It sells lemonade；which引导非限制性定语从句修饰lemonade，从句为被动语态is made with。",
+      "cn": "它卖柠檬水，这种柠檬水是用当地蜂蜜做的。"
+     },
+     {
+      "en": "The drink is sold in several shops in Mikaila's home town and online, and some of the money is given to nature groups that work with bees and other insects.",
+      "type": "并列句+被动语态+定语从句",
+      "analysis": "由and连接两个并列分句，均为一般现在时被动语态；第二个分句中that work with...为定语从句修饰nature groups。",
+      "cn": "这种饮料在Mikaila家乡的几家商店和网上出售，部分收入捐给与蜜蜂及其他昆虫有关的自然组织。"
+     },
+     {
+      "en": "Mikaila also shows children and their families how to get ideas to make money.",
+      "type": "疑问词+不定式作宾语",
+      "analysis": "主谓宾结构shows sb. sth.；how to get ideas为“疑问词+不定式”作直接宾语；to make money为不定式作ideas的后置定语。",
+      "cn": "Mikaila还教孩子和他们的家人如何获得赚钱的点子。"
+     },
+     {
+      "en": "When Jessie was really young, her parents told her that she should find something that she loved doing.",
+      "type": "时间状语从句+宾语从句+定语从句",
+      "analysis": "When引导时间状语从句；主句told her that...中that引导宾语从句；something后接that引导的定语从句，loved doing为动名词作宾语。",
+      "cn": "Jessie很小的时候，父母告诉她应该找一件自己热爱做的事。"
+     },
+     {
+      "en": "She looks at flowers and plants, and then uses the shapes and colours she sees in her jewellery.",
+      "type": "并列句+省略关系词的定语从句",
+      "analysis": "由and then连接两个并列谓语；the shapes and colours后接省略that/which的定语从句she sees，in her jewellery为地点状语。",
+      "cn": "她观察花朵和植物，然后把看到的形状和颜色用到她的首饰里。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "Noa started a business when she was 8.",
+      "explain": "表示过去发生的动作，started、was为过去式，常与when引导的时间状语从句连用。"
+     },
+     {
+      "point": "一般现在时",
+      "example": "It sells lemonade.",
+      "explain": "表示现在的习惯、事实或状态，第三人称单数动词加-s。"
+     },
+     {
+      "point": "被动语态",
+      "example": "The drink is sold in several shops.",
+      "explain": "be+过去分词，强调动作的承受者；A2阶段常见一般现在时的被动语态。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "She is sure that she knows what she's doing.",
+      "explain": "that/what等引导从句作宾语，从句用陈述语序。"
+     },
+     {
+      "point": "定语从句",
+      "example": "a business that finds staff",
+      "explain": "that/which/who引导从句修饰前面的名词，说明“什么样的”。"
+     },
+     {
+      "point": "非限制性定语从句",
+      "example": "lemonade, which is made with local honey",
+      "explain": "逗号后的which从句补充说明前面名词，不能换成that。"
+     },
+     {
+      "point": "疑问词+不定式",
+      "example": "how to get ideas",
+      "explain": "how/what/when等+to do，可在句中作宾语，意为“如何做某事”。"
+     },
+     {
+      "point": "原因状语从句",
+      "example": "she is sure ... as she has a business",
+      "explain": "as引导原因状语从句，表示“因为”，语气比because弱。"
+     }
+    ],
+    "tips": [
+     "匹配题先抓每个人物的关键词：年龄、行业、产品、对象，再回原文定位。",
+     "注意被动语态is sold/is made/is given，理解“被卖/被制作/被捐给”的含义。",
+     "定语从句that/which/who常紧跟名词后，先找先行词再理解从句。",
+     "时间标志词when she was 8、These days、When Jessie was really young帮助判断时态。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "started a business",
+     "cn": "开始创业",
+     "pos": "phr."
+    },
+    {
+     "en": "holding art classes",
+     "cn": "举办美术课",
+     "pos": "phr."
+    },
+    {
+     "en": "These days",
+     "cn": "如今；现在",
+     "pos": "phr."
+    },
+    {
+     "en": "finds staff",
+     "cn": "寻找员工",
+     "pos": "phr."
+    },
+    {
+     "en": "look after",
+     "cn": "照顾",
+     "pos": "phr."
+    },
+    {
+     "en": "opened a company",
+     "cn": "开办公司",
+     "pos": "phr."
+    },
+    {
+     "en": "is made with",
+     "cn": "用……制成",
+     "pos": "phr."
+    },
+    {
+     "en": "home town",
+     "cn": "家乡",
+     "pos": "phr."
+    },
+    {
+     "en": "some of the money",
+     "cn": "部分钱款",
+     "pos": "phr."
+    },
+    {
+     "en": "is given to",
+     "cn": "被捐给",
+     "pos": "phr."
+    },
+    {
+     "en": "nature groups",
+     "cn": "自然保护组织",
+     "pos": "phr."
+    },
+    {
+     "en": "work with",
+     "cn": "与……合作",
+     "pos": "phr."
+    },
+    {
+     "en": "get ideas",
+     "cn": "获得点子",
+     "pos": "phr."
+    },
+    {
+     "en": "make money",
+     "cn": "赚钱",
+     "pos": "phr."
+    },
+    {
+     "en": "good advice",
+     "cn": "好建议",
+     "pos": "phr."
+    },
+    {
+     "en": "loved doing",
+     "cn": "喜欢做",
+     "pos": "phr."
+    },
+    {
+     "en": "makes jewellery",
+     "cn": "制作首饰",
+     "pos": "phr."
+    },
+    {
+     "en": "sells it online",
+     "cn": "在网上出售它",
+     "pos": "phr."
+    },
+    {
+     "en": "the shapes and colours",
+     "cn": "形状和颜色",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "a5206c64514efac6",
+   "kind": "长篇阅读",
+   "analysis": {
+    "overview": "本文介绍韩国职业电子竞技选手Seo-yun Cho和她的战队KS Fireflies 6的日常生活与训练，属于A2说明文，句子以一般现在时为主，含少量从句和非谓语结构，难度适中。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "引出Seo-yun Cho因打游戏没时间发展其他爱好，并说明她努力练习的原因。"
+     },
+     {
+      "label": "第2段",
+      "cn": "介绍她和朋友是KS Fireflies 6战队成员，合租在首尔商业区，并把打游戏变成职业。"
+     },
+     {
+      "label": "第3段",
+      "cn": "描述她一天的作息：10点起床、慢跑、打游戏、休息，午夜后最有乐趣，凌晨3点睡觉。"
+     },
+     {
+      "label": "第4段",
+      "cn": "说明队员需刻苦训练、保持体能，顶级选手每分钟约500次鼠标点击；电竞在韩国是大产业，顶尖选手比棒球、排球明星更有名。"
+     },
+     {
+      "label": "第5段",
+      "cn": "对比普通人打一两小时会无聊，而这些选手把热爱的事当工作还能赚钱，甚至愿意免费做。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Seo-yun Cho doesn't have time for hobbies because she spends all her time playing video games.",
+      "type": "原因状语从句",
+      "analysis": "主句为Seo-yun Cho doesn't have time for hobbies，because引导原因状语从句；从句中spend time doing sth.为固定结构，playing video games作宾语补足语。",
+      "cn": "Seo-yun Cho没有时间发展爱好，因为她把所有时间都花在打电子游戏上。"
+     },
+     {
+      "en": "Since they all left school, they have managed to make playing video games their life.",
+      "type": "时间状语从句+现在完成时",
+      "analysis": "Since引导时间状语从句，意为“自从”；主句用现在完成时have managed to do；make playing video games their life中playing video games为动名词作宾语，their life为宾语补足语。",
+      "cn": "自从他们离开学校后，他们成功地把打电子游戏变成了自己的生活。"
+     },
+     {
+      "en": "Every day, Seo-yun gets up after a good night's sleep at 10 am and goes for a jog for an hour, before sitting down at her computer and starting to play.",
+      "type": "并列谓语+介词短语+非谓语",
+      "analysis": "主句主语Seo-yun，并列谓语gets up和goes for a jog；after a good night's sleep at 10 am为时间状语；before sitting down... and starting...为介词before加动名词短语作时间状语。",
+      "cn": "每天，Seo-yun睡个好觉后10点起床，慢跑一小时，然后坐到电脑前开始打游戏。"
+     },
+     {
+      "en": "She and her friends have a few breaks to eat and relax during the day and the evening, but Seo-yun thinks that after midnight is when she has more fun playing than at any other time.",
+      "type": "并列句+宾语从句+表语从句",
+      "analysis": "but连接两个并列分句；第二分句中thinks后接that引导的宾语从句；宾语从句中after midnight is when...为表语从句，when引导；more fun...than at any other time为比较结构。",
+      "cn": "她和朋友们在白天和晚上会休息几次吃东西、放松，但Seo-yun认为午夜之后她打游戏比任何时候都更有乐趣。"
+     },
+     {
+      "en": "Seo-yun and the rest of the team need to train hard and keep fit, as top players need to do about 500 mouse-clicks a minute.",
+      "type": "原因状语从句",
+      "analysis": "主句主语Seo-yun and the rest of the team，谓语need to train hard and keep fit；as引导原因状语从句，意为“因为”；do about 500 mouse-clicks中do表示“做（点击动作）”。",
+      "cn": "Seo-yun和队里其他成员需要刻苦训练、保持体能，因为顶级选手每分钟需要点击鼠标约500次。"
+     },
+     {
+      "en": "But these guys are actually getting paid to do something they love as a job.",
+      "type": "现在进行时被动语态+定语从句",
+      "analysis": "主句为these guys are getting paid，现在进行时被动语态；to do something they love as a job为不定式作目的/结果状语；something后接省略关系代词that的定语从句they love。",
+      "cn": "但这些家伙实际上是把他们热爱的事情当作工作来做还能得到报酬。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时",
+      "example": "Seo-yun gets up after a good night's sleep at 10 am and goes for a jog for an hour.",
+      "explain": "描述日常习惯和规律性动作，注意第三人称单数动词加-s。"
+     },
+     {
+      "point": "because/since/as引导原因状语从句",
+      "example": "because she spends all her time playing video games / Since they all left school / as top players need to do about 500 mouse-clicks a minute",
+      "explain": "三个连词都可表示“因为/由于”，since还可表示“自从”，阅读时要根据语境判断。"
+     },
+     {
+      "point": "spend time doing sth.",
+      "example": "she spends all her time playing video games",
+      "explain": "spend后接时间，动词用-ing形式，表示“花时间做某事”。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "they have managed to make playing video games their life",
+      "explain": "have/has+过去分词，表示过去发生并影响现在的动作；manage to do表示“成功做到”。"
+     },
+     {
+      "point": "动名词作主语/宾语",
+      "example": "playing video games their life / before sitting down at her computer and starting to play",
+      "explain": "动词-ing可作主语、宾语或介词宾语，注意before后接动名词。"
+     },
+     {
+      "point": "比较结构more...than",
+      "example": "she has more fun playing than at any other time",
+      "explain": "more+名词+than表示比较，阅读时注意比较对象和than后的内容。"
+     },
+     {
+      "point": "被动语态",
+      "example": "these guys are actually getting paid",
+      "explain": "be/get+过去分词表示被动；get paid意为“得到报酬”。"
+     },
+     {
+      "point": "定语从句（省略关系代词）",
+      "example": "something they love as a job",
+      "explain": "先行词something后省略that，they love是修饰something的定语从句。"
+     }
+    ],
+    "tips": [
+     "注意since既可表示“自从”也可表示“因为”，要根据主句时态和语境判断。",
+     "spend time doing、manage to do、get paid等固定搭配是KET常考短语，建议整体记忆。",
+     "阅读时关注时间表达（at 10 am, after midnight, at 3 am）和频率信息，帮助理解人物作息。",
+     "比较结构more...than和最高级better-known than要区分清楚，不要混淆比较对象。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "have time for",
+     "cn": "有时间做（某事）",
+     "pos": "phr."
+    },
+    {
+     "en": "as much as I can",
+     "cn": "尽可能多",
+     "pos": "phr."
+    },
+    {
+     "en": "members of",
+     "cn": "……的成员",
+     "pos": "phr."
+    },
+    {
+     "en": "share a flat",
+     "cn": "合租一套公寓",
+     "pos": "phr."
+    },
+    {
+     "en": "business district",
+     "cn": "商业区",
+     "pos": "phr."
+    },
+    {
+     "en": "have a few breaks",
+     "cn": "休息几次",
+     "pos": "phr."
+    },
+    {
+     "en": "after midnight",
+     "cn": "午夜之后",
+     "pos": "phr."
+    },
+    {
+     "en": "at any other time",
+     "cn": "在任何其他时候",
+     "pos": "phr."
+    },
+    {
+     "en": "the rest of the team",
+     "cn": "队里其余的人",
+     "pos": "phr."
+    },
+    {
+     "en": "train hard",
+     "cn": "刻苦训练",
+     "pos": "phr."
+    },
+    {
+     "en": "keep fit",
+     "cn": "保持健康/体能",
+     "pos": "phr."
+    },
+    {
+     "en": "big business",
+     "cn": "大产业；大生意",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "89478bf16a0c7474",
+   "kind": "开放式完形",
+   "analysis": {
+    "overview": "这是一封朋友间的非正式邮件，邀请对方周末一起骑车去海边并询问是否能来。语言为A2日常交际表达，整体难度较低，主要考查固定搭配、时态和宾语从句。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "称呼与写信背景：Emma 说周末没有安排。"
+     },
+     {
+      "label": "第2段",
+      "cn": "发出邀请：周六上午见面，一起骑车去 Moreton-on-Sea 吃东西。"
+     },
+     {
+      "label": "第3段",
+      "cn": "补充说明：去年骑车去过，六个人玩得很开心，来回不超过四小时。"
+     },
+     {
+      "label": "第4段",
+      "cn": "请求回复并表达期待，最后是结束语和署名。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "At school, you said that you don't have any plans for the weekend.",
+      "type": "宾语从句",
+      "analysis": "主句主语 you，谓语 said，后接 that 引导的宾语从句；从句主语 you，谓语 don't have，宾语 any plans，介词短语 for the weekend 作后置定语。At school 为地点状语。",
+      "cn": "在学校时，你说你周末没有任何安排。"
+     },
+     {
+      "en": "how about meeting on Saturday morning?",
+      "type": "固定句型（省略句）",
+      "analysis": "How about + 动名词 meeting 构成提建议句型，省略了主语和谓语；on Saturday morning 为时间状语。",
+      "cn": "周六上午见面怎么样？"
+     },
+     {
+      "en": "I thought maybe we could go for a bike ride.",
+      "type": "宾语从句（省略 that）",
+      "analysis": "主句 I thought，后接省略 that 的宾语从句；从句中 maybe 为副词作状语，we 为主语，could go 为谓语，for a bike ride 为目的状语。",
+      "cn": "我想也许我们可以去骑自行车。"
+     },
+     {
+      "en": "I don't think it will take more than four hours to get there and back.",
+      "type": "否定转移 + 宾语从句 + 形式主语",
+      "analysis": "主句 I don't think，否定前移；从句中 it 为形式主语，真正主语是 to get there and back，谓语 will take，宾语 more than four hours。",
+      "cn": "我觉得去那儿再回来不会超过四个小时。"
+     },
+     {
+      "en": "Can you let me know if you can come?",
+      "type": "宾语从句 + 祈使疑问句",
+      "analysis": "Can you 引导请求句，谓语 let，宾语 me，宾补 know；know 后接 if 引导的宾语从句 you can come。",
+      "cn": "你能告诉我你能不能来吗？"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "that 引导的宾语从句",
+      "example": "you said that you don't have any plans",
+      "explain": "say、think、know 等动词后常接 that 从句，that 在口语中常省略；从句要用陈述语序。"
+     },
+     {
+      "point": "How about + 动名词",
+      "example": "how about meeting",
+      "explain": "用来提建议，about 是介词，后面动词要用 -ing 形式，不能接动词原形。"
+     },
+     {
+      "point": "情态动词 could 表建议",
+      "example": "we could go for a bike ride",
+      "explain": "could 在这里不是过去时，而是委婉地提出建议，语气比 can 更客气。"
+     },
+     {
+      "point": "否定转移",
+      "example": "I don't think it will take",
+      "explain": "英语习惯把否定放在 think 前，说 I don't think...，而不说 I think it won't...。"
+     },
+     {
+      "point": "it 作形式主语",
+      "example": "it will take more than four hours to get there",
+      "explain": "真正的主语是不定式 to get there and back，较长，所以用 it 占位放在句首。"
+     },
+     {
+      "point": "if 引导的宾语从句",
+      "example": "if you can come",
+      "explain": "这里的 if 表示“是否”，不是“如果”，从句用陈述语序：if + 主语 + 谓语。"
+     },
+     {
+      "point": "一般过去时",
+      "example": "I went there by bike last year",
+      "explain": "last year 是明确的过去时间标志，谓语动词用过去式 went。"
+     },
+     {
+      "point": "There be 句型过去式",
+      "example": "there were six of us",
+      "explain": "表示“有”，be 动词随后面名词变化；six of us 是复数，过去时用 were。"
+     }
+    ],
+    "tips": [
+     "注意 how about 后接动词 -ing 形式，这是 KET 完形的高频考点。",
+     "I don't think... 是否定前移，不要按中文顺序写成 I think...not。",
+     "if 在宾语从句中意为“是否”，从句要用陈述语序，不要用疑问语序。",
+     "注意 last year 等过去时间标志，动词要用一般过去时。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "at school",
+     "cn": "在学校",
+     "pos": "phr."
+    },
+    {
+     "en": "have any plans",
+     "cn": "有任何计划",
+     "pos": "phr."
+    },
+    {
+     "en": "for the weekend",
+     "cn": "周末（的安排）",
+     "pos": "phr."
+    },
+    {
+     "en": "on Saturday morning",
+     "cn": "在周六上午",
+     "pos": "phr."
+    },
+    {
+     "en": "go for a bike ride",
+     "cn": "去骑自行车",
+     "pos": "phr."
+    },
+    {
+     "en": "get something to eat",
+     "cn": "弄点东西吃",
+     "pos": "phr."
+    },
+    {
+     "en": "by bike",
+     "cn": "骑自行车",
+     "pos": "phr."
+    },
+    {
+     "en": "last year",
+     "cn": "去年",
+     "pos": "phr."
+    },
+    {
+     "en": "in fact",
+     "cn": "事实上",
+     "pos": "phr."
+    },
+    {
+     "en": "six of us",
+     "cn": "我们六个人",
+     "pos": "phr."
+    },
+    {
+     "en": "more than",
+     "cn": "超过",
+     "pos": "phr."
+    },
+    {
+     "en": "get there and back",
+     "cn": "到那儿再回来",
+     "pos": "phr."
+    },
+    {
+     "en": "let me know",
+     "cn": "告诉我",
+     "pos": "phr."
+    },
+    {
+     "en": "see you then",
+     "cn": "到时候见",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

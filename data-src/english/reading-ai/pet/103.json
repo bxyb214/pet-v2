@@ -1,0 +1,1175 @@
+{
+ "schema": 1,
+ "exam": "pet",
+ "test_no": 103,
+ "parts": {
+  "1": {
+   "hash": "2429eb27c3c925c5",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文是 PET 阅读 Part 的短文本理解材料，包含多则通知、留言和广告，考查考生快速获取具体信息的能力。整体语言难度为 B1，句子较短，但包含被动语态、定语从句、宾语从句和非谓语结构。",
+    "structure": [
+     {
+      "label": "第1则",
+      "cn": "Toni's Pizza Bar 的促销广告：本周巨型披萨特价，适合与朋友分享。"
+     },
+     {
+      "label": "第2则",
+      "cn": "校长 Mrs Walsh 给全体学生的留言：感谢大家提出回收建议，今天下午在礼堂公布入选方案。"
+     },
+     {
+      "label": "第3则",
+      "cn": "Sarah 的留言：明天参加植树活动，邀请感兴趣的人带朋友一起参加。"
+     },
+     {
+      "label": "第4则",
+      "cn": "Brown's Books 书店通知：本周所有商品半价，书店将搬到镇上新址。"
+     },
+     {
+      "label": "第5则",
+      "cn": "Carrie 给妈妈的留言：询问健身服是否还在妈妈车里，并请妈妈回电话。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Choose which size of pizza you buy and still get a special price.",
+      "type": "祈使句 + 宾语从句",
+      "analysis": "祈使句 Choose 后接 which 引导的宾语从句 which size of pizza you buy；and 连接并列谓语 choose 和 get；still 表示“仍然”。",
+      "cn": "选择你要买的披萨尺寸，仍然可以享受特价。"
+     },
+     {
+      "en": "Lots of you have got in touch with me, with good ideas for increasing recycling around the school.",
+      "type": "现在完成时 + 介词短语",
+      "analysis": "主语 Lots of you；谓语 have got in touch with；宾语 me；with good ideas 作伴随状语；for increasing recycling 是介词短语修饰 ideas；around the school 修饰 recycling。",
+      "cn": "你们很多人都联系了我，提出了在学校里增加回收利用的好主意。"
+     },
+     {
+      "en": "I'll announce which ones we've chosen in the hall this afternoon.",
+      "type": "一般将来时 + 宾语从句",
+      "analysis": "主语 I；will announce 作谓语；which ones we've chosen 是宾语从句；in the hall this afternoon 是地点和时间状语。",
+      "cn": "今天下午我会在礼堂宣布我们选定了哪些方案。"
+     },
+     {
+      "en": "I'm going to a tree-planting day tomorrow, to help the environment by increasing the number of trees.",
+      "type": "be going to + 不定式目的状语",
+      "analysis": "主语 I；am going to 表示将来计划；a tree-planting day 是宾语；to help the environment 是目的状语；by increasing the number of trees 是方式状语。",
+      "cn": "我明天要去参加植树日，通过增加树木数量来帮助环境。"
+     },
+     {
+      "en": "If you're interested, come along - and bring some friends, if they'd also like to help!",
+      "type": "条件状语从句 + 祈使句",
+      "analysis": "If you're interested 是条件状语从句；主句是祈使句 come along 和 bring some friends；if they'd also like to help 是另一个条件状语从句。",
+      "cn": "如果你感兴趣，就来吧——如果朋友也愿意帮忙，就带他们一起来！"
+     },
+     {
+      "en": "Moving to a new location in town.",
+      "type": "非谓语动词短语",
+      "analysis": "Moving 是现在分词，与主语 The bookstore 构成主动关系，省略了主语和 be 动词，完整形式可理解为 The bookstore is moving to a new location in town。",
+      "cn": "将搬到镇上的新地点。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "宾语从句",
+      "example": "Choose which size of pizza you buy.",
+      "explain": "which 引导的从句作 choose 的宾语，从句用陈述语序：which size of pizza you buy，不能说 which size do you buy。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "Lots of you have got in touch with me.",
+      "explain": "have/has + 过去分词表示已经完成的动作；get in touch with 意为“与……联系”。"
+     },
+     {
+      "point": "一般将来时 will",
+      "example": "I'll announce which ones we've chosen.",
+      "explain": "will + 动词原形表示将来会发生的动作；I'll 是 I will 的缩写。"
+     },
+     {
+      "point": "be going to 表计划",
+      "example": "I'm going to a tree-planting day tomorrow.",
+      "explain": "be going to + 动词原形表示计划或打算；这里 going to 后接名词 a tree-planting day，表示“去参加”。"
+     },
+     {
+      "point": "条件状语从句",
+      "example": "If you're interested, come along.",
+      "explain": "if 引导条件从句，主句常用祈使句或将来时；遵循“主将从现”原则。"
+     },
+     {
+      "point": "目的状语不定式",
+      "example": "to help the environment",
+      "explain": "to + 动词原形可表示目的，意为“为了……”。"
+     },
+     {
+      "point": "方式介词 by + 动名词",
+      "example": "by increasing the number of trees",
+      "explain": "by + doing 表示“通过做某事”，用来描述方式或手段。"
+     },
+     {
+      "point": "现在分词作定语/状语",
+      "example": "Moving to a new location in town.",
+      "explain": "现在分词短语可修饰主语或作状语，表示主动、正在进行的动作；这里说明书店即将搬迁。"
+     }
+    ],
+    "tips": [
+     "短文本阅读先看问题关键词，再回原文定位，不要逐字翻译全文。",
+     "注意通知中的时间词：this week only、this afternoon、tomorrow、after this week，它们常决定答案。",
+     "留意否定和限定表达，如 no longer、only、still，容易造成理解偏差。",
+     "留言类文本要注意人物关系（如 Carrie 和 Mum）以及请求语气（Call me?）。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "special price",
+     "cn": "特价",
+     "pos": "phr."
+    },
+    {
+     "en": "this week only",
+     "cn": "仅限本周",
+     "pos": "phr."
+    },
+    {
+     "en": "big enough to share",
+     "cn": "大到足够分享",
+     "pos": "phr."
+    },
+    {
+     "en": "good ideas for",
+     "cn": "关于……的好主意",
+     "pos": "phr."
+    },
+    {
+     "en": "around the school",
+     "cn": "在学校里/学校周围",
+     "pos": "phr."
+    },
+    {
+     "en": "this afternoon",
+     "cn": "今天下午",
+     "pos": "phr."
+    },
+    {
+     "en": "get others involved in",
+     "cn": "让其他人参与",
+     "pos": "phr."
+    },
+    {
+     "en": "tree-planting day",
+     "cn": "植树日",
+     "pos": "phr."
+    },
+    {
+     "en": "help the environment",
+     "cn": "帮助环境",
+     "pos": "phr."
+    },
+    {
+     "en": "come along",
+     "cn": "一起来/参加",
+     "pos": "phr."
+    },
+    {
+     "en": "no longer",
+     "cn": "不再",
+     "pos": "phr."
+    },
+    {
+     "en": "half-price",
+     "cn": "半价",
+     "pos": "phr."
+    },
+    {
+     "en": "at a reduced price",
+     "cn": "以优惠价",
+     "pos": "phr."
+    },
+    {
+     "en": "washing machine",
+     "cn": "洗衣机",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "885ea707ecf496cb",
+   "kind": "信息匹配",
+   "analysis": {
+    "overview": "本文是四部动画电影的介绍（Aero Magic Makers、Imagining The Dance、Roundabout Terry、Rainbow Constanz），每部从剧情、音乐、画面、适合人群等角度作简短推荐。语言为B1水平，含较多定语从句、被动语态和非谓语结构，适合训练信息匹配与细节定位。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Aero Magic Makers：温馨动物村庄故事，配民谣音乐，改编自名著，适合全家。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Imagining The Dance：配钢琴与小提琴音乐，适合全家包括幼儿，人物易引起共鸣。"
+     },
+     {
+      "label": "第3段",
+      "cn": "Roundabout Terry：画面精美，讲勇敢朋友互相支持，知名演员配音，适合青少年。"
+     },
+     {
+      "label": "第4段",
+      "cn": "Rainbow Constanz：配知名歌手歌曲，读者可对照角色找自己，改编自青少年作家小说，长期受欢迎。"
+     },
+     {
+      "label": "第5段",
+      "cn": "补充Roundabout Terry：流行音乐由顶级歌手献声，讲丛林老虎成英雄，70年代出品，画面变化小。"
+     },
+     {
+      "label": "第6段",
+      "cn": "补充Rainbow Constanz：画面简单，改编自名著，充满喜剧与惊喜，也有严肃信息引人思考。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "This is a gentle film about a village of animals who help each other through life - but things don't always go at all as they expected.",
+      "type": "定语从句+状语从句",
+      "analysis": "主句This is a gentle film about a village of animals；who help each other through life是定语从句修饰animals；but连接转折分句，as they expected是方式状语从句。",
+      "cn": "这是一部温馨的电影，讲一个动物村庄里大家互相帮助度过生活——但事情并不总像它们预期的那样发展。"
+     },
+     {
+      "en": "Based on the book by a well-known author, it's a favourite for all the family.",
+      "type": "非谓语作状语",
+      "analysis": "Based on...是过去分词短语作状语，逻辑主语为it（电影）；主句it's a favourite for all the family为主系表结构。",
+      "cn": "它改编自一位知名作家的书，是全家人的最爱。"
+     },
+     {
+      "en": "Although they haven't been together for long, a group of brave dancers decide to put on a performance, and their experiences are both funny and sad.",
+      "type": "让步状语从句+并列句",
+      "analysis": "Although引导让步状语从句，用现在完成时；主句a group of brave dancers decide to put on a performance；and连接并列分句their experiences are both funny and sad。",
+      "cn": "虽然他们在一起时间不长，一群勇敢的舞者决定演出一场，他们的经历既好笑又悲伤。"
+     },
+     {
+      "en": "The film's message is particularly suitable for teenagers, and the animation, in the form of old-fashioned cartoons rather than created by computers, is spectacular.",
+      "type": "并列句+插入语",
+      "analysis": "and连接两个并列分句；in the form of...rather than...是插入的介词短语补充说明animation；rather than连接对比成分。",
+      "cn": "这部电影的信息特别适合青少年，而动画采用老式卡通而非电脑制作，非常壮观。"
+     },
+     {
+      "en": "This beautiful film, with simple graphics, is based on the well-known novel, which has become very popular in school classrooms.",
+      "type": "非限制性定语从句",
+      "analysis": "主句This beautiful film is based on the well-known novel；with simple graphics为插入介词短语；which引导非限制性定语从句修饰novel。",
+      "cn": "这部画面简单的美丽电影改编自那部名著，该书在学校课堂上非常受欢迎。"
+     },
+     {
+      "en": "Although it's full of comedy situations and surprises from beginning to end, the film also has a serious message, and will leave you with something to think about after you've watched it.",
+      "type": "让步状语从句+时间状语从句",
+      "analysis": "Although引导让步从句；主句the film also has a serious message, and will leave you with something...；after引导时间状语从句，用现在完成时。",
+      "cn": "虽然它从头到尾充满喜剧情节和惊喜，这部电影也有严肃的信息，看完后会留给你一些值得思考的东西。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "定语从句（who/which）",
+      "example": "a village of animals who help each other through life",
+      "explain": "who指人/动物，在从句中作主语；which指物，如which has become very popular。考生要能找出先行词。"
+     },
+     {
+      "point": "非限制性定语从句",
+      "example": "the well-known novel, which has become very popular in school classrooms",
+      "explain": "逗号后的which从句补充说明前面名词，不能换成that；阅读时先跳过它抓主干。"
+     },
+     {
+      "point": "让步状语从句 although",
+      "example": "Although they haven't been together for long",
+      "explain": "although意为“虽然”，后面接完整句子，不能与but连用；常考转折逻辑。"
+     },
+     {
+      "point": "被动语态 be based on",
+      "example": "is based on the well-known novel",
+      "explain": "be based on意为“改编自/基于”，是固定被动结构，阅读中常用来介绍作品来源。"
+     },
+     {
+      "point": "过去分词作状语",
+      "example": "Based on the book by a well-known author",
+      "explain": "过去分词短语放句首作状语，逻辑主语是主句主语；可改写为Because it is based on..."
+     },
+     {
+      "point": "现在完成时",
+      "example": "they haven't been together for long / after you've watched it",
+      "explain": "have/has+过去分词表示到现在为止的经历或结果；for long常与否定连用。"
+     },
+     {
+      "point": "rather than 对比结构",
+      "example": "old-fashioned cartoons rather than created by computers",
+      "explain": "rather than意为“而不是”，连接两个并列成分；阅读时注意前后对比信息。"
+     },
+     {
+      "point": "介词短语作插入语",
+      "example": "with simple graphics / in the form of old-fashioned cartoons",
+      "explain": "with/in the form of等介词短语插入句中补充细节，不影响主句主谓宾，可先略读。"
+     }
+    ],
+    "tips": [
+     "信息匹配题先圈每部电影的名字，再抓剧情、音乐、画面、适合人群四类关键词。",
+     "注意although、but、rather than等逻辑词，它们常决定选项与原文是否一致。",
+     "遇到逗号中的with短语或which从句，先跳过抓主句，再回头核对细节。",
+     "题干中的同义替换要回到原文逐字定位，如favourite/ popular、suitable for teenagers等。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "again and again",
+     "cn": "一次又一次",
+     "pos": "phr."
+    },
+    {
+     "en": "folk music",
+     "cn": "民谣音乐",
+     "pos": "phr."
+    },
+    {
+     "en": "sound track",
+     "cn": "电影配乐",
+     "pos": "phr."
+    },
+    {
+     "en": "based on",
+     "cn": "改编自；基于",
+     "pos": "phr."
+    },
+    {
+     "en": "a favourite for all the family",
+     "cn": "全家人的最爱",
+     "pos": "phr."
+    },
+    {
+     "en": "put on a performance",
+     "cn": "进行演出",
+     "pos": "phr."
+    },
+    {
+     "en": "in common with",
+     "cn": "与……有共同之处",
+     "pos": "phr."
+    },
+    {
+     "en": "come together",
+     "cn": "聚在一起",
+     "pos": "phr."
+    },
+    {
+     "en": "in various ways",
+     "cn": "以各种方式",
+     "pos": "phr."
+    },
+    {
+     "en": "sing along to",
+     "cn": "跟着……一起唱",
+     "pos": "phr."
+    },
+    {
+     "en": "from beginning to end",
+     "cn": "从头到尾",
+     "pos": "phr."
+    },
+    {
+     "en": "in the form of",
+     "cn": "以……的形式",
+     "pos": "phr."
+    },
+    {
+     "en": "full of",
+     "cn": "充满",
+     "pos": "phr."
+    },
+    {
+     "en": "suitable for",
+     "cn": "适合",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "491e073ffa5e537e",
+   "kind": "完形填空（三选一）",
+   "analysis": {
+    "overview": "本文讨论儿童对苦味蔬菜的抗拒，以及牛津心理学家的发现：吃饭时听简单音乐（如风铃）可能改变孩子对食物的感受。全文为B1说明文，含宾语从句、条件状语从句、非谓语等，难度中等。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "指出孩子最不喜欢的蔬菜因极苦的味道而被抗拒。"
+     },
+     {
+      "label": "第2段",
+      "cn": "介绍牛津心理学家的观点：吃饭时听简单音乐（如风铃）可能让孩子改变想法。"
+     },
+     {
+      "label": "第3段",
+      "cn": "解释风铃挂在花园里，风吹过时发出悦耳音符，可能让食物尝起来更甜。"
+     },
+     {
+      "label": "第4段",
+      "cn": "补充说明许多成年人的口味随成长而改变，现在喜欢这些食物。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "children might change their minds about these foods if they can hear simple music while they're eating - such as the sounds that come from one musical instrument, called a wind chime.",
+      "type": "条件状语从句+时间状语从句+定语从句+非谓语",
+      "analysis": "主句 children might change their minds about these foods；if 引导条件状语从句 they can hear simple music；while they're eating 为时间状语从句；such as 后 the sounds 带 that 引导的定语从句 that come from one musical instrument；called a wind chime 为过去分词短语作后置定语。",
+      "cn": "如果孩子们吃饭时能听到简单的音乐——比如一种叫风铃的乐器发出的声音——他们可能会改变对这些食物的看法。"
+     },
+     {
+      "en": "This instrument often hangs in people's gardens, and plays sweet notes when the wind blows through it.",
+      "type": "并列句+时间状语从句",
+      "analysis": "主语 This instrument 带两个并列谓语 hangs 和 plays；when the wind blows through it 为时间状语从句。",
+      "cn": "这种乐器常挂在人们的花园里，风吹过时会发出悦耳的音符。"
+     },
+     {
+      "en": "These notes may make the food seem to taste sweeter than it would do normally.",
+      "type": "比较结构+宾语补足语",
+      "analysis": "make the food seem to taste sweeter 为 make + 宾语 + 宾补（seem to taste）；than it would do normally 为比较状语从句，do 替代 taste。",
+      "cn": "这些音符可能让食物尝起来比平时更甜。"
+     },
+     {
+      "en": "However, many adults admit that their tastes developed as they grew up, so they now enjoy",
+      "type": "宾语从句+时间状语从句+并列句",
+      "analysis": "admit 后接 that 引导的宾语从句 their tastes developed；as they grew up 为时间状语从句；so 连接结果分句 they now enjoy。",
+      "cn": "然而，许多成年人承认他们的口味随着成长而改变，所以现在他们喜欢"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "条件状语从句 if",
+      "example": "children might change their minds about these foods if they can hear simple music",
+      "explain": "if 引导条件，主句常用情态动词 might/may 表示可能结果；注意主将从现的变体。"
+     },
+     {
+      "point": "时间状语从句 while/when/as",
+      "example": "while they're eating / when the wind blows through it / as they grew up",
+      "explain": "while 强调持续过程，when 指时间点或时段，as 表示伴随或同步变化。"
+     },
+     {
+      "point": "定语从句 that",
+      "example": "the sounds that come from one musical instrument",
+      "explain": "that 在从句中作主语，指代 the sounds，不能省略。"
+     },
+     {
+      "point": "过去分词作后置定语",
+      "example": "one musical instrument, called a wind chime",
+      "explain": "called... 是过去分词短语，修饰 instrument，相当于 which is called..."
+     },
+     {
+      "point": "make + 宾语 + 宾补",
+      "example": "make the food seem to taste sweeter",
+      "explain": "make 后接宾语和宾补，宾补可为形容词、名词或不定式（seem to do）。"
+     },
+     {
+      "point": "比较结构 than",
+      "example": "sweeter than it would do normally",
+      "explain": "than 引导比较从句，do 替代前面的 taste，避免重复。"
+     },
+     {
+      "point": "宾语从句 that",
+      "example": "many adults admit that their tastes developed",
+      "explain": "admit 后接 that 从句作宾语，that 可省略；从句用陈述语序。"
+     },
+     {
+      "point": "被动语态",
+      "example": "are believed to have",
+      "explain": "be believed to do 表示“被认为……”，是阅读中常见表达。"
+     }
+    ],
+    "tips": [
+     "注意 however 转折，前后观点常相反，是完形填空的线索词。",
+     "such as 后举例，called 后解释名称，这些插入成分不影响主干理解。",
+     "比较结构 sweeter than it would do normally 中 do 替代 taste，不要误认为实义动词。",
+     "admit that... 后常接与前面相反或补充的信息，注意逻辑关系。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "favourite vegetables",
+     "cn": "最喜欢的蔬菜",
+     "pos": "phr."
+    },
+    {
+     "en": "an extremely bitter taste",
+     "cn": "极苦的味道",
+     "pos": "phr."
+    },
+    {
+     "en": "according to",
+     "cn": "根据",
+     "pos": "phr."
+    },
+    {
+     "en": "change their minds",
+     "cn": "改变想法",
+     "pos": "phr."
+    },
+    {
+     "en": "simple music",
+     "cn": "简单的音乐",
+     "pos": "phr."
+    },
+    {
+     "en": "such as",
+     "cn": "例如",
+     "pos": "phr."
+    },
+    {
+     "en": "come from",
+     "cn": "来自",
+     "pos": "phr."
+    },
+    {
+     "en": "one musical instrument",
+     "cn": "一种乐器",
+     "pos": "phr."
+    },
+    {
+     "en": "wind chime",
+     "cn": "风铃",
+     "pos": "n."
+    },
+    {
+     "en": "sweet notes",
+     "cn": "悦耳的音符",
+     "pos": "phr."
+    },
+    {
+     "en": "taste sweeter",
+     "cn": "尝起来更甜",
+     "pos": "phr."
+    },
+    {
+     "en": "than it would do normally",
+     "cn": "比平时更……",
+     "pos": "phr."
+    },
+    {
+     "en": "many adults admit",
+     "cn": "许多成年人承认",
+     "pos": "phr."
+    },
+    {
+     "en": "tastes developed",
+     "cn": "口味形成/发展",
+     "pos": "phr."
+    },
+    {
+     "en": "now enjoy",
+     "cn": "现在喜欢",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "f72914e36081d60d",
+   "kind": "长文理解",
+   "analysis": {
+    "overview": "本文介绍青少年高台跳水运动员Karina Moore如何接触、训练并坚持跳水，以及训练带来的家庭投入和个人变化。文章为B1人物介绍类长文，句子以一般过去时和现在完成时为主，含较多从句和非谓语结构，整体难度中等。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍Karina每周在当地泳池训练高台跳水，目标是成为全国跳水冠军。"
+     },
+     {
+      "label": "第2段",
+      "cn": "讲述她在西班牙度假时第一次看到高台跳水，回国后因崇拜的跑者开始跳水而更感兴趣。"
+     },
+     {
+      "label": "第3段",
+      "cn": "描述她参加初学者课程、接受软垫训练后尝试高台跳水的感受和准备。"
+     },
+     {
+      "label": "第4段",
+      "cn": "说明当地高台跳水很受欢迎，但合适的练习场地有时难以找到。"
+     },
+     {
+      "label": "第5段",
+      "cn": "介绍她专注训练的情况：每周训练20小时，父母接送并得到体育组织资助，学业和社交未受影响，但头发受损。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Several times a week, teenager Karina Moore trains at her local pool to jump from the high-diving board into the water - in an attempt to become a national diving champion.",
+      "type": "目的状语+介词短语",
+      "analysis": "主句为Karina Moore trains at her local pool；Several times a week作频率状语；to jump...为不定式作目的状语；in an attempt to become...为介词短语作目的状语。",
+      "cn": "青少年Karina Moore每周几次在当地泳池训练，从高台跳板跳入水中，试图成为全国跳水冠军。"
+     },
+     {
+      "en": "Karina first learned about diving during a family break in Spain, where the resort's pool had a high-diving board.",
+      "type": "非限制性定语从句",
+      "analysis": "主句为Karina first learned about diving；during a family break in Spain作时间状语；where引导非限制性定语从句，修饰Spain。",
+      "cn": "Karina第一次了解跳水是在西班牙的一次家庭度假中，那里度假村的泳池有一个高台跳板。"
+     },
+     {
+      "en": "Then after returning home, she discovered a long-distance runner she'd always admired had started diving for relaxation - so she became more interested.",
+      "type": "省略that的宾语从句+过去完成时",
+      "analysis": "after returning home为介词+动名词作时间状语；she discovered后接宾语从句a long-distance runner...had started diving；she'd always admired为省略关系代词that/whom的定语从句，修饰runner；so连接结果。",
+      "cn": "然后回家后，她发现自己一直钦佩的一位长跑运动员开始以跳水来放松，因此她变得更感兴趣了。"
+     },
+     {
+      "en": "They had several sessions jumping onto soft materials before trying the high board.",
+      "type": "动名词短语作伴随/方式状语",
+      "analysis": "主句为They had several sessions；jumping onto soft materials为现在分词短语作后置修饰/伴随状语；before trying the high board为介词+动名词作时间状语。",
+      "cn": "在尝试高台之前，他们上了几节课，练习跳到柔软材料上。"
+     },
+     {
+      "en": "Although the pools are deep enough, they're in use so often by diving clubs that other people don't techniques.",
+      "type": "让步状语从句+so...that结构",
+      "analysis": "Although引导让步状语从句；主句含be in use被动含义；so often...that引导结果状语从句（原文此处疑似缺词，按原文分析）。",
+      "cn": "虽然泳池足够深，但跳水俱乐部经常使用它们，以至于其他人不能（使用）技术/设施。"
+     },
+     {
+      "en": "The only thing I hadn't realised was that the pool water would damage my hair - I used to love my long hair, but I've had to cut it short because it looked awful!",
+      "type": "表语从句+过去完成时+used to",
+      "analysis": "The only thing I hadn't realised为主语+省略关系代词的定语从句；was后接that引导的表语从句；used to love表示过去常常；have had to表示现在不得不；because引导原因状语从句。",
+      "cn": "我唯一没意识到的是泳池水会损伤我的头发——我以前很喜欢我的长发，但因为它看起来糟透了，我不得不剪短。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时与现在完成时",
+      "example": "Karina first learned about diving... / she's winning competitions in her area.",
+      "explain": "一般过去时讲过去发生的动作；现在完成时强调过去到现在的经历或结果，常与already、only two years等连用。"
+     },
+     {
+      "point": "不定式作目的状语",
+      "example": "to jump from the high-diving board into the water",
+      "explain": "to + 动词原形可表示“为了……”，说明做某事的目的是什么。"
+     },
+     {
+      "point": "非限制性定语从句",
+      "example": "...in Spain, where the resort's pool had a high-diving board.",
+      "explain": "where引导定语从句修饰地点，前面有逗号，补充说明，不限制先行词。"
+     },
+     {
+      "point": "省略关系代词的定语从句",
+      "example": "a long-distance runner she'd always admired",
+      "explain": "先行词runner后省略了that/whom，考生要能识别出she'd always admired是修饰runner的从句。"
+     },
+     {
+      "point": "动名词作介词宾语",
+      "example": "after returning home / before trying the high board",
+      "explain": "介词after、before后接动词-ing形式，表示时间先后。"
+     },
+     {
+      "point": "让步状语从句",
+      "example": "Although the pools are deep enough...",
+      "explain": "although表示“虽然”，引导让步从句，不能与but同时使用。"
+     },
+     {
+      "point": "so...that结果状语从句",
+      "example": "they're in use so often by diving clubs that other people don't techniques.",
+      "explain": "so + 形容词/副词 + that表示“如此……以至于”，that后接结果。"
+     },
+     {
+      "point": "have to / have had to",
+      "example": "I've had to cut it short",
+      "explain": "have to表示“不得不”；have had to为现在完成时，表示从过去到现在一直不得不做某事。"
+     }
+    ],
+    "tips": [
+     "注意时间线：Karina先是在西班牙看到跳水，回国后才更感兴趣并报名课程，阅读时按时间顺序梳理事件。",
+     "识别省略关系代词的定语从句，如a long-distance runner she'd always admired，不要误把she'd always admired当成主句谓语。",
+     "so...that结构要抓住“如此……以至于”的逻辑，注意that后是结果。",
+     "原文第4段末句“other people don't techniques”疑似缺词，考试中遇到类似表达应结合上下文理解，不要死抠单个词。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "several times a week",
+     "cn": "每周几次",
+     "pos": "phr."
+    },
+    {
+     "en": "high-diving board",
+     "cn": "高台跳板",
+     "pos": "phr."
+    },
+    {
+     "en": "in an attempt to",
+     "cn": "试图；为了",
+     "pos": "phr."
+    },
+    {
+     "en": "national diving champion",
+     "cn": "全国跳水冠军",
+     "pos": "phr."
+    },
+    {
+     "en": "family break",
+     "cn": "家庭度假",
+     "pos": "phr."
+    },
+    {
+     "en": "join in",
+     "cn": "加入；参加",
+     "pos": "phr."
+    },
+    {
+     "en": "even though",
+     "cn": "即使；虽然",
+     "pos": "phr."
+    },
+    {
+     "en": "long-distance runner",
+     "cn": "长跑运动员",
+     "pos": "phr."
+    },
+    {
+     "en": "for relaxation",
+     "cn": "为了放松",
+     "pos": "phr."
+    },
+    {
+     "en": "beginners' diving class",
+     "cn": "初学者跳水课",
+     "pos": "phr."
+    },
+    {
+     "en": "soft materials",
+     "cn": "柔软材料",
+     "pos": "phr."
+    },
+    {
+     "en": "a long way down",
+     "cn": "（往下看）很深；很远",
+     "pos": "phr."
+    },
+    {
+     "en": "lots of interest in",
+     "cn": "对……有很大兴趣",
+     "pos": "phr."
+    },
+    {
+     "en": "practice facilities",
+     "cn": "练习设施",
+     "pos": "phr."
+    },
+    {
+     "en": "deep enough",
+     "cn": "足够深",
+     "pos": "phr."
+    },
+    {
+     "en": "keep on diving",
+     "cn": "继续跳水",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "b60b4ade71803124",
+   "kind": "七选五（句子还原）",
+   "analysis": {
+    "overview": "本文介绍英国曼彻斯特科学博物馆举办的电子游戏展览，说明其吸引游客的原因、教育意义、社交功能以及游戏产业的发展。文章为PET阅读Part 4七选五说明文，句子结构中等，含较多定语从句、被动语态和非谓语结构。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍博物馆举办电子游戏展览，邀请游客体验过去40年的游戏。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说明游戏体验活动已成为博物馆主要吸引点，每天人很多。"
+     },
+     {
+      "label": "第3段",
+      "cn": "提到游戏配乐以及父母童年常玩的游戏。"
+     },
+     {
+      "label": "第4段",
+      "cn": "说明游戏的教育目的，如旧电脑用于教学生编程。"
+     },
+     {
+      "label": "第5段",
+      "cn": "指出并非所有人都觉得有趣，博物馆开设工作坊教孩子类似技能。"
+     },
+     {
+      "label": "第6段",
+      "cn": "说明游戏活动也是社交活动，家人可一起玩。"
+     },
+     {
+      "label": "第7段",
+      "cn": "展示40年来技术进步，游戏更复杂，玩家需更复杂技巧。"
+     },
+     {
+      "label": "第8段",
+      "cn": "指出展览的严肃一面：电子游戏是重要产业，雇用许多技术人才。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "The Museum of Science in Manchester, in the UK, has held an exhibition for the last few years, which invites visitors to do exactly that.",
+      "type": "非限制性定语从句",
+      "analysis": "主句为The Museum of Science...has held an exhibition；in Manchester和in the UK为地点修饰；for the last few years为时间状语；which引导非限制性定语从句，修饰exhibition，invite sb. to do sth.。",
+      "cn": "英国曼彻斯特科学博物馆在过去几年举办了一个展览，邀请游客正是去体验那种游戏。"
+     },
+     {
+      "en": "It offers them the chance to play games from the last 40 years, in various sessions throughout the day.",
+      "type": "不定式作定语",
+      "analysis": "主句It offers them the chance；to play games...为不定式短语修饰chance；from the last 40 years修饰games；in various sessions throughout the day为方式/时间状语。",
+      "cn": "它给他们提供机会，在一天中不同场次玩过去40年的游戏。"
+     },
+     {
+      "en": "For instance, some old types of computer, dating back 40 years, are also available in the sessions.",
+      "type": "非谓语作定语",
+      "analysis": "主句some old types of computer are also available；dating back 40 years为现在分词短语作后置定语，修饰computer；in the sessions为地点状语。",
+      "cn": "例如，一些可追溯到40年前的旧式电脑也在这些场次中可供使用。"
+     },
+     {
+      "en": "They were originally used in classrooms to teach pupils to write their own computer programs.",
+      "type": "被动语态+不定式",
+      "analysis": "主语They指旧电脑；were used为一般过去时被动语态；in classrooms为地点状语；to teach pupils to write...为目的状语，teach sb. to do sth.。",
+      "cn": "它们最初被用在教室里教学生编写自己的电脑程序。"
+     },
+     {
+      "en": "The sessions are also seen as social events, as people discover how much fun it is to play video games with other family members.",
+      "type": "被动语态+原因状语从句+宾语从句",
+      "analysis": "主句The sessions are seen as social events为被动语态；as引导原因状语从句；how much fun it is...为discover的宾语从句，it为形式主语，真正主语是to play video games...。",
+      "cn": "这些活动也被视为社交活动，因为人们发现和其他家庭成员一起玩电子游戏多么有趣。"
+     },
+     {
+      "en": "However, one serious side of the exhibition is that organisers also want to show that video gaming is an important industry, employing many skilled people.",
+      "type": "表语从句+宾语从句+非谓语",
+      "analysis": "主句one serious side...is that...；that引导表语从句；表语从句中want to show后接that引导的宾语从句；employing many skilled people为现在分词短语作伴随/补充说明。",
+      "cn": "然而，展览严肃的一面是组织者也想表明电子游戏是一个重要产业，雇用许多技术人才。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "现在完成时",
+      "example": "has held an exhibition for the last few years",
+      "explain": "表示过去开始并持续到现在的动作，常与for+时间段连用。"
+     },
+     {
+      "point": "非限制性定语从句",
+      "example": "which invites visitors to do exactly that",
+      "explain": "which指代前面整个展览或事情，用逗号隔开，补充说明。"
+     },
+     {
+      "point": "不定式作定语",
+      "example": "the chance to play games",
+      "explain": "to do sth.放在名词后修饰该名词，说明机会的内容。"
+     },
+     {
+      "point": "现在分词作后置定语",
+      "example": "some old types of computer, dating back 40 years",
+      "explain": "dating back...相当于which date back...，修饰前面的名词。"
+     },
+     {
+      "point": "被动语态",
+      "example": "They were originally used in classrooms",
+      "explain": "be+过去分词，强调动作承受者；此处说明旧电脑被使用。"
+     },
+     {
+      "point": "原因状语从句",
+      "example": "as people discover how much fun it is",
+      "explain": "as引导原因状语从句，表示“因为”。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "discover how much fun it is to play video games",
+      "explain": "how much fun...作discover的宾语；it是形式主语，真正主语为不定式。"
+     },
+     {
+      "point": "表语从句",
+      "example": "one serious side of the exhibition is that organisers also want to show",
+      "explain": "is后接that引导的表语从句，说明主语内容。"
+     }
+    ],
+    "tips": [
+     "七选五要先通读全文，抓住每段主题；注意代词they、these、this等指代前文内容。",
+     "注意however、also、for example等逻辑信号词，它们常提示空格与上下文的转折、并列或举例关系。",
+     "遇到定语从句和分词结构时，先找主句主谓宾，再判断修饰成分，避免被长句干扰。",
+     "短语题要逐字匹配原文，注意原文中可能有拼写或排版噪声，如SPACE ADERS、work shops、now a days等。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "computer game exhibition",
+     "cn": "电子游戏展览",
+     "pos": "phr."
+    },
+    {
+     "en": "have you ever tried",
+     "cn": "你曾经尝试过吗",
+     "pos": "phr."
+    },
+    {
+     "en": "the kind of video games",
+     "cn": "那种电子游戏",
+     "pos": "phr."
+    },
+    {
+     "en": "for the last few years",
+     "cn": "在过去几年里",
+     "pos": "phr."
+    },
+    {
+     "en": "from the last 40 years",
+     "cn": "来自过去40年",
+     "pos": "phr."
+    },
+    {
+     "en": "in various sessions",
+     "cn": "在不同场次中",
+     "pos": "phr."
+    },
+    {
+     "en": "throughout the day",
+     "cn": "一整天",
+     "pos": "phr."
+    },
+    {
+     "en": "one of the main attractions",
+     "cn": "主要吸引点之一",
+     "pos": "phr."
+    },
+    {
+     "en": "a wide range of games",
+     "cn": "各种各样的游戏",
+     "pos": "phr."
+    },
+    {
+     "en": "create the music",
+     "cn": "创作音乐",
+     "pos": "phr."
+    },
+    {
+     "en": "go with the game",
+     "cn": "与游戏相配",
+     "pos": "phr."
+    },
+    {
+     "en": "in their childhood",
+     "cn": "在他们的童年",
+     "pos": "phr."
+    },
+    {
+     "en": "an educational purpose",
+     "cn": "教育目的",
+     "pos": "phr."
+    },
+    {
+     "en": "dating back 40 years",
+     "cn": "可追溯到40年前",
+     "pos": "phr."
+    },
+    {
+     "en": "write their own computer programs",
+     "cn": "编写自己的电脑程序",
+     "pos": "phr."
+    },
+    {
+     "en": "not everyone thinks",
+     "cn": "并非每个人都认为",
+     "pos": "phr."
+    },
+    {
+     "en": "learn similar skills",
+     "cn": "学习类似技能",
+     "pos": "phr."
+    },
+    {
+     "en": "social events",
+     "cn": "社交活动",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "6": {
+   "hash": "d33c084ebbca9123",
+   "kind": "开放式完形（每空一词）",
+   "analysis": {
+    "overview": "这是一封朋友间的非正式书信，讲述作者开始在妈妈服装店工作的经历与感受，并邀请对方来店。语言为B1日常交际，句子不长但含宾语从句、定语从句、动名词等，适合训练开放式完形中的语法与搭配。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "说明找工作已久，妈妈提供服装店工作，上周开始上班。"
+     },
+     {
+      "label": "第2段",
+      "cn": "表达喜欢这份工作但辛苦，没时间与同事聊天，因为一直很忙。"
+     },
+     {
+      "label": "第3段",
+      "cn": "说明好处：自己挣到钱可买想要的东西，也获得工作经验。"
+     },
+     {
+      "label": "第4段",
+      "cn": "邀请对方来店，告知店名 Modes 和位置 Green Street，并说对方会找到喜欢的衣服。"
+     },
+     {
+      "label": "第5段",
+      "cn": "结尾表达希望很快见面。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "The good thing is that I'm finally earning a bit of money of my own, which I can use to buy the things I want.",
+      "type": "表语从句+非限制性定语从句+省略关系词的定语从句",
+      "analysis": "主句为 The good thing is that...，that 引导表语从句；从句中 I'm earning 为现在进行时；of my own 作后置定语；which 引导非限制性定语从句修饰 money，use to buy 为 use sth to do 结构；the things I want 中省略了关系代词 that/which。",
+      "cn": "好处是我终于挣到了一点属于自己的钱，我可以用它来买我想要的东西。"
+     },
+     {
+      "en": "There's no time at all to chat with the other assistants, sadly.",
+      "type": "There be 句型+不定式作后置定语",
+      "analysis": "There's = There is，no time at all 为否定主语；to chat with the other assistants 为不定式作 time 的后置定语；sadly 为评注性状语。",
+      "cn": "遗憾的是，根本没有时间和别的店员聊天。"
+     },
+     {
+      "en": "That's because we're always so busy.",
+      "type": "表语从句",
+      "analysis": "That's because... 为固定结构，because 引导表语从句说明原因；从句用现在进行时表持续状态，always 加强语气。",
+      "cn": "那是因为我们总是很忙。"
+     },
+     {
+      "en": "I'm sure you'll find lots of clothes that you like!",
+      "type": "宾语从句+定语从句",
+      "analysis": "I'm sure (that)... 中 that 省略，引导宾语从句；从句中 you'll find 为一般将来时；that you like 为定语从句修饰 clothes。",
+      "cn": "我相信你会找到很多你喜欢的衣服！"
+     },
+     {
+      "en": "Why don't you come to the shop one day soon?",
+      "type": "疑问句表建议",
+      "analysis": "Why don't you + 动词原形 为提建议句型；come to the shop 为动词+介词短语；one day soon 为时间状语。",
+      "cn": "你为什么不找个时间尽快来店里看看呢？"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "现在完成进行时",
+      "example": "I've been meaning to look for a job for ages.",
+      "explain": "have/has been + doing，表示从过去持续到现在并可能继续的动作或状态；for ages 表示“很久”。"
+     },
+     {
+      "point": "现在进行时",
+      "example": "I'm really enjoying it.",
+      "explain": "am/is/are + doing，表示当前正在进行的动作或现阶段持续的状态；此处表达目前的感受。"
+     },
+     {
+      "point": "There be 句型",
+      "example": "There's no time at all to chat with the other assistants.",
+      "explain": "There is/are + 名词，表示“有”；否定用 no 或 not any；后面的不定式常修饰前面的名词。"
+     },
+     {
+      "point": "表语从句",
+      "example": "The good thing is that I'm finally earning a bit of money of my own.",
+      "explain": "be 动词后接 that 从句作表语，说明主语内容；that 通常不省略。"
+     },
+     {
+      "point": "非限制性定语从句",
+      "example": "...a bit of money of my own, which I can use to buy the things I want.",
+      "explain": "逗号后 which 引导非限制性定语从句，补充说明前面的名词；which 不能换成 that。"
+     },
+     {
+      "point": "省略关系词的定语从句",
+      "example": "...the things I want.",
+      "explain": "定语从句中关系代词作宾语时可省略；the things (that/which) I want。"
+     },
+     {
+      "point": "不定式作后置定语",
+      "example": "There's no time at all to chat with the other assistants.",
+      "explain": "名词后接 to do 说明该名词的用途或内容；此处 to chat 修饰 time。"
+     },
+     {
+      "point": "提建议句型",
+      "example": "Why don't you come to the shop one day soon?",
+      "explain": "Why don't you + 动词原形？用于礼貌地提建议，回答常用 Good idea. 等。"
+     }
+    ],
+    "tips": [
+     "注意 for ages、a bit of、of my own 等固定搭配，完形填空常考介词与限定词。",
+     "which 引导非限制性定语从句时前面有逗号，不能填 that；这是PET完形高频考点。",
+     "the things I want 中关系词省略，不要误填 which/that 以外的词；先判断从句缺什么成分。",
+     "写信类文章注意语气与目的：分享经历+发出邀请，理解 Why don't you... 的建议功能。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "look for a job",
+     "cn": "找工作",
+     "pos": "phr."
+    },
+    {
+     "en": "for ages",
+     "cn": "很久",
+     "pos": "phr."
+    },
+    {
+     "en": "hard work",
+     "cn": "辛苦的工作",
+     "pos": "phr."
+    },
+    {
+     "en": "chat with",
+     "cn": "与……聊天",
+     "pos": "phr."
+    },
+    {
+     "en": "the other assistants",
+     "cn": "其他店员",
+     "pos": "phr."
+    },
+    {
+     "en": "the good thing is that",
+     "cn": "好处是……",
+     "pos": "phr."
+    },
+    {
+     "en": "a bit of",
+     "cn": "一点",
+     "pos": "phr."
+    },
+    {
+     "en": "of my own",
+     "cn": "属于我自己的",
+     "pos": "phr."
+    },
+    {
+     "en": "work experience",
+     "cn": "工作经验",
+     "pos": "phr."
+    },
+    {
+     "en": "Why don't you",
+     "cn": "你为什么不……（提建议）",
+     "pos": "phr."
+    },
+    {
+     "en": "one day soon",
+     "cn": "不久后的某一天",
+     "pos": "phr."
+    },
+    {
+     "en": "lots of",
+     "cn": "许多",
+     "pos": "phr."
+    },
+    {
+     "en": "Hope to see you soon",
+     "cn": "希望很快见到你",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

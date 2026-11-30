@@ -1,7 +1,10 @@
 <template>
   <main class="page">
     <h1>阅读精读</h1>
-    <p class="sub" v-if="data">{{ data.meta.sentences }} 句 · {{ totalTests }} 套 · 按 Part 精读，或整套测</p>
+    <p class="sub" v-if="data">
+      {{ data.meta.sentences }} 句 · {{ totalTests }} 套 · 按 Part 精读，或整套测
+      <template v-if="fullOnlyCount"> · 另有 {{ fullOnlyCount }} 套仅全文</template>
+    </p>
 
     <!-- 错题复习入口 -->
     <n-alert v-if="dueCount" type="warning" class="review-card" :bordered="false">
@@ -19,7 +22,7 @@
           <b>{{ b.name }}</b>
           <span class="desc">{{ b.desc }}</span>
         </span>
-        <span class="meta">{{ b.testCount }} 套 · {{ b.sentCount }} 句</span>
+        <span class="meta">{{ b.testCount }} 套<template v-if="b.sentCount"> · {{ b.sentCount }} 句</template><template v-else> · 仅全文</template></span>
         <span class="fold-act">{{ openMap[b.id] ? "收起" : "展开" }}</span>
       </button>
       <div class="fold-b" :class="{ open: openMap[b.id] }">
@@ -27,12 +30,20 @@
           <div v-for="t in b.tests" :key="t.no" class="card testcard">
             <div class="card-h">
               <div>
-                <p class="title">{{ t.title }} <span class="muted">· {{ testSentences(t).length }} 句</span></p>
+                <p class="title">
+                  {{ t.title }}
+                  <span v-if="t.fullOnly" class="muted">· 仅全文</span>
+                  <span v-else class="muted">· {{ t.sentenceCount }} 句</span>
+                </p>
                 <p v-if="t.note" class="desc">{{ t.note }}</p>
+                <p v-else-if="t.fullOnly" class="desc">{{ t.partCount }} 个 Part · 全文阅读 · 选词加生词本（无逐句精读/测验）</p>
               </div>
-              <n-button type="primary" size="small" @click="startQuiz(t.no, 0)">测整套</n-button>
+              <div class="head-acts">
+                <n-button v-if="t.fullOnly" type="primary" size="small" @click="startFull(t.no)">全文</n-button>
+                <n-button v-else type="primary" size="small" @click="startQuiz(t.no, 0)">测整套</n-button>
+              </div>
             </div>
-            <div class="parts">
+            <div v-if="!t.fullOnly" class="parts">
               <div v-for="p in t.parts" :key="p.part" class="partrow">
                 <div class="pl">
                   <span class="pno">Part {{ p.part }}</span>
@@ -41,6 +52,7 @@
                   <span class="pn">{{ p.sentences.length }} 句</span>
                 </div>
                 <div class="pact">
+                  <n-button v-if="t.hasFull" secondary size="small" @click="startFull(t.no, p.part)">全文</n-button>
                   <n-button secondary size="small" @click="startStudy(t.no, p.part)">学习</n-button>
                   <n-button size="small" @click="startQuiz(t.no, p.part)">测验</n-button>
                 </div>
@@ -50,9 +62,6 @@
         </div>
       </div>
     </section>
-
-    <!-- 加句：操作入口放浮动按钮，不占页签 -->
-    <router-link to="/english/reading/add" class="fab">＋ 加句</router-link>
   </main>
 </template>
 
@@ -63,20 +72,26 @@ import { NAlert, NButton } from "naive-ui";
 import { useLearningStore } from "../stores/learning";
 import { useAuthStore } from "../stores/auth";
 import {
-  loadReading, testSentences, withCustomSentences,
-  type ReadingData, type RTest,
+  loadReading, withCustomSentences,
+  type ReadingData,
 } from "../core/reading";
+import {
+  countFullOnly, loadFullIndex, mergeReadingCatalog,
+  type FullIndex,
+} from "../core/readingFull";
 
 const router = useRouter();
 const learning = useLearningStore();
 const auth = useAuthStore();
 const data = ref<ReadingData | null>(null);
+const fullIndex = ref<FullIndex | null>(null);
 const openMap = reactive<Record<string, boolean>>({});
 onMounted(async () => {
-  const base = await loadReading(auth.exam);
+  const [base, idx] = await Promise.all([loadReading(auth.exam), loadFullIndex(auth.exam)]);
+  fullIndex.value = idx;
   data.value = withCustomSentences(base, learning.data.custom_sentences);
   // 只有 1 本书时默认展开，多本默认收起（05 规范）
-  const books = data.value.books.filter((b) => data.value!.tests.some((t) => (t.book || "t2") === b.id));
+  const books = bookGroups.value;
   if (books.length === 1) openMap[books[0].id] = true;
 });
 
@@ -95,17 +110,10 @@ const totalTests = computed(() => data.value?.tests.length ?? 0);
 const bookGroups = computed(() => {
   const d = data.value;
   if (!d) return [];
-  return d.books
-    .filter((b) => d.tests.some((t) => (t.book || "t2") === b.id))
-    .map((b) => {
-      const tests = d.tests.filter((t) => (t.book || "t2") === b.id);
-      return {
-        ...b, tests,
-        testCount: tests.length,
-        sentCount: tests.reduce((a, t) => a + testSentences(t).length, 0),
-      };
-    });
+  return mergeReadingCatalog(d, fullIndex.value);
 });
+
+const fullOnlyCount = computed(() => countFullOnly(bookGroups.value));
 
 function toggle(id: string): void {
   openMap[id] = !openMap[id];
@@ -118,6 +126,10 @@ function shortKind(kind: string): string {
 
 function startStudy(testNo: number, part: number): void {
   void router.push(`/english/reading/study/${testNo}/${part}`);
+}
+
+function startFull(testNo: number, part = 0): void {
+  void router.push({ path: `/english/reading/full/${testNo}`, query: part ? { part: String(part) } : {} });
 }
 
 function startQuiz(testNo: number, part: number): void {
@@ -134,24 +146,12 @@ h1 { font-size: var(--fs-display); font-weight: 800; letter-spacing: .2px; color
 .review-card .card-h { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
 .card { background: var(--c-card); border-radius: var(--r-card); box-shadow: var(--shadow-card); padding: 16px; margin-bottom: 14px; }
 .card-h { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.head-acts { flex: none; display: flex; gap: 6px; }
 .title { font-size: var(--fs-title); font-weight: 500; margin: 0 0 2px; }
 .muted { color: var(--c-text-2); font-weight: 400; font-size: var(--fs-sub); }
 .desc { color: var(--c-text-2); font-size: var(--fs-sub); margin: 0; }
 .btn { background: var(--c-primary); color: #fff; border: 0; border-radius: var(--r-btn); padding: 10px 18px; font-size: var(--fs-body); min-height: 44px; cursor: pointer; white-space: nowrap; }
 
-/* 悬浮「加句」入口（加句是操作，不占页签） */
-.fab {
-  position: fixed; right: 26px; bottom: 30px; z-index: 15;
-  display: inline-flex; align-items: center; gap: 6px;
-  background: var(--c-primary); color: #fff; text-decoration: none;
-  padding: 12px 18px; border-radius: 999px; font-weight: 700; font-size: 14.5px;
-  box-shadow: 0 8px 22px rgba(22, 163, 74, 0.28);
-}
-.fab:hover { background: var(--c-primary-strong); }
-@media (max-width: 767px) {
-  .fab { right: 14px; bottom: 16px; padding: 10px 14px; font-size: 14px; }
-  .page { padding-bottom: 56px; }
-}
 .fold { border: 1px solid var(--c-line); border-radius: var(--r-card); margin-bottom: 14px; background: var(--c-card); overflow: hidden; }
 .fold-h { display: flex; align-items: center; gap: 12px; width: 100%; padding: 14px 16px; background: none; border: 0; cursor: pointer; text-align: left; min-height: 60px; }
 .fold-h:hover { background: var(--c-mint-bg, #f2faf5); }

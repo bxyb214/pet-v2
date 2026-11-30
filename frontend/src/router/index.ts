@@ -143,6 +143,11 @@ export const router = createRouter({
           meta: { subject: "english", module: "reading", crumbs: ["英语", { label: "阅读", to: "/english/reading/home" }, "精读"] },
         },
         {
+          path: "english/reading/full/:testNo",
+          component: () => import("../views/ReadingFull.vue"),
+          meta: { subject: "english", module: "reading", crumbs: ["英语", { label: "阅读", to: "/english/reading/home" }, "全文"] },
+        },
+        {
           path: "english/reading/quiz/:testNo",
           component: () => import("../views/ReadingQuiz.vue"),
           meta: { subject: "english", module: "reading", crumbs: ["英语", { label: "阅读", to: "/english/reading/home" }, "测验"], width: "narrow" },
@@ -290,6 +295,7 @@ export const router = createRouter({
     { path: "/quiz", redirect: "/english/words/study" },
     { path: "/reading", redirect: "/english/reading/home" },
     { path: "/reading/study/:testNo/:part", redirect: (to) => `/english/reading/study/${String(to.params.testNo)}/${String(to.params.part)}` },
+    { path: "/reading/full/:testNo", redirect: (to) => `/english/reading/full/${String(to.params.testNo)}` },
     { path: "/reading/quiz/:testNo", redirect: (to) => `/english/reading/quiz/${String(to.params.testNo)}` },
     { path: "/reading/add", redirect: "/english/reading/add" },
     { path: "/listening", redirect: "/english/listening/home" },

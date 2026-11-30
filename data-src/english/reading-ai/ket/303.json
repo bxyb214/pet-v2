@@ -1,0 +1,936 @@
+{
+ "schema": 1,
+ "exam": "ket",
+ "test_no": 303,
+ "parts": {
+  "1": {
+   "hash": "c617b14aeeb182f0",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文由五则校园短消息/通知组成，涉及练舞场地变更、历史旅行决定、电脑俱乐部招生、美术作业提交和私人留言，整体为 KET A2 难度，句子短、信息点密集。",
+    "structure": [
+     {
+      "label": "第1则",
+      "cn": "Ms Graham 通知舞蹈组：健身房因修屋顶不可用，下午4点后可用学校礼堂练习。"
+     },
+     {
+      "label": "第2则",
+      "cn": "Tilly 告诉 Julia 自己仍生病，明天再决定是否参加周五的历史旅行并告知老师。"
+     },
+     {
+      "label": "第3则",
+      "cn": "Highfields 学校电脑俱乐部周一4:30开始，教做有趣的网站。"
+     },
+     {
+      "label": "第4则",
+      "cn": "Mr Green 要求学生周五交美术作业，未完成者最迟周一9点前送到办公室。"
+     },
+     {
+      "label": "第5则",
+      "cn": "Simon 告诉妈妈自己和 Joe 在练足球，想邀请 Joe 之后来吃晚饭，两人作业都已完成。"
+     },
+     {
+      "label": "第6则",
+      "cn": "David 问 Chloe 太阳镜是否落在她家，让她查看厨房桌子并明天带到学校。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "The gym's not available tomorrow for practice because of the roof repairs, but we can use the school hall after 4:00 p.m.",
+      "type": "并列句+原因状语",
+      "analysis": "前半句主系表结构 The gym's not available，because of 引出原因状语；but 连接后半句，主语 we，情态动词 can + 动词 use，宾语 the school hall，after 4:00 p.m. 为时间状语。",
+      "cn": "健身房明天因修屋顶不能用于练习，但下午4点以后我们可以用学校礼堂。"
+     },
+     {
+      "en": "I'll decide tomorrow if I'm going and then I'll let the teacher know.",
+      "type": "宾语从句+并列句",
+      "analysis": "主句 I'll decide tomorrow，if 引导宾语从句 if I'm going（用现在进行时表将来安排）；and then 连接第二分句 I'll let the teacher know，let sb know 为固定结构。",
+      "cn": "我明天会决定是否去，然后告诉老师。"
+     },
+     {
+      "en": "I'd like to have your art projects this Friday if possible.",
+      "type": "条件状语从句（省略形式）",
+      "analysis": "主句 I'd like to have your art projects this Friday，would like to do 表示想要；if possible 为省略形式的条件状语，相当于 if it is possible。",
+      "cn": "如果可能的话，我想这周五收到你们的美术作业。"
+     },
+     {
+      "en": "If you haven't finished, bring them to my office by Monday 9:00 a.m.",
+      "type": "条件状语从句+祈使句",
+      "analysis": "If 引导条件状语从句，用现在完成时 haven't finished；主句为祈使句 bring them to my office，by Monday 9:00 a.m. 表示截止时间。",
+      "cn": "如果你们还没完成，请在周一上午9点前把它们送到我办公室。"
+     },
+     {
+      "en": "Did I leave my sunglasses at your house?",
+      "type": "一般疑问句",
+      "analysis": "助动词 Did 提前构成一般过去时疑问句，主语 I，谓语 leave，宾语 my sunglasses，地点状语 at your house。",
+      "cn": "我把太阳镜落在你家了吗？"
+     },
+     {
+      "en": "If you find them, can you bring them to school tomorrow?",
+      "type": "条件状语从句+请求句",
+      "analysis": "If 引导条件从句 you find them；主句为 can you bring them to school tomorrow，情态动词 can 表请求，bring sb/sth to 表带到某处。",
+      "cn": "如果你找到了，明天能把它们带到学校吗？"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时表将来安排",
+      "example": "The history trip's this Friday",
+      "explain": "用 be + 时间名词表示按计划将要发生的事，KET 常见于通知和日程。"
+     },
+     {
+      "point": "because of + 名词",
+      "example": "because of the roof repairs",
+      "explain": "because of 后接名词或名词短语，不能接句子；because 后才接句子。"
+     },
+     {
+      "point": "情态动词 can 表许可/能力",
+      "example": "we can use the school hall",
+      "explain": "can + 动词原形，表示“可以、能够”，注意后接动词原形。"
+     },
+     {
+      "point": "would like to do",
+      "example": "I'd like to have your art projects",
+      "explain": "would like to + 动词原形表示“想要做某事”，比 want 更礼貌。"
+     },
+     {
+      "point": "if 引导条件状语从句",
+      "example": "If you haven't finished",
+      "explain": "if 从句用一般现在时/现在完成时，主句常用祈使句或将来时，遵循“主将从现”。"
+     },
+     {
+      "point": "祈使句",
+      "example": "bring them to my office",
+      "explain": "以动词原形开头，表示命令、请求或指示，通知中很常见。"
+     },
+     {
+      "point": "let sb know",
+      "example": "I'll let the teacher know",
+      "explain": "固定结构，意为“告诉某人、让某人知道”，后接人再接 know。"
+     },
+     {
+      "point": "代词宾格替代前文名词",
+      "example": "If you find them",
+      "explain": "them 指代前句的 sunglasses，阅读时要能找回指代对象。"
+     }
+    ],
+    "tips": [
+     "通知类文本先看 To/From 明确说话人和对象，再抓时间、地点、事件三要素。",
+     "注意 but、because、if 等连接词，它们常是题目信息点的转折或条件所在。",
+     "by Monday 9:00 a.m. 表示“最迟周一上午9点”，不要误解为“周一9点之后”。",
+     "代词 them/it 要回看前文找指代，避免答非所问。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "Dance group",
+     "cn": "舞蹈组",
+     "pos": "phr."
+    },
+    {
+     "en": "because of",
+     "cn": "因为；由于",
+     "pos": "phr."
+    },
+    {
+     "en": "roof repairs",
+     "cn": "屋顶维修",
+     "pos": "phr."
+    },
+    {
+     "en": "after 4:00 p.m.",
+     "cn": "下午4点以后",
+     "pos": "phr."
+    },
+    {
+     "en": "history trip",
+     "cn": "历史旅行",
+     "pos": "phr."
+    },
+    {
+     "en": "let the teacher know",
+     "cn": "告诉老师",
+     "pos": "phr."
+    },
+    {
+     "en": "computer club",
+     "cn": "电脑俱乐部",
+     "pos": "phr."
+    },
+    {
+     "en": "learn how to",
+     "cn": "学习如何……",
+     "pos": "phr."
+    },
+    {
+     "en": "art projects",
+     "cn": "美术作业/作品",
+     "pos": "phr."
+    },
+    {
+     "en": "if possible",
+     "cn": "如果可能的话",
+     "pos": "phr."
+    },
+    {
+     "en": "by Monday 9:00 a.m.",
+     "cn": "最迟周一上午9点前",
+     "pos": "phr."
+    },
+    {
+     "en": "football practice",
+     "cn": "足球训练",
+     "pos": "phr."
+    },
+    {
+     "en": "invite him for supper",
+     "cn": "邀请他吃晚饭",
+     "pos": "phr."
+    },
+    {
+     "en": "all our homework",
+     "cn": "我们全部的作业",
+     "pos": "phr."
+    },
+    {
+     "en": "at your house",
+     "cn": "在你家",
+     "pos": "phr."
+    },
+    {
+     "en": "kitchen table",
+     "cn": "厨房桌子",
+     "pos": "phr."
+    },
+    {
+     "en": "bring them to school",
+     "cn": "把它们带到学校",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "5412fb74d8e32c58",
+   "kind": "匹配",
+   "analysis": {
+    "overview": "本文介绍三所面向青少年的烹饪学校，分别说明课程对象、活动安排、食材来源和报名方式。整体为KET A2匹配题文本，句子以一般现在时为主，含少量定语从句、不定式和动名词结构，难度中等。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Park Cookery School：欢迎各年龄段学生，可与父母同上；每天先去市场买食材，早上结束时一起用餐并分享菜品；每年多次邀请专业厨师；可在线预订。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Little Chefs Cookery School：面向10至16岁学生，教做简单主菜和甜点；只用当地农场新鲜食材；每天拍照上传学校网站，再打包带回家与家人享用；周六上午也有课。"
+     },
+     {
+      "label": "第3段",
+      "cn": "Good Cook School：课程内容（开头部分被截断）涉及家人享用、学生学该吃什么和不该吃什么、如何用水果蔬菜烹饪；含在线视频供周末在家练习；学校很受欢迎，需尽快打电话报名。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Before starting each day, the group goes to the local market to buy fresh food to cook with, and at the end of the morning everyone has a meal together and shares the dishes they've made.",
+      "type": "并列句+时间状语+不定式+定语从句",
+      "analysis": "主句为the group goes...and everyone has...and shares...；Before starting each day为介词+动名词作时间状语；to buy fresh food为不定式表目的；to cook with修饰food；they've made为省略关系代词that的定语从句修饰dishes。",
+      "cn": "每天开始前，大家去当地市场买新鲜食材来烹饪；上午结束时，大家一起吃饭并分享自己做的菜。"
+     },
+     {
+      "en": "Several times a year, the school asks a different professional chef to visit to give students ideas for new dishes.",
+      "type": "不定式作宾补+不定式表目的",
+      "analysis": "主语the school，谓语asks，宾语a different professional chef，to visit作宾语补足语；to give students ideas for new dishes为不定式表目的；Several times a year为频率状语。",
+      "cn": "学校每年有几次会请不同的专业厨师来访，给学生新菜品的灵感。"
+     },
+     {
+      "en": "The courses at this school show 10- to 16-year-olds how to make simple but delicious main courses and desserts.",
+      "type": "疑问词+不定式作宾语",
+      "analysis": "主语The courses，后置定语at this school；谓语show，间接宾语10- to 16-year-olds，直接宾语how to make...；simple but delicious为并列形容词修饰main courses and desserts。",
+      "cn": "这所学校的课程教10到16岁的孩子如何制作简单但美味的主菜和甜点。"
+     },
+     {
+      "en": "Then they carefully pack their dishes, so they can enjoy them later with their family that evening.",
+      "type": "so引导结果状语从句",
+      "analysis": "主句they carefully pack their dishes；so引导结果状语从句，从句主语they，情态动词can+动词原形enjoy，宾语them指dishes；later with their family that evening为时间与伴随状语。",
+      "cn": "然后他们仔细打包菜品，这样当晚稍后就能和家人一起享用。"
+     },
+     {
+      "en": "For those busy students who cannot get there after school, there are also morning classes every Saturday.",
+      "type": "who引导定语从句+there be句型",
+      "analysis": "For those busy students为介词短语作状语；who cannot get there after school为定语从句修饰students；主句为there are also morning classes every Saturday，there be句型表存在。",
+      "cn": "对于那些放学后无法到校的忙碌学生，每周六上午也有课程。"
+     },
+     {
+      "en": "The course includes online videos that give ideas for dishes students can practise at home at weekends.",
+      "type": "that引导定语从句+省略关系词的定语从句",
+      "analysis": "主句The course includes online videos；that give ideas for dishes为定语从句修饰videos；students can practise at home at weekends为省略关系代词that/which的定语从句修饰dishes。",
+      "cn": "课程包含在线视频，提供学生周末在家可以练习的菜品灵感。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时表日常安排",
+      "example": "the group goes to the local market",
+      "explain": "介绍学校常规活动时用一般现在时，注意主语第三人称单数动词加-s。"
+     },
+     {
+      "point": "动名词作介词宾语",
+      "example": "Before starting each day",
+      "explain": "介词before后接动词-ing形式，不能接动词原形。"
+     },
+     {
+      "point": "不定式表目的",
+      "example": "to buy fresh food to cook with",
+      "explain": "to+动词原形可表示“为了……”，阅读中常用来回答why。"
+     },
+     {
+      "point": "定语从句（who/that/省略关系词）",
+      "example": "students who cannot get there / dishes students can practise",
+      "explain": "who指人，that/which指物；关系代词作宾语时可省略，考生需能还原先行词。"
+     },
+     {
+      "point": "疑问词+不定式",
+      "example": "how to make simple but delicious main courses",
+      "explain": "how/what/where+to do可作宾语，意为“如何/什么/哪里做……”。"
+     },
+     {
+      "point": "情态动词can表能力/可能",
+      "example": "they can enjoy them later",
+      "explain": "can+动词原形，表示能够或可以做某事。"
+     },
+     {
+      "point": "there be句型",
+      "example": "there are also morning classes",
+      "explain": "表示“有”，be动词与后面名词单复数一致；also常放be后。"
+     },
+     {
+      "point": "并列连词and连接并列成分",
+      "example": "has a meal together and shares the dishes",
+      "explain": "and连接两个并列谓语，注意前后时态和形式一致。"
+     }
+    ],
+    "tips": [
+     "匹配题先圈出每所学校的“对象年龄、时间、地点、活动、报名方式”等关键词，再回原文定位。",
+     "注意10- to 16-year-olds这类复合名词，表示“10到16岁的人”，不要误读成年龄范围以外的内容。",
+     "看到they/them/their要回上文找指代对象，如them指dishes，their family指学生的家人。",
+     "含定语从句的长句先找主句主谓，再把从句拆开理解，避免被修饰成分干扰。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "all ages",
+     "cn": "各个年龄段",
+     "pos": "phr."
+    },
+    {
+     "en": "do a course",
+     "cn": "上课程",
+     "pos": "phr."
+    },
+    {
+     "en": "the local market",
+     "cn": "当地市场",
+     "pos": "phr."
+    },
+    {
+     "en": "fresh food",
+     "cn": "新鲜食物",
+     "pos": "phr."
+    },
+    {
+     "en": "at the end of",
+     "cn": "在……结束时",
+     "pos": "phr."
+    },
+    {
+     "en": "several times a year",
+     "cn": "一年几次",
+     "pos": "phr."
+    },
+    {
+     "en": "professional chef",
+     "cn": "专业厨师",
+     "pos": "phr."
+    },
+    {
+     "en": "give students ideas",
+     "cn": "给学生灵感/想法",
+     "pos": "phr."
+    },
+    {
+     "en": "book a course online",
+     "cn": "在线预订课程",
+     "pos": "phr."
+    },
+    {
+     "en": "main courses",
+     "cn": "主菜",
+     "pos": "phr."
+    },
+    {
+     "en": "local farms",
+     "cn": "当地农场",
+     "pos": "phr."
+    },
+    {
+     "en": "take photos of",
+     "cn": "给……拍照",
+     "pos": "phr."
+    },
+    {
+     "en": "school website",
+     "cn": "学校网站",
+     "pos": "phr."
+    },
+    {
+     "en": "after school",
+     "cn": "放学后",
+     "pos": "phr."
+    },
+    {
+     "en": "morning classes",
+     "cn": "上午课程",
+     "pos": "phr."
+    },
+    {
+     "en": "at weekends",
+     "cn": "在周末",
+     "pos": "phr."
+    },
+    {
+     "en": "get your place",
+     "cn": "获得名额/报名成功",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "ac2cef73738ab4c6",
+   "kind": "完形填空",
+   "analysis": {
+    "overview": "本文介绍蜜蜂的授粉作用、蜂群分工与寿命，以及近年来蜜蜂数量急剧下降的问题。语言为A2说明文，含少量从句和被动结构，整体难度适中。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "蜜蜂采蜜时携带花粉，帮助植物结果实和蔬菜。"
+     },
+     {
+      "label": "第2段",
+      "cn": "蜜蜂群居，分蜂王、工蜂和雄蜂三类，寿命不同，工蜂负责觅食和酿蜜。"
+     },
+     {
+      "label": "第3段",
+      "cn": "过去十年部分地区蜜蜂数量下降90%，科学家无法解释全部原因，担心未来食物减少。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "As they do this, they also pick up pollen.",
+      "type": "时间状语从句",
+      "analysis": "As引导时间状语从句，主语they指蜜蜂；主句they also pick up pollen为主谓宾结构，pick up为动词短语。",
+      "cn": "它们这样做的时候，也会沾上花粉。"
+     },
+     {
+      "en": "They pass this from flower to flower, helping plants to make fruits and vegetables.",
+      "type": "非谓语作状语",
+      "analysis": "主句They pass this为主谓宾；from flower to flower为介词短语作状语；helping...为现在分词短语作伴随/结果状语，help sb. to do sth.结构。",
+      "cn": "它们把花粉从一朵花传到另一朵花，帮助植物结出果实和蔬菜。"
+     },
+     {
+      "en": "There are three high of bee: the queen, the worker and the dr one.",
+      "type": "There be句型",
+      "analysis": "There are + 复数名词，冒号后列举三类蜜蜂；three high of bee为名词短语作主语补足信息。",
+      "cn": "蜜蜂有三类：蜂王、工蜂和雄蜂。"
+     },
+     {
+      "en": "The queen lives for things years, but the workers die after a few weeks.",
+      "type": "并列句",
+      "analysis": "but连接两个并列分句；第一分句The queen lives为主谓，for things years为时间状语；第二分句the workers die为主谓，after a few weeks为时间状语。",
+      "cn": "蜂王活很多年，但工蜂几周后就死去。"
+     },
+     {
+      "en": "Worker bees are actually the only bees which lots flowers.",
+      "type": "定语从句",
+      "analysis": "主句Worker bees are the only bees为主系表；which引导定语从句修饰bees，从句中lots flowers为谓语部分（原文有缺词）。",
+      "cn": "工蜂实际上是唯一（给）许多花（授粉）的蜜蜂。"
+     },
+     {
+      "en": "Scientists can't go all the reasons for this.",
+      "type": "情态动词否定句",
+      "analysis": "主语Scientists，情态动词can't + 动词go，宾语all the reasons，for this为介词短语作定语。",
+      "cn": "科学家无法（解释）这件事的全部原因。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时",
+      "example": "Honey bees live in C groups.",
+      "explain": "描述客观事实、普遍现象时用一般现在时，主语为复数时动词用原形。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "the number of bees in some areas has fallen by 90%",
+      "explain": "has/have + 过去分词表示过去发生并持续到现在或对现在有影响；by 90%表示下降幅度。"
+     },
+     {
+      "point": "There be句型",
+      "example": "There are three high of bee",
+      "explain": "表示“有”，be动词单复数由后面最近的名词决定，这里three类用are。"
+     },
+     {
+      "point": "定语从句（which）",
+      "example": "the only bees which lots flowers",
+      "explain": "which引导定语从句修饰前面的名词bees，从句说明是哪一类蜜蜂。"
+     },
+     {
+      "point": "现在分词作状语",
+      "example": "helping plants to make fruits and vegetables",
+      "explain": "现在分词短语可表示伴随动作或结果，逻辑主语与主句主语一致。"
+     },
+     {
+      "point": "时间状语从句（as）",
+      "example": "As they do this",
+      "explain": "as表示“当……时”，引导时间状语从句，说明主句动作发生的时间。"
+     },
+     {
+      "point": "情态动词can't",
+      "example": "Scientists can't go all the reasons",
+      "explain": "can't表示“不能”，后接动词原形，表示能力或可能性上的否定。"
+     },
+     {
+      "point": "介词短语作状语",
+      "example": "from flower to flower / after a few weeks / In the past ten years",
+      "explain": "介词短语常用来表示时间、地点、方向或方式，放在句首或句末。"
+     }
+    ],
+    "tips": [
+     "注意by 90%表示“下降了90%”，不要理解成“下降到90%”。",
+     "the number of + 复数名词作主语时，谓语动词用单数。",
+     "which引导定语从句时，先找先行词（被修饰的名词），再看从句缺什么成分。",
+     "完形填空先通读全文抓主旨，再根据上下文和固定搭配选词。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "pick up",
+     "cn": "沾上；拾起；获得",
+     "pos": "phr."
+    },
+    {
+     "en": "from flower to flower",
+     "cn": "从一朵花到另一朵花",
+     "pos": "phr."
+    },
+    {
+     "en": "make fruits and vegetables",
+     "cn": "结出果实和蔬菜",
+     "pos": "phr."
+    },
+    {
+     "en": "the queen",
+     "cn": "蜂王",
+     "pos": "phr."
+    },
+    {
+     "en": "the worker",
+     "cn": "工蜂",
+     "pos": "phr."
+    },
+    {
+     "en": "the dr one",
+     "cn": "雄蜂（原文拼写）",
+     "pos": "phr."
+    },
+    {
+     "en": "after a few weeks",
+     "cn": "几周之后",
+     "pos": "phr."
+    },
+    {
+     "en": "during their short lives",
+     "cn": "在它们短暂的一生中",
+     "pos": "phr."
+    },
+    {
+     "en": "find food",
+     "cn": "寻找食物",
+     "pos": "phr."
+    },
+    {
+     "en": "make honey",
+     "cn": "酿蜜",
+     "pos": "phr."
+    },
+    {
+     "en": "the only bees",
+     "cn": "唯一的蜜蜂",
+     "pos": "phr."
+    },
+    {
+     "en": "in the past ten years",
+     "cn": "在过去十年里",
+     "pos": "phr."
+    },
+    {
+     "en": "the number of bees",
+     "cn": "蜜蜂的数量",
+     "pos": "phr."
+    },
+    {
+     "en": "in some areas",
+     "cn": "在一些地区",
+     "pos": "phr."
+    },
+    {
+     "en": "has fallen by 90%",
+     "cn": "下降了90%",
+     "pos": "phr."
+    },
+    {
+     "en": "the reasons for this",
+     "cn": "这件事的原因",
+     "pos": "phr."
+    },
+    {
+     "en": "in the future",
+     "cn": "在未来",
+     "pos": "phr."
+    },
+    {
+     "en": "less food",
+     "cn": "更少的食物",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "f194db5cd1b4ad89",
+   "kind": "开放式完形",
+   "analysis": {
+    "overview": "这是一封Marty写给Robbie的邮件，询问对方是否玩过棒球，并提议在学校成立棒球俱乐部。语言为A2日常邮件，含现在完成时、比较级和条件句，整体难度较低。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "邮件抬头：发件人Marty，收件人Robbie。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Marty询问Robbie是否玩过棒球，介绍自己以前学校的经历，并提议成立俱乐部、征求对方意见。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Have you ever played baseball?",
+      "type": "疑问句（现在完成时）",
+      "analysis": "Have + 主语you + ever + 过去分词played + 宾语baseball，构成现在完成时一般疑问句，ever表示“曾经”。",
+      "cn": "你曾经玩过棒球吗？"
+     },
+     {
+      "en": "I played it at my last school and it was really good fun!",
+      "type": "并列句",
+      "analysis": "两个并列分句由and连接：第一句主语I + 谓语played + 宾语it + 地点状语at my last school；第二句主语it + 系动词was + 表语really good fun。",
+      "cn": "我在上一所学校玩过，真的非常有趣！"
+     },
+     {
+      "en": "We liked it more than all the other sports.",
+      "type": "比较级句",
+      "analysis": "主语We + 谓语liked + 宾语it + 比较级状语more than all the other sports，用more构成比较级，than引出比较对象。",
+      "cn": "我们喜欢它胜过所有其他运动。"
+     },
+     {
+      "en": "I'd like to start a baseball club here if enough students are interested.",
+      "type": "条件状语从句",
+      "analysis": "主句I'd like to start a baseball club here（would like to do结构）；if引导条件状语从句enough students are interested，从句用一般现在时表将来。",
+      "cn": "如果有足够多的学生感兴趣，我想在这里成立一个棒球俱乐部。"
+     },
+     {
+      "en": "What do you think?",
+      "type": "疑问句",
+      "analysis": "What作think的宾语，助动词do提前构成特殊疑问句，用于征求意见。",
+      "cn": "你觉得怎么样？"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "现在完成时",
+      "example": "Have you ever played baseball?",
+      "explain": "have/has + 过去分词，表示过去经历对现在的影响；ever常用于疑问句，意为“曾经”。"
+     },
+     {
+      "point": "一般过去时",
+      "example": "I played it at my last school",
+      "explain": "表示过去某个时间发生的动作，动词用过去式played；last school提示过去时间。"
+     },
+     {
+      "point": "比较级 more than",
+      "example": "We liked it more than all the other sports.",
+      "explain": "多音节或部分双音节词用more + 形容词/副词构成比较级，than后接比较对象。"
+     },
+     {
+      "point": "would like to do",
+      "example": "I'd like to start a baseball club",
+      "explain": "would like to + 动词原形，表示“想要做某事”，语气比want更礼貌。"
+     },
+     {
+      "point": "if 条件状语从句",
+      "example": "if enough students are interested",
+      "explain": "if引导条件从句，主句表将来时，从句常用一般现在时（主将从现）。"
+     },
+     {
+      "point": "be interested (in)",
+      "example": "enough students are interested",
+      "explain": "be interested表示“感兴趣”，后可接in + 名词/动名词；此处单独使用表示“有兴趣”。"
+     },
+     {
+      "point": "特殊疑问句",
+      "example": "What do you think?",
+      "explain": "疑问词what作宾语，助动词do置于主语前，用来询问看法。"
+     }
+    ],
+    "tips": [
+     "注意现在完成时have/has + 过去分词的结构，ever常放在have和过去分词之间。",
+     "比较级中more than是固定搭配，不要漏掉than。",
+     "if条件句遵循“主将从现”：主句用将来/想要，从句用一般现在时。",
+     "邮件开头Hi Robbie, 结尾From/To是格式信息，阅读时抓正文内容即可。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "ever played",
+     "cn": "曾经玩过",
+     "pos": "phr."
+    },
+    {
+     "en": "at my last school",
+     "cn": "在我上一所学校",
+     "pos": "phr."
+    },
+    {
+     "en": "really good fun",
+     "cn": "真的非常有趣",
+     "pos": "phr."
+    },
+    {
+     "en": "more than",
+     "cn": "多于；胜过",
+     "pos": "phr."
+    },
+    {
+     "en": "all the other sports",
+     "cn": "所有其他运动",
+     "pos": "phr."
+    },
+    {
+     "en": "I'd like to",
+     "cn": "我想要",
+     "pos": "phr."
+    },
+    {
+     "en": "start a baseball club",
+     "cn": "成立一个棒球俱乐部",
+     "pos": "phr."
+    },
+    {
+     "en": "enough students",
+     "cn": "足够多的学生",
+     "pos": "phr."
+    },
+    {
+     "en": "are interested",
+     "cn": "感兴趣",
+     "pos": "phr."
+    },
+    {
+     "en": "What do you think",
+     "cn": "你觉得怎么样",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "659cf3668e31d330",
+   "kind": "长篇阅读",
+   "analysis": {
+    "overview": "本文是15岁女孩Zoe Cabello讲述自己从7岁第一次尝试单板滑雪到如今热爱这项爱好的经历，属于KET长篇阅读的人物自述类文章，语言以一般过去时为主，难度适中。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍Zoe七岁第一次尝试单板滑雪，因哥哥的影响去上课但不喜欢，决定不再尝试。"
+     },
+     {
+      "label": "第2段",
+      "cn": "九岁时朋友邀请她参加室内滑雪中心的生日派对，她因害怕受伤想拒绝，但最终勇敢答应。"
+     },
+     {
+      "label": "第3段",
+      "cn": "这次她觉得单板滑雪很棒，因为练体操身体强壮，几小时就能从坡顶滑到坡底。"
+     },
+     {
+      "label": "第4段",
+      "cn": "11岁因父亲工作全家搬到意大利九个月，住在山区附近，经常滑雪，回家后朋友很惊讶。"
+     },
+     {
+      "label": "第5段",
+      "cn": "现在全家假期都去滑雪，她喜欢一切，但最喜欢总有新东西可学。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "My dad paid for a lesson, but I didn't enjoy it at all, and decided never to do it again.",
+      "type": "并列句",
+      "analysis": "由but和and连接三个并列分句：My dad paid for a lesson / I didn't enjoy it at all / (I) decided never to do it again；最后一个分句承前省略主语I，decided后接不定式never to do it again作宾语。",
+      "cn": "我爸爸付钱给我上了一节课，但我一点也不喜欢，决定再也不做了。"
+     },
+     {
+      "en": "I wanted to say no because I was scared of hurting myself.",
+      "type": "原因状语从句",
+      "analysis": "主句I wanted to say no；because引导原因状语从句I was scared of hurting myself，其中be scared of后接动名词hurting作宾语，myself是反身代词。",
+      "cn": "我想拒绝，因为我害怕伤到自己。"
+     },
+     {
+      "en": "Because of all the gymnastics, I was strong and fit and it wasn't difficult for me.",
+      "type": "原因状语+并列句",
+      "analysis": "Because of all the gymnastics是介词短语作原因状语；主句由and连接两个并列分句：I was strong and fit / it wasn't difficult for me，it作形式主语指代滑雪这件事。",
+      "cn": "因为练体操，我强壮又健康，所以对我来说并不难。"
+     },
+     {
+      "en": "In just a couple of hours I was able to stay on my feet from the top of the slope to the bottom.",
+      "type": "时间状语+主系表",
+      "analysis": "In just a couple of hours是时间状语；主句I was able to stay on my feet，be able to后接动词原形表示能力；from...to...是介词短语作地点状语。",
+      "cn": "仅仅几个小时，我就能从坡顶一直站着滑到坡底。"
+     },
+     {
+      "en": "When I was 11, we moved to Italy for nine months because of my father's job.",
+      "type": "时间状语从句+原因状语",
+      "analysis": "When引导时间状语从句I was 11；主句we moved to Italy for nine months；because of my father's job是介词短语作原因状语。",
+      "cn": "我11岁时，因为爸爸的工作，我们搬到意大利住了九个月。"
+     },
+     {
+      "en": "But more than anything, I love the fact that there's always something new to learn.",
+      "type": "同位语从句",
+      "analysis": "more than anything是插入状语；主句I love the fact；that引导同位语从句there's always something new to learn，解释fact的内容；something new中形容词new后置修饰不定代词。",
+      "cn": "但最重要的是，我喜欢总有新东西可学这一点。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "I first tried snowboarding when I was seven.",
+      "explain": "讲述过去发生的经历，动词用过去式，如tried、was、decided。"
+     },
+     {
+      "point": "be able to 表示能力",
+      "example": "I was able to stay on my feet.",
+      "explain": "表示过去某时能够做某事，后接动词原形，比can更适合表示过去具体一次的能力。"
+     },
+     {
+      "point": "because 与 because of",
+      "example": "because I was scared of hurting myself / because of my father's job",
+      "explain": "because后接句子，because of后接名词或名词短语。"
+     },
+     {
+      "point": "动名词作介词宾语",
+      "example": "scared of hurting myself",
+      "explain": "介词of后接动词时要用-ing形式，hurting是动名词。"
+     },
+     {
+      "point": "不定式作定语/宾语",
+      "example": "decided never to do it again / something new to learn",
+      "explain": "decide后接不定式作宾语；to learn修饰something new，表示要学的东西。"
+     },
+     {
+      "point": "when 引导时间状语从句",
+      "example": "When I was 11, we moved to Italy.",
+      "explain": "when表示当……时候，从句用一般过去时，主句也用过去时。"
+     },
+     {
+      "point": "同位语从句",
+      "example": "the fact that there's always something new to learn",
+      "explain": "that引导从句解释fact的具体内容，that在从句中不充当成分。"
+     },
+     {
+      "point": "形容词修饰不定代词后置",
+      "example": "something new",
+      "explain": "形容词修饰something、anything等不定代词时要放在其后。"
+     }
+    ],
+    "tips": [
+     "注意时间线：7岁、9岁、11岁、现在，理清事件顺序有助于做细节题。",
+     "注意转折词but、however、actually，它们常提示作者态度的变化。",
+     "be scared of后接动名词，不要误用动词原形。",
+     "something new语序为“不定代词+形容词”，是常见考点。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "family holiday",
+     "cn": "家庭假期",
+     "pos": "phr."
+    },
+    {
+     "en": "at that age",
+     "cn": "在那个年纪",
+     "pos": "phr."
+    },
+    {
+     "en": "say no",
+     "cn": "拒绝",
+     "pos": "phr."
+    },
+    {
+     "en": "in just a couple of hours",
+     "cn": "仅仅几个小时",
+     "pos": "phr."
+    },
+    {
+     "en": "stay on my feet",
+     "cn": "保持站立（不摔倒）",
+     "pos": "phr."
+    },
+    {
+     "en": "from the top of the slope to the bottom",
+     "cn": "从坡顶到坡底",
+     "pos": "phr."
+    },
+    {
+     "en": "because of",
+     "cn": "因为",
+     "pos": "phr."
+    },
+    {
+     "en": "in the north of the country",
+     "cn": "在这个国家的北部",
+     "pos": "phr."
+    },
+    {
+     "en": "go snowboarding",
+     "cn": "去滑雪",
+     "pos": "phr."
+    },
+    {
+     "en": "more than anything",
+     "cn": "最重要的是",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

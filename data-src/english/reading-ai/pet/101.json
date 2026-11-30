@@ -1,0 +1,1197 @@
+{
+ "schema": 1,
+ "exam": "pet",
+ "test_no": 101,
+ "parts": {
+  "3": {
+   "hash": "2f93926965f75999",
+   "kind": "长文理解",
+   "analysis": {
+    "overview": "这是一篇关于澳大利亚大洋路家庭旅行的记叙文，语言难度适合PET B1水平，包含较多从句、非谓语和逻辑连接词。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍作者一家去澳大利亚看祖父母前，先到大洋路观光。"
+     },
+     {
+      "label": "第2段",
+      "cn": "爸爸原本打算开车，但因路况复杂且想让他也欣赏风景，大家说服他订了折扣巴士票。"
+     },
+     {
+      "label": "第3段",
+      "cn": "第一站看到野生袋鼠，一只大袋鼠靠近又离开，作者激动得没拍下照片。"
+     },
+     {
+      "label": "第4段",
+      "cn": "下一站看到考拉，虽然听说考拉稀有，但实际很容易找到。"
+     },
+     {
+      "label": "第5段",
+      "cn": "爸爸订了带现成帐篷的营地，作者起初担心，后来发现是豪华帐篷，还被青蛙吵得睡不着。"
+     },
+     {
+      "label": "第6段",
+      "cn": "总结整个旅行非常棒。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Dad had intended to drive, but even though he was used to driving miles without getting exhausted, he then read on the website that the road wouldn't be an easy drive, with a number of sharp bends.",
+      "type": "长难句（让步状语从句+宾语从句+介词短语）",
+      "analysis": "主句为Dad had intended to drive, but he then read...；even though引导让步状语从句，其中be used to doing表示习惯于；that引导宾语从句，with a number of sharp bends作伴随状语。",
+      "cn": "爸爸原本打算开车，但尽管他习惯长途驾驶而不疲劳，他后来在网站上看到这条路不好开，有很多急弯。"
+     },
+     {
+      "en": "Anyway, we thought he deserved to enjoy the fantastic views too, which he couldn't do as our driver.",
+      "type": "非限制性定语从句",
+      "analysis": "主句we thought后接省略that的宾语从句he deserved to enjoy...；which引导非限制性定语从句，指代enjoy the fantastic views这件事；as our driver作状语。",
+      "cn": "总之，我们认为他也应该享受这些美景，而作为司机他无法做到。"
+     },
+     {
+      "en": "Our first stop was where wild kangaroos lived - and Dad and I were taking a walk when a big one appeared!",
+      "type": "表语从句+时间状语从句",
+      "analysis": "where引导表语从句；and连接两个并列分句；when引导时间状语从句，表示这时突然出现。",
+      "cn": "我们的第一站是野生袋鼠生活的地方——我和爸爸正在散步时，一只大袋鼠出现了！"
+     },
+     {
+      "en": "For a moment, it seemed to consider coming towards us, which made me slightly nervous - but then it went off along the road, stopping to check if we were following.",
+      "type": "非限制性定语从句+现在分词+宾语从句",
+      "analysis": "it seemed to consider...为主句；which引导非限制性定语从句指代前面整件事；stopping作伴随状语；if引导宾语从句。",
+      "cn": "有一会儿，它似乎考虑朝我们走来，这让我有点紧张——但随后它沿着路走开了，还停下来看看我们是否跟着。"
+     },
+     {
+      "en": "I thought it unlikely we'd see Australia's famous koala bears during our short visit, as I'd heard they were rare - but we weren't disappointed at our next stop.",
+      "type": "宾语从句+原因状语从句",
+      "analysis": "I thought后接宾语从句it unlikely (that) we'd see...；as引导原因状语从句，其中heard后接宾语从句they were rare；but连接转折分句。",
+      "cn": "我以为在短暂的旅行中不太可能看到澳大利亚著名的考拉，因为我听说它们很稀有——但在下一站我们并没有失望。"
+     },
+     {
+      "en": "That sounded worrying - until the 'wild creatures' turned out to be frogs!",
+      "type": "时间状语从句+turn out用法",
+      "analysis": "That sounded worrying为主句；until引导时间状语从句；turn out to be表示结果是。",
+      "cn": "那听起来令人担心——直到那些“野生动物”原来是青蛙！"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "过去完成时",
+      "example": "Dad had intended to drive",
+      "explain": "表示在过去某个时间点之前已经发生的动作或打算，常与一般过去时搭配使用。"
+     },
+     {
+      "point": "be used to doing",
+      "example": "he was used to driving miles",
+      "explain": "表示习惯于做某事，to是介词，后接动词-ing形式；注意与used to do（过去常常做）区分。"
+     },
+     {
+      "point": "非限制性定语从句",
+      "example": "which he couldn't do as our driver",
+      "explain": "which指代前面整句话或某个名词，用逗号隔开，补充说明，不能译为“哪个”。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "he then read on the website that the road wouldn't be an easy drive",
+      "explain": "that引导宾语从句，说明读到的内容；that在从句中不充当成分，口语中常省略。"
+     },
+     {
+      "point": "表语从句",
+      "example": "Our first stop was where wild kangaroos lived",
+      "explain": "where引导表语从句，放在be动词后说明地点；注意不要与定语从句混淆。"
+     },
+     {
+      "point": "现在分词作伴随状语",
+      "example": "stopping to check if we were following",
+      "explain": "现在分词短语表示伴随动作，逻辑主语与主句主语一致。"
+     },
+     {
+      "point": "turn out to be",
+      "example": "the 'wild creatures' turned out to be frogs",
+      "explain": "表示结果发现是，常用于出乎意料的情况。"
+     },
+     {
+      "point": "even though引导让步状语从句",
+      "example": "even though he was used to driving miles",
+      "explain": "表示尽管，引导让步状语从句，语气比although更强。"
+     }
+    ],
+    "tips": [
+     "注意区分be used to doing（习惯于）和used to do（过去常常），这是PET常考辨析。",
+     "阅读长句时先找主句的主谓宾，再看从句和分词短语，避免被插入成分干扰。",
+     "注意which引导的非限制性定语从句，它常指代前面整句话，翻译时要灵活处理。",
+     "turn out to be表示结果发现，阅读中常用来引出出乎意料的结局。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "get a general idea of",
+     "cn": "了解大意",
+     "pos": "phr."
+    },
+    {
+     "en": "went sightseeing",
+     "cn": "去观光",
+     "pos": "phr."
+    },
+    {
+     "en": "along the Great Ocean Road",
+     "cn": "沿着大洋路",
+     "pos": "phr."
+    },
+    {
+     "en": "had intended to",
+     "cn": "原本打算",
+     "pos": "phr."
+    },
+    {
+     "en": "even though",
+     "cn": "尽管",
+     "pos": "phr."
+    },
+    {
+     "en": "was used to driving",
+     "cn": "习惯于开车",
+     "pos": "phr."
+    },
+    {
+     "en": "without getting exhausted",
+     "cn": "没有感到疲惫",
+     "pos": "phr."
+    },
+    {
+     "en": "a number of sharp bends",
+     "cn": "许多急弯",
+     "pos": "phr."
+    },
+    {
+     "en": "deserved to enjoy",
+     "cn": "应该享受",
+     "pos": "phr."
+    },
+    {
+     "en": "persuaded him to book",
+     "cn": "说服他预订",
+     "pos": "phr."
+    },
+    {
+     "en": "discount bus tickets",
+     "cn": "折扣巴士票",
+     "pos": "phr."
+    },
+    {
+     "en": "off we went",
+     "cn": "我们就出发了",
+     "pos": "phr."
+    },
+    {
+     "en": "taking a walk",
+     "cn": "散步",
+     "pos": "phr."
+    },
+    {
+     "en": "for a moment",
+     "cn": "有一会儿",
+     "pos": "phr."
+    },
+    {
+     "en": "went off along the road",
+     "cn": "沿着路走开了",
+     "pos": "phr."
+    },
+    {
+     "en": "pull out my camera",
+     "cn": "拿出相机",
+     "pos": "phr."
+    },
+    {
+     "en": "went off into the bushes",
+     "cn": "走进灌木丛",
+     "pos": "phr."
+    },
+    {
+     "en": "during our short visit",
+     "cn": "在我们短暂的旅行期间",
+     "pos": "phr."
+    },
+    {
+     "en": "within walking distance",
+     "cn": "在步行距离内",
+     "pos": "phr."
+    },
+    {
+     "en": "kept awake by the frogs",
+     "cn": "被青蛙吵得睡不着",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "1": {
+   "hash": "73270faca532e479",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文由四则PET阅读Part 1风格的短文本组成：一张妈妈留给Anton的便条、一则电影海报、一封图书馆老师给全体学生的通知、一张Nicola留给Tina的便条，以及一则租车广告。整体为B1基础难度，句子短小，主要考查对时间、人物、请求和条件的准确理解。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "妈妈给Anton的便条：让他提醒妹妹，爸爸会去接她而不是妈妈，因为妹妹电话关机。"
+     },
+     {
+      "label": "第2段",
+      "cn": "电影海报：介绍根据Ben Whitham小说改编的关于熊的冒险电影，适合全家观看。"
+     },
+     {
+      "label": "第3段",
+      "cn": "图书馆通知：学期结束前归还借的书，或到服务台办理暑假继续借用。"
+     },
+     {
+      "label": "第4段",
+      "cn": "Nicola给Tina的便条：让她今晚来时带上在学校外捡到的耳环，Nicola知道失主并会归还。"
+     },
+     {
+      "label": "第5段",
+      "cn": "租车广告：成人车随时有，儿童车需预订，营业时间8点到21点，每天20。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "When you see your sister at the basketball match later can you make sure she remembers that Dad's coming to fetch her instead of me?",
+      "type": "时间状语从句+宾语从句+动名词",
+      "analysis": "When引导时间状语从句；主句是can you make sure...；make sure后接省略that的宾语从句she remembers...；remembers后接that引导的宾语从句Dad's coming to fetch her instead of me，其中coming to fetch是现在分词+不定式作宾语补足语。",
+      "cn": "你稍后在篮球赛上见到妹妹时，能不能确保她记得是爸爸去接她，而不是我？"
+     },
+     {
+      "en": "Before the end of term, please return all books you have borrowed from the library, or see someone at the desk if you want to have them for the summer holiday.",
+      "type": "祈使句+省略关系代词定语从句+条件状语从句",
+      "analysis": "Before the end of term作时间状语；please return...是祈使句；all books后接省略that/which的定语从句you have borrowed from the library；or连接另一个祈使句see someone at the desk；if引导条件状语从句，want to have them for...中have表示“保留使用”。",
+      "cn": "学期结束前，请归还你从图书馆借的所有书；如果你想在暑假继续使用这些书，就到服务台找工作人员。"
+     },
+     {
+      "en": "When you come round tonight, can you bring that earring you found outside school the other day?",
+      "type": "时间状语从句+定语从句",
+      "analysis": "When引导时间状语从句；主句can you bring that earring...；that earring后接省略that/which的定语从句you found outside school the other day，the other day是时间状语。",
+      "cn": "你今晚过来时，能不能把前几天在学校外面捡到的那只耳环带来？"
+     },
+     {
+      "en": "I think I know who it belongs to, so I'll return it.",
+      "type": "宾语从句+并列句",
+      "analysis": "I think后接宾语从句I know who it belongs to；who it belongs to是know的宾语从句，belong to中to不能省略；so连接并列分句I'll return it。",
+      "cn": "我想我知道它属于谁，所以我会把它还回去。"
+     },
+     {
+      "en": "Children's cycles-book in advance",
+      "type": "省略句（广告语）",
+      "analysis": "广告文体省略谓语，完整意为Children's cycles must be booked in advance；book在此作动词，意为“预订”。",
+      "cn": "儿童自行车——需提前预订。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "情态动词can表请求",
+      "example": "can you make sure she remembers...",
+      "explain": "can you...? 在便条中表示客气地请对方做某事，回答时常用Sure./Of course."
+     },
+     {
+      "point": "make sure+宾语从句",
+      "example": "make sure she remembers that...",
+      "explain": "make sure意为“确保”，后面可接that从句，that常省略；考生要能找出从句的主语和谓语。"
+     },
+     {
+      "point": "现在进行时表将来安排",
+      "example": "Dad's coming to fetch her",
+      "explain": "come, go, arrive等动词的现在进行时可表示已安排好的将来，常与时间状语later, tonight连用。"
+     },
+     {
+      "point": "instead of的用法",
+      "example": "instead of me",
+      "explain": "instead of是介词短语，后接名词、代词或动名词，表示“而不是”。注意与instead（副词）区分。"
+     },
+     {
+      "point": "省略关系代词的定语从句",
+      "example": "all books you have borrowed from the library",
+      "explain": "先行词books在从句中作borrowed的宾语，关系代词that/which可省略，这是PET常见考点。"
+     },
+     {
+      "point": "if引导条件状语从句",
+      "example": "if you want to have them for the summer holiday",
+      "explain": "if意为“如果”，从句用一般现在时，主句常用祈使句或将来时；本句主句是祈使句see someone at the desk。"
+     },
+     {
+      "point": "who引导的宾语从句",
+      "example": "I know who it belongs to",
+      "explain": "who it belongs to作know的宾语，从句用陈述语序，介词to留在句末。"
+     },
+     {
+      "point": "广告中的省略",
+      "example": "Children's cycles-book in advance",
+      "explain": "广告、告示常省略主语和be动词，阅读时要根据语境补全完整意思，如must be booked。"
+     }
+    ],
+    "tips": [
+     "便条类文本先找三要素：谁写给谁、什么时候、要对方做什么。",
+     "注意instead of me与instead of Dad的区别：去接妹妹的人是Dad，不是Mum。",
+     "图书馆通知中return与have...for the summer holiday是两种选择，不要误读成必须二选一以外的意思。",
+     "广告中的book是动词“预订”，不是名词“书”；in advance意为“提前”。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "make sure",
+     "cn": "确保；弄清楚",
+     "pos": "phr."
+    },
+    {
+     "en": "at the basketball match",
+     "cn": "在篮球赛上",
+     "pos": "phr."
+    },
+    {
+     "en": "instead of",
+     "cn": "而不是；代替",
+     "pos": "phr."
+    },
+    {
+     "en": "ringing",
+     "cn": "打电话（ring的动名词）",
+     "pos": "phr."
+    },
+    {
+     "en": "a film about a bear's adventures",
+     "cn": "一部关于熊的冒险电影",
+     "pos": "phr."
+    },
+    {
+     "en": "Fun for all the family",
+     "cn": "全家人的乐趣",
+     "pos": "phr."
+    },
+    {
+     "en": "take back",
+     "cn": "归还；取回",
+     "pos": "phr."
+    },
+    {
+     "en": "before the end of term",
+     "cn": "学期结束前",
+     "pos": "phr."
+    },
+    {
+     "en": "return all books",
+     "cn": "归还所有书",
+     "pos": "phr."
+    },
+    {
+     "en": "at the desk",
+     "cn": "在服务台",
+     "pos": "phr."
+    },
+    {
+     "en": "for the summer holiday",
+     "cn": "供暑假使用",
+     "pos": "phr."
+    },
+    {
+     "en": "come round",
+     "cn": "（到某人家）拜访；过来",
+     "pos": "phr."
+    },
+    {
+     "en": "the other day",
+     "cn": "前几天",
+     "pos": "phr."
+    },
+    {
+     "en": "book in advance",
+     "cn": "提前预订",
+     "pos": "phr."
+    },
+    {
+     "en": "Adult cycles",
+     "cn": "成人自行车",
+     "pos": "phr."
+    },
+    {
+     "en": "Children's cycles",
+     "cn": "儿童自行车",
+     "pos": "phr."
+    },
+    {
+     "en": "per day",
+     "cn": "每天",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "aa5fe9b2c1bc30df",
+   "kind": "信息匹配",
+   "analysis": {
+    "overview": "本文是 PET 阅读 Part 的信息匹配题，介绍六类艺术课程（绘画、设计、数字艺术等）的内容、形式与适合人群。句子多为课程介绍型说明文，含较多动名词、不定式、被动语态和定语从句，整体属 B1 中等难度。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Art Courses / Get Artistic：工作室绘画课，重点画肖像，可用自带材料，也有一对一课程。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Art Attack!：学习绘画、版画，把作品做成书或海报，适合想继续深造艺术的人。"
+     },
+     {
+      "label": "第3段",
+      "cn": "Art and imagination：用电脑软件设计衣服、鞋帽并打印，适合申请高级艺术课程。"
+     },
+     {
+      "label": "第4段",
+      "cn": "Create!：在工作室或公园写生绘画，参观画廊，学习以名画为参考并尝试多种风格。"
+     },
+     {
+      "label": "第5段",
+      "cn": "More Art Now!：提高画人和景的能力，老师带来照片海报，可用网站展示交流作品。"
+     },
+     {
+      "label": "第6段",
+      "cn": "Art Workshop：画素描并转化为印刷设计，再印到棉布和丝绸上，用于缝纫项目。"
+     },
+     {
+      "label": "第7段",
+      "cn": "Do it yourself：为故事配图，用数字设计创作并打印人物图片，可一对一教学。"
+     },
+     {
+      "label": "第8段",
+      "cn": "The Studio：尝试数字设计，用软件创作并上传网站，获取同学评价并评论他人作品。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Teachers here always have ideas to get you drawing, painting and printing - but you can use your own material, too.",
+      "type": "并列句 + 不定式作定语",
+      "analysis": "主句 Teachers have ideas；to get you drawing... 为不定式短语作 ideas 的定语，get sb doing 表示“让某人做某事”；but 连接并列分句，情态动词 can 表许可。",
+      "cn": "这里的老师总有办法让你画画、上色和印画——不过你也可以用自己的材料。"
+     },
+     {
+      "en": "The studio-based course focuses on portraits - you'll learn how to develop whatever you've brought, or use famous portraits, to create pictures of people.",
+      "type": "破折号补充 + 宾语从句 + 状语从句",
+      "analysis": "主句 The course focuses on portraits；破折号后 you'll learn how to... 中 how to 作 learn 的宾语；whatever you've brought 为宾语从句作 develop 的宾语；to create pictures of people 为目的状语。",
+      "cn": "这门工作室课程以肖像画为主——你将学会如何利用自己带来的任何材料，或以名画为参考，创作人物画。"
+     },
+     {
+      "en": "If you like designing clothes, you'll enjoy learning to use special computer software here to create and print out designs for tops, shoes and hats that people would love to wear!",
+      "type": "条件状语从句 + 定语从句",
+      "analysis": "If 引导条件状语从句；主句 you'll enjoy learning to use...；to create and print out 为目的不定式；that people would love to wear 为定语从句修饰 designs。",
+      "cn": "如果你喜欢设计服装，你会喜欢在这里学习使用专门的电脑软件，创作并打印出人们爱穿的上衣、鞋子和帽子设计。"
+     },
+     {
+      "en": "Gallery visits are also included, and you're taught how to base your work on studies of landscapes and portraits by well-known artists.",
+      "type": "被动语态 + 宾语从句",
+      "analysis": "并列句：前半为被动 are included；后半 you're taught 为被动，how to base... 作 taught 的宾语；base A on B 表示“以 B 为基础做 A”。",
+      "cn": "课程还包括参观画廊，并教你如何以著名艺术家的风景画和肖像画习作为基础进行创作。"
+     },
+     {
+      "en": "The teachers will then help you to turn them into wonderful printed designs, using simple methods you can try yourself after the course.",
+      "type": "不定式作宾补 + 现在分词状语 + 省略关系词的定语从句",
+      "analysis": "help you to turn... 中 to turn 作宾补；using simple methods 为现在分词作方式状语；methods (that) you can try yourself 为省略关系词的定语从句。",
+      "cn": "然后老师会帮你把它们变成精美的印刷设计，所用方法简单，课后你可以自己尝试。"
+     },
+     {
+      "en": "You'll get great ideas through research, then using special software, create your pictures and add details on screen, whether it's clothes, people, books or something to put on the wall.",
+      "type": "并列谓语 + 让步状语从句",
+      "analysis": "主句谓语为 get、create、add 并列；using special software 为现在分词作方式状语；whether...or... 引导让步状语从句，something to put on the wall 中不定式作定语。",
+      "cn": "你将通过研究获得好点子，然后用专门软件在屏幕上创作图片并添加细节，无论是衣服、人物、书还是挂墙上的东西。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "动名词作宾语",
+      "example": "If you like designing clothes, you'll enjoy learning to use special computer software",
+      "explain": "like / enjoy 后接动词时要用 -ing 形式，不能接 to do；PET 常考 like doing 与 would like to do 的区别。"
+     },
+     {
+      "point": "不定式作目的状语",
+      "example": "to create and print out designs for tops, shoes and hats",
+      "explain": "to + 动词原形可表示“为了……”，说明做某事的目的，阅读中常用来解释课程活动的作用。"
+     },
+     {
+      "point": "定语从句（that/省略关系词）",
+      "example": "designs for tops, shoes and hats that people would love to wear",
+      "explain": "that 引导定语从句修饰前面的名词 designs，that 在从句中作 wear 的宾语；口语中关系词常可省略。"
+     },
+     {
+      "point": "宾语从句（how to / whatever）",
+      "example": "you'll learn how to develop whatever you've brought",
+      "explain": "how to do 是“疑问词 + 不定式”结构作宾语；whatever 引导名词性从句，表示“无论什么”，相当于 anything that。"
+     },
+     {
+      "point": "被动语态",
+      "example": "Gallery visits are also included, and you're taught how to base your work on...",
+      "explain": "be + 过去分词表示被动；介绍课程时常用被动，因为重点是活动本身而不是谁来做。"
+     },
+     {
+      "point": "条件状语从句",
+      "example": "If you like designing clothes, you'll enjoy learning...",
+      "explain": "if 引导条件从句，主句常用 will 表示结果；注意“主将从现”：从句用一般现在时，主句用将来时。"
+     },
+     {
+      "point": "让步状语从句 whether...or...",
+      "example": "whether it's clothes, people, books or something to put on the wall",
+      "explain": "whether...or... 表示“无论是……还是……”，用来列举多种可能，阅读中帮助理解范围。"
+     },
+     {
+      "point": "get + 宾语 + doing",
+      "example": "get you drawing, painting and printing",
+      "explain": "get sb doing sth 表示“让某人开始/持续做某事”，比 make 更强调动作的进行。"
+     }
+    ],
+    "tips": [
+     "信息匹配题先看各课程标题和关键词（如 portraits、computer software、digital design），再回原文定位，不要逐字翻译。",
+     "注意课程对象与形式：one-to-one / individual classes 表示一对一或单独授课，studio-based 表示在工作室上课，这些是匹配题的高频区分点。",
+     "遇到 whatever、whether...or...、that 从句时先找主句主谓，再判断从句修饰谁，避免被长句干扰。",
+     "短语题要逐字回原文核对，如 print out、turn...into、base...on 中的介词和小品词不能换。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "one-to-one sessions",
+     "cn": "一对一课程/辅导",
+     "pos": "phr."
+    },
+    {
+     "en": "print out",
+     "cn": "打印出来",
+     "pos": "phr."
+    },
+    {
+     "en": "a higher-level art course",
+     "cn": "更高级别的艺术课程",
+     "pos": "phr."
+    },
+    {
+     "en": "exchange ideas",
+     "cn": "交流想法",
+     "pos": "phr."
+    },
+    {
+     "en": "at a higher level",
+     "cn": "在更高层次/级别",
+     "pos": "phr."
+    },
+    {
+     "en": "go with",
+     "cn": "与……相配；伴随",
+     "pos": "phr."
+    },
+    {
+     "en": "perfect for",
+     "cn": "非常适合",
+     "pos": "phr."
+    },
+    {
+     "en": "experiment with",
+     "cn": "尝试；对……进行实验",
+     "pos": "phr."
+    },
+    {
+     "en": "add details",
+     "cn": "添加细节",
+     "pos": "phr."
+    },
+    {
+     "en": "get opinions from",
+     "cn": "从……获取意见",
+     "pos": "phr."
+    },
+    {
+     "en": "comment on",
+     "cn": "对……发表评论",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "bd0675f6e54cd7d4",
+   "kind": "七选五（句子还原）",
+   "analysis": {
+    "overview": "本文是一篇关于青少年Kate参与父亲考古发掘经历的记叙文，语言难度适中，含较多定语从句、被动语态和宾语从句，适合PET B1水平阅读训练。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍Kate获得帮助父亲在历史遗址发掘的机会。"
+     },
+     {
+      "label": "第2段",
+      "cn": "到达现场后发现遗址与预期不同，需要先清理。"
+     },
+     {
+      "label": "第3段",
+      "cn": "清理后在地面发现古陶片，但父亲说更重要的还在下面。"
+     },
+     {
+      "label": "第4段",
+      "cn": "遗址被分成小方格，大家必须小心挖掘。"
+     },
+     {
+      "label": "第5段",
+      "cn": "朋友们很感兴趣，但Kate他们找的是普通日常物品。"
+     },
+     {
+      "label": "第6段",
+      "cn": "Kate最终挖到一块形状奇怪的石头，感到兴奋。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Last year, Kate Marshall was given a very exciting opportunity to help her father, who's a history lecturer, at a historical site.",
+      "type": "被动语态+非限制性定语从句",
+      "analysis": "主句为Kate Marshall was given an opportunity，使用被动语态；to help her father为不定式作后置定语；who's a history lecturer为非限制性定语从句修饰father。",
+      "cn": "去年，Kate Marshall获得了一个非常激动人心的机会，去一个历史遗址帮助她父亲，她父亲是一位历史讲师。"
+     },
+     {
+      "en": "He was leading a team to dig up and explore the area.",
+      "type": "过去进行时+不定式",
+      "analysis": "主语He，谓语was leading，宾语a team；to dig up and explore the area为不定式短语作目的状语。",
+      "cn": "他正带领一个团队挖掘并探索这个地区。"
+     },
+     {
+      "en": "But when the site was completely cleared, the team found pieces of ancient pots on the ground.",
+      "type": "时间状语从句+被动语态",
+      "analysis": "when引导时间状语从句，从句用被动语态was cleared；主句the team found pieces of ancient pots on the ground为主谓宾+地点状语。",
+      "cn": "但当遗址被完全清理干净后，团队在地面上发现了古代陶器的碎片。"
+     },
+     {
+      "en": "And because no-one had touched them for centuries, the team would learn far more about their history - but first they would have to dig deeper.",
+      "type": "原因状语从句+过去完成时",
+      "analysis": "because引导原因状语从句，用过去完成时had touched表示在过去某时间之前完成的动作；主句用would learn表示过去将来；but连接转折分句。",
+      "cn": "而且因为几个世纪以来没有人碰过它们，团队会了解更多关于它们的历史——但首先他们必须挖得更深。"
+     },
+     {
+      "en": "The site was divided into small squares, with a leader for each square, who told everyone how to dig.",
+      "type": "被动语态+with复合结构+定语从句+宾语从句",
+      "analysis": "主句用被动语态was divided into；with a leader for each square为with复合结构作伴随状语；who told everyone how to dig为定语从句修饰leader，其中how to dig为宾语从句。",
+      "cn": "遗址被分成小方格，每个方格有一名负责人，告诉每个人怎么挖。"
+     },
+     {
+      "en": "One day, when I was digging away, I found a stone with a strange shape.",
+      "type": "时间状语从句+介词短语作定语",
+      "analysis": "when引导时间状语从句，用过去进行时was digging；主句I found a stone；with a strange shape为介词短语作后置定语修饰stone。",
+      "cn": "有一天，当我一直在挖的时候，我发现了一块形状奇怪的石头。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "被动语态",
+      "example": "Kate Marshall was given a very exciting opportunity",
+      "explain": "主语是动作的承受者时用被动语态，结构为be+过去分词；PET阅读中常见，注意识别谁接受了动作。"
+     },
+     {
+      "point": "非限制性定语从句",
+      "example": "her father, who's a history lecturer",
+      "explain": "who引导非限制性定语从句，用逗号隔开，补充说明先行词；不能译为“哪个”，而是“他/她……”。"
+     },
+     {
+      "point": "不定式作目的状语",
+      "example": "to dig up and explore the area",
+      "explain": "to+动词原形可表示目的，意为“为了……”，阅读中常用来回答“为什么”。"
+     },
+     {
+      "point": "时间状语从句",
+      "example": "when the site was completely cleared",
+      "explain": "when引导时间状语从句，表示“当……时”；注意从句和主句的时态搭配。"
+     },
+     {
+      "point": "原因状语从句",
+      "example": "because no-one had touched them for centuries",
+      "explain": "because引导原因状语从句，说明主句动作的原因；注意与so不能同时使用。"
+     },
+     {
+      "point": "过去完成时",
+      "example": "no-one had touched them",
+      "explain": "过去完成时结构为had+过去分词，表示在过去某时间之前已经完成的动作，常与for centuries连用。"
+     },
+     {
+      "point": "with复合结构",
+      "example": "with a leader for each square",
+      "explain": "with+名词+介词短语可作伴随状语，表示“每个方格有一名负责人”这种伴随情况。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "told everyone how to dig",
+      "explain": "how to dig为“疑问词+不定式”结构作宾语，意为“如何挖”；类似还有what to do等。"
+     }
+    ],
+    "tips": [
+     "注意文中被动语态较多，阅读时先找动作的承受者，再判断谁做了动作。",
+     "遇到who/which/that引导的定语从句，先跳过从句抓主句主干，再回头理解修饰内容。",
+     "注意过去完成时had done表示“更早发生”，帮助理清事件先后顺序。",
+     "七选五句子还原题要关注空格前后的人称、时态和逻辑连接词（but/so/because等）。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "dig up",
+     "cn": "挖掘；挖出",
+     "pos": "phr."
+    },
+    {
+     "en": "historical site",
+     "cn": "历史遗址",
+     "pos": "phr."
+    },
+    {
+     "en": "a history lecturer",
+     "cn": "历史讲师",
+     "pos": "phr."
+    },
+    {
+     "en": "what Kate had expected",
+     "cn": "Kate所预料的",
+     "pos": "phr."
+    },
+    {
+     "en": "gold jewellery",
+     "cn": "金首饰",
+     "pos": "phr."
+    },
+    {
+     "en": "remove it all",
+     "cn": "把它全部清除",
+     "pos": "phr."
+    },
+    {
+     "en": "prepare the land for digging",
+     "cn": "为挖掘准备土地",
+     "pos": "phr."
+    },
+    {
+     "en": "as soon as",
+     "cn": "一……就……",
+     "pos": "phr."
+    },
+    {
+     "en": "pieces of ancient pots",
+     "cn": "古代陶器碎片",
+     "pos": "phr."
+    },
+    {
+     "en": "under the ground",
+     "cn": "在地下",
+     "pos": "phr."
+    },
+    {
+     "en": "for centuries",
+     "cn": "几个世纪以来",
+     "pos": "phr."
+    },
+    {
+     "en": "learn far more about",
+     "cn": "了解更多关于……",
+     "pos": "phr."
+    },
+    {
+     "en": "dig deeper",
+     "cn": "挖得更深",
+     "pos": "phr."
+    },
+    {
+     "en": "was divided into",
+     "cn": "被分成",
+     "pos": "phr."
+    },
+    {
+     "en": "small amounts of soil",
+     "cn": "少量的土",
+     "pos": "phr."
+    },
+    {
+     "en": "made sense",
+     "cn": "有道理；讲得通",
+     "pos": "phr."
+    },
+    {
+     "en": "everyday objects",
+     "cn": "日常物品",
+     "pos": "phr."
+    },
+    {
+     "en": "in the end",
+     "cn": "最后；最终",
+     "pos": "phr."
+    },
+    {
+     "en": "a strange shape",
+     "cn": "奇怪的形状",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "b2c5f37bbd67cd53",
+   "kind": "完形填空（三选一）",
+   "analysis": {
+    "overview": "本文介绍阿拉斯加费尔班克斯的冰雕公园及世界冰雕锦标赛，语言难度适合PET B1，含少量被动语态、定语从句和结果状语从句。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍城市公园里的雕塑，引出费尔班克斯的冰雕与众不同——冬天结束时会消失。"
+     },
+     {
+      "label": "第2段",
+      "cn": "介绍费尔班克斯举办世界冰雕锦标赛已20多年，艺术家用附近湖中清澈的冰创作冰雕。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "However, some sculptures found in Fairbanks, Alaska, aren't quite the same as in other cities.",
+      "type": "含非谓语和比较结构的句子",
+      "analysis": "主句主语 some sculptures，found in Fairbanks, Alaska 为过去分词短语作后置定语；aren't quite the same as 为比较结构，as 后省略了 the sculptures。",
+      "cn": "然而，在阿拉斯加费尔班克斯发现的一些雕塑与其他城市的并不完全相同。"
+     },
+     {
+      "en": "When the temperature rises at the end of winter, they all disappear - because they're made of ice!",
+      "type": "时间状语从句+原因状语从句",
+      "analysis": "When 引导时间状语从句，主句为 they all disappear；破折号后 because 引导原因状语从句，they're made of ice 为被动结构 be made of。",
+      "cn": "当冬末气温上升时，它们全都消失了——因为它们是用冰做的！"
+     },
+     {
+      "en": "Fairbanks has been the home of the World Ice Art Championships for over 20 years, and artists from many different countries come to create spectacular ice sculptures.",
+      "type": "并列句+现在完成时",
+      "analysis": "前半句用现在完成时 has been 表示持续20多年；and 连接后半句，artists 后接 from many different countries 作后置定语，come to create 为不定式作目的状语。",
+      "cn": "费尔班克斯作为世界冰雕锦标赛的举办地已有20多年，来自许多不同国家的艺术家前来创作壮观的冰雕。"
+     },
+     {
+      "en": "The ice is brought from a lake located near the sculpture park.",
+      "type": "被动语态+非谓语",
+      "analysis": "主句为被动语态 is brought；located near the sculpture park 为过去分词短语作后置定语，修饰 a lake。",
+      "cn": "这些冰来自雕塑公园附近的一个湖。"
+     },
+     {
+      "en": "It's said to be so clear that visitors can read a newspaper through it - even though the individual pieces are over one metre thick.",
+      "type": "结果状语从句+让步状语从句",
+      "analysis": "It's said to be 为被动结构，so clear that 引导结果状语从句；even though 引导让步状语从句，individual pieces 指单块冰。",
+      "cn": "据说这些冰非常清澈，游客能透过它读报纸——尽管单块冰的厚度超过一米。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "被动语态",
+      "example": "they're made of ice / The ice is brought from a lake",
+      "explain": "be made of 表示“由……制成”（看得出原料）；is brought 表示“被带来”，强调动作承受者。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "Fairbanks has been the home of ... for over 20 years",
+      "explain": "has been + for 时间段，表示从过去持续到现在的状态，常与 for 连用。"
+     },
+     {
+      "point": "过去分词作后置定语",
+      "example": "some sculptures found in Fairbanks / a lake located near the sculpture park",
+      "explain": "过去分词短语放在名词后，相当于定语从句的省略，表示被动或状态。"
+     },
+     {
+      "point": "so...that 结果状语从句",
+      "example": "so clear that visitors can read a newspaper through it",
+      "explain": "so + 形容词 + that 从句，表示“如此……以至于……”。"
+     },
+     {
+      "point": "even though 让步状语从句",
+      "example": "even though the individual pieces are over one metre thick",
+      "explain": "even though 表示“尽管”，引导让步从句，语气比 though 更强。"
+     },
+     {
+      "point": "the same as 比较结构",
+      "example": "aren't quite the same as in other cities",
+      "explain": "the same as 表示“与……相同”，as 后常省略重复的名词。"
+     },
+     {
+      "point": "不定式作目的状语",
+      "example": "come to create spectacular ice sculptures",
+      "explain": "to create 表示来的目的，可译为“来创作……”。"
+     }
+    ],
+    "tips": [
+     "注意 be made of 与 be made from 的区别：前者看得出原料，后者看不出。",
+     "so...that 结构中 so 后接形容词或副词，不要与 such...that 混淆。",
+     "located、found 等过去分词常作后置定语，阅读时先找到被修饰的名词。",
+     "for over 20 years 是现在完成时的标志，注意与一般过去时区分。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "for people to enjoy",
+     "cn": "供人们欣赏",
+     "pos": "phr."
+    },
+    {
+     "en": "it's very common to find",
+     "cn": "很容易发现……",
+     "pos": "phr."
+    },
+    {
+     "en": "aren't quite the same as",
+     "cn": "与……并不完全相同",
+     "pos": "phr."
+    },
+    {
+     "en": "at the end of winter",
+     "cn": "在冬末",
+     "pos": "phr."
+    },
+    {
+     "en": "has been the home of",
+     "cn": "一直是……的举办地/所在地",
+     "pos": "phr."
+    },
+    {
+     "en": "for over 20 years",
+     "cn": "20多年来",
+     "pos": "phr."
+    },
+    {
+     "en": "from many different countries",
+     "cn": "来自许多不同国家",
+     "pos": "phr."
+    },
+    {
+     "en": "come to create",
+     "cn": "前来创作",
+     "pos": "phr."
+    },
+    {
+     "en": "spectacular ice sculptures",
+     "cn": "壮观的冰雕",
+     "pos": "phr."
+    },
+    {
+     "en": "is brought from",
+     "cn": "从……运来",
+     "pos": "phr."
+    },
+    {
+     "en": "located near",
+     "cn": "位于……附近",
+     "pos": "phr."
+    },
+    {
+     "en": "It's said to be",
+     "cn": "据说……",
+     "pos": "phr."
+    },
+    {
+     "en": "so clear that",
+     "cn": "如此清澈以至于",
+     "pos": "phr."
+    },
+    {
+     "en": "read a newspaper through it",
+     "cn": "透过它读报纸",
+     "pos": "phr."
+    },
+    {
+     "en": "even though",
+     "cn": "尽管",
+     "pos": "phr."
+    },
+    {
+     "en": "over one metre thick",
+     "cn": "超过一米厚",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "6": {
+   "hash": "dd2bb8300142d020",
+   "kind": "开放式完形（每空一词）",
+   "analysis": {
+    "overview": "这是一封 Sally 写给朋友的非正式邮件，讲述自己第一次去城市博物馆为历史课题收集信息的经历，并邀请朋友一起去。语言为 B1 日常书信体，句子较短，含少量从句和反义疑问句，整体难度偏低。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Sally 说自己刚去了城市博物馆，这是她第一次去，目的是为班级历史课题收集资料，并提醒朋友快要交作业了。"
+     },
+     {
+      "label": "第2段",
+      "cn": "她去了古代历史展区，那里陈列着古埃及文物；她觉得很有趣，画了动物雕像的图片，回家后还在网上做了相关研究。"
+     },
+     {
+      "label": "第3段",
+      "cn": "她邀请朋友一起去博物馆，认为朋友没去过，并相信朋友能找到对课题有用的东西。"
+     },
+     {
+      "label": "第4段",
+      "cn": "结尾问候语和署名 Sally。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "I've just been to the museum in our city.",
+      "type": "现在完成时简单句",
+      "analysis": "主语 I + have just been to（现在完成时，表示刚完成的动作）+ 宾语 the museum in our city（介词短语 in our city 作后置定语修饰 museum）。",
+      "cn": "我刚去了我们城市的博物馆。"
+     },
+     {
+      "en": "I went to the Ancient History section, where the museum keeps all its ancient Egyptian stuff.",
+      "type": "非限制性定语从句",
+      "analysis": "主句 I went to the Ancient History section；where 引导非限制性定语从句，修饰 section，在从句中作地点状语；从句主语 the museum，谓语 keeps，宾语 all its ancient Egyptian stuff。",
+      "cn": "我去了古代历史展区，博物馆把所有的古埃及文物都存放在那里。"
+     },
+     {
+      "en": "There were some amazing statues of various animals, so I drew some pictures of them and then did some research about them online when I got home.",
+      "type": "并列句 + 时间状语从句",
+      "analysis": "There be 句型 There were some amazing statues of various animals；so 连接结果分句，主语 I，并列谓语 drew 和 did；when I got home 为时间状语从句。",
+      "cn": "那里有一些各种动物的精美雕像，所以我画了一些它们的图片，然后回家后在网上做了相关研究。"
+     },
+     {
+      "en": "I don't think you've been there before, have you?",
+      "type": "宾语从句 + 反义疑问句",
+      "analysis": "主句 I don't think（否定前移），后接省略 that 的宾语从句 you've been there before；附加疑问句 have you 与从句的现在完成时呼应。",
+      "cn": "我觉得你以前没去过那里，对吧？"
+     },
+     {
+      "en": "I'm sure you'll find something that you could use for your project.",
+      "type": "宾语从句 + 定语从句",
+      "analysis": "主句 I'm sure + 省略 that 的宾语从句 you'll find something；that you could use for your project 为定语从句修饰 something，that 在从句中作 use 的宾语。",
+      "cn": "我相信你会找到一些可以用于你的课题的东西。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "现在完成时",
+      "example": "I've just been to the museum",
+      "explain": "have/has + 过去分词，表示过去发生但与现在有关的动作；just 常与现在完成时连用，表示“刚刚”。"
+     },
+     {
+      "point": "where 引导的定语从句",
+      "example": "the Ancient History section, where the museum keeps all its ancient Egyptian stuff",
+      "explain": "where 在定语从句中作地点状语，先行词是表示地点的名词（如 section、museum）。"
+     },
+     {
+      "point": "There be 句型",
+      "example": "There were some amazing statues of various animals",
+      "explain": "表示“某处有某物”，be 动词的单复数由后面的名词决定；此处 statues 为复数，故用 were。"
+     },
+     {
+      "point": "否定前移",
+      "example": "I don't think you've been there before",
+      "explain": "英语中 think、believe 等动词后接否定意义的宾语从句时，常把否定词 not 移到主句，译为“我认为……不……”。"
+     },
+     {
+      "point": "反义疑问句",
+      "example": "you've been there before, have you?",
+      "explain": "陈述句后加简短问句，前肯后否、前否后肯；此处主句为肯定，但整体含否定意味，附加部分用 have you 与完成时呼应。"
+     },
+     {
+      "point": "so 表结果",
+      "example": "so I drew some pictures of them",
+      "explain": "so 作连词连接两个分句，表示前面的情况导致后面的结果，意为“所以”。"
+     },
+     {
+      "point": "when 引导时间状语从句",
+      "example": "when I got home",
+      "explain": "when 表示“当……时”，从句用一般过去时，与主句时态一致。"
+     },
+     {
+      "point": "定语从句 that 作宾语",
+      "example": "something that you could use for your project",
+      "explain": "that 引导定语从句修饰 something，在从句中作 use 的宾语，可省略。"
+     }
+    ],
+    "tips": [
+     "注意 now 完成时与一般过去时的区别：I've just been to 强调“刚去过”，I went to 叙述具体过去的动作。",
+     "反义疑问句要看主句的肯定/否定及助动词，不要只看句末。",
+     "I don't think... 是否定前移，翻译时否定的是从句，不要理解成“我不认为”之外的错误意思。",
+     "读邮件类文章先抓写信目的（收集资料+邀请），再定位细节，效率更高。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "believe it or not",
+     "cn": "信不信由你",
+     "pos": "phr."
+    },
+    {
+     "en": "collect some information",
+     "cn": "收集一些信息",
+     "pos": "phr."
+    },
+    {
+     "en": "hand it in",
+     "cn": "把它交上去",
+     "pos": "phr."
+    },
+    {
+     "en": "the Ancient History section",
+     "cn": "古代历史展区",
+     "pos": "phr."
+    },
+    {
+     "en": "ancient Egyptian stuff",
+     "cn": "古埃及的东西/文物",
+     "pos": "phr."
+    },
+    {
+     "en": "some amazing statues",
+     "cn": "一些精美的雕像",
+     "pos": "phr."
+    },
+    {
+     "en": "various animals",
+     "cn": "各种动物",
+     "pos": "phr."
+    },
+    {
+     "en": "online",
+     "cn": "在网上",
+     "pos": "adv."
+    },
+    {
+     "en": "when I got home",
+     "cn": "当我到家时",
+     "pos": "phr."
+    },
+    {
+     "en": "go together",
+     "cn": "一起去",
+     "pos": "phr."
+    },
+    {
+     "en": "before",
+     "cn": "以前",
+     "pos": "adv."
+    },
+    {
+     "en": "find something",
+     "cn": "找到一些东西",
+     "pos": "phr."
+    },
+    {
+     "en": "use for your project",
+     "cn": "用于你的课题",
+     "pos": "phr."
+    },
+    {
+     "en": "See you soon",
+     "cn": "很快见",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

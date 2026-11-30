@@ -1,0 +1,929 @@
+{
+ "schema": 1,
+ "exam": "ket",
+ "test_no": 6,
+ "parts": {
+  "1": {
+   "hash": "51d2e49333aa7512",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文是KET阅读Part 1的短文本理解材料，包含图书馆告示、失物招领、邀请短信、生日贺卡、安全提示和聚会留言等多个实用通知，语言简单，以一般现在时和现在完成时为主，难度为A2。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "图书馆告示：请勿在此吃冰淇淋，以免弄脏书籍，请在进馆前吃完。"
+     },
+     {
+      "label": "第2段",
+      "cn": "失物招领：捡到一个书包，内有钥匙和手机，失主联系Thompson夫人。"
+     },
+     {
+      "label": "第3段",
+      "cn": "Zeta给Linda的留言：买了两张明天下午的电影票，Jim不能来，问Linda是否感兴趣。"
+     },
+     {
+      "label": "第4段",
+      "cn": "Flora给Tony的贺卡：祝贺他通过数学考试，祝生日快乐，并提到下次写信时他15岁。"
+     },
+     {
+      "label": "第5段",
+      "cn": "安全提示：此门故障，请使用对面的门去科学教室。"
+     },
+     {
+      "label": "第6段",
+      "cn": "Tom给客人的留言：感谢大家到来，希望大家交到新朋友，之后会添加自己拍的照片。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Please finish them outside before you come in.",
+      "type": "祈使句+时间状语从句",
+      "analysis": "Please finish 是祈使句，them 指代 ice creams；outside 是地点状语；before you come in 是时间状语从句，主语 you，谓语 come in。",
+      "cn": "请在进来之前在外面吃完。"
+     },
+     {
+      "en": "Contact Mrs Thompson if you think it might be yours.",
+      "type": "祈使句+条件状语从句+宾语从句",
+      "analysis": "Contact Mrs Thompson 是祈使句；if you think 是条件状语从句；it might be yours 是 think 的宾语从句，it 指书包。",
+      "cn": "如果你认为它可能是你的，请联系Thompson夫人。"
+     },
+     {
+      "en": "I have bought two tickets for the cinema tomorrow afternoon for me and Jim.",
+      "type": "现在完成时+介词短语",
+      "analysis": "主语 I，谓语 have bought，宾语 two tickets；for the cinema 表示电影票用途；tomorrow afternoon 是时间状语；for me and Jim 表示给谁买的。",
+      "cn": "我买了明天下午两张我和Jim的电影票。"
+     },
+     {
+      "en": "I heard that you passed maths!",
+      "type": "宾语从句",
+      "analysis": "主语 I，谓语 heard，that 引导宾语从句；从句主语 you，谓语 passed，宾语 maths。",
+      "cn": "我听说你数学考试通过了！"
+     },
+     {
+      "en": "And next time I write to you, you'll be 15!",
+      "type": "时间状语从句+一般将来时",
+      "analysis": "next time 引导时间状语从句 I write to you；主句 you'll be 15 用一般将来时。",
+      "cn": "下次我给你写信时，你就15岁了！"
+     },
+     {
+      "en": "It's brilliant you could come.",
+      "type": "形式主语+主语从句",
+      "analysis": "It 是形式主语，真正主语是 you could come；is brilliant 是系表结构，表示“你能来太好了”。",
+      "cn": "你能来真是太好了。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "祈使句",
+      "example": "Please don't eat ice creams here.",
+      "explain": "表示请求或命令，否定形式用 don't + 动词原形，常用于告示和通知。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "I have bought two tickets.",
+      "explain": "have/has + 过去分词，表示已经完成的动作对现在有影响。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "I heard that you passed maths!",
+      "explain": "that 引导从句作动词的宾语，that 在口语中常省略。"
+     },
+     {
+      "point": "条件状语从句",
+      "example": "Contact Mrs Thompson if you think it might be yours.",
+      "explain": "if 引导条件从句，主句常用祈使句或将来时。"
+     },
+     {
+      "point": "时间状语从句",
+      "example": "before you come in",
+      "explain": "before/after/when 等引导时间从句，从句用一般现在时表示将来。"
+     },
+     {
+      "point": "形式主语 It",
+      "example": "It's brilliant you could come.",
+      "explain": "It 作形式主语，真正的主语是从句，避免头重脚轻。"
+     },
+     {
+      "point": "情态动词 can't",
+      "example": "But he can't come.",
+      "explain": "can't 表示“不能”，后接动词原形。"
+     },
+     {
+      "point": "一般将来时",
+      "example": "you'll be 15",
+      "explain": "will + 动词原形，表示将来会发生的事。"
+     }
+    ],
+    "tips": [
+     "注意通知类文本中的祈使句，常表示请求、提醒或禁止。",
+     "现在完成时 have bought 强调“已经买好”，不要与一般过去时混淆。",
+     "if 条件句和 before 时间从句中，主句常用祈使句或将来时。",
+     "阅读时注意代词指代，如 them 指 ice creams，it 指 school bag。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "ice creams",
+     "cn": "冰淇淋",
+     "pos": "phr."
+    },
+    {
+     "en": "come in",
+     "cn": "进来",
+     "pos": "phr."
+    },
+    {
+     "en": "school bag",
+     "cn": "书包",
+     "pos": "phr."
+    },
+    {
+     "en": "contact Mrs Thompson",
+     "cn": "联系Thompson夫人",
+     "pos": "phr."
+    },
+    {
+     "en": "tomorrow afternoon",
+     "cn": "明天下午",
+     "pos": "phr."
+    },
+    {
+     "en": "next time",
+     "cn": "下次",
+     "pos": "phr."
+    },
+    {
+     "en": "Best wishes",
+     "cn": "最美好的祝愿",
+     "pos": "phr."
+    },
+    {
+     "en": "NO EXIT",
+     "cn": "无出口",
+     "pos": "phr."
+    },
+    {
+     "en": "door opposite",
+     "cn": "对面的门",
+     "pos": "phr."
+    },
+    {
+     "en": "get to",
+     "cn": "到达",
+     "pos": "phr."
+    },
+    {
+     "en": "science room",
+     "cn": "科学教室",
+     "pos": "phr."
+    },
+    {
+     "en": "thanks to",
+     "cn": "多亏；感谢",
+     "pos": "phr."
+    },
+    {
+     "en": "add the pictures",
+     "cn": "添加照片",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "53b1b81b627e1bd3",
+   "kind": "匹配",
+   "analysis": {
+    "overview": "本文是三名青少年分别介绍自己的爱好（跑步、滑板、攀岩）的短文，属于KET阅读匹配题材料，语言以一般现在时和一般过去时为主，难度为A2。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "标题：三个青少年描述他们的爱好。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Melissa介绍自己跑步的经历、进步、加入俱乐部、爸爸的影响和买跑鞋的想法。"
+     },
+     {
+      "label": "第3段",
+      "cn": "Sharon介绍自己晚上在公园玩滑板的时间安排，以及教表弟动作。"
+     },
+     {
+      "label": "第4段",
+      "cn": "Latifa介绍朋友建议她攀岩、三人一起活动、出行频率、装备花费和对攀岩的喜爱。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "I didn't know any of the members before, but now most of them are my mates.",
+      "type": "并列复合句",
+      "analysis": "前半句为一般过去时否定句，didn't know 作谓语，any of the members 作宾语；but 连接后半句，now 作时间状语，most of them 作主语，are 作系动词，my mates 作表语。",
+      "cn": "我以前不认识任何成员，但现在他们大多数都是我的朋友。"
+     },
+     {
+      "en": "My dad was a keen runner when he was younger-he was really fit, but he stopped when he hurt his leg.",
+      "type": "时间状语从句+并列句",
+      "analysis": "主句 My dad was a keen runner；when he was younger 为时间状语从句；破折号后 he was really fit 与 he stopped 由 but 并列；when he hurt his leg 为时间状语从句。",
+      "cn": "我爸爸年轻时是个热衷跑步的人——他当时身体非常健康，但腿受伤后就停止了。"
+     },
+     {
+      "en": "I suppose that's quite a lot, but the park is only a minute or two from our apartment, and I only stay there half an hour or so.",
+      "type": "宾语从句+并列句",
+      "analysis": "I suppose 后接宾语从句 that's quite a lot；but 连接转折分句 the park is only a minute or two from our apartment；and 连接另一分句 I only stay there half an hour or so。",
+      "cn": "我觉得那挺多的，但公园离我们公寓只有一两分钟路程，而且我只在那里待半小时左右。"
+     },
+     {
+      "en": "Although I stay longer when my friends are there.",
+      "type": "让步状语从句+时间状语从句",
+      "analysis": "Although 引导让步状语从句 I stay longer；when my friends are there 为时间状语从句。注意此处 Although 从句单独成句，口语化表达。",
+      "cn": "不过朋友们在的时候我会待得更久。"
+     },
+     {
+      "en": "Two of my best friends suggested I should start rock climbing, so now the three of us do it together.",
+      "type": "宾语从句+并列句",
+      "analysis": "Two of my best friends 作主语，suggested 作谓语，后接省略 that 的宾语从句 I should start rock climbing；so 连接结果分句 now the three of us do it together。",
+      "cn": "我两个最好的朋友建议我开始攀岩，所以现在我们三个人一起做。"
+     },
+     {
+      "en": "When I started, I didn't know you need to get so much stuff-and it isn't exactly cheap!",
+      "type": "时间状语从句+宾语从句",
+      "analysis": "When I started 为时间状语从句；主句 I didn't know 后接宾语从句 you need to get so much stuff；and 连接并列分句 it isn't exactly cheap。",
+      "cn": "我开始的时候，不知道需要买这么多东西——而且还不便宜！"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "I started running about a year ago.",
+      "explain": "表示过去某个时间发生的动作，常与 ago、before、when 等时间状语连用。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "I've joined a running club in the town centre.",
+      "explain": "表示过去发生的动作对现在造成影响，结构为 have/has + 过去分词。"
+     },
+     {
+      "point": "现在进行时",
+      "example": "My speed is improving too.",
+      "explain": "表示现阶段正在发生或不断变化的情况，结构为 be + 动词-ing。"
+     },
+     {
+      "point": "一般现在时",
+      "example": "I go skateboarding most evenings in the park.",
+      "explain": "表示经常性、习惯性的动作，主语为 I 时动词用原形。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "I suppose that's quite a lot.",
+      "explain": "动词后接 that 引导的从句作宾语，that 常可省略。"
+     },
+     {
+      "point": "时间状语从句",
+      "example": "when he was younger",
+      "explain": "when 引导时间状语从句，说明主句动作发生的时间。"
+     },
+     {
+      "point": "让步状语从句",
+      "example": "Although I stay longer when my friends are there.",
+      "explain": "although 表示“虽然”，引导让步状语从句，不能与 but 同时使用。"
+     },
+     {
+      "point": "动词不定式作宾语",
+      "example": "I need to order some new running shoes.",
+      "explain": "need to do sth 表示“需要做某事”，to do 作 need 的宾语。"
+     }
+    ],
+    "tips": [
+     "注意区分一般过去时和现在完成时：ago、before 常配过去时，already、now 常配完成时。",
+     "although 不能和 but 连用，阅读中看到 although 要想到“虽然”。",
+     "suggest 后接从句时常用 should + 动词原形，should 可省略。",
+     "匹配题中要抓住人物与爱好的对应关系，如 running、skateboarding、rock climbing。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "started running",
+     "cn": "开始跑步",
+     "pos": "phr."
+    },
+    {
+     "en": "At first",
+     "cn": "起初",
+     "pos": "phr."
+    },
+    {
+     "en": "running club",
+     "cn": "跑步俱乐部",
+     "pos": "phr."
+    },
+    {
+     "en": "in the town centre",
+     "cn": "在市中心",
+     "pos": "phr."
+    },
+    {
+     "en": "keen runner",
+     "cn": "热衷跑步的人",
+     "pos": "phr."
+    },
+    {
+     "en": "hurt his leg",
+     "cn": "伤了腿",
+     "pos": "phr."
+    },
+    {
+     "en": "go skateboarding",
+     "cn": "去玩滑板",
+     "pos": "phr."
+    },
+    {
+     "en": "most evenings",
+     "cn": "大多数晚上",
+     "pos": "phr."
+    },
+    {
+     "en": "half an hour or so",
+     "cn": "大约半小时",
+     "pos": "phr."
+    },
+    {
+     "en": "a few moves",
+     "cn": "几个动作",
+     "pos": "phr."
+    },
+    {
+     "en": "rock climbing",
+     "cn": "攀岩",
+     "pos": "phr."
+    },
+    {
+     "en": "once or twice a month",
+     "cn": "每月一两次",
+     "pos": "phr."
+    },
+    {
+     "en": "every week",
+     "cn": "每周",
+     "pos": "phr."
+    },
+    {
+     "en": "get bored",
+     "cn": "感到无聊",
+     "pos": "phr."
+    },
+    {
+     "en": "make you run faster",
+     "cn": "让你跑得更快",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "c03c1dcc743c4a86",
+   "kind": "完形填空",
+   "analysis": {
+    "overview": "这是一篇关于17岁大提琴手Alex Guo赢得“年度青年音乐家奖”的简短新闻，语言为A2水平，但原文含多处拼写/用词错误（如years→against、taken→age、greed→agreed等），需结合语境理解。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "标题：大提琴手赢得音乐比赛"
+     },
+     {
+      "label": "第2段",
+      "cn": "介绍Alex Guo在21岁以下组别中与其他音乐家竞争并获奖"
+     },
+     {
+      "label": "第3段",
+      "cn": "说明获奖结果在青年音乐家与乐队同台演出后公布"
+     },
+     {
+      "label": "第4段",
+      "cn": "描写Alex得知获奖时非常激动，并表达想把音乐作为职业的愿望"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Alex Guo was competing years her brother and four other musicians under the taken of 21 to win the prize.",
+      "type": "含介词短语与目的状语的长句",
+      "analysis": "主语Alex Guo；谓语was competing（过去进行时）；years应为against（介词，意为“对抗/与……竞争”）；her brother and four other musicians为介词宾语；under the taken of 21中taken应为age（在21岁以下组别）；to win the prize为目的状语。",
+      "cn": "Alex Guo与她的哥哥以及另外四名音乐家在21岁以下组别中竞争这个奖项。"
+     },
+     {
+      "en": "The winner was greed after the young musicians each played on stage with a band.",
+      "type": "含after引导时间状语从句的复合句",
+      "analysis": "主句The winner was greed中greed应为agreed（被宣布/被同意）；after引导时间状语从句；从句主语the young musicians，each为同位语；谓语played；on stage与with a band为状语。",
+      "cn": "在青年音乐家们各自与乐队登台演出之后，获奖者被宣布了。"
+     },
+     {
+      "en": "When she guess that she was the winner, she was so excited.",
+      "type": "含when引导时间状语从句和that宾语从句的复合句",
+      "analysis": "When引导时间状语从句；从句主语she，谓语guess应为guessed；that she was the winner为宾语从句；主句she was so excited为主系表结构。",
+      "cn": "当她猜到自己就是获胜者时，她非常激动。"
+     },
+     {
+      "en": "Music has always been a A but now I want it to be my job, too.",
+      "type": "含现在完成时与不定式作宾补的并列句",
+      "analysis": "前半句Music has always been a A为现在完成时主系表结构（a A应为a hobby之类的词，原文有误）；but连接后半句；I want it to be my job中want+宾语+不定式作宾补。",
+      "cn": "音乐一直是我的爱好，但现在我也想让它成为我的职业。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "过去进行时",
+      "example": "Alex Guo was competing against her brother...",
+      "explain": "was/were + 动词-ing，表示过去某一时间段正在进行的动作。本文指比赛期间她一直在与别人竞争。"
+     },
+     {
+      "point": "after引导时间状语从句",
+      "example": "The winner was agreed after the young musicians each played on stage.",
+      "explain": "after表示“在……之后”，从句用一般过去时，主句动作发生在从句动作之后。"
+     },
+     {
+      "point": "when引导时间状语从句",
+      "example": "When she guessed that she was the winner, she was so excited.",
+      "explain": "when表示“当……时”，从句可放句首，用逗号与主句隔开。"
+     },
+     {
+      "point": "that引导宾语从句",
+      "example": "She guessed that she was the winner.",
+      "explain": "that在宾语从句中只起连接作用，无实际意义，口语中常省略。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "Music has always been a hobby.",
+      "explain": "has/have + 过去分词，表示从过去持续到现在的状态，常与always、never等连用。"
+     },
+     {
+      "point": "want + 宾语 + to do",
+      "example": "I want it to be my job.",
+      "explain": "want sb/sth to do sth表示“想要某人/某物做某事”，to后接动词原形。"
+     },
+     {
+      "point": "介词against表示竞争",
+      "example": "competing against her brother",
+      "explain": "against表示“与……对抗/竞争”，compete against sb意为“与某人竞争”。"
+     },
+     {
+      "point": "under the age of",
+      "example": "under the age of 21",
+      "explain": "表示“在……岁以下”，是比赛分组别的常见表达（原文taken为age之误）。"
+     }
+    ],
+    "tips": [
+     "原文有多处拼写/用词错误（years→against、taken→age、greed→agreed、guess→guessed、fun→believe），做题时要结合上下文和选项判断正确词。",
+     "注意compete against表示“与……竞争”，不要与compete with混淆。",
+     "under the age of 21是年龄限制的固定表达，阅读中常出现在比赛/活动通知里。",
+     "完形填空要关注前后逻辑：after表先后，when表时间点，but表转折。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "Cello player",
+     "cn": "大提琴手",
+     "pos": "n."
+    },
+    {
+     "en": "wins music competition",
+     "cn": "赢得音乐比赛",
+     "pos": "phr."
+    },
+    {
+     "en": "17-year-old musician",
+     "cn": "17岁的音乐家",
+     "pos": "n."
+    },
+    {
+     "en": "the Young Musician of the Year Prize",
+     "cn": "年度青年音乐家奖",
+     "pos": "n."
+    },
+    {
+     "en": "four other musicians",
+     "cn": "另外四名音乐家",
+     "pos": "n."
+    },
+    {
+     "en": "win the prize",
+     "cn": "赢得奖项",
+     "pos": "phr."
+    },
+    {
+     "en": "on stage",
+     "cn": "在舞台上",
+     "pos": "phr."
+    },
+    {
+     "en": "with a band",
+     "cn": "与乐队一起",
+     "pos": "phr."
+    },
+    {
+     "en": "so excited",
+     "cn": "非常激动",
+     "pos": "phr."
+    },
+    {
+     "en": "has always been",
+     "cn": "一直是",
+     "pos": "phr."
+    },
+    {
+     "en": "my job",
+     "cn": "我的职业",
+     "pos": "n."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "d268fb3eac233314",
+   "kind": "开放式完形",
+   "analysis": {
+    "overview": "这是一封老师写给班级的通知，要求学生在英语课上做一分钟关于运动的发言，并说明报名方式。语言为A2日常通知文体，句子较短，含少量从句和非谓语结构。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "邮件抬头：发件人Mrs Hammond，收件人Class 9。"
+     },
+     {
+      "label": "第2段",
+      "cn": "称呼与通知主题：下周英语课要做不同的事。"
+     },
+     {
+      "label": "第3段",
+      "cn": "具体要求：学生起立，向全班讲一分钟自己喜欢的运动。"
+     },
+     {
+      "label": "第4段",
+      "cn": "说明意义并请愿意参加的学生告知老师。"
+     },
+     {
+      "label": "第5段",
+      "cn": "落款Mrs Hammond及第二封邮件抬头。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Next week, we are going to do something different in our English lesson.",
+      "type": "简单句（含不定式作定语）",
+      "analysis": "主语we；谓语are going to do（be going to结构表将来）；宾语something different（形容词different后置修饰不定代词something）；地点状语in our English lesson；时间状语Next week。",
+      "cn": "下周，我们将在英语课上做一些不同的事情。"
+     },
+     {
+      "en": "I want pupils to stand up, and speak to the whole class for one minute about a sport they like doing.",
+      "type": "长难句（不定式作宾补+定语从句）",
+      "analysis": "主句I want pupils to stand up and speak...；want sb to do sth结构，to stand up与(to) speak并列；speak to the whole class为对象状语，for one minute为时间状语，about a sport为内容状语；a sport后接省略关系代词that/which的定语从句they like doing。",
+      "cn": "我想让学生们站起来，用一分钟向全班谈谈他们喜欢做的一项运动。"
+     },
+     {
+      "en": "It will be an excellent way to practise your English.",
+      "type": "简单句（不定式作定语）",
+      "analysis": "主语It（指代前面做发言这件事）；谓语will be；表语an excellent way；不定式to practise your English作way的后置定语。",
+      "cn": "这将是练习英语的好方法。"
+     },
+     {
+      "en": "If you would like to do this, please let me know.",
+      "type": "复合句（条件状语从句+祈使句）",
+      "analysis": "If引导条件状语从句，从句主语you，谓语would like，宾语to do this；主句为祈使句please let me know，let sb do sth结构，know为不带to的不定式作宾补。",
+      "cn": "如果你愿意做这件事，请告诉我。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "be going to 表将来",
+      "example": "we are going to do something different",
+      "explain": "表示计划或打算要做的事，结构为be going to + 动词原形，注意be随主语变化。"
+     },
+     {
+      "point": "不定代词+形容词后置",
+      "example": "something different",
+      "explain": "修饰something、anything、nothing等不定代词时，形容词要放在其后，如something new。"
+     },
+     {
+      "point": "want sb to do sth",
+      "example": "I want pupils to stand up",
+      "explain": "表示“想要某人做某事”，动词后用宾语+to do结构。"
+     },
+     {
+      "point": "定语从句（省略关系代词）",
+      "example": "a sport they like doing",
+      "explain": "先行词a sport后接定语从句，关系代词that/which在从句中作宾语时可省略。"
+     },
+     {
+      "point": "like doing sth",
+      "example": "they like doing",
+      "explain": "like后接动名词表示习惯性喜好，如like swimming；like to do多指具体一次的选择。"
+     },
+     {
+      "point": "If 条件状语从句",
+      "example": "If you would like to do this",
+      "explain": "if引导条件从句，主句常用祈使句或将来时；本句主句为祈使句please let me know。"
+     },
+     {
+      "point": "let sb do sth",
+      "example": "please let me know",
+      "explain": "let后接宾语+不带to的动词原形，表示“让某人做某事”。"
+     },
+     {
+      "point": "不定式作后置定语",
+      "example": "an excellent way to practise your English",
+      "explain": "名词way后常用不定式说明其内容，意为“做某事的方法”。"
+     }
+    ],
+    "tips": [
+     "注意be going to后必须接动词原形，不要漏掉be。",
+     "something/someone等不定代词被形容词修饰时，形容词放后面。",
+     "定语从句中关系代词作宾语时可省略，阅读时要能识别a sport (that) they like doing。",
+     "if条件句的主句是祈使句时，要能区分条件和指令两部分。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "Next week",
+     "cn": "下周",
+     "pos": "phr."
+    },
+    {
+     "en": "something different",
+     "cn": "不同的东西/事情",
+     "pos": "phr."
+    },
+    {
+     "en": "English lesson",
+     "cn": "英语课",
+     "pos": "phr."
+    },
+    {
+     "en": "stand up",
+     "cn": "站起来",
+     "pos": "phr."
+    },
+    {
+     "en": "speak to",
+     "cn": "对……说话",
+     "pos": "phr."
+    },
+    {
+     "en": "the whole class",
+     "cn": "全班",
+     "pos": "phr."
+    },
+    {
+     "en": "for one minute",
+     "cn": "持续一分钟",
+     "pos": "phr."
+    },
+    {
+     "en": "like doing",
+     "cn": "喜欢做（某事）",
+     "pos": "phr."
+    },
+    {
+     "en": "an excellent way to",
+     "cn": "做……的好方法",
+     "pos": "phr."
+    },
+    {
+     "en": "practise your English",
+     "cn": "练习你的英语",
+     "pos": "phr."
+    },
+    {
+     "en": "would like to do",
+     "cn": "想要做",
+     "pos": "phr."
+    },
+    {
+     "en": "let me know",
+     "cn": "告诉我",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "c8af97af6f5aae88",
+   "kind": "长篇阅读",
+   "analysis": {
+    "overview": "本文介绍成为宇航员的条件与准备：不必是超人，但需确认热爱、接受多年学习与训练、掌握英语等语言，并可从学生阶段培养快速清晰思考等技能。整体为A2说明文，句式以一般现在时为主，含少量定语从句、宾语从句和被动语态，难度适中。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "引出话题：普通人也能成为宇航员，并举例说明多国宇航员的存在。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说明首要条件：确认这是真正想做的工作，需努力和多年大学学习，多数人27至37岁开始，许多人先受训成为飞行员。"
+     },
+     {
+      "label": "第3段",
+      "cn": "说明语言要求：宇航员来自各地，必须会说英语，并学习俄语，有些人还学其他语言如日语。"
+     },
+     {
+      "label": "第4段",
+      "cn": "给在校学生的建议：尽早培养所需技能，玩电子游戏有助于快速清晰思考，这正是太空旅行所需。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "The first thing is this-you need to be sure it's the job that you really want to do.",
+      "type": "表语从句+宾语从句+定语从句",
+      "analysis": "主句为 The first thing is this；破折号后 you need to be sure 为主谓宾结构，sure 后接宾语从句 it's the job；that you really want to do 为定语从句修饰 job，that 作 do 的宾语。",
+      "cn": "第一件事是——你需要确定这是你真正想做的工作。"
+     },
+     {
+      "en": "It requires a lot of hard work and several years of study at university before astronaut training even begins.",
+      "type": "时间状语从句",
+      "analysis": "主句 It requires a lot of hard work and several years of study at university，主语 It 指这份工作；before 引导时间状语从句 astronaut training even begins，even 加强语气。",
+      "cn": "在宇航员训练甚至开始之前，它需要大量努力和数年的大学学习。"
+     },
+     {
+      "en": "Astronauts come from all over Europe and the world, and it's important that they can speak the same languages.",
+      "type": "并列句+主语从句",
+      "analysis": "and 连接两个并列分句；第二分句中 it 为形式主语，that they can speak the same languages 为主语从句，important 作表语。",
+      "cn": "宇航员来自欧洲和世界各地，重要的是他们能说相同的语言。"
+     },
+     {
+      "en": "They have to speak English, and they are given Russian lessons.",
+      "type": "并列句+被动语态",
+      "analysis": "and 连接两个并列分句；第一分句 have to 表必须；第二分句为一般现在时被动语态 are given，主语 they 是动作承受者。",
+      "cn": "他们必须说英语，并且要上俄语课。"
+     },
+     {
+      "en": "If you are still at school and you'd like to be an astronaut when you're older, it's not too early to start developing the skills you will need.",
+      "type": "条件状语从句+时间状语从句+定语从句",
+      "analysis": "If 引导条件状语从句，内含 and 连接的并列谓语 are 和 would like；when you're older 为时间状语从句；主句 it's not too early to start developing...，it 为形式主语，不定式作真正主语；you will need 为省略关系词的定语从句修饰 skills。",
+      "cn": "如果你还在上学，并且希望长大后成为宇航员，那么开始培养你需要的技能并不算太早。"
+     },
+     {
+      "en": "Playing video games is a great thing to do, as it helps you to think quickly and clearly.",
+      "type": "动名词作主语+原因状语从句",
+      "analysis": "Playing video games 为动名词短语作主语，is 为系动词，a great thing to do 作表语；as 引导原因状语从句，it 指玩电子游戏，helps you to think 为 help sb to do 结构。",
+      "cn": "玩电子游戏是一件很棒的事，因为它帮助你快速、清晰地思考。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时",
+      "example": "Many men and women from many different countries have done it.",
+      "explain": "描述普遍事实和现状时常用一般现在时；注意 have done 是现在完成时，表示已完成的经历。"
+     },
+     {
+      "point": "情态动词 have to",
+      "example": "You don't have to be Superman to fly in space.",
+      "explain": "have to 表示“必须、不得不”，否定 don't have to 表示“不必”，不是“禁止”。"
+     },
+     {
+      "point": "被动语态",
+      "example": "they are given Russian lessons",
+      "explain": "be + 过去分词表示被动，强调动作承受者；此处说明宇航员被安排上俄语课。"
+     },
+     {
+      "point": "定语从句",
+      "example": "the job that you really want to do",
+      "explain": "that 引导定语从句修饰前面的名词 job，that 在从句中作宾语，口语中也可省略。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "you need to be sure it's the job",
+      "explain": "sure 后接 that 引导的宾语从句（that 常省略），说明确定的内容。"
+     },
+     {
+      "point": "形式主语 it",
+      "example": "it's important that they can speak the same languages",
+      "explain": "it 作形式主语，真正的主语是后面的 that 从句，避免主语过长。"
+     },
+     {
+      "point": "条件状语从句",
+      "example": "If you are still at school",
+      "explain": "if 引导条件状语从句，主句常用一般现在时或祈使句；从句用一般现在时表将来。"
+     },
+     {
+      "point": "动名词作主语",
+      "example": "Playing video games is a great thing to do",
+      "explain": "动名词短语可在句中作主语，谓语动词用单数 is。"
+     }
+    ],
+    "tips": [
+     "注意 don't have to 意为“不必”，不要误解为“不准、禁止”。",
+     "阅读时关注 before、if、when、as 等连接词，快速判断从句类型和逻辑关系。",
+     "文中多次出现代词 it/they，要回看前文确认指代对象，避免理解偏差。",
+     "短语题要逐字匹配原文，注意介词搭配如 from all over、at university、between...and...。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "Would you like to be",
+     "cn": "你想要成为……吗",
+     "pos": "phr."
+    },
+    {
+     "en": "fly in space",
+     "cn": "在太空飞行",
+     "pos": "phr."
+    },
+    {
+     "en": "For example",
+     "cn": "例如",
+     "pos": "phr."
+    },
+    {
+     "en": "the first thing",
+     "cn": "第一件事",
+     "pos": "phr."
+    },
+    {
+     "en": "be sure",
+     "cn": "确定；确信",
+     "pos": "phr."
+    },
+    {
+     "en": "a lot of hard work",
+     "cn": "大量艰苦的努力",
+     "pos": "phr."
+    },
+    {
+     "en": "several years of study",
+     "cn": "数年的学习",
+     "pos": "phr."
+    },
+    {
+     "en": "at university",
+     "cn": "在大学",
+     "pos": "phr."
+    },
+    {
+     "en": "between 27 and 37 years of age",
+     "cn": "年龄在27到37岁之间",
+     "pos": "phr."
+    },
+    {
+     "en": "train to become pilots",
+     "cn": "接受训练成为飞行员",
+     "pos": "phr."
+    },
+    {
+     "en": "come from all over Europe and the world",
+     "cn": "来自欧洲和世界各地",
+     "pos": "phr."
+    },
+    {
+     "en": "speak the same languages",
+     "cn": "说相同的语言",
+     "pos": "phr."
+    },
+    {
+     "en": "have to speak English",
+     "cn": "必须说英语",
+     "pos": "phr."
+    },
+    {
+     "en": "for example Japanese",
+     "cn": "例如日语",
+     "pos": "phr."
+    },
+    {
+     "en": "still at school",
+     "cn": "还在上学",
+     "pos": "phr."
+    },
+    {
+     "en": "not too early to start",
+     "cn": "开始……不算太早",
+     "pos": "phr."
+    },
+    {
+     "en": "developing the skills",
+     "cn": "培养技能",
+     "pos": "phr."
+    },
+    {
+     "en": "Playing video games",
+     "cn": "玩电子游戏",
+     "pos": "phr."
+    },
+    {
+     "en": "think quickly and clearly",
+     "cn": "快速而清晰地思考",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

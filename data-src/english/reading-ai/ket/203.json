@@ -1,0 +1,978 @@
+{
+ "schema": 1,
+ "exam": "ket",
+ "test_no": 203,
+ "parts": {
+  "1": {
+   "hash": "b513f2714cbf5e19",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文由五则KET短文本组成（留言条、招募通知、广告、借物留言、家庭留言、图书馆告示），话题贴近日常生活，句子以一般现在时为主，难度为A2。",
+    "structure": [
+     {
+      "label": "第1则",
+      "cn": "Toby感谢对方邀请自己参加羽毛球聚会，并询问是否认识其他人。"
+     },
+     {
+      "label": "第2则",
+      "cn": "Mrs Jenkins招募会演奏乐器的人参加夏季演出，说明排练时间。"
+     },
+     {
+      "label": "第3则",
+      "cn": "帆船俱乐部招募10岁以上、游泳好的人，说明活动时间和费用。"
+     },
+     {
+      "label": "第4则",
+      "cn": "Sally请对方归还历史书，因为Rob周末要用。"
+     },
+     {
+      "label": "第5则",
+      "cn": "Karin回复Serena关于爸爸生日礼物的短信，建议改送太阳镜。"
+     },
+     {
+      "label": "第6则",
+      "cn": "图书馆告示：电脑仅限会员使用，可向前台咨询入会。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Thanks for inviting me to your badminton party at the sports club next Saturday afternoon.",
+      "type": "简单句（含动名词与介词短语）",
+      "analysis": "Thanks for 后接动名词 inviting；invite sb to sth 表示邀请某人参加某事；at the sports club 和 next Saturday afternoon 为地点、时间状语。",
+      "cn": "谢谢你邀请我下周六下午去体育俱乐部参加你的羽毛球聚会。"
+     },
+     {
+      "en": "I have some great actors and dancers but still need people who play instruments.",
+      "type": "并列句+定语从句",
+      "analysis": "前半句 I have... 与后半句 (I) still need... 由 but 连接，后半句省略主语 I；who play instruments 是定语从句修饰 people。",
+      "cn": "我有一些很棒的演员和舞者，但仍然需要会演奏乐器的人。"
+     },
+     {
+      "en": "Could you let me have it back because Rob needs it for the weekend?",
+      "type": "主从复合句（原因状语从句）",
+      "analysis": "Could you... 是委婉请求；let me have it back 为 let sb have sth 结构；because 引导原因状语从句，说明要回书的原因。",
+      "cn": "你能把书还给我吗？因为Rob周末要用。"
+     },
+     {
+      "en": "I saw your text about Dad's birthday present, but we always get him socks!",
+      "type": "并列句",
+      "analysis": "saw 后接宾语 your text，about... 为后置定语；but 连接转折分句；get him socks 是 get sb sth 双宾语结构。",
+      "cn": "我看到你关于爸爸生日礼物的短信了，但我们总是送他袜子！"
+     },
+     {
+      "en": "Library computers are for members only - ask receptionist about becoming a member.",
+      "type": "简单句+祈使句",
+      "analysis": "are for members only 表示仅限会员使用；破折号后为祈使句，ask sb about sth 表示向某人询问某事，becoming 为动名词。",
+      "cn": "图书馆电脑仅限会员使用——向前台咨询如何成为会员。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "动名词作介词宾语",
+      "example": "Thanks for inviting me",
+      "explain": "介词 for 后要用动词 -ing 形式，不能接动词原形。"
+     },
+     {
+      "point": "invite sb to sth",
+      "example": "inviting me to your badminton party",
+      "explain": "表示邀请某人参加某活动，to 后接活动名词。"
+     },
+     {
+      "point": "定语从句 who",
+      "example": "people who play instruments",
+      "explain": "who 指人，在从句中作主语，从句谓语随先行词用复数 play。"
+     },
+     {
+      "point": "委婉请求 Could you...?",
+      "example": "Could you let me have it back",
+      "explain": "Could you + 动词原形，表示礼貌地请别人做某事。"
+     },
+     {
+      "point": "原因状语从句 because",
+      "example": "because Rob needs it for the weekend",
+      "explain": "because 引导原因，后面接完整句子说明理由。"
+     },
+     {
+      "point": "双宾语 get sb sth",
+      "example": "we always get him socks",
+      "explain": "get 可接两个宾语，him 是间接宾语，socks 是直接宾语。"
+     },
+     {
+      "point": "一般现在时表习惯",
+      "example": "We practise Tuesdays and Thursdays",
+      "explain": "表示经常性、习惯性的安排，主语 We 后动词用原形。"
+     },
+     {
+      "point": "only 的位置与含义",
+      "example": "for members only",
+      "explain": "only 放在名词后表示“仅限……”，是告示中的常见表达。"
+     }
+    ],
+    "tips": [
+     "留言条类文本要抓住“谁写给谁、为什么写”，如 Sally 是要回书。",
+     "注意 only、still、always 等小词，它们常是理解题的关键。",
+     "招募类通知要区分“已有什么”和“还需要什么”，如 actors/dancers 与 people who play instruments。",
+     "时间、价格等信息（Thursdays 5-8 p.m.、50 per term）要能快速定位。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "Thanks for",
+     "cn": "感谢……",
+     "pos": "phr."
+    },
+    {
+     "en": "badminton party",
+     "cn": "羽毛球聚会",
+     "pos": "n."
+    },
+    {
+     "en": "at the sports club",
+     "cn": "在体育俱乐部",
+     "pos": "phr."
+    },
+    {
+     "en": "next Saturday afternoon",
+     "cn": "下周六下午",
+     "pos": "phr."
+    },
+    {
+     "en": "anyone else",
+     "cn": "其他人",
+     "pos": "phr."
+    },
+    {
+     "en": "Summer show",
+     "cn": "夏季演出",
+     "pos": "n."
+    },
+    {
+     "en": "play instruments",
+     "cn": "演奏乐器",
+     "pos": "phr."
+    },
+    {
+     "en": "after school",
+     "cn": "放学后",
+     "pos": "phr."
+    },
+    {
+     "en": "over 10 years old",
+     "cn": "10岁以上",
+     "pos": "phr."
+    },
+    {
+     "en": "join the sailing club",
+     "cn": "加入帆船俱乐部",
+     "pos": "phr."
+    },
+    {
+     "en": "history book",
+     "cn": "历史书",
+     "pos": "n."
+    },
+    {
+     "en": "let me have it back",
+     "cn": "把它还给我",
+     "pos": "phr."
+    },
+    {
+     "en": "for the weekend",
+     "cn": "周末用",
+     "pos": "phr."
+    },
+    {
+     "en": "birthday present",
+     "cn": "生日礼物",
+     "pos": "n."
+    },
+    {
+     "en": "What about",
+     "cn": "……怎么样（提建议）",
+     "pos": "phr."
+    },
+    {
+     "en": "take us to get some",
+     "cn": "带我们去买一些",
+     "pos": "phr."
+    },
+    {
+     "en": "City Library",
+     "cn": "市图书馆",
+     "pos": "n."
+    },
+    {
+     "en": "for members only",
+     "cn": "仅限会员",
+     "pos": "phr."
+    },
+    {
+     "en": "ask receptionist about",
+     "cn": "向前台咨询关于……",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "44a8208732b96399",
+   "kind": "匹配",
+   "analysis": {
+    "overview": "本文是三位青少年谈论各自科学老师的短文，属于KET阅读匹配题素材，语言以一般现在时为主，含少量定语从句和时间状语从句，整体难度为A2。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "总起：三位青少年谈论他们的科学老师。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Joshua介绍Mrs Philips：课堂节奏快、活动丰富、用图画照片网站讲解。"
+     },
+     {
+      "label": "第3段",
+      "cn": "Dan介绍Mrs Rhodes：热爱植物、擅长画图、耐心不厌倦，让他想成为科学老师。"
+     },
+     {
+      "label": "第4段",
+      "cn": "Chris介绍Mrs James：帮助他提高科学成绩、愿意额外辅导、关心学生生活。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Mrs Philips was my science teacher when I joined my school and she still is, so I don't know what the other teachers are like.",
+      "type": "并列句+时间状语从句+宾语从句",
+      "analysis": "主句为Mrs Philips was my science teacher and she still is，由when引导时间状语从句，so连接结果分句，what引导宾语从句作know的宾语。",
+      "cn": "菲利普斯老师是我入学时的科学老师，现在仍然是，所以我不知道其他老师是什么样。"
+     },
+     {
+      "en": "She also shows us drawings, photos and websites to explain how things work, which I love.",
+      "type": "非谓语+宾语从句+非限制性定语从句",
+      "analysis": "主句She shows us drawings, photos and websites；to explain作目的状语；how things work作explain的宾语从句；which I love为非限制性定语从句修饰前面整件事。",
+      "cn": "她还给我们看图画、照片和网站来解释事物如何运作，我很喜欢这一点。"
+     },
+     {
+      "en": "She is able to draw wonderful pictures of them on the board, which helps us understand them.",
+      "type": "非限制性定语从句",
+      "analysis": "主句She is able to draw wonderful pictures；which引导非限制性定语从句，指代前面整句话，helps后接us understand them作宾语补足语。",
+      "cn": "她能在黑板上画出它们的美妙图画，这帮助我们理解它们。"
+     },
+     {
+      "en": "She never seems to get tired or bored when she's teaching.",
+      "type": "时间状语从句",
+      "analysis": "主句She never seems to get tired or bored；when引导时间状语从句，seem to do表示似乎做某事。",
+      "cn": "她教学时似乎从不感到疲倦或无聊。"
+     },
+     {
+      "en": "Until I joined her class, I was very bad at science, but she explained things so well that I soon understood them better.",
+      "type": "时间状语从句+结果状语从句",
+      "analysis": "Until引导时间状语从句；but连接转折分句；so...that...引导结果状语从句。",
+      "cn": "在我加入她的班之前，我科学很差，但她讲解得那么好，以至于我很快就更好地理解了。"
+     },
+     {
+      "en": "She's always happy to spend extra time with us at the end of lessons if we're having problems.",
+      "type": "条件状语从句",
+      "analysis": "主句She's always happy to spend extra time with us；if引导条件状语从句，at the end of lessons为时间状语。",
+      "cn": "如果我们在课后有问题，她总是乐意花额外时间陪我们。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时",
+      "example": "Her lessons always seem to go really fast.",
+      "explain": "表示经常性、习惯性的动作或状态，本文介绍老师特点时大量使用。"
+     },
+     {
+      "point": "一般过去时",
+      "example": "I was very bad at science.",
+      "explain": "表示过去某个时间的状态，常与until、when等时间状语连用。"
+     },
+     {
+      "point": "when引导的时间状语从句",
+      "example": "when I joined my school",
+      "explain": "when表示当……时候，从句用一般过去时，主句可用过去时或现在时。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "I don't know what the other teachers are like.",
+      "explain": "what引导的从句作know的宾语，注意用陈述语序。"
+     },
+     {
+      "point": "非限制性定语从句",
+      "example": "which I love",
+      "explain": "which指代前面整句话或某个名词，用逗号隔开，补充说明。"
+     },
+     {
+      "point": "so...that...结果状语从句",
+      "example": "she explained things so well that I soon understood them better",
+      "explain": "so后接形容词或副词，that引导结果，表示如此……以至于……。"
+     },
+     {
+      "point": "if引导的条件状语从句",
+      "example": "if we're having problems",
+      "explain": "if表示如果，从句用一般现在时，主句常用一般将来时或情态动词。"
+     },
+     {
+      "point": "be able to do",
+      "example": "She is able to draw wonderful pictures.",
+      "explain": "表示有能力做某事，相当于can，但可用于更多时态。"
+     }
+    ],
+    "tips": [
+     "注意区分三位老师各自的特点，匹配题常考细节对应。",
+     "关注which引导的定语从句，理解它指代的是前面整句话还是某个名词。",
+     "so...that...结构要能快速识别，理解因果关系。",
+     "时间状语从句和条件状语从句中，主将从现是常见考点。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "talk about",
+     "cn": "谈论",
+     "pos": "phr."
+    },
+    {
+     "en": "science teacher",
+     "cn": "科学老师",
+     "pos": "phr."
+    },
+    {
+     "en": "go really fast",
+     "cn": "进行得很快",
+     "pos": "phr."
+    },
+    {
+     "en": "so much",
+     "cn": "这么多",
+     "pos": "phr."
+    },
+    {
+     "en": "great stuff",
+     "cn": "很棒的东西",
+     "pos": "phr."
+    },
+    {
+     "en": "how things work",
+     "cn": "事物如何运作",
+     "pos": "phr."
+    },
+    {
+     "en": "on the board",
+     "cn": "在黑板上",
+     "pos": "phr."
+    },
+    {
+     "en": "get tired",
+     "cn": "感到疲倦",
+     "pos": "phr."
+    },
+    {
+     "en": "one day",
+     "cn": "有一天",
+     "pos": "phr."
+    },
+    {
+     "en": "almost immediately",
+     "cn": "几乎立刻",
+     "pos": "phr."
+    },
+    {
+     "en": "spend extra time",
+     "cn": "花额外时间",
+     "pos": "phr."
+    },
+    {
+     "en": "at the end of",
+     "cn": "在……结束时",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "c7957d95bdfc3659",
+   "kind": "长篇阅读",
+   "analysis": {
+    "overview": "本文是一篇冰舞演员Callie Rice的自述，介绍她如何入行、演出服装、演出前的准备以及她对表演的感受。语言以一般现在时和一般过去时为主，含少量定语从句和时间状语从句，整体难度为KET A2 水平。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍Callie如何进入冰舞行业：18岁在意大利比赛获第一名，奖品是一份冰舞演员工作。"
+     },
+     {
+      "label": "第2段",
+      "cn": "谈演出服装：漂亮但有时很重、很热，一场演出要换很多次衣服，称赞做衣服的人。"
+     },
+     {
+      "label": "第3段",
+      "cn": "演出前的准备：穿好衣服、穿上冰鞋、互祝好运；等待上场时喜欢独自安静思考。"
+     },
+     {
+      "label": "第4段",
+      "cn": "演出内容与感受：要跳舞、唱歌、说话；她不怕摔倒，但怕忘词，喜欢跟着唱歌。"
+     },
+     {
+      "label": "第5段",
+      "cn": "回应别人问她是否累：因为热爱滑冰从不觉得累，喜欢听观众兴奋地离场谈论。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "When I was 18, I entered a big one in Italy, and I came first.",
+      "type": "时间状语从句+并列句",
+      "analysis": "When引导时间状语从句；主句由and连接两个并列谓语entered和came；a big one中one代指competition；come first意为“得第一名”。",
+      "cn": "18岁时，我参加了意大利的一场大型比赛，得了第一名。"
+     },
+     {
+      "en": "The prize was a job as an ice dancer in a big show.",
+      "type": "简单句（主系表）",
+      "analysis": "主语The prize，系动词was，表语a job；as an ice dancer作后置定语修饰job；in a big show作地点状语。",
+      "cn": "奖品是在一场大型演出中担任冰舞演员的工作。"
+     },
+     {
+      "en": "One of the things I love about the shows is the beautiful clothes.",
+      "type": "定语从句",
+      "analysis": "主语One of the things，后接省略关系代词that的定语从句I love about the shows；系动词is，表语the beautiful clothes。",
+      "cn": "我喜欢这些演出的原因之一就是漂亮的服装。"
+     },
+     {
+      "en": "The only trouble is that sometimes they're heavy and I get very hot.",
+      "type": "表语从句",
+      "analysis": "主语The only trouble，系动词is，that引导表语从句；从句内由and连接两个并列分句they're heavy和I get very hot。",
+      "cn": "唯一的麻烦是有时它们很重，我会觉得很热。"
+     },
+     {
+      "en": "Then, while I'm waiting to go on, I like to sit quietly by myself and think about what I'm going to do.",
+      "type": "时间状语从句+宾语从句",
+      "analysis": "while引导时间状语从句，wait to do表示“等着做某事”；主句谓语like后接不定式to sit和think；what I'm going to do作about的宾语从句。",
+      "cn": "然后，在等待上场的时候，我喜欢独自安静地坐着，想想接下来要做什么。"
+     },
+     {
+      "en": "I'm always a bit scared I won't remember the words.",
+      "type": "宾语从句（省略that）",
+      "analysis": "主句I'm always a bit scared；后接省略that的宾语从句I won't remember the words，说明害怕的内容。",
+      "cn": "我总是有点害怕自己会记不住台词。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "I entered a big one in Italy, and I came first.",
+      "explain": "讲述过去发生的经历用一般过去时，注意enter、come的过去式。"
+     },
+     {
+      "point": "when引导的时间状语从句",
+      "example": "When I was 18, I entered a big one in Italy.",
+      "explain": "when表示“当……时”，从句用过去时，主句也用过去时。"
+     },
+     {
+      "point": "one作代词",
+      "example": "a big one in Italy",
+      "explain": "one代替前面提到的可数名词competition，避免重复。"
+     },
+     {
+      "point": "定语从句（省略关系代词）",
+      "example": "One of the things I love about the shows",
+      "explain": "things后省略了that/which，I love about the shows修饰things。"
+     },
+     {
+      "point": "that引导的表语从句",
+      "example": "The only trouble is that sometimes they're heavy.",
+      "explain": "系动词is后接that从句，说明主语的具体内容。"
+     },
+     {
+      "point": "while引导的时间状语从句",
+      "example": "while I'm waiting to go on",
+      "explain": "while表示“在……期间”，常与进行时连用，强调动作同时发生。"
+     },
+     {
+      "point": "动词不定式作宾语",
+      "example": "I like to sit quietly by myself",
+      "explain": "like to do表示“喜欢做某事”，to sit和think并列作like的宾语。"
+     },
+     {
+      "point": "what引导的宾语从句",
+      "example": "think about what I'm going to do",
+      "explain": "what在从句中作do的宾语，整个从句作about的宾语。"
+     }
+    ],
+    "tips": [
+     "注意区分一般过去时（入行经历）和一般现在时（现在的演出生活），时间线变化是本文易错点。",
+     "one、that等代词常代替前文名词，阅读时要回看前句确认指代对象。",
+     "scared、bothered等形容词后常接省略that的从句，理解时补出“that”更清楚。",
+     "短语come first、by myself、join in等是KET高频表达，建议整体记忆。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "growing up",
+     "cn": "成长过程中",
+     "pos": "phr."
+    },
+    {
+     "en": "ice-skating club",
+     "cn": "滑冰俱乐部",
+     "pos": "phr."
+    },
+    {
+     "en": "lots of",
+     "cn": "许多",
+     "pos": "phr."
+    },
+    {
+     "en": "came first",
+     "cn": "得了第一名",
+     "pos": "phr."
+    },
+    {
+     "en": "ice dancer",
+     "cn": "冰舞演员",
+     "pos": "phr."
+    },
+    {
+     "en": "one of the things",
+     "cn": "……之一",
+     "pos": "phr."
+    },
+    {
+     "en": "get very hot",
+     "cn": "觉得很热",
+     "pos": "phr."
+    },
+    {
+     "en": "lots of times",
+     "cn": "很多次",
+     "pos": "phr."
+    },
+    {
+     "en": "put our skates on",
+     "cn": "穿上冰鞋",
+     "pos": "phr."
+    },
+    {
+     "en": "wish each other good luck",
+     "cn": "互祝好运",
+     "pos": "phr."
+    },
+    {
+     "en": "go on",
+     "cn": "上场",
+     "pos": "phr."
+    },
+    {
+     "en": "by myself",
+     "cn": "独自",
+     "pos": "phr."
+    },
+    {
+     "en": "think about",
+     "cn": "考虑；想",
+     "pos": "phr."
+    },
+    {
+     "en": "listen to music",
+     "cn": "听音乐",
+     "pos": "phr."
+    },
+    {
+     "en": "a bit scared",
+     "cn": "有点害怕",
+     "pos": "phr."
+    },
+    {
+     "en": "feel that way",
+     "cn": "有那种感觉",
+     "pos": "phr."
+    },
+    {
+     "en": "came to watch",
+     "cn": "来观看",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "a546407b7efe6b1d",
+   "kind": "完形填空",
+   "analysis": {
+    "overview": "本文介绍出生于中国、在意大利米兰长大的寿司厨师Yujia Hu，他用寿司制作篮球明星脸和小鞋子模型。文章为A2完形填空，句子较短，含少量定语从句、被动语态和不定式结构。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍Yujia Hu的出生地、搬家经历和家庭餐馆。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说明他离校后上艺术课未完成，转而在家餐馆做寿司厨师。"
+     },
+     {
+      "label": "第3段",
+      "cn": "解释寿司是什么，并介绍他用寿司做篮球明星脸和小鞋模型。"
+     },
+     {
+      "label": "第4段",
+      "cn": "说明做每只鞋约需30分钟，且他不向顾客提供寿司鞋。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Yujia Hu was born in China, but moved to Milan, in Italy, when he was eight.",
+      "type": "并列句+时间状语从句",
+      "analysis": "主句为Yujia Hu was born in China, but moved to Milan；but连接两个并列谓语was born和moved；when引导时间状语从句，主语he，系动词was，表语eight。",
+      "cn": "Yujia Hu出生在中国，但八岁时搬到了意大利的米兰。"
+     },
+     {
+      "en": "When Yujia left school, he took a course at an art school, but he didn't complete it.",
+      "type": "时间状语从句+并列句",
+      "analysis": "When引导时间状语从句；主句he took a course at an art school与he didn't complete it由but并列；it指代a course。",
+      "cn": "Yujia离校后在一所艺术学校上了一门课，但他没有完成。"
+     },
+     {
+      "en": "Sushi is a Japanese dish made of rice, with fish and vegetables.",
+      "type": "被动结构作定语",
+      "analysis": "主句Sushi is a Japanese dish；made of rice为过去分词短语作后置定语，修饰dish；with fish and vegetables为介词短语补充说明。",
+      "cn": "寿司是一种用米饭做的日本菜，配有鱼和蔬菜。"
+     },
+     {
+      "en": "Yujia is a big fan of basketball, and a few years ago he remembered to start using sushi to make models of the faces of famous players.",
+      "type": "并列句+不定式结构",
+      "analysis": "and连接两个并列分句；第二分句主语he，谓语remembered，宾语to start using sushi；to make models of...为不定式作目的状语。",
+      "cn": "Yujia是个超级篮球迷，几年前他想起要用寿司制作著名球员脸部的模型。"
+     },
+     {
+      "en": "His next idea was to make little shoes, usually trainers, out of sushi.",
+      "type": "不定式作表语",
+      "analysis": "主语His next idea，系动词was，表语to make little shoes；usually trainers为插入语解释shoes；out of sushi为介词短语表示材料。",
+      "cn": "他的下一个想法是用寿司做小鞋子，通常是运动鞋。"
+     },
+     {
+      "en": "It took him about 30 minutes to make each shoe.",
+      "type": "It作形式主语+不定式",
+      "analysis": "It为形式主语，真正主语是to make each shoe；took him about 30 minutes为谓语和宾语结构。",
+      "cn": "他做每只鞋大约花了30分钟。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "moved to Milan / left school / didn't complete it",
+      "explain": "描述过去发生的动作，注意不规则动词left和否定形式didn't+动词原形。"
+     },
+     {
+      "point": "时间状语从句when",
+      "example": "when he was eight / When Yujia left school",
+      "explain": "when引导从句表示时间，从句用陈述语序，不用将来时。"
+     },
+     {
+      "point": "并列连词but",
+      "example": "was born in China, but moved to Milan",
+      "explain": "but连接两个相反或转折的分句，前后结构通常保持一致。"
+     },
+     {
+      "point": "过去分词作定语",
+      "example": "a Japanese dish made of rice",
+      "explain": "made of rice修饰dish，表示“由……制成”，相当于which is made of rice。"
+     },
+     {
+      "point": "不定式作表语/目的状语",
+      "example": "was to make little shoes / to make models",
+      "explain": "to do可放在be动词后作表语，也可表示目的“为了做……”。"
+     },
+     {
+      "point": "It takes sb + 时间 + to do",
+      "example": "It took him about 30 minutes to make each shoe",
+      "explain": "固定句型，it为形式主语，真正主语是后面的不定式，表示“做某事花了某人多长时间”。"
+     },
+     {
+      "point": "介词短语表示材料",
+      "example": "out of sushi",
+      "explain": "out of在此表示“用……（材料）”，相当于from。"
+     },
+     {
+      "point": "代词it指代前文",
+      "example": "he didn't complete it",
+      "explain": "it指代前面提到的a course，阅读时要根据上下文判断代词指代对象。"
+     }
+    ],
+    "tips": [
+     "完形填空先通读全文，抓住人物、地点、时间线，再逐空选择。",
+     "注意but、and等连词，它们提示前后句的逻辑关系。",
+     "遇到it、he等代词，要回看前文找指代对象。",
+     "注意固定搭配和句型，如a big fan of、It took sb...to do、out of。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "was born in",
+     "cn": "出生于",
+     "pos": "phr."
+    },
+    {
+     "en": "moved to",
+     "cn": "搬到",
+     "pos": "phr."
+    },
+    {
+     "en": "when he was eight",
+     "cn": "当他八岁时",
+     "pos": "phr."
+    },
+    {
+     "en": "left school",
+     "cn": "离开学校；毕业",
+     "pos": "phr."
+    },
+    {
+     "en": "didn't complete it",
+     "cn": "没有完成它",
+     "pos": "phr."
+    },
+    {
+     "en": "went to work",
+     "cn": "去工作",
+     "pos": "phr."
+    },
+    {
+     "en": "as a sushi chef",
+     "cn": "作为寿司厨师",
+     "pos": "phr."
+    },
+    {
+     "en": "made of rice",
+     "cn": "由米饭制成",
+     "pos": "phr."
+    },
+    {
+     "en": "a few years ago",
+     "cn": "几年前",
+     "pos": "phr."
+    },
+    {
+     "en": "start using",
+     "cn": "开始使用",
+     "pos": "phr."
+    },
+    {
+     "en": "make models of",
+     "cn": "制作……的模型",
+     "pos": "phr."
+    },
+    {
+     "en": "the faces of famous players",
+     "cn": "著名球员的脸",
+     "pos": "phr."
+    },
+    {
+     "en": "next idea",
+     "cn": "下一个想法",
+     "pos": "phr."
+    },
+    {
+     "en": "out of sushi",
+     "cn": "用寿司（做材料）",
+     "pos": "phr."
+    },
+    {
+     "en": "about 30 minutes",
+     "cn": "大约30分钟",
+     "pos": "phr."
+    },
+    {
+     "en": "each shoe",
+     "cn": "每只鞋",
+     "pos": "phr."
+    },
+    {
+     "en": "serve the sushi shoes to customers",
+     "cn": "把寿司鞋提供给顾客",
+     "pos": "phr."
+    },
+    {
+     "en": "at his family's restaurant",
+     "cn": "在他家的餐馆",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "3245f7f99be93227",
+   "kind": "开放式完形",
+   "analysis": {
+    "overview": "这是一封 Jason 写给妈妈的便条，讲述在森林露营的经历，并请妈妈帮忙转告足球教练自己本周不能参加训练。语言为 A2 日常书信体，含现在完成时、一般过去时和宾语从句，整体难度较低。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "报平安：大家在森林露营很开心，营地位置好、山景美。"
+     },
+     {
+      "label": "第2段",
+      "cn": "讲昨晚大雨，很多人淋湿，但自己的新帐篷一夜没湿，庆幸买了它。"
+     },
+     {
+      "label": "第3段",
+      "cn": "请妈妈转告足球教练：自己目前在外，本周不能参加训练。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "We (0) all having a great time camping in the forest.",
+      "type": "现在进行时（含完形填空）",
+      "analysis": "主语 We + 现在进行时 are having（空格处应填 are）；having a great time 为固定搭配，camping in the forest 为现在分词短语作伴随/方式状语。",
+      "cn": "我们在森林里露营，玩得非常开心。"
+     },
+     {
+      "en": "My class has got the best place on the campsite, with a great view of the mountains.",
+      "type": "简单句 + with 介词短语",
+      "analysis": "主语 My class + 谓语 has got + 宾语 the best place；on the campsite 为地点状语；with a great view of the mountains 为 with 复合介词短语作伴随状语，补充说明位置的好处。",
+      "cn": "我们班占了营地最好的位置，能看到很棒的山景。"
+     },
+     {
+      "en": "Last night, it rained really hard.",
+      "type": "一般过去时简单句",
+      "analysis": "时间状语 Last night 置于句首；it 为天气主语；rained 为不及物动词过去式；really hard 为副词短语修饰 rained。",
+      "cn": "昨晚雨下得非常大。"
+     },
+     {
+      "en": "Lots of people got wet, but I was lucky my new tent stayed dry all night!",
+      "type": "并列句 + 宾语从句",
+      "analysis": "but 连接两个分句；前句 Lots of people got wet 为主谓表结构；后句 I was lucky (that) my new tent stayed dry all night 中，lucky 后省略 that 引导宾语从句，从句主语 my new tent，系动词 stayed，表语 dry。",
+      "cn": "很多人淋湿了，但我很幸运，我的新帐篷一整夜都是干的！"
+     },
+     {
+      "en": "I'm really glad we decided to buy it.",
+      "type": "形容词 + 宾语从句",
+      "analysis": "主句 I'm really glad；glad 后省略 that 引导宾语从句 we decided to buy it；decided 后接不定式 to buy 作宾语。",
+      "cn": "我很高兴我们决定买了它。"
+     },
+     {
+      "en": "Can you let him know that I can't come to practice this week?",
+      "type": "祈使疑问句 + 宾语从句",
+      "analysis": "Can you...? 为请求句型；let him know 为 let + 宾语 + 动词原形结构；that 引导宾语从句 I can't come to practice this week，其中 can't 表能力/可能性，come to practice 为固定搭配。",
+      "cn": "你能告诉他我本周不能来训练吗？"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "现在进行时",
+      "example": "We are having a great time camping in the forest.",
+      "explain": "表示此刻正在进行的动作；结构为 be（am/is/are）+ 动词-ing。KET 常考 be 动词的补全。"
+     },
+     {
+      "point": "现在完成时 have got",
+      "example": "My class has got the best place on the campsite.",
+      "explain": "have/has got 意为“有”，相当于 have/has，口语中很常见；主语 My class 视为单数，用 has。"
+     },
+     {
+      "point": "一般过去时",
+      "example": "Last night, it rained really hard.",
+      "explain": "表示过去某个时间发生的动作，常与 last night、yesterday 等时间状语连用；规则动词加 -ed，不规则动词需记忆（got、was）。"
+     },
+     {
+      "point": "省略 that 的宾语从句",
+      "example": "I was lucky my new tent stayed dry all night.",
+      "explain": "形容词 glad、lucky、sure 等后常接 that 从句，口语中 that 可省略；考生需能识别从句的主谓结构。"
+     },
+     {
+      "point": "let + 宾语 + 动词原形",
+      "example": "Can you let him know that...",
+      "explain": "let sb do sth 意为“让某人做某事”，后面用动词原形，不加 to；类似结构还有 make sb do sth。"
+     },
+     {
+      "point": "with 复合介词短语作伴随状语",
+      "example": "with a great view of the mountains",
+      "explain": "with + 名词短语用来说明伴随情况或补充细节，阅读中常用来描述地点、特征。"
+     },
+     {
+      "point": "情态动词 can't 表不能",
+      "example": "I can't come to practice this week.",
+      "explain": "can't 表示“不能、不可以”，后接动词原形；常用于说明无法参加活动的原因。"
+     }
+    ],
+    "tips": [
+     "完形填空先通读全文抓大意，再根据时态、固定搭配和上下文补词，如 We ___ having 需要 be 动词。",
+     "注意 have got 与 has got 的主语单复数一致：My class 视为单数。",
+     "阅读便条类文章时，留意“请求/转告”类句子（Can you let him know...），这是 KET 常见考点。",
+     "lucky、glad 后的 that 从句常省略 that，不要误以为句子缺少连接词。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "in the forest",
+     "cn": "在森林里",
+     "pos": "phr."
+    },
+    {
+     "en": "on the campsite",
+     "cn": "在营地里",
+     "pos": "phr."
+    },
+    {
+     "en": "a great view of the mountains",
+     "cn": "很棒的山景",
+     "pos": "phr."
+    },
+    {
+     "en": "last night",
+     "cn": "昨晚",
+     "pos": "phr."
+    },
+    {
+     "en": "lots of people",
+     "cn": "很多人",
+     "pos": "phr."
+    },
+    {
+     "en": "all night",
+     "cn": "一整夜",
+     "pos": "phr."
+    },
+    {
+     "en": "much better than",
+     "cn": "比……好得多",
+     "pos": "phr."
+    },
+    {
+     "en": "by the way",
+     "cn": "顺便说一下",
+     "pos": "phr."
+    },
+    {
+     "en": "at the moment",
+     "cn": "目前，现在",
+     "pos": "phr."
+    },
+    {
+     "en": "let him know",
+     "cn": "让他知道，告诉他",
+     "pos": "phr."
+    },
+    {
+     "en": "come to practice",
+     "cn": "来参加训练",
+     "pos": "phr."
+    },
+    {
+     "en": "this week",
+     "cn": "本周",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

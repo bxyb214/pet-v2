@@ -1,0 +1,1136 @@
+{
+ "schema": 1,
+ "exam": "pet",
+ "test_no": 202,
+ "parts": {
+  "1": {
+   "hash": "c7c817ff4a1859b4",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文由四则校园生活类短通知/留言组成，涉及约时间、站台安全提醒、音乐会取票规则和午餐规则，语言难度为 PET B1 基础水平，句子较短但含被动语态、时间状语从句等考点。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Derek 给 Ella 的留言：询问今晚能否改时间做海报，因为阿姨要来。"
+     },
+     {
+      "label": "第2段",
+      "cn": "车站告示：提醒乘客远离站台边缘，因为快速列车经常经过。"
+     },
+     {
+      "label": "第3段",
+      "cn": "Thompson 先生通知：音乐会门票只能在周一至周四午餐时间到办公室领取，每人最多四张，演出学生可拿剩余票。"
+     },
+     {
+      "label": "第4段",
+      "cn": "Eric 给 Danni 的留言：请她帮忙解决摄影软件问题，因为下周作业要用。"
+     },
+     {
+      "label": "第5段",
+      "cn": "学校午餐规则：学生吃完不要马上离桌，要等老师允许后再走。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "I was wondering if we could do it another time as my aunt's coming round.",
+      "type": "宾语从句+原因状语从句",
+      "analysis": "主句 I was wondering 后接 if 引导的宾语从句 we could do it another time；as 引导原因状语从句，my aunt's coming round 中 's 是 is 的缩写，表示将来安排。",
+      "cn": "我在想我们能不能换个时间做，因为我阿姨要来。"
+     },
+     {
+      "en": "Passengers are advised to stand away from the edge of this platform as fast trains often pass through.",
+      "type": "被动语态+原因状语从句",
+      "analysis": "主句为被动结构 are advised to do sth；as 引导原因状语从句，说明要远离站台边缘的原因。",
+      "cn": "建议乘客远离站台边缘，因为快速列车经常经过。"
+     },
+     {
+      "en": "School concert tickets can only be collected from my office Monday-Thursday at lunchtimes.",
+      "type": "情态动词被动语态",
+      "analysis": "主语 School concert tickets，谓语 can only be collected 为情态动词被动语态；from my office 表地点，Monday-Thursday at lunchtimes 表时间。",
+      "cn": "学校音乐会门票只能在周一至周四午餐时间从我办公室领取。"
+     },
+     {
+      "en": "Each student can have up to four tickets, and students playing in the concert can have any spare tickets.",
+      "type": "并列句+现在分词作定语",
+      "analysis": "由 and 连接两个并列分句；playing in the concert 是现在分词短语作后置定语，修饰 students。",
+      "cn": "每位学生最多可拿四张票，参加演出的学生可以拿剩余的票。"
+     },
+     {
+      "en": "Pupils are requested not to leave the table as soon as they have finished, but to remain in their seats until a teacher has said that they may go.",
+      "type": "被动语态+时间状语从句+宾语从句",
+      "analysis": "主句为 are requested not to do...but to do... 的并列不定式结构；as soon as 引导时间状语从句；until 引导时间状语从句，其中 that they may go 是 said 的宾语从句。",
+      "cn": "要求学生吃完后不要马上离开桌子，而要留在座位上，直到老师说可以走。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "被动语态",
+      "example": "Passengers are advised to stand away...",
+      "explain": "be + 过去分词表示“被建议”，阅读中看到 are advised/are requested 要知道是“有人建议/要求”。"
+     },
+     {
+      "point": "情态动词的被动语态",
+      "example": "tickets can only be collected",
+      "explain": "can be + 过去分词表示“只能被领取”，注意 can 后接 be done。"
+     },
+     {
+      "point": "if 引导的宾语从句",
+      "example": "I was wondering if we could do it another time",
+      "explain": "wonder if... 表示“想知道是否……”，if 在句中不表示“如果”，而是“是否”。"
+     },
+     {
+      "point": "as 引导原因状语从句",
+      "example": "as my aunt's coming round",
+      "explain": "as 在这里表示“因为”，引导原因状语从句，语气比 because 弱。"
+     },
+     {
+      "point": "as soon as 引导时间状语从句",
+      "example": "as soon as they have finished",
+      "explain": "表示“一……就……”，从句常用现在完成时强调动作完成。"
+     },
+     {
+      "point": "until 引导时间状语从句",
+      "example": "until a teacher has said that they may go",
+      "explain": "until 表示“直到……为止”，主句动作持续到从句动作发生。"
+     },
+     {
+      "point": "现在分词作后置定语",
+      "example": "students playing in the concert",
+      "explain": "playing in the concert 放在名词后修饰 students，相当于 who are playing in the concert。"
+     },
+     {
+      "point": "不定式并列结构",
+      "example": "not to leave...but to remain...",
+      "explain": "be requested not to do A but to do B，表示“被要求不要做 A 而要做 B”，注意 but 后省略了 to 前的 not。"
+     }
+    ],
+    "tips": [
+     "注意留言类文本中的 's 可能是 is 的缩写（my aunt's coming），不一定是所有格。",
+     "被动语态在通知中很常见，看到 are advised/are requested 要快速反应“建议/要求某人做某事”。",
+     "时间表达 Monday-Thursday at lunchtimes 要整体理解，不要漏掉“午餐时间”这一限制。",
+     "阅读规则类文本时，注意 not...but... 和 until 等结构，避免把“不要做”误读成“要做”。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "work on the poster",
+     "cn": "制作/处理海报",
+     "pos": "phr."
+    },
+    {
+     "en": "another time",
+     "cn": "另找时间",
+     "pos": "phr."
+    },
+    {
+     "en": "stand away from",
+     "cn": "远离，站得离……远一点",
+     "pos": "phr."
+    },
+    {
+     "en": "the edge of this platform",
+     "cn": "这个站台的边缘",
+     "pos": "phr."
+    },
+    {
+     "en": "pass through",
+     "cn": "经过，穿过",
+     "pos": "phr."
+    },
+    {
+     "en": "school concert tickets",
+     "cn": "学校音乐会门票",
+     "pos": "phr."
+    },
+    {
+     "en": "be collected from",
+     "cn": "从……领取",
+     "pos": "phr."
+    },
+    {
+     "en": "up to four tickets",
+     "cn": "最多四张票",
+     "pos": "phr."
+    },
+    {
+     "en": "spare tickets",
+     "cn": "剩余的票，多余的票",
+     "pos": "phr."
+    },
+    {
+     "en": "photography software",
+     "cn": "摄影软件",
+     "pos": "phr."
+    },
+    {
+     "en": "Is there any chance you could...",
+     "cn": "你有没有可能……（礼貌请求）",
+     "pos": "phr."
+    },
+    {
+     "en": "homework project",
+     "cn": "家庭作业项目",
+     "pos": "phr."
+    },
+    {
+     "en": "leave the table",
+     "cn": "离开餐桌",
+     "pos": "phr."
+    },
+    {
+     "en": "as soon as",
+     "cn": "一……就……",
+     "pos": "phr."
+    },
+    {
+     "en": "remain in their seats",
+     "cn": "留在座位上",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "5deb0941e28dca1e",
+   "kind": "信息匹配",
+   "analysis": {
+    "overview": "本文介绍六个户外活动中心/森林公园，分别说明其自然景观、适合的活动（徒步、骑行、观鸟、摄影等）及设施，属于PET信息匹配类阅读，整体难度中等，长句以并列和定语从句为主。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍Bennachie Park的自然美景、雕塑小径和瀑布，可步行或骑山地车到达，并可在游客中心租车。"
+     },
+     {
+      "label": "第2段",
+      "cn": "介绍Boden Forest适合散步跑步，有攀岩课、观鸟活动和提供当地食物的小吃摊。"
+     },
+     {
+      "label": "第3段",
+      "cn": "介绍Strathmoor Forest Park适合休闲散步和观鸟，有小咖啡馆和野餐点。"
+     },
+     {
+      "label": "第4段",
+      "cn": "介绍Glengarry Forest的儿童讲故事活动、骑马和夜间骑行，咖啡馆食物获奖。"
+     },
+     {
+      "label": "第5段",
+      "cn": "介绍Thornielee Park适合家庭出游，有山丘步道、湖泊、野餐点和鸟类摄影活动。"
+     },
+     {
+      "label": "第6段",
+      "cn": "介绍Innerleithen Forest有珍稀动植物、每日讲解、咖啡馆，可骑车游览。"
+     },
+     {
+      "label": "第7段",
+      "cn": "介绍Kiroughtree Park有游客中心、免费指南、湖泊帆船和风景摄影课。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Bennachie Park is an area of great natural beauty and very popular with photographers and artists.",
+      "type": "并列句（系表结构+形容词短语）",
+      "analysis": "主语Bennachie Park；谓语is；表语an area of great natural beauty；and连接并列的very popular with photographers and artists，省略了is。",
+      "cn": "Bennachie公园是一个自然美景丰富的地区，非常受摄影师和艺术家欢迎。"
+     },
+     {
+      "en": "There is a sculpture trail through the forest, and a famous waterfall, and both of these can be reached on foot or by mountain bike.",
+      "type": "There be句型+并列句+被动语态",
+      "analysis": "There is后接并列主语a sculpture trail和a famous waterfall；both of these作第二分句主语；can be reached为情态动词被动语态；on foot/by mountain bike为方式状语。",
+      "cn": "森林里有一条雕塑小径和一个著名瀑布，这两处都可以步行或骑山地车到达。"
+     },
+     {
+      "en": "Strathmoor Forest Park is very popular both with people who want to enjoy relaxed walking and with birdwatchers who come to see rare birds found only in Strathmoor.",
+      "type": "定语从句（两个who）+过去分词短语作定语",
+      "analysis": "主句为is very popular both with...and with...；people后接who引导定语从句；birdwatchers后接who引导定语从句；found only in Strathmoor为过去分词短语修饰rare birds。",
+      "cn": "Strathmoor森林公园既受想要轻松散步的人欢迎，也受前来观看仅在Strathmoor才有的珍稀鸟类的观鸟者欢迎。"
+     },
+     {
+      "en": "At Glengarry Forest, there is a new story telling event for children, called ‘Deep in the Forest’.",
+      "type": "There be句型+过去分词短语作定语",
+      "analysis": "At Glengarry Forest为地点状语；there is为主句；a new story telling event for children为宾语；called...为过去分词短语后置修饰event。",
+      "cn": "在Glengarry森林，有一个新的儿童讲故事活动，叫“森林深处”。"
+     },
+     {
+      "en": "Thornielee Park is a wonderful place for a family day out with fantastic hilly walks, two large lakes, and many picnic sites where you can enjoy the views.",
+      "type": "定语从句（where）+并列名词短语",
+      "analysis": "主句为is a wonderful place for a family day out；with后接三个并列名词短语；where引导定语从句修饰picnic sites，从句中you作主语，can enjoy作谓语。",
+      "cn": "Thornielee公园是家庭出游的好地方，有极好的山丘步道、两个大湖和许多可以欣赏风景的野餐点。"
+     },
+     {
+      "en": "Kiroughtree Park has everything from a visitor centre - where you can pick up a free guide full of information about the plants and animals there - to a wonderful lake, where you can have a go at sailing.",
+      "type": "from...to...结构+两个where定语从句",
+      "analysis": "主句has everything；from...to...连接两个地点；第一个where从句修饰visitor centre；full of information about...为形容词短语修饰guide；第二个where从句修饰lake。",
+      "cn": "Kiroughtree公园应有尽有，从游客中心——你可以在那里拿到一本满是当地动植物信息的免费指南——到美丽的湖泊，你可以在湖上尝试帆船运动。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "There be句型",
+      "example": "There is a sculpture trail through the forest.",
+      "explain": "表示“某地有某物”，be动词与后面第一个名词单复数一致；PET阅读中常用来介绍地点设施。"
+     },
+     {
+      "point": "both...and...并列结构",
+      "example": "popular both with people...and with birdwatchers...",
+      "explain": "连接两个并列成分，意为“既……又……”，注意前后结构要对称。"
+     },
+     {
+      "point": "who引导的定语从句",
+      "example": "people who want to enjoy relaxed walking",
+      "explain": "who指人，在从句中作主语，后面直接跟谓语动词；用来修饰前面的名词。"
+     },
+     {
+      "point": "where引导的定语从句",
+      "example": "picnic sites where you can enjoy the views",
+      "explain": "where指地点，在从句中作地点状语，相当于at/in which；修饰表示地点的名词。"
+     },
+     {
+      "point": "过去分词短语作后置定语",
+      "example": "rare birds found only in Strathmoor",
+      "explain": "found...是过去分词短语，放在名词后表示被动，意为“被发现的/仅见于……的”。"
+     },
+     {
+      "point": "情态动词被动语态",
+      "example": "both of these can be reached on foot",
+      "explain": "can be + 过去分词表示“可以被……”，on foot意为“步行”。"
+     },
+     {
+      "point": "from...to...范围结构",
+      "example": "everything from a visitor centre...to a wonderful lake",
+      "explain": "表示“从……到……”，常用来列举范围两端，中间可插入修饰成分。"
+     },
+     {
+      "point": "动名词作介词宾语",
+      "example": "have a go at sailing",
+      "explain": "介词at后接动名词sailing；have a go at意为“尝试做某事”。"
+     }
+    ],
+    "tips": [
+     "信息匹配题先看每个中心的名字和独特活动（如climbing、sailing、story telling），再回原文定位。",
+     "注意同义替换：如hire bikes与bring mountain bikes、relaxed walking与hilly walks等。",
+     "定语从句who/where是高频考点，先找先行词是人还是地点，再判断关系词。",
+     "不要被插入语和破折号干扰，先抓主句主谓宾，再看补充信息。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "natural beauty",
+     "cn": "自然美景",
+     "pos": "phr."
+    },
+    {
+     "en": "sculpture trail",
+     "cn": "雕塑小径",
+     "pos": "phr."
+    },
+    {
+     "en": "on foot",
+     "cn": "步行",
+     "pos": "phr."
+    },
+    {
+     "en": "by mountain bike",
+     "cn": "骑山地车",
+     "pos": "phr."
+    },
+    {
+     "en": "Visitor Centre",
+     "cn": "游客中心",
+     "pos": "phr."
+    },
+    {
+     "en": "climbing classes",
+     "cn": "攀岩课程",
+     "pos": "phr."
+    },
+    {
+     "en": "for beginners",
+     "cn": "为初学者",
+     "pos": "phr."
+    },
+    {
+     "en": "food stall",
+     "cn": "小吃摊",
+     "pos": "phr."
+    },
+    {
+     "en": "relaxed walking",
+     "cn": "轻松散步",
+     "pos": "phr."
+    },
+    {
+     "en": "rare birds",
+     "cn": "珍稀鸟类",
+     "pos": "phr."
+    },
+    {
+     "en": "picnic sites",
+     "cn": "野餐点",
+     "pos": "phr."
+    },
+    {
+     "en": "bring their own food",
+     "cn": "自带食物",
+     "pos": "phr."
+    },
+    {
+     "en": "story telling event",
+     "cn": "讲故事活动",
+     "pos": "phr."
+    },
+    {
+     "en": "night-time cycling",
+     "cn": "夜间骑行",
+     "pos": "phr."
+    },
+    {
+     "en": "family day out",
+     "cn": "家庭出游日",
+     "pos": "phr."
+    },
+    {
+     "en": "have a go at",
+     "cn": "尝试做",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "c4dd8477e1f22dc2",
+   "kind": "七选五（句子还原）",
+   "analysis": {
+    "overview": "本文是意大利宇航员Samantha Cristoforetti介绍国际空间站日常生活的说明性文章，属于PET阅读七选五题型。语言难度B1，以一般现在时为主，含少量一般过去时和定语从句，整体易懂。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍宇航员Samantha及国际空间站的位置和飞行经历。"
+     },
+     {
+      "label": "第2段",
+      "cn": "介绍空间站团队成员及早晨的日常安排（会议、与地面中心联系）。"
+     },
+     {
+      "label": "第3段",
+      "cn": "介绍早餐内容及宇航员食物包装的变化。"
+     },
+     {
+      "label": "第4段",
+      "cn": "介绍晚餐时间、食物来源及对地球新鲜食物的想念。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "For the last few months, my home has been the International Space Station, or biting 400 km above the surface of the earth, at 25,000 km per hour.",
+      "type": "现在完成时+介词短语",
+      "analysis": "主句为my home has been the ISS，使用现在完成时表示持续状态；or biting...为同位说明（原文有拼写噪声），above the surface of the earth和at 25,000 km per hour为介词短语作状语。",
+      "cn": "过去几个月，我的家一直是国际空间站，或者说是在地球表面上方400公里、以每小时25000公里速度运行的地方。"
+     },
+     {
+      "en": "I'll never forget looking through the window and seeing it for the first time.",
+      "type": "非谓语动词（动名词作宾语）",
+      "analysis": "主句I'll never forget后接动名词短语looking...and seeing...作宾语；looking和seeing并列，through the window为介词短语作方式状语。",
+      "cn": "我永远不会忘记第一次透过窗户看到它的情景。"
+     },
+     {
+      "en": "There's no gravity up here, so every morning I float through the cabin to attend our daily planning conference, or DPC.",
+      "type": "并列句+不定式作目的状语",
+      "analysis": "There's no gravity up here为存在句，so连接结果分句；I float through the cabin为主谓结构，to attend...为不定式作目的状语，or DPC为同位语。",
+      "cn": "这里没有重力，所以每天早上我飘过舱室去参加我们的每日计划会议，简称DPC。"
+     },
+     {
+      "en": "That's the meeting where we discuss what needs to be done during the day.",
+      "type": "定语从句+宾语从句",
+      "analysis": "主句That's the meeting；where引导定语从句修饰meeting；what needs to be done为宾语从句作discuss的宾语，during the day为时间状语。",
+      "cn": "那就是我们讨论当天需要完成哪些工作的会议。"
+     },
+     {
+      "en": "Now a days, astronauts' food is served in special individual boxes with covers.",
+      "type": "被动语态",
+      "analysis": "主句为astronauts' food is served，一般现在时被动语态；in special individual boxes with covers为介词短语作方式状语。",
+      "cn": "如今，宇航员的食物装在带有盖子的特殊独立盒子里。"
+     },
+     {
+      "en": "This stops everything floating away while we eat!",
+      "type": "动名词复合结构+时间状语从句",
+      "analysis": "主句This stops everything floating away，stop sb/sth doing sth结构；while we eat为时间状语从句。",
+      "cn": "这可以防止我们吃东西时所有东西飘走！"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "现在完成时",
+      "example": "my home has been the International Space Station",
+      "explain": "表示从过去持续到现在的状态，常与for the last few months连用。"
+     },
+     {
+      "point": "一般过去时",
+      "example": "We took off in a Russian Soyuz space ship from Kazakhstan",
+      "explain": "描述过去发生的具体动作，注意take off的过去式took off。"
+     },
+     {
+      "point": "动名词作宾语",
+      "example": "I'll never forget looking through the window",
+      "explain": "forget doing sth表示忘记做过某事；介词后也常接动名词。"
+     },
+     {
+      "point": "定语从句（where）",
+      "example": "the meeting where we discuss what needs to be done",
+      "explain": "where引导定语从句修饰地点名词meeting，在从句中作地点状语。"
+     },
+     {
+      "point": "宾语从句（what）",
+      "example": "what needs to be done during the day",
+      "explain": "what引导宾语从句，在从句中作主语，表示‘需要做的事情’。"
+     },
+     {
+      "point": "被动语态",
+      "example": "astronauts' food is served in special individual boxes",
+      "explain": "一般现在时被动语态is served，强调食物被提供的方式。"
+     },
+     {
+      "point": "不定式作目的状语",
+      "example": "to attend our daily planning conference",
+      "explain": "to do sth表示目的，说明飘过舱室的原因。"
+     },
+     {
+      "point": "stop sb/sth doing sth",
+      "example": "This stops everything floating away",
+      "explain": "表示阻止某物做某事，后接动名词形式。"
+     }
+    ],
+    "tips": [
+     "七选五题要先通读全文，把握文章主线（宇航员一天的生活），再根据空格前后句的逻辑关系选择句子。",
+     "注意时间顺序词：The day starts...Then we have breakfast...Our dinner is at around 7.30 p.m.，这些是定位答案的重要线索。",
+     "注意代词指代：如They like my desserts中的They指代前文的colleagues from Russia，选择句子时要保证代词指代一致。",
+     "注意转折和因果关系词：Fortunately, so, Of course等，帮助判断句子间的逻辑关系。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "daily life",
+     "cn": "日常生活",
+     "pos": "phr."
+    },
+    {
+     "en": "the International Space Station",
+     "cn": "国际空间站",
+     "pos": "phr."
+    },
+    {
+     "en": "for the first time",
+     "cn": "第一次",
+     "pos": "phr."
+    },
+    {
+     "en": "get on well",
+     "cn": "相处融洽",
+     "pos": "phr."
+    },
+    {
+     "en": "float through the cabin",
+     "cn": "飘过舱室",
+     "pos": "phr."
+    },
+    {
+     "en": "daily planning conference",
+     "cn": "每日计划会议",
+     "pos": "phr."
+    },
+    {
+     "en": "space centres",
+     "cn": "航天中心",
+     "pos": "phr."
+    },
+    {
+     "en": "suck food out of tubes",
+     "cn": "从管子里吸食物",
+     "pos": "phr."
+    },
+    {
+     "en": "special individual boxes",
+     "cn": "特殊的独立盒子",
+     "pos": "phr."
+    },
+    {
+     "en": "over the years",
+     "cn": "多年来",
+     "pos": "phr."
+    },
+    {
+     "en": "at around 7.30 p.m.",
+     "cn": "大约晚上7:30",
+     "pos": "phr."
+    },
+    {
+     "en": "on Earth",
+     "cn": "在地球上",
+     "pos": "phr."
+    },
+    {
+     "en": "lentil and vegetable soup",
+     "cn": "扁豆蔬菜汤",
+     "pos": "phr."
+    },
+    {
+     "en": "fresh food",
+     "cn": "新鲜食物",
+     "pos": "phr."
+    },
+    {
+     "en": "once a month",
+     "cn": "每月一次",
+     "pos": "phr."
+    },
+    {
+     "en": "get back down to Earth",
+     "cn": "返回地球",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "fb1ee0fe3c615f91",
+   "kind": "完形填空（三选一）",
+   "analysis": {
+    "overview": "本文介绍世界上最大的学校：学生规模、教职工构成、课程内容、创办历史与学生的感受。语言难度为B1，含较多定语从句、非谓语和引语。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍学校规模：学生每天到校上课，学校有近4000名教职工，包括教师、清洁工和电工。"
+     },
+     {
+      "label": "第2段",
+      "cn": "介绍课程：学生学习地理、数学等传统科目，也讨论世界和平等话题。"
+     },
+     {
+      "label": "第3段",
+      "cn": "介绍校史：Jagdish Gandhi博士于1959年创办学校，起初要说服人们送孩子来上学，现在学生来自全城。"
+     },
+     {
+      "label": "第4段",
+      "cn": "介绍学生感受：在这么大的学校里要被老师注意到必须努力；被选入校队会感到自豪；在这里能交到很多朋友。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "The students learn traditional subjects such as geography and maths, and also discuss topics like world peace.",
+      "type": "并列句",
+      "analysis": "主语The students；谓语learn和discuss由and连接；such as和like均引出举例，作定语补充说明subjects和topics。",
+      "cn": "学生们学习地理和数学等传统科目，也讨论世界和平等话题。"
+     },
+     {
+      "en": "Dr Jagdish Gandhi set up the school in 1959.",
+      "type": "简单句",
+      "analysis": "主语Dr Jagdish Gandhi；谓语set up（建立）；宾语the school；时间状语in 1959。",
+      "cn": "Jagdish Gandhi博士于1959年创办了这所学校。"
+     },
+     {
+      "en": "It was hard work, and at first, he had to persuade people to send their children to the school.",
+      "type": "并列句+不定式",
+      "analysis": "It was hard work为系表结构；and连接后半句；had to persuade为情态动词+动词原形；persuade sb to do sth中to send their children to the school作宾语补足语。",
+      "cn": "这是件辛苦的事，起初他必须说服人们把孩子送到这所学校。"
+     },
+     {
+      "en": "At such a large school, pupils have to work hard to get noticed by the teachers.",
+      "type": "不定式作目的状语+被动",
+      "analysis": "At such a large school为地点状语；have to work hard为谓语；to get noticed by the teachers为不定式作目的状语，其中get noticed为被动结构。",
+      "cn": "在这样一所大学校里，学生们必须努力学习才能被老师注意到。"
+     },
+     {
+      "en": "If you're chosen for a school team, you can certainly feel proud of that.",
+      "type": "条件状语从句+被动",
+      "analysis": "If引导条件状语从句，you're chosen为一般现在时被动语态；主句you can feel proud of that中can表能力/可能性，be proud of为固定搭配。",
+      "cn": "如果你被选入校队，你当然可以为此感到自豪。"
+     },
+     {
+      "en": "Being at the world's largest school means you can make lots of friends.",
+      "type": "动名词作主语+宾语从句",
+      "analysis": "Being at the world's largest school为动名词短语作主语；means为谓语；you can make lots of friends为省略that的宾语从句。",
+      "cn": "身处世界上最大的学校意味着你能交到很多朋友。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时",
+      "example": "The students learn traditional subjects...",
+      "explain": "表示经常性、习惯性的动作或客观事实，本文介绍学校日常情况多用一般现在时。"
+     },
+     {
+      "point": "一般过去时",
+      "example": "Dr Jagdish Gandhi set up the school in 1959.",
+      "explain": "表示过去发生的动作，常与in 1959等过去时间状语连用；set up的过去式仍为set up。"
+     },
+     {
+      "point": "情态动词have to",
+      "example": "he had to persuade people...",
+      "explain": "have to表示“不得不”，有人称和时态变化；过去式为had to，后接动词原形。"
+     },
+     {
+      "point": "被动语态",
+      "example": "If you're chosen for a school team...",
+      "explain": "be+过去分词构成被动，强调动作承受者；chosen是choose的过去分词。"
+     },
+     {
+      "point": "不定式作目的状语",
+      "example": "pupils have to work hard to get noticed...",
+      "explain": "to do sth可表示目的“为了做某事”；get noticed为“被注意到”，get+过去分词表被动。"
+     },
+     {
+      "point": "动名词作主语",
+      "example": "Being at the world's largest school means...",
+      "explain": "动词-ing形式可作主语，谓语动词用单数；此处Being...整体作主语。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "means you can make lots of friends",
+      "explain": "动词means后接从句作宾语，连词that可省略；从句用陈述语序。"
+     },
+     {
+      "point": "条件状语从句",
+      "example": "If you're chosen for a school team...",
+      "explain": "if引导条件从句，遵循“主将从现”等规则；此处主句用情态动词can，从句用一般现在时。"
+     }
+    ],
+    "tips": [
+     "注意such as和like都表示“例如”，后面接名词举例。",
+     "set up意为“建立”，不要与set off（出发）、set out（动身/着手）混淆。",
+     "be proud of后接名词或代词，如feel proud of that。",
+     "get noticed、be chosen均为被动含义，注意过去分词形式。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "attend classes",
+     "cn": "上课",
+     "pos": "phr."
+    },
+    {
+     "en": "such as",
+     "cn": "例如",
+     "pos": "phr."
+    },
+    {
+     "en": "world peace",
+     "cn": "世界和平",
+     "pos": "phr."
+    },
+    {
+     "en": "at first",
+     "cn": "起初",
+     "pos": "phr."
+    },
+    {
+     "en": "persuade people to",
+     "cn": "说服人们去……",
+     "pos": "phr."
+    },
+    {
+     "en": "send their children to the school",
+     "cn": "送孩子去学校",
+     "pos": "phr."
+    },
+    {
+     "en": "all over the city",
+     "cn": "全城；遍及全城",
+     "pos": "phr."
+    },
+    {
+     "en": "work hard",
+     "cn": "努力学习/工作",
+     "pos": "phr."
+    },
+    {
+     "en": "get noticed",
+     "cn": "被注意到",
+     "pos": "phr."
+    },
+    {
+     "en": "feel proud of",
+     "cn": "为……感到自豪",
+     "pos": "phr."
+    },
+    {
+     "en": "make lots of friends",
+     "cn": "交很多朋友",
+     "pos": "phr."
+    },
+    {
+     "en": "the world's largest school",
+     "cn": "世界上最大的学校",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "1a693ba2d988b14a",
+   "kind": "长文理解",
+   "analysis": {
+    "overview": "本文是一篇关于音乐剧《Rock the Planet》的报道，介绍该剧在伦敦上演的情况、年轻演员的排练与生活，以及作者的亲身互动。文章为B1长文阅读，句子结构以复合句为主，含较多定语从句、状语从句和非谓语结构，整体难度中等。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍音乐剧《Rock the Planet》在伦敦开演、在美国的获奖经历，以及因英国对年轻演员演出场次限制而需要更多演员的情况。"
+     },
+     {
+      "label": "第2段",
+      "cn": "作者采访11岁演员Jamie，谈他获得报酬弹吉他的感受、年轻演员每天在剧院上正常课程以及他们对演出的看法。"
+     },
+     {
+      "label": "第3段",
+      "cn": "作者与Jamie一起弹吉他，Jamie教作者弹一首歌，作者对自己的表现感到满意，并赞叹Jamie的能力。"
+     },
+     {
+      "label": "第4段",
+      "cn": "说明年轻演员虽已是音乐人，但此前没组过乐队，Jamie承认最初同台演出时最难的是表现得自然。"
+     },
+     {
+      "label": "第5段",
+      "cn": "总结该剧还将在伦敦上演一年，值得一看。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Rock the Planet, a musical show where actors also have to be really good musicians, opened in London last year, after five years in the USA, where it was voted 'Best Musical' four times!",
+      "type": "含定语从句与状语从句的复合句",
+      "analysis": "主句为Rock the Planet opened in London last year；a musical show where...是同位语，其中where引导定语从句修饰show；after five years in the USA是时间状语；where it was voted...是定语从句修饰the USA。",
+      "cn": "《Rock the Planet》是一档演员还必须是非常优秀音乐家的音乐剧，去年在伦敦开演，此前它在美国演了五年，四次被评为“最佳音乐剧”！"
+     },
+     {
+      "en": "The UK puts more limits on how many performances young actors can do weekly - in the USA, they're allowed to do more shows.",
+      "type": "含宾语从句的复合句",
+      "analysis": "主句为The UK puts more limits on...；how many performances young actors can do weekly是介词on后的宾语从句；破折号后为对比说明，they're allowed to do more shows是被动结构。",
+      "cn": "英国对年轻演员每周能演多少场有更多限制——在美国，他们被允许演更多场。"
+     },
+     {
+      "en": "Although the theatre in London is bigger than the USA venue, it's been full every night, with everyone wanting to hear the songs that first became popular in America.",
+      "type": "含让步状语从句、定语从句和with复合结构的复合句",
+      "analysis": "Although引导让步状语从句；主句为it's been full every night；with everyone wanting...是with复合结构作伴随状语；that first became popular in America是定语从句修饰the songs。",
+      "cn": "虽然伦敦的剧院比美国的场地大，但它每晚都满座，大家都想听那些最初在美国流行起来的歌。"
+     },
+     {
+      "en": "Jamie took me through it and I was very pleased with myself when I finally got it right.",
+      "type": "含时间状语从句的并列复合句",
+      "analysis": "由and连接两个并列分句；when I finally got it right是时间状语从句；be pleased with oneself表示“对自己满意”。",
+      "cn": "Jamie带我过了一遍这首歌，当我终于弹对时，我对自己非常满意。"
+     },
+     {
+      "en": "While the young actors were already musicians, with some playing several instruments, none had played in a band before.",
+      "type": "含让步状语从句和with复合结构的复合句",
+      "analysis": "While引导让步状语从句，意为“虽然”；with some playing several instruments是with复合结构作伴随状语；主句为none had played in a band before，用过去完成时。",
+      "cn": "虽然这些年轻演员已经是音乐人，有些人还会演奏几种乐器，但他们以前都没在乐队里演奏过。"
+     },
+     {
+      "en": "Jamie admitted that the hard part was appearing natural when they first performed together.",
+      "type": "含宾语从句和时间状语从句的复合句",
+      "analysis": "主句为Jamie admitted that...；that引导宾语从句；在宾语从句中the hard part was appearing natural是主系表结构，动名词appearing作表语；when they first performed together是时间状语从句。",
+      "cn": "Jamie承认，他们第一次一起演出时，最难的部分是表现得自然。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "定语从句（where/that引导）",
+      "example": "a musical show where actors also have to be really good musicians",
+      "explain": "where引导定语从句修饰地点名词show，说明在这个演出中演员要具备什么条件；that引导定语从句修饰the songs。考生要注意where在从句中作地点状语。"
+     },
+     {
+      "point": "让步状语从句（although/while）",
+      "example": "Although the theatre in London is bigger than the USA venue... / While the young actors were already musicians...",
+      "explain": "although和while都可引导让步状语从句，表示“虽然、尽管”。注意英语中although不能与but连用。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "The UK puts more limits on how many performances young actors can do weekly. / Jamie admitted that the hard part was appearing natural...",
+      "explain": "介词on后接how many引导的宾语从句；admitted后接that引导的宾语从句。注意宾语从句用陈述语序。"
+     },
+     {
+      "point": "with复合结构",
+      "example": "with everyone wanting to hear the songs / with some playing several instruments",
+      "explain": "with + 名词 + 现在分词，表示伴随情况或原因，是PET阅读中常见的结构，可译为“随着……/有……”。"
+     },
+     {
+      "point": "被动语态",
+      "example": "it was voted 'Best Musical' four times / they're allowed to do more shows",
+      "explain": "was voted是一般过去时的被动语态；are allowed to do表示“被允许做某事”。考生要能识别被动结构并理解其含义。"
+     },
+     {
+      "point": "动名词作表语",
+      "example": "the hard part was appearing natural",
+      "explain": "appearing natural是动名词短语作表语，说明主语the hard part的内容。注意appear此处是系动词，后接形容词natural。"
+     },
+     {
+      "point": "过去完成时",
+      "example": "none had played in a band before",
+      "explain": "had played是过去完成时，表示在过去的某个时间点之前已经完成的动作，常与before连用。"
+     },
+     {
+      "point": "比较级",
+      "example": "the theatre in London is bigger than the USA venue",
+      "explain": "bigger than是比较级结构，用于比较两个事物。注意big变比较级要双写g再加-er。"
+     }
+    ],
+    "tips": [
+     "注意文章中的时间线和地点对比（美国五年→伦敦去年开演），理清事件顺序有助于做细节题。",
+     "留意although/while等让步连词，它们常是推断题和态度题的信号词。",
+     "with复合结构和定语从句是本文长难句的核心，先找主句主干，再处理修饰成分。",
+     "短语be worth doing、be pleased with、keep up等是PET高频搭配，建议整体记忆。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "musical show",
+     "cn": "音乐剧；音乐表演",
+     "pos": "phr."
+    },
+    {
+     "en": "all-British cast",
+     "cn": "全英国演员阵容",
+     "pos": "phr."
+    },
+    {
+     "en": "twice as many",
+     "cn": "两倍数量的",
+     "pos": "phr."
+    },
+    {
+     "en": "plenty of",
+     "cn": "大量的；充足的",
+     "pos": "phr."
+    },
+    {
+     "en": "UK-based actors",
+     "cn": "常驻英国的演员",
+     "pos": "phr."
+    },
+    {
+     "en": "school lessons",
+     "cn": "学校课程",
+     "pos": "phr."
+    },
+    {
+     "en": "school mates",
+     "cn": "同学",
+     "pos": "phr."
+    },
+    {
+     "en": "special deals on tickets",
+     "cn": "门票特惠",
+     "pos": "phr."
+    },
+    {
+     "en": "play along with",
+     "cn": "与……一起演奏",
+     "pos": "phr."
+    },
+    {
+     "en": "keep up",
+     "cn": "跟上",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "6": {
+   "hash": "8ef038311a54e35c",
+   "kind": "开放式完形（每空一词）",
+   "analysis": {
+    "overview": "本文是一篇游记，讲述作者一家参加海岛野生动物之旅的经历，语言难度适合PET B1水平，含较多定语从句、宾语从句和过去完成时。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍旅行地点，其他客人推荐了这次旅行，父母决定参加。"
+     },
+     {
+      "label": "第2段",
+      "cn": "早上导游Jake开船来接，介绍岛上野生动物，看到许多鸟，只有一种鹞没出现。"
+     },
+     {
+      "label": "第3段",
+      "cn": "父母喜欢游客少，Jake有时间回答问题，大家觉得收获超出预期，认为这是最好的野生动物体验之一。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Some other guests had been on the tour, and recommended it to my parents, who immediately decided we should go.",
+      "type": "定语从句+宾语从句",
+      "analysis": "主句为Some other guests had been...and recommended...；who引导非限制性定语从句修饰my parents；decided后接省略that的宾语从句we should go。",
+      "cn": "其他一些客人参加过这个旅行，并把它推荐给我父母，他们立刻决定我们应该去。"
+     },
+     {
+      "en": "Jake knew lots about the wildlife on the islands and we saw everything we were hoping to, apart from one bird, called a harrier, which didn't appear.",
+      "type": "定语从句+过去分词短语",
+      "analysis": "and连接两个并列分句；we were hoping to是省略了关系代词that的定语从句修饰everything；called a harrier为过去分词短语作后置定语；which引导非限制性定语从句修饰one bird。",
+      "cn": "Jake对岛上的野生动物了解很多，除了那只没出现的叫鹞的鸟之外，我们看到了所有想看的。"
+     },
+     {
+      "en": "My parents especially liked the fact that there were very few people on the tour.",
+      "type": "同位语从句",
+      "analysis": "主句My parents liked the fact；that引导同位语从句解释fact的内容；there were...为there be句型。",
+      "cn": "我父母特别喜欢这次旅行游客很少这一点。"
+     },
+     {
+      "en": "Jake had time to answer all our questions, so we felt we learnt more than we'd expected.",
+      "type": "原因结果+宾语从句+比较状语从句",
+      "analysis": "so连接两个并列分句；felt后接省略that的宾语从句we learnt more；than引导比较状语从句，we'd expected为过去完成时。",
+      "cn": "Jake有时间回答我们所有的问题，所以我们觉得学到的比预期多。"
+     },
+     {
+      "en": "And we agreed this wildlife experience was one of the best we'd ever had.",
+      "type": "宾语从句+定语从句",
+      "analysis": "agreed后接省略that的宾语从句；one of the best后接省略关系代词that的定语从句we'd ever had。",
+      "cn": "我们都认为这次野生动物体验是我们有过的最好的体验之一。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "过去完成时",
+      "example": "Some other guests had been on the tour",
+      "explain": "表示在过去某个时间点之前已完成的动作，常与一般过去时搭配使用。"
+     },
+     {
+      "point": "非限制性定语从句",
+      "example": "my parents, who immediately decided we should go",
+      "explain": "who引导的从句补充说明先行词，用逗号隔开，不能换成that。"
+     },
+     {
+      "point": "省略关系代词的定语从句",
+      "example": "everything we were hoping to",
+      "explain": "先行词为everything时关系代词that常省略；hope to后省略了see。"
+     },
+     {
+      "point": "过去分词作后置定语",
+      "example": "one bird, called a harrier",
+      "explain": "called a harrier相当于which is called a harrier，修饰前面的bird。"
+     },
+     {
+      "point": "同位语从句",
+      "example": "the fact that there were very few people",
+      "explain": "that引导的从句解释fact的具体内容，that不能省略。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "we felt we learnt more",
+      "explain": "feel后接省略that的宾语从句，说明感觉到的内容。"
+     },
+     {
+      "point": "比较状语从句",
+      "example": "more than we'd expected",
+      "explain": "than引导比较从句，比较的是实际学到的和预期学到的。"
+     },
+     {
+      "point": "one of the + 最高级 + 复数名词",
+      "example": "one of the best we'd ever had",
+      "explain": "表示“最……的之一”，后面名词用复数，常接定语从句。"
+     }
+    ],
+    "tips": [
+     "注意过去完成时had been/had had与一般过去时的区别，理清动作先后。",
+     "遇到who/which/that引导的从句，先找先行词，再判断从句作用。",
+     "apart from表示“除了……之外”，注意与besides的区别。",
+     "one of the best后常省略关系代词，理解时补上that即可。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "off the coast",
+     "cn": "在海岸附近",
+     "pos": "phr."
+    },
+    {
+     "en": "not too far from",
+     "cn": "离……不太远",
+     "pos": "phr."
+    },
+    {
+     "en": "had been on the tour",
+     "cn": "参加过这次旅行",
+     "pos": "phr."
+    },
+    {
+     "en": "recommended it to my parents",
+     "cn": "把它推荐给我父母",
+     "pos": "phr."
+    },
+    {
+     "en": "picked us up",
+     "cn": "接我们",
+     "pos": "phr."
+    },
+    {
+     "en": "off we went",
+     "cn": "我们就出发了",
+     "pos": "phr."
+    },
+    {
+     "en": "knew lots about",
+     "cn": "对……了解很多",
+     "pos": "phr."
+    },
+    {
+     "en": "apart from",
+     "cn": "除了……之外",
+     "pos": "phr."
+    },
+    {
+     "en": "didn't matter",
+     "cn": "没关系",
+     "pos": "phr."
+    },
+    {
+     "en": "especially liked",
+     "cn": "特别喜欢",
+     "pos": "phr."
+    },
+    {
+     "en": "the fact that",
+     "cn": "……这一事实",
+     "pos": "phr."
+    },
+    {
+     "en": "very few people",
+     "cn": "很少的人",
+     "pos": "phr."
+    },
+    {
+     "en": "had time to answer",
+     "cn": "有时间回答",
+     "pos": "phr."
+    },
+    {
+     "en": "more than we'd expected",
+     "cn": "超出我们预期",
+     "pos": "phr."
+    },
+    {
+     "en": "one of the best",
+     "cn": "最好的之一",
+     "pos": "phr."
+    },
+    {
+     "en": "wildlife experience",
+     "cn": "野生动物体验",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

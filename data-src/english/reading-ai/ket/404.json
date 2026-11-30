@@ -1,0 +1,924 @@
+{
+ "schema": 1,
+ "exam": "ket",
+ "test_no": 404,
+ "parts": {
+  "1": {
+   "hash": "759df52bd9469055",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文由几条简短留言、通知和告示组成，话题涉及失物寻找、活动冲突、照片征集、图书馆通知和门票优惠，整体为 KET A2 难度，句子短、信息密集。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Maria 询问 Harry 是否拿错足球训练后的运动鞋，因为自己的鞋不见了。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Lizzie 告诉 Nadia，Liam 的派对和音乐会同一天，Liam 也无能为力，很遗憾。"
+     },
+     {
+      "label": "第3段",
+      "cn": "一则照片征集告示：3月17日前上传照片，4月25日公布获奖者，6人参赛。"
+     },
+     {
+      "label": "第4段",
+      "cn": "图书馆通知：全体馆员上午开会，还书放桌上，借书请稍后再来。"
+     },
+     {
+      "label": "第5段",
+      "cn": "Alice 告诉 Darren 自己拿了他的科学书，约2点在图书馆外见面归还。"
+     },
+     {
+      "label": "第6段",
+      "cn": "冒险公园门票20英镑，7天内再次入园可免费。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Are you sure you picked up the right trainers after football practice today?",
+      "type": "宾语从句/疑问句",
+      "analysis": "主句 Are you sure 后接省略 that 的宾语从句 you picked up the right trainers；after football practice today 为时间状语。",
+      "cn": "你确定今天足球训练后拿对运动鞋了吗？"
+     },
+     {
+      "en": "Liam's party's on the same day as the concert!",
+      "type": "比较结构",
+      "analysis": "主语 Liam's party，系动词 is（缩写为 's），表语 on the same day；as the concert 引出比较对象。",
+      "cn": "Liam 的派对和音乐会同一天！"
+     },
+     {
+      "en": "I've spoken to Liam but there's nothing that he can do.",
+      "type": "并列句+定语从句",
+      "analysis": "I've spoken to Liam 为现在完成时；but 连接 there's nothing；that he can do 为定语从句修饰 nothing。",
+      "cn": "我已经和 Liam 说过了，但他也无能为力。"
+     },
+     {
+      "en": "All library staff are in a meeting this morning.",
+      "type": "简单句",
+      "analysis": "主语 All library staff，系动词 are，表语 in a meeting；this morning 为时间状语。",
+      "cn": "今天上午全体图书馆员工在开会。"
+     },
+     {
+      "en": "Wait for me outside the library at 2 o'clock and I'll give it back.",
+      "type": "祈使句+并列句",
+      "analysis": "Wait for me 为祈使句；and 连接 I'll give it back；outside the library 和 at 2 o'clock 分别为地点、时间状语。",
+      "cn": "2点在图书馆外面等我，我会把它还给你。"
+     },
+     {
+      "en": "Visit again in the next 7 days and enter free!",
+      "type": "祈使句+并列句",
+      "analysis": "Visit again 为祈使句；in the next 7 days 为时间状语；and 连接 enter free。",
+      "cn": "7天内再次来访即可免费入园！"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "现在完成时",
+      "example": "I've spoken to Liam",
+      "explain": "have/has + 过去分词，表示已经完成的动作，常与 already、yet 等连用。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "Are you sure you picked up the right trainers",
+      "explain": "sure 后接从句说明确定的内容，从句用陈述语序。"
+     },
+     {
+      "point": "定语从句",
+      "example": "nothing that he can do",
+      "explain": "that 引导定语从句修饰 nothing，that 在从句中作宾语。"
+     },
+     {
+      "point": "祈使句",
+      "example": "Wait for me outside the library",
+      "explain": "以动词原形开头，表示请求、命令或建议，主语 you 通常省略。"
+     },
+     {
+      "point": "并列句",
+      "example": "Wait for me ... and I'll give it back",
+      "explain": "用 and 连接两个分句，前句常为祈使句，后句表示结果。"
+     },
+     {
+      "point": "时间状语",
+      "example": "in the next 7 days",
+      "explain": "介词 in 加时间段表示“在……之内”，常用于将来时。"
+     },
+     {
+      "point": "比较结构 the same ... as",
+      "example": "on the same day as the concert",
+      "explain": "the same + 名词 + as 表示“和……一样”，用于比较两者相同。"
+     },
+     {
+      "point": "缩写形式",
+      "example": "party's = party is",
+      "explain": "'s 可表示 is 的缩写，阅读时要根据上下文判断是 is 还是所有格。"
+     }
+    ],
+    "tips": [
+     "注意留言中的缩写：'s 可能是 is，也可能是所有格，如 Liam's party。",
+     "通知类文本要快速抓时间、地点、条件等关键信息，如 by March 17th、at 2 o'clock。",
+     "注意同义表达：enter free = 免费入园，give it back = 归还。",
+     "阅读时区分不同留言者，避免把不同人的信息混在一起。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "picked up",
+     "cn": "拿起；捡起；接人",
+     "pos": "phr."
+    },
+    {
+     "en": "football practice",
+     "cn": "足球训练",
+     "pos": "phr."
+    },
+    {
+     "en": "look exactly like",
+     "cn": "看起来和……一模一样",
+     "pos": "phr."
+    },
+    {
+     "en": "on the same day as",
+     "cn": "和……在同一天",
+     "pos": "phr."
+    },
+    {
+     "en": "spoken to",
+     "cn": "和……说过话",
+     "pos": "phr."
+    },
+    {
+     "en": "What a shame!",
+     "cn": "真遗憾！",
+     "pos": "phr."
+    },
+    {
+     "en": "Upload your photos",
+     "cn": "上传你的照片",
+     "pos": "phr."
+    },
+    {
+     "en": "Winners decided",
+     "cn": "获奖者被决定/评选出",
+     "pos": "phr."
+    },
+    {
+     "en": "library staff",
+     "cn": "图书馆员工",
+     "pos": "phr."
+    },
+    {
+     "en": "in a meeting",
+     "cn": "在开会",
+     "pos": "phr."
+    },
+    {
+     "en": "returning books",
+     "cn": "还书",
+     "pos": "phr."
+    },
+    {
+     "en": "leave them on the desk",
+     "cn": "把它们放在桌上",
+     "pos": "phr."
+    },
+    {
+     "en": "come back later",
+     "cn": "稍后再来",
+     "pos": "phr."
+    },
+    {
+     "en": "Wait for me",
+     "cn": "等我",
+     "pos": "phr."
+    },
+    {
+     "en": "outside the library",
+     "cn": "在图书馆外面",
+     "pos": "phr."
+    },
+    {
+     "en": "give it back",
+     "cn": "把它还回去",
+     "pos": "phr."
+    },
+    {
+     "en": "Adventure Park",
+     "cn": "冒险公园",
+     "pos": "phr."
+    },
+    {
+     "en": "Ticket price",
+     "cn": "票价",
+     "pos": "phr."
+    },
+    {
+     "en": "in the next 7 days",
+     "cn": "在接下来的7天内",
+     "pos": "phr."
+    },
+    {
+     "en": "enter free",
+     "cn": "免费进入",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "8028d099e4ee5b5e",
+   "kind": "完形填空",
+   "analysis": {
+    "overview": "本文介绍新西兰南岛一个极其清澈的深蓝色湖泊，说明其清澈原因、毛利文化意义及游览限制，语言以一般现在时为主，含少量被动语态和条件句，整体难度为 KET A2 偏上。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍湖泊位置、深蓝色及清澈到可看见湖底的特点。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说明湖泊的毛利语名称及其对毛利人的重要性，并列出禁止洗涤和游泳的规定。"
+     },
+     {
+      "label": "第3段",
+      "cn": "说明湖泊交通不便，只能步行两天或乘直升机飞越。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Scientists say that it has this beautiful colour because the lake water is very clear.",
+      "type": "宾语从句+原因状语从句",
+      "analysis": "主句 Scientists say，后接 that 引导的宾语从句；宾语从句中 it has this beautiful colour 为主谓宾，because 引导原因状语从句 the lake water is very clear（主系表）。",
+      "cn": "科学家说，它之所以有这种美丽的颜色，是因为湖水非常清澈。"
+     },
+     {
+      "en": "In places, the lake is 80 metres deep and it is possible to see all the way to the bottom.",
+      "type": "并列句+形式主语",
+      "analysis": "and 连接两个并列分句；第一分句为主系表（the lake is 80 metres deep）；第二分句 it 为形式主语，真正主语是 to see all the way to the bottom。",
+      "cn": "有些地方湖水深达80米，可以一直看到湖底。"
+     },
+     {
+      "en": "The lake is called Rotomairewhenua, which is the name given to it by the Maori people who have lived there for thousands of years.",
+      "type": "被动语态+非限制性定语从句+限制性定语从句+非谓语",
+      "analysis": "主句为被动 The lake is called Rotomairewhenua；which 引导非限制性定语从句，其中 given to it by the Maori people 为过去分词短语作后置定语；who 引导限制性定语从句修饰 the Maori people，用现在完成时。",
+      "cn": "这个湖叫罗托迈雷韦努阿，这是数千年来一直生活在那里的毛利人给它起的名字。"
+     },
+     {
+      "en": "For this reason you can't wash anything in the lake and visitors are not allowed to swim there.",
+      "type": "并列句+被动语态",
+      "analysis": "and 连接两个并列分句；第一分句为情态动词否定 can't wash；第二分句为被动语态 are not allowed to swim，be allowed to do 表示“被允许做”。",
+      "cn": "因此，你不能在湖里洗任何东西，游客也不允许在那里游泳。"
+     },
+     {
+      "en": "There are no roads to it, and if you decide to walk there, it will take you two days.",
+      "type": "并列句+条件状语从句+形式主语",
+      "analysis": "and 连接两个分句；第二分句含 if 引导的条件状语从句，主句 it will take you two days 中 it 为形式主语，真正主语是 to walk there（隐含），take 表示“花费（时间）”。",
+      "cn": "没有通往那里的路，如果你决定步行去，需要两天时间。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时",
+      "example": "Scientists say that it has this beautiful colour because the lake water is very clear.",
+      "explain": "描述客观事实、普遍情况用一般现在时；主语第三人称单数时动词加 -s。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "Scientists say that it has this beautiful colour...",
+      "explain": "say 后可用 that 引导宾语从句，that 在口语中常省略，从句用陈述语序。"
+     },
+     {
+      "point": "原因状语从句",
+      "example": "...because the lake water is very clear.",
+      "explain": "because 引导原因状语从句，回答 why 的问题，后面接完整句子。"
+     },
+     {
+      "point": "被动语态",
+      "example": "The lake is called Rotomairewhenua. / visitors are not allowed to swim there.",
+      "explain": "be + 过去分词表示被动；is called 意为“被称为”，are not allowed to do 意为“不被允许做”。"
+     },
+     {
+      "point": "定语从句",
+      "example": "...which is the name given to it by the Maori people who have lived there for thousands of years.",
+      "explain": "which 引导非限制性定语从句补充说明；who 引导定语从句修饰人，从句谓语用 have lived 与 for thousands of years 搭配。"
+     },
+     {
+      "point": "过去分词作后置定语",
+      "example": "the name given to it by the Maori people",
+      "explain": "given to it by... 是过去分词短语，放在名词 name 后作定语，相当于 which was given to it。"
+     },
+     {
+      "point": "形式主语 it",
+      "example": "it is possible to see all the way to the bottom. / it will take you two days.",
+      "explain": "it 作形式主语，真正主语是不定式短语；常见句型 it is possible to do 和 it takes sb some time to do。"
+     },
+     {
+      "point": "条件状语从句",
+      "example": "if you decide to walk there, it will take you two days.",
+      "explain": "if 引导条件状语从句，主句常用 will 表示将来结果；遵循“主将从现”原则。"
+     }
+    ],
+    "tips": [
+     "注意被动语态 be called、are not allowed to 的理解，完形填空常考 be 动词和过去分词搭配。",
+     "for this reason 表示“因此”，后面常接结果，注意与 because 的因果方向区别。",
+     "it is possible to do 和 it takes sb time to do 中的 it 是形式主语，不要误认为指代前文某个名词。",
+     "阅读时注意 no roads、can't wash、not allowed to swim 等否定信息，这些是判断细节题的关键。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "South Island",
+     "cn": "南岛",
+     "pos": "n."
+    },
+    {
+     "en": "dark blue",
+     "cn": "深蓝色",
+     "pos": "adj."
+    },
+    {
+     "en": "in fact",
+     "cn": "事实上",
+     "pos": "phr."
+    },
+    {
+     "en": "all the way",
+     "cn": "一路；一直",
+     "pos": "phr."
+    },
+    {
+     "en": "thousands of years",
+     "cn": "数千年",
+     "pos": "phr."
+    },
+    {
+     "en": "for this reason",
+     "cn": "因此；由于这个原因",
+     "pos": "phr."
+    },
+    {
+     "en": "get to",
+     "cn": "到达",
+     "pos": "phr."
+    },
+    {
+     "en": "decide to",
+     "cn": "决定做",
+     "pos": "phr."
+    },
+    {
+     "en": "take you two days",
+     "cn": "花费你两天时间",
+     "pos": "phr."
+    },
+    {
+     "en": "fly over",
+     "cn": "飞越",
+     "pos": "phr."
+    },
+    {
+     "en": "in the world",
+     "cn": "在世界上",
+     "pos": "phr."
+    },
+    {
+     "en": "in places",
+     "cn": "在某些地方",
+     "pos": "phr."
+    },
+    {
+     "en": "the Maori people",
+     "cn": "毛利人",
+     "pos": "n."
+    },
+    {
+     "en": "wash anything",
+     "cn": "洗任何东西",
+     "pos": "phr."
+    },
+    {
+     "en": "walk there",
+     "cn": "步行去那里",
+     "pos": "phr."
+    },
+    {
+     "en": "in a helicopter",
+     "cn": "乘直升机",
+     "pos": "phr."
+    },
+    {
+     "en": "the clearest lake",
+     "cn": "最清澈的湖",
+     "pos": "n."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "d2f10a0abcc97582",
+   "kind": "匹配",
+   "analysis": {
+    "overview": "三个青少年分别讲述在农场长大的感受：有美景与乐趣，也有机器维修、没有假期等辛苦。语言为A2日常叙述，含原因/时间状语从句、动名词作主语和宾语从句，整体难度适中。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "标题与引言：三位青少年谈论在农场长大的生活。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Harry：喜欢农场美景，但承认生活不完美，机器要修、动物每天要人照顾，因此夏天不能出国；不过从不无聊，并期待将来接手农场。"
+     },
+     {
+      "label": "第3段",
+      "cn": "Aaron：认为务农辛苦、多数工作无聊、不能常旅行；但他喜欢早起喂鸡的安静时刻，回忆小时候怕牛，现在觉得可笑。"
+     },
+     {
+      "label": "第4段",
+      "cn": "Sonny：父母是农民，早出晚归很累，他尽量帮忙；擅长帮爸爸修机器，想当机械师，但仍愿住在乡下因为喜欢动物。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "There are always machines to repair, and farmers never get time off because the animals need them every day.",
+      "type": "并列句+原因状语从句+不定式作定语",
+      "analysis": "There are always machines to repair 为 there be 句型，to repair 作后置定语修饰 machines；and 连接第二个分句 farmers never get time off；because 引导原因状语从句，说明不能休假的原因。",
+      "cn": "总有机器要修，而且农民从没有休息时间，因为动物每天都需要他们。"
+     },
+     {
+      "en": "That's the reason my family and I can't visit other countries in the summer.",
+      "type": "表语从句/定语从句省略关系词",
+      "analysis": "That's the reason 为主句；my family and I can't visit... 可理解为省略 why/that 的定语从句或同位语从句，说明 the reason 的内容；in the summer 为时间状语。",
+      "cn": "这就是我和家人夏天不能去其他国家的原因。"
+     },
+     {
+      "en": "One thing I'm good at is helping Dad when the farm machines break - it's a great feeling to get them working again.",
+      "type": "定语从句+动名词作表语+时间状语从句+不定式作主语",
+      "analysis": "One thing 为主语，I'm good at 为省略 that 的定语从句修饰 One thing；is helping Dad 中 helping 为动名词作表语；when 引导时间状语从句；破折号后 it 为形式主语，to get them working again 为真正主语，get sth doing 表示使某物运转起来。",
+      "cn": "我擅长的一件事是农场机器坏时帮爸爸——让它们重新运转起来感觉很好。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "because 引导原因状语从句",
+      "example": "farmers never get time off because the animals need them every day",
+      "explain": "because 后面接完整句子，说明主句动作的原因；KET 阅读中常用来找“为什么”。"
+     },
+     {
+      "point": "动名词作主语/表语",
+      "example": "Being a farmer is a hard life. / One thing I'm good at is helping Dad",
+      "explain": "动词 ing 形式可像名词一样作主语或表语，表示“做某事”；注意主语为动名词时谓语用单数。"
+     },
+     {
+      "point": "when 引导时间状语从句",
+      "example": "I always ran away when they came near me.",
+      "explain": "when 表示“当……时候”，从句用一般过去时，主句也用过去时，描述过去习惯性动作。"
+     },
+     {
+      "point": "不定式作后置定语/主语",
+      "example": "machines to repair / it's a great feeling to get them working again",
+      "explain": "to do 可放在名词后说明要做的动作（machines to repair=要修的机器）；也可作真正主语，it 作形式主语。"
+     }
+    ],
+    "tips": [
+     "匹配题先抓每个人名下的关键词态度：Harry 喜欢但承认不完美；Aaron 觉得辛苦无聊但喜欢早起；Sonny 帮父母、想当机械师、爱乡下。",
+     "注意否定与转折：not a perfect life、never get time off、However 等后面常是题目考点。",
+     "时间与频率表达要敏感：every day、in the summer、when I was little、from early morning until late at night。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "grow up",
+     "cn": "长大",
+     "pos": "phr."
+    },
+    {
+     "en": "for miles",
+     "cn": "绵延数英里；很远",
+     "pos": "phr."
+    },
+    {
+     "en": "of course",
+     "cn": "当然",
+     "pos": "phr."
+    },
+    {
+     "en": "get time off",
+     "cn": "得到休假/休息时间",
+     "pos": "phr."
+    },
+    {
+     "en": "every day",
+     "cn": "每天",
+     "pos": "phr."
+    },
+    {
+     "en": "in the summer",
+     "cn": "在夏天",
+     "pos": "phr."
+    },
+    {
+     "en": "so many",
+     "cn": "如此多",
+     "pos": "phr."
+    },
+    {
+     "en": "travel much",
+     "cn": "经常旅行",
+     "pos": "phr."
+    },
+    {
+     "en": "get them working",
+     "cn": "使它们运转起来",
+     "pos": "phr."
+    },
+    {
+     "en": "in fact",
+     "cn": "事实上",
+     "pos": "phr."
+    },
+    {
+     "en": "leave school",
+     "cn": "毕业；离开学校",
+     "pos": "phr."
+    },
+    {
+     "en": "early morning",
+     "cn": "清晨",
+     "pos": "phr."
+    },
+    {
+     "en": "late at night",
+     "cn": "深夜",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "79db0bd876bd7408",
+   "kind": "长篇阅读",
+   "analysis": {
+    "overview": "本文是一篇关于巴厘岛青少年姐妹发起环保行动的记叙文，语言难度适合KET（A2）水平，以一般过去时和一般现在时为主，含少量定语从句和宾语从句。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍Melati和Isabel姐妹住在巴厘岛，指出海滩因海水带来垃圾而不够干净。"
+     },
+     {
+      "label": "第2段",
+      "cn": "讲述几年前老师告诉她们有人帮助改善巴厘岛，她们决定清理当地海滩。"
+     },
+     {
+      "label": "第3段",
+      "cn": "说明塑料袋是最大问题之一，她们了解别国做法后成立了“Bye Bye Plastic Bags”组织。"
+     },
+     {
+      "label": "第4段",
+      "cn": "介绍组织从清理海滩的小组开始，经记者报道后被更多人知道，现在巴厘岛已禁止塑料袋。"
+     },
+     {
+      "label": "第5段",
+      "cn": "说明其他国家的人效仿成立小组，姐妹俩希望分享经验帮助更多年轻人。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Bali is very popular with tourists, who go there for its beautiful beaches.",
+      "type": "非限制性定语从句",
+      "analysis": "主句为主系表结构 Bali is very popular with tourists；who 引导非限制性定语从句，修饰 tourists，从句中 go there for its beautiful beaches 为主谓状语结构。",
+      "cn": "巴厘岛非常受游客欢迎，他们去那里是为了美丽的海滩。"
+     },
+     {
+      "en": "Unfortunately, as Melati and Isabel know, the beaches aren't always as clean as everyone would like.",
+      "type": "状语从句+比较结构",
+      "analysis": "as Melati and Isabel know 为方式状语从句插入语；主句 the beaches aren't always as clean as everyone would like 含 as...as 比较结构，everyone would like 为省略了的比较从句。",
+      "cn": "不幸的是，正如Melati和Isabel所知，海滩并不总是像大家希望的那么干净。"
+     },
+     {
+      "en": "This is because the sea brings in rubbish, just as it does in many countries.",
+      "type": "表语从句+方式状语从句",
+      "analysis": "主句 This is because... 中 because 引导表语从句；从句 the sea brings in rubbish 为主谓宾结构；just as it does in many countries 为方式状语从句，does 替代 brings in rubbish。",
+      "cn": "这是因为海水带来了垃圾，正如许多国家的情况一样。"
+     },
+     {
+      "en": "A few years ago, Melati and Isabel's school teacher told them about people who helped make Bali, and as they loved going to their local beach with their parents, they agreed that trying to clean it up was a good idea.",
+      "type": "并列句+定语从句+原因状语从句+宾语从句",
+      "analysis": "全句由 and 连接两个并列分句。第一分句主语为 teacher，谓语 told，宾语 them，about people 为介词短语，who helped make Bali 为定语从句修饰 people。第二分句含 as 引导的原因状语从句 as they loved going...，主句 they agreed that... 中 that 引导宾语从句，从句主语为动名词短语 trying to clean it up，谓语 was，表语 a good idea。",
+      "cn": "几年前，Melati和Isabel的学校老师告诉她们有人帮助建设巴厘岛，而因为她们喜欢和父母一起去当地海滩，她们一致认为尝试清理海滩是个好主意。"
+     },
+     {
+      "en": "Melati and Isabel learnt that some countries don't allow companies to make or sell plastic bags anymore.",
+      "type": "宾语从句+不定式作宾补",
+      "analysis": "主句主语 Melati and Isabel，谓语 learnt，that 引导宾语从句；从句中 some countries 为主语，don't allow 为谓语，companies 为宾语，to make or sell plastic bags 为不定式作宾语补足语。",
+      "cn": "Melati和Isabel了解到一些国家不再允许公司制造或销售塑料袋。"
+     },
+     {
+      "en": "Now, the sisters want to help those people by telling them everything they have learnt.",
+      "type": "不定式作宾语+介词短语作方式状语+省略关系词的定语从句",
+      "analysis": "主句 the sisters want to help those people，want 后接不定式 to help 作宾语；by telling them everything 为方式状语；everything they have learnt 中省略了关系代词 that，为定语从句修饰 everything。",
+      "cn": "现在，姐妹俩想通过告诉那些人她们学到的一切来帮助他们。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "A few years ago, Melati and Isabel's school teacher told them about people...",
+      "explain": "表示过去某个时间发生的动作，常与 a few years ago 等时间状语连用。考生要注意动词过去式形式。"
+     },
+     {
+      "point": "一般现在时",
+      "example": "Bali is very popular with tourists.",
+      "explain": "表示客观事实或当前状态。介绍地点、普遍情况时常用一般现在时。"
+     },
+     {
+      "point": "非限制性定语从句（who）",
+      "example": "Bali is very popular with tourists, who go there for its beautiful beaches.",
+      "explain": "who 指人，在从句中作主语；逗号隔开表示补充说明，不影响主句意思。"
+     },
+     {
+      "point": "as...as 比较结构",
+      "example": "the beaches aren't always as clean as everyone would like",
+      "explain": "as + 形容词原级 + as 表示“和……一样”，否定形式 not as...as 表示“不如……”。"
+     },
+     {
+      "point": "because 引导表语从句",
+      "example": "This is because the sea brings in rubbish.",
+      "explain": "This is because... 意为“这是因为……”，because 后接完整句子说明原因。"
+     },
+     {
+      "point": "allow sb to do sth",
+      "example": "some countries don't allow companies to make or sell plastic bags",
+      "explain": "allow 后接宾语和不定式作宾补，表示“允许某人做某事”；否定用 don't/doesn't allow。"
+     },
+     {
+      "point": "动名词作主语",
+      "example": "trying to clean it up was a good idea",
+      "explain": "动名词短语 trying to clean it up 作主语，谓语用单数 was。考生要注意动名词的构成。"
+     },
+     {
+      "point": "省略关系词的定语从句",
+      "example": "everything they have learnt",
+      "explain": "先行词为 everything 时，关系代词 that 常省略；they have learnt 为定语从句修饰 everything。"
+     }
+    ],
+    "tips": [
+     "注意文中专有名词：Bali（巴厘岛）、Indonesian（印度尼西亚的）、Melati and Isabel（人名），阅读时不必逐字翻译。",
+     "关注时间线：a few years ago 讲过去，Now 讲现在，有助于理解文章发展顺序。",
+     "遇到 who、that、because、as 等连接词时，先找主句，再看从句，避免句子结构混乱。",
+     "短语题要逐字匹配原文，注意原文中“sabel”“lsabel”等拼写与常见拼写不同，但短语提取以原文为准。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "clean up",
+     "cn": "清理；打扫",
+     "pos": "phr."
+    },
+    {
+     "en": "local beaches",
+     "cn": "当地海滩",
+     "pos": "phr."
+    },
+    {
+     "en": "the Indonesian island of Bali",
+     "cn": "印度尼西亚的巴厘岛",
+     "pos": "phr."
+    },
+    {
+     "en": "go there for",
+     "cn": "去那里为了……",
+     "pos": "phr."
+    },
+    {
+     "en": "as clean as",
+     "cn": "和……一样干净",
+     "pos": "phr."
+    },
+    {
+     "en": "a few years ago",
+     "cn": "几年前",
+     "pos": "phr."
+    },
+    {
+     "en": "a good idea",
+     "cn": "一个好主意",
+     "pos": "phr."
+    },
+    {
+     "en": "one of the biggest problems",
+     "cn": "最大的问题之一",
+     "pos": "phr."
+    },
+    {
+     "en": "plastic bags",
+     "cn": "塑料袋",
+     "pos": "phr."
+    },
+    {
+     "en": "make the world a cleaner place",
+     "cn": "让世界变得更干净",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "4a00d9b87dfe2bd2",
+   "kind": "开放式完形",
+   "analysis": {
+    "overview": "这是一封朋友间的非正式电子邮件，询问对方下周学校假期是否有空一起去新时装博物馆，帮助完成美术作业。语言为A2日常交际难度，含一般现在时、现在完成时、条件状语从句和宾语从句。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "称呼与问候：询问Elena下周学校假期哪天有空。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说明原因：美术作业没完成，妈妈提议带去新时装博物馆找灵感。"
+     },
+     {
+      "label": "第3段",
+      "cn": "发出邀请并提议接送，说明自己周三、周四、周五有空，反问对方。"
+     },
+     {
+      "label": "第4段",
+      "cn": "署名Lilia。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Are you free any day during the school holiday next week?",
+      "type": "一般疑问句（省略主语）",
+      "analysis": "主语you + 系动词are + 表语free + 时间状语any day during the school holiday next week；any day表示“任意一天”。",
+      "cn": "下周学校假期你哪天有空吗？"
+     },
+     {
+      "en": "I haven't finished the school art project, so my mum has offered to take me to the new fashion museum.",
+      "type": "并列句+现在完成时+不定式",
+      "analysis": "第一分句主语I + 现在完成时haven't finished + 宾语the school art project；so连接第二分句，主语my mum + 现在完成时has offered + 不定式to take me to the new fashion museum作宾语。",
+      "cn": "我还没完成学校的美术作业，所以我妈妈提出带我去那家新时装博物馆。"
+     },
+     {
+      "en": "She says it'll help me with ideas.",
+      "type": "宾语从句",
+      "analysis": "主句She says + 省略that的宾语从句it'll help me with ideas；从句主语it指博物馆，will help为一般将来时，help sb with sth结构。",
+      "cn": "她说那会帮我找到灵感。"
+     },
+     {
+      "en": "Do you want to come?",
+      "type": "一般疑问句+不定式",
+      "analysis": "助动词Do + 主语you + 实义动词want + 不定式to come作宾语。",
+      "cn": "你想来吗？"
+     },
+     {
+      "en": "We can pick you up, if you like.",
+      "type": "条件状语从句",
+      "analysis": "主句We can pick you up（情态动词can + 动词短语pick up，代词you放中间）；if you like为条件状语从句，省略了it。",
+      "cn": "如果你愿意，我们可以来接你。"
+     },
+     {
+      "en": "I'm free on Wednesday, Thursday and Friday.",
+      "type": "简单句",
+      "analysis": "主语I + 系动词am + 表语free + 时间状语on Wednesday, Thursday and Friday；具体某天前用介词on。",
+      "cn": "我周三、周四和周五有空。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时表状态",
+      "example": "Are you free any day during the school holiday next week?",
+      "explain": "询问目前的安排或状态，be动词提前构成一般疑问句。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "I haven't finished the school art project",
+      "explain": "have/has + 过去分词，表示到现在为止还没完成的动作，常与yet等连用。"
+     },
+     {
+      "point": "现在完成时（offer to do）",
+      "example": "my mum has offered to take me to the new fashion museum",
+      "explain": "offer to do sth表示“主动提出做某事”，此处用现在完成时说明妈妈已经提出这个建议。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "She says it'll help me with ideas.",
+      "explain": "say后接that从句，口语中that常省略；从句用陈述语序。"
+     },
+     {
+      "point": "条件状语从句",
+      "example": "We can pick you up, if you like.",
+      "explain": "if引导条件从句，表示“如果……的话”；主句用情态动词can。"
+     },
+     {
+      "point": "动词短语代词位置",
+      "example": "pick you up",
+      "explain": "pick up为“动词+副词”短语，宾语是代词时须放在中间：pick you up，不能说pick up you。"
+     },
+     {
+      "point": "介词on用于具体某天",
+      "example": "on Wednesday, Thursday and Friday",
+      "explain": "具体星期几、某一天前用介词on；in用于月份、季节、年份。"
+     },
+     {
+      "point": "不定式作宾语",
+      "example": "Do you want to come?",
+      "explain": "want to do sth表示“想要做某事”，to come作want的宾语。"
+     }
+    ],
+    "tips": [
+     "注意邮件类文本的称呼和署名，正文从Elena,之后开始，第(0)题是挖空处，不是正文内容。",
+     "any day表示“任何一天”，不要理解成“每一天”。",
+     "pick you up中代词位置是KET常考点，代词必须放中间。",
+     "on Wednesday等具体日期前用on，不要误用in或at。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "any day",
+     "cn": "任何一天",
+     "pos": "phr."
+    },
+    {
+     "en": "during the school holiday",
+     "cn": "在学校假期期间",
+     "pos": "phr."
+    },
+    {
+     "en": "next week",
+     "cn": "下周",
+     "pos": "phr."
+    },
+    {
+     "en": "the school art project",
+     "cn": "学校美术作业",
+     "pos": "phr."
+    },
+    {
+     "en": "take me to",
+     "cn": "带我去……",
+     "pos": "phr."
+    },
+    {
+     "en": "the new fashion museum",
+     "cn": "新时装博物馆",
+     "pos": "phr."
+    },
+    {
+     "en": "help me with ideas",
+     "cn": "帮我找到灵感/想法",
+     "pos": "phr."
+    },
+    {
+     "en": "Do you want to come",
+     "cn": "你想来吗",
+     "pos": "phr."
+    },
+    {
+     "en": "pick you up",
+     "cn": "接你",
+     "pos": "phr."
+    },
+    {
+     "en": "if you like",
+     "cn": "如果你愿意",
+     "pos": "phr."
+    },
+    {
+     "en": "What about you",
+     "cn": "你呢",
+     "pos": "phr."
+    },
+    {
+     "en": "on Wednesday",
+     "cn": "在周三",
+     "pos": "phr."
+    },
+    {
+     "en": "Thursday and Friday",
+     "cn": "周四和周五",
+     "pos": "phr."
+    },
+    {
+     "en": "haven't finished",
+     "cn": "还没完成",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

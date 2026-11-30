@@ -1,0 +1,1154 @@
+{
+ "schema": 1,
+ "exam": "pet",
+ "test_no": 303,
+ "parts": {
+  "1": {
+   "hash": "2e46c563339a5125",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文由四则校园短通知/留言组成，涉及地理项目、艺术展规定、读书竞赛和网球训练，语言为B1日常校园交际，句子短但含被动语态、不定式和从句等考点。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Jen留言给Tom，约明天见面定地理项目题目，并提到Green先生要求本周交题目。"
+     },
+     {
+      "label": "第2段",
+      "cn": "艺术展告示：大包和背包需寄存并取票，馆内禁止使用摄影设备。"
+     },
+     {
+      "label": "第3段",
+      "cn": "读书竞赛通知：周五下午1:30在图书馆，每队最多四人，周三前邮件报名，题目出自阅读书单，前三名有奖。"
+     },
+     {
+      "label": "第4段",
+      "cn": "课后免费作业辅导告示：图书馆放学后开放，各科老师可提供帮助。"
+     },
+     {
+      "label": "第5段",
+      "cn": "Ken留言询问对方位置，网球训练已开始，问是否找到球拍，并转达教练想知道谁可参加周四下午4点比赛。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Can you still meet tomorrow to decide on our geography project title?",
+      "type": "一般疑问句+不定式作目的状语",
+      "analysis": "情态动词can引导一般疑问句；still为副词；meet后接tomorrow作时间状语；to decide on...为不定式短语作目的状语，decide on意为“决定”。",
+      "cn": "你明天还能见面来决定我们地理项目的题目吗？"
+     },
+     {
+      "en": "Mr Green wants us to send him a title this week.",
+      "type": "主谓宾+宾补（不定式）",
+      "analysis": "主语Mr Green；谓语wants；宾语us；to send him a title作宾语补足语；this week为时间状语。",
+      "cn": "Green先生希望我们本周给他发一个题目。"
+     },
+     {
+      "en": "Please leave large bags and backpacks at the baggage desk and collect a bag ticket.",
+      "type": "祈使句+并列谓语",
+      "analysis": "Please引导祈使句；leave和collect为并列谓语动词；at the baggage desk为地点状语。",
+      "cn": "请将大包和背包留在行李处，并领取一张行李票。"
+     },
+     {
+      "en": "No photographic equipment may be used inside the art exhibition.",
+      "type": "被动语态（情态动词+被动）",
+      "analysis": "主语No photographic equipment；may be used为“情态动词+be+过去分词”的被动结构；inside the art exhibition为地点状语。",
+      "cn": "艺术展内不得使用任何摄影设备。"
+     },
+     {
+      "en": "Teachers available to help with any subject.",
+      "type": "省略句（形容词短语作后置定语）",
+      "analysis": "完整句可理解为Teachers are available to help with any subject；available to help...为形容词短语作后置定语，help with意为“帮助处理”。",
+      "cn": "有老师可帮助任何科目。"
+     },
+     {
+      "en": "The coach wants to know who can play for the 4 p.m. match this Thursday.",
+      "type": "宾语从句",
+      "analysis": "主句主语The coach；谓语wants；to know为不定式作宾语；who can play...为宾语从句，作know的宾语；for the 4 p.m. match和this Thursday为状语。",
+      "cn": "教练想知道谁能在本周四下午4点的比赛中上场。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "情态动词can表能力/可能性",
+      "example": "Can you still meet tomorrow...",
+      "explain": "can用于疑问句询问“能否”，后接动词原形；still表示“仍然”。"
+     },
+     {
+      "point": "不定式作目的状语",
+      "example": "to decide on our geography project title",
+      "explain": "to do常表示目的，可译为“为了做……”。"
+     },
+     {
+      "point": "want sb to do sth",
+      "example": "Mr Green wants us to send him a title",
+      "explain": "want后接“人+to do”，表示“想要某人做某事”，是PET高频结构。"
+     },
+     {
+      "point": "祈使句",
+      "example": "Please leave large bags and backpacks...",
+      "explain": "Please+动词原形构成祈使句，表示请求或指示。"
+     },
+     {
+      "point": "情态动词+被动语态",
+      "example": "No photographic equipment may be used",
+      "explain": "may be used=“可以被使用”；否定主语No...表示“禁止/不得”。"
+     },
+     {
+      "point": "形容词短语作后置定语",
+      "example": "Teachers available to help with any subject",
+      "explain": "available to help...放在名词后修饰Teachers，完整句省略了are。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "who can play for the 4 p.m. match",
+      "explain": "who引导从句作know的宾语，从句用陈述语序。"
+     },
+     {
+      "point": "介词by表截止时间",
+      "example": "by Wednesday",
+      "explain": "by+时间表示“不迟于……”，常与完成时或截止动作连用。"
+     }
+    ],
+    "tips": [
+     "通知类文本先看标题和首句，快速判断是留言、告示还是活动通知。",
+     "注意被动语态和否定主语（No...）表达禁止，如No photographic equipment may be used。",
+     "by Wednesday表示“周三前”，不要误解为“周三当天”。",
+     "留言中常省略主语或be动词，如Teachers available...，阅读时要补全理解。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "decide on",
+     "cn": "决定；选定",
+     "pos": "phr."
+    },
+    {
+     "en": "geography project title",
+     "cn": "地理项目题目",
+     "pos": "phr."
+    },
+    {
+     "en": "send him a title",
+     "cn": "给他发一个题目",
+     "pos": "phr."
+    },
+    {
+     "en": "art exhibition",
+     "cn": "艺术展",
+     "pos": "phr."
+    },
+    {
+     "en": "baggage desk",
+     "cn": "行李处",
+     "pos": "phr."
+    },
+    {
+     "en": "collect a bag ticket",
+     "cn": "领取行李票",
+     "pos": "phr."
+    },
+    {
+     "en": "book quiz",
+     "cn": "读书竞赛",
+     "pos": "phr."
+    },
+    {
+     "en": "per team",
+     "cn": "每队",
+     "pos": "phr."
+    },
+    {
+     "en": "email names to",
+     "cn": "把名字邮件发给……",
+     "pos": "phr."
+    },
+    {
+     "en": "reading list",
+     "cn": "阅读书单",
+     "pos": "phr."
+    },
+    {
+     "en": "prizes for the top three teams",
+     "cn": "前三名队伍的奖品",
+     "pos": "phr."
+    },
+    {
+     "en": "having problems with",
+     "cn": "在……方面有困难",
+     "pos": "phr."
+    },
+    {
+     "en": "homework sessions",
+     "cn": "作业辅导时段",
+     "pos": "phr."
+    },
+    {
+     "en": "after school",
+     "cn": "放学后",
+     "pos": "phr."
+    },
+    {
+     "en": "help with any subject",
+     "cn": "帮助任何科目",
+     "pos": "phr."
+    },
+    {
+     "en": "tennis practice",
+     "cn": "网球训练",
+     "pos": "phr."
+    },
+    {
+     "en": "this Thursday",
+     "cn": "本周四",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "81536b34d7784ad9",
+   "kind": "信息匹配",
+   "analysis": {
+    "overview": "本文介绍六个天气网站的不同功能，属于PET阅读Part信息匹配类文本，语言难度B1，以一般现在时为主，含较多定语从句、非谓语动词和并列结构。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Met Bureau网站：提供天气信息、专业摄影师天空照片。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Weather Watch网站：介绍极端天气成因、受影响国家及壮观图片。"
+     },
+     {
+      "label": "第3段",
+      "cn": "Weather Eye网站：介绍计算机和卫星监测天气、建立个人气象站。"
+     },
+     {
+      "label": "第4段",
+      "cn": "Met Monitor网站：现代气象中心、极端天气视频、上传信息。"
+     },
+     {
+      "label": "第5段",
+      "cn": "Elemental网站：本地天气变化、图表、气象俱乐部。"
+     },
+     {
+      "label": "第6段",
+      "cn": "Sundial网站：极端天气原因与应对建议、气象站俱乐部。"
+     },
+     {
+      "label": "第7段",
+      "cn": "Meteo网站：云的类型与天气预测、专家建议。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Get clear, helpful tips on how to record daily information about the weather, such as wind direction, amounts of rain and sea temperature.",
+      "type": "祈使句+宾语从句+such as列举",
+      "analysis": "Get为祈使句谓语；on how to record...为介词+疑问词+不定式结构作tips的后置定语；such as引出并列名词短语。",
+      "cn": "获取关于如何记录每日天气信息的清晰实用建议，如风向、降雨量和海水温度。"
+     },
+     {
+      "en": "And on this website, you'll also find the work of some professional photographers who have taken beautiful photos of the sky, such as at sunrise and sunset.",
+      "type": "定语从句",
+      "analysis": "主句为you'll find the work；who引导定语从句修饰photographers，从句用现在完成时；such as举例。",
+      "cn": "在这个网站上，你还能找到一些专业摄影师的作品，他们拍摄了美丽的天空照片，如日出和日落。"
+     },
+     {
+      "en": "There's information here about why these take place, and which countries are most likely to experience them.",
+      "type": "宾语从句并列",
+      "analysis": "There be句型；about后接why和which引导的两个并列宾语从句；be likely to do表示可能性。",
+      "cn": "这里有关于这些现象为何发生以及哪些国家最可能经历它们的信息。"
+     },
+     {
+      "en": "This website tells you the ways computers and space satellites watch weather conditions around the world and produce forecasts.",
+      "type": "定语从句（省略关系词）",
+      "analysis": "主句tells you the ways；computers and space satellites watch...and produce...为省略that/in which的定语从句修饰ways；watch与produce并列。",
+      "cn": "这个网站告诉你计算机和太空卫星监测全球天气状况并生成预报的方式。"
+     },
+     {
+      "en": "Professionals give advice about setting up your own weather station and keeping daily records of wind speed, clouds, high and low temperatures and rainfall in your area, to see if trends are changing.",
+      "type": "动名词短语+目的状语+宾语从句",
+      "analysis": "about后接setting up和keeping两个并列动名词短语；to see if...为目的状语，if引导宾语从句。",
+      "cn": "专业人士提供关于建立自己的气象站并每日记录当地风速、云量、高低温和降雨量的建议，以观察趋势是否在变化。"
+     },
+     {
+      "en": "Weather conditions like storms, and also heatwaves, which bring very high summer temperatures, are happening more frequently.",
+      "type": "非限制性定语从句",
+      "analysis": "主句主语为Weather conditions；which引导非限制性定语从句修饰storms和heatwaves；are happening为现在进行时表趋势。",
+      "cn": "像风暴以及带来夏季高温的热浪等天气状况正越来越频繁地发生。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时",
+      "example": "This website has clear maps and detailed drawings.",
+      "explain": "介绍网站功能时用一般现在时，表示客观事实和常态。"
+     },
+     {
+      "point": "定语从句",
+      "example": "photographers who have taken beautiful photos",
+      "explain": "who指人，在从句中作主语；从句时态可根据需要变化。"
+     },
+     {
+      "point": "省略关系词的定语从句",
+      "example": "the ways computers and space satellites watch weather conditions",
+      "explain": "way后常省略that/in which，考生需识别其后为定语从句。"
+     },
+     {
+      "point": "动名词作介词宾语",
+      "example": "advice about setting up your own weather station and keeping daily records",
+      "explain": "介词about后接动名词，注意并列动名词形式一致。"
+     },
+     {
+      "point": "不定式作目的状语",
+      "example": "to see if trends are changing",
+      "explain": "to do可表示目的，if引导宾语从句表示“是否”。"
+     },
+     {
+      "point": "be likely to do",
+      "example": "which countries are most likely to experience them",
+      "explain": "表示“可能做某事”，likely后接不定式。"
+     },
+     {
+      "point": "非限制性定语从句",
+      "example": "heatwaves, which bring very high summer temperatures",
+      "explain": "which指代前面名词，用逗号隔开，补充说明。"
+     },
+     {
+      "point": "祈使句",
+      "example": "Get clear, helpful tips...",
+      "explain": "以动词原形开头，表示建议或指令，常见于广告通知。"
+     }
+    ],
+    "tips": [
+     "注意每个网站名称后的功能关键词，如tips、maps、clubs、forecasts，便于信息匹配。",
+     "识别such as、like后的举例内容，常是题目定位依据。",
+     "定语从句中先找先行词，再判断关系词指代，避免断句错误。",
+     "注意并列结构（and/or）前后词性一致，帮助理解长句。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "clear, helpful tips",
+     "cn": "清晰实用的建议",
+     "pos": "phr."
+    },
+    {
+     "en": "daily information",
+     "cn": "每日信息",
+     "pos": "phr."
+    },
+    {
+     "en": "wind direction",
+     "cn": "风向",
+     "pos": "phr."
+    },
+    {
+     "en": "amounts of rain",
+     "cn": "降雨量",
+     "pos": "phr."
+    },
+    {
+     "en": "complex technology",
+     "cn": "复杂技术",
+     "pos": "phr."
+    },
+    {
+     "en": "space satellites",
+     "cn": "太空卫星",
+     "pos": "phr."
+    },
+    {
+     "en": "produce forecasts",
+     "cn": "生成预报",
+     "pos": "phr."
+    },
+    {
+     "en": "weather centre",
+     "cn": "气象中心",
+     "pos": "phr."
+    },
+    {
+     "en": "warn us about",
+     "cn": "警告我们关于",
+     "pos": "phr."
+    },
+    {
+     "en": "share with",
+     "cn": "与……分享",
+     "pos": "phr."
+    },
+    {
+     "en": "local weather",
+     "cn": "当地天气",
+     "pos": "phr."
+    },
+    {
+     "en": "weather conditions",
+     "cn": "天气状况",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "678b3bd2d72f0714",
+   "kind": "长文理解",
+   "analysis": {
+    "overview": "这是一篇16岁女孩Alicia回顾自己从7岁开始踢球、被球探发现、加入职业俱乐部并取得成绩的成长记叙文。语言为B1水平，含较多从句、非谓语和常见连接词，整体难度中等。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍Alicia从7岁开始踢球，以及父母对她这次爱好能否坚持的怀疑。"
+     },
+     {
+      "label": "第2段",
+      "cn": "她梦想成为职业球员，并在当地比赛中被裁判发现，进而被推荐给职业女足俱乐部经理。"
+     },
+     {
+      "label": "第3段",
+      "cn": "加入俱乐部后进步很大，虽然有人怀疑她，但教练鼓励她做自己、相信自己，她还在锦标赛中打入制胜球。"
+     },
+     {
+      "label": "第4段",
+      "cn": "此后她进了更多制胜球，并和教练筹办青少年足球赛，希望鼓励年轻人努力争取进入顶级球队，同时做好面对挫折的准备。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "I'd rush home from school to play with other children, and my parents were always buying me footballs.",
+      "type": "并列句+过去完成时+过去进行时",
+      "analysis": "I'd rush = I would rush，表示过去习惯性动作；to play with other children 为目的状语；and 连接两个并列分句；were always buying 为过去进行时+always，表示过去反复发生且带感情色彩的动作。",
+      "cn": "我常常放学后冲回家和其他孩子踢球，父母也总给我买足球。"
+     },
+     {
+      "en": "I often played in local tournaments, and one of the referees noticed that I was a promising player, so he asked the manager of a professional women's club to watch me play.",
+      "type": "并列句+宾语从句+不定式作宾补",
+      "analysis": "and 连接两个并列分句；that I was a promising player 是 noticed 的宾语从句；so 引出结果；ask sb. to do sth. 结构中 to watch me play 作宾语补足语，watch me play 为感官动词+宾语+动词原形。",
+      "cn": "我经常参加当地比赛，一名裁判注意到我是个有潜力的球员，于是请一家职业女足俱乐部的经理来看我踢球。"
+     },
+     {
+      "en": "I didn't believe it at first - I thought they'd got my age wrong, and I had no idea that young girls could join women's clubs.",
+      "type": "宾语从句+同位语从句",
+      "analysis": "didn't believe 为一般过去时否定；they'd got = they had got，过去完成时；that young girls could join women's clubs 是 idea 的同位语从句，说明 idea 的内容。",
+      "cn": "一开始我不相信——我以为他们弄错了我的年龄，而且我不知道年轻女孩也能加入女子俱乐部。"
+     },
+     {
+      "en": "Despite this, people still weren't sure I'd ever be a star player, which made me feel a bit upset.",
+      "type": "让步状语+宾语从句+非限制性定语从句",
+      "analysis": "Despite this 为让步状语；weren't sure 后接省略 that 的宾语从句 I'd ever be a star player；which 引导非限制性定语从句，指代前面整件事；make sb. feel + 形容词 结构。",
+      "cn": "尽管如此，人们仍不确定我能否成为明星球员，这让我有点难过。"
+     },
+     {
+      "en": "It'll let them see the professional environment, and encourage them to feel they could play for a top team, if they're prepared to put in the work.",
+      "type": "并列句+宾语从句+条件状语从句",
+      "analysis": "It'll = It will；let them see 为 let sb. do sth. 结构；encourage them to feel 为 encourage sb. to do sth.；they could play for a top team 是 feel 的宾语从句；if 引导条件状语从句。",
+      "cn": "这会让他们看到职业环境，并鼓励他们感到只要愿意付出努力，就能为顶级球队效力。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "过去完成时",
+      "example": "I'd rush home from school",
+      "explain": "would + 动词原形可表示过去常做的动作，常译为“过去总是……”。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "I thought they'd got my age wrong",
+      "explain": "think/believe/know 等动词后常接 that 从句，that 常省略；从句要用陈述语序。"
+     },
+     {
+      "point": "同位语从句",
+      "example": "I had no idea that young girls could join women's clubs",
+      "explain": "idea、fact、news 等抽象名词后可用 that 从句说明其具体内容。"
+     },
+     {
+      "point": "非限制性定语从句",
+      "example": "which made me feel a bit upset",
+      "explain": "which 可指代前面整个句子，逗号后补充说明结果或影响。"
+     },
+     {
+      "point": "让步状语",
+      "example": "Despite this",
+      "explain": "despite 是介词，后接名词/代词/动名词，表示“尽管如此”。"
+     },
+     {
+      "point": "不定式作宾补",
+      "example": "asked the manager ... to watch me play",
+      "explain": "ask/encourage/want sb. to do sth. 是常见结构；感官动词后接动词原形，如 watch me play。"
+     },
+     {
+      "point": "条件状语从句",
+      "example": "if they're prepared to put in the work",
+      "explain": "if 引导条件从句，主句常用 will/can 等；be prepared to do 表示“愿意做”。"
+     },
+     {
+      "point": "let 的用法",
+      "example": "It'll let them see the professional environment",
+      "explain": "let sb. do sth. 中动词用原形，不加 to。"
+     }
+    ],
+    "tips": [
+     "注意区分 would do（过去常做）和 used to do（过去常常）的用法。",
+     "看到 which 引导的从句时，先判断它指代前面哪个词或整句话。",
+     "idea、fact 等词后的 that 从句常考同位语从句，不要误判为定语从句。",
+     "阅读时关注时间线：7岁开始→13岁加入俱乐部→现在筹办比赛，有助于理解全文。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "looks back at",
+     "cn": "回顾",
+     "pos": "phr."
+    },
+    {
+     "en": "started out",
+     "cn": "开始（从事某事）",
+     "pos": "phr."
+    },
+    {
+     "en": "rush home from school",
+     "cn": "放学后冲回家",
+     "pos": "phr."
+    },
+    {
+     "en": "became keen on",
+     "cn": "对……变得热衷",
+     "pos": "phr."
+    },
+    {
+     "en": "dreaming of",
+     "cn": "梦想着",
+     "pos": "phr."
+    },
+    {
+     "en": "local tournaments",
+     "cn": "当地比赛",
+     "pos": "phr."
+    },
+    {
+     "en": "a promising player",
+     "cn": "有潜力的球员",
+     "pos": "phr."
+    },
+    {
+     "en": "professional women's club",
+     "cn": "职业女子俱乐部",
+     "pos": "phr."
+    },
+    {
+     "en": "had no idea",
+     "cn": "不知道",
+     "pos": "phr."
+    },
+    {
+     "en": "regular training",
+     "cn": "定期训练",
+     "pos": "phr."
+    },
+    {
+     "en": "believe in myself",
+     "cn": "相信自己",
+     "pos": "phr."
+    },
+    {
+     "en": "championship matches",
+     "cn": "锦标赛",
+     "pos": "phr."
+    },
+    {
+     "en": "by pure luck",
+     "cn": "纯属运气",
+     "pos": "phr."
+    },
+    {
+     "en": "in spite of",
+     "cn": "尽管",
+     "pos": "phr."
+    },
+    {
+     "en": "cheering me on",
+     "cn": "为我加油",
+     "pos": "phr."
+    },
+    {
+     "en": "put in the work",
+     "cn": "付出努力",
+     "pos": "phr."
+    },
+    {
+     "en": "be prepared for",
+     "cn": "为……做好准备",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "8015624f3b1a3f9d",
+   "kind": "七选五（句子还原）",
+   "analysis": {
+    "overview": "本文介绍14岁少年喜剧演员Julie Danes的演出经历、与同龄人的异同、观众反应以及父母对她表演的态度。文章以一般现在时和现在完成时为主，含较多从句和非谓语结构，整体难度为PET B1中等。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍Julie Danes是波士顿一名成功的少年喜剧演员，能让观众发笑。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说明她开始表演后日程越来越忙，大约每周登台一次，已在全市演出约60次。"
+     },
+     {
+      "label": "第3段",
+      "cn": "指出她虽比多数喜剧演员年轻，但并非唯一；她与另一位14岁演员Brandon风格不同，观众对她年龄感到好奇，她也讲其他话题。"
+     },
+     {
+      "label": "第4段",
+      "cn": "讲述她最初告诉父母时他们很高兴并鼓励她，但至今没去看演出，怕给她额外压力。"
+     },
+     {
+      "label": "第5段",
+      "cn": "Julie承诺准备好时会让父母知道，届时父母会到场并为她骄傲。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "The only difference is that when Julie tells a joke, she's often in front of an audience of hundreds of people.",
+      "type": "表语从句+时间状语从句",
+      "analysis": "主句为The only difference is that...，that引导表语从句；表语从句中when引导时间状语从句，主句为she's often in front of an audience of hundreds of people。",
+      "cn": "唯一的区别是，当Julie讲笑话时，她常常面对数百名观众。"
+     },
+     {
+      "en": "Since Julie started as a comedian, her performance schedule has become busier and busier.",
+      "type": "since引导时间状语从句+现在完成时",
+      "analysis": "Since引导时间状语从句，主句用现在完成时has become，表示从过去持续到现在的变化；busier and busier为比较级叠用。",
+      "cn": "自从Julie开始当喜剧演员以来，她的演出日程变得越来越忙。"
+     },
+     {
+      "en": "Even though she's much younger than most of the other comedians in Boston, she's not in fact the only young person doing comedy on stage there.",
+      "type": "让步状语从句+现在分词作定语",
+      "analysis": "Even though引导让步状语从句；主句中doing comedy on stage there为现在分词短语作后置定语，修饰the only young person。",
+      "cn": "尽管她比波士顿大多数其他喜剧演员年轻得多，但事实上她并不是那里唯一在舞台上表演喜剧的年轻人。"
+     },
+     {
+      "en": "When she goes on stage, people in the audience are curious about the fact that she's quite young for a comedian.",
+      "type": "时间状语从句+同位语从句",
+      "analysis": "When引导时间状语从句；主句中that she's quite young for a comedian为同位语从句，解释the fact的内容。",
+      "cn": "当她上台时，观众对她作为喜剧演员来说相当年轻这一事实感到好奇。"
+     },
+     {
+      "en": "They don't want her to feel under extra pressure - she might feel more nervous than usual if they were there.",
+      "type": "不定式作宾补+虚拟条件句",
+      "analysis": "want her to feel为want sb to do结构；if they were there为虚拟条件句，表示与现在事实相反的假设。",
+      "cn": "他们不想让她感到额外压力——如果他们在场，她可能会比平时更紧张。"
+     },
+     {
+      "en": "Julie's promised to let them know as soon as she feels ready for them to see her.",
+      "type": "as soon as引导时间状语从句+不定式结构",
+      "analysis": "主句谓语has promised后接不定式to let them know；as soon as引导时间状语从句；feel ready for sb to do表示“觉得准备好让某人做某事”。",
+      "cn": "Julie承诺一旦她觉得自己准备好让父母来看她演出，就会告诉他们。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "现在完成时",
+      "example": "her performance schedule has become busier and busier",
+      "explain": "表示从过去开始并持续到现在的情况或变化，常与since连用。"
+     },
+     {
+      "point": "since引导时间状语从句",
+      "example": "Since Julie started as a comedian",
+      "explain": "since意为“自从”，从句常用一般过去时，主句常用现在完成时。"
+     },
+     {
+      "point": "让步状语从句",
+      "example": "Even though she's much younger than most of the other comedians",
+      "explain": "even though意为“尽管”，引导让步状语从句，表示转折。"
+     },
+     {
+      "point": "同位语从句",
+      "example": "the fact that she's quite young for a comedian",
+      "explain": "that引导的从句解释前面名词fact的具体内容，that不能省略。"
+     },
+     {
+      "point": "现在分词作后置定语",
+      "example": "the only young person doing comedy on stage there",
+      "explain": "doing comedy...修饰person，相当于who is doing comedy..."
+     },
+     {
+      "point": "不定式作宾语补足语",
+      "example": "They don't want her to feel under extra pressure",
+      "explain": "want sb to do sth表示“想要某人做某事”，to do作宾补。"
+     },
+     {
+      "point": "虚拟条件句",
+      "example": "she might feel more nervous than usual if they were there",
+      "explain": "if从句用were，主句用might do，表示与现在事实相反的假设。"
+     },
+     {
+      "point": "比较级叠用",
+      "example": "busier and busier",
+      "explain": "比较级and比较级表示“越来越……”。"
+     }
+    ],
+    "tips": [
+     "注意区分since引导的时间状语从句与现在完成时的搭配。",
+     "even though与but不能同时使用，阅读时注意逻辑关系。",
+     "the fact that...中的that引导同位语从句，不是定语从句。",
+     "if they were there是虚拟语气，表示假设，不是真实情况。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "in many ways",
+     "cn": "在许多方面",
+     "pos": "phr."
+    },
+    {
+     "en": "in front of",
+     "cn": "在……前面",
+     "pos": "phr."
+    },
+    {
+     "en": "an audience of hundreds of people",
+     "cn": "数百名观众",
+     "pos": "phr."
+    },
+    {
+     "en": "busier and busier",
+     "cn": "越来越忙",
+     "pos": "phr."
+    },
+    {
+     "en": "in fact",
+     "cn": "事实上",
+     "pos": "phr."
+    },
+    {
+     "en": "on stage",
+     "cn": "在舞台上",
+     "pos": "phr."
+    },
+    {
+     "en": "once a week",
+     "cn": "每周一次",
+     "pos": "phr."
+    },
+    {
+     "en": "all around the city",
+     "cn": "全城；城市各处",
+     "pos": "phr."
+    },
+    {
+     "en": "even though",
+     "cn": "尽管",
+     "pos": "phr."
+    },
+    {
+     "en": "have in common",
+     "cn": "有共同之处",
+     "pos": "phr."
+    },
+    {
+     "en": "just like",
+     "cn": "就像；正如",
+     "pos": "phr."
+    },
+    {
+     "en": "under extra pressure",
+     "cn": "在额外压力下",
+     "pos": "phr."
+    },
+    {
+     "en": "as soon as",
+     "cn": "一……就……",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "d049e16adb0dfb55",
+   "kind": "完形填空（三选一）",
+   "analysis": {
+    "overview": "本文讨论未来汽车的可能变化：技术影响设计、可能出现飞行汽车，以及环保清洁能源成为主流方向。语言为B1说明文，含较多情态动词推测表达和定语从句。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "提出话题：现在的汽车造成严重问题，未来汽车很可能大不相同。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说明技术将强烈影响未来汽车设计，电脑更重要，科学家甚至预测可能出现飞行汽车。"
+     },
+     {
+      "label": "第3段",
+      "cn": "指出多数人认为汽车应更环保，汽车公司可能用清洁燃料和绿色能源的新发动机替换现有发动机。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Because vehicles now a days create a number of serious problems on our roads, it's likely that future cars will actually be very different.",
+      "type": "原因状语从句+主语从句",
+      "analysis": "Because引导原因状语从句；主句用it作形式主语，that引导真正主语从句；be likely that表示“很可能”。",
+      "cn": "因为如今的车辆给我们的道路造成许多严重问题，未来的汽车很可能真的会大不相同。"
+     },
+     {
+      "en": "It's certain that technology will strongly influence the design of future cars, with computers becoming even more important.",
+      "type": "主语从句+with复合结构",
+      "analysis": "It's certain that...中that引导主语从句；with computers becoming...是with+宾语+现在分词作伴随状语。",
+      "cn": "可以肯定，技术将强烈影响未来汽车的设计，电脑会变得更加重要。"
+     },
+     {
+      "en": "Some scientists and engineers are even predicting that in the future, there could be some kind of flying car, which will travel several metres above the ground!",
+      "type": "宾语从句+非限制性定语从句",
+      "analysis": "that引导predicting的宾语从句；从句中there could be表推测；which引导非限制性定语从句修饰flying car。",
+      "cn": "一些科学家和工程师甚至预测，将来可能会有某种飞行汽车，它会在离地面几米高的地方行驶！"
+     },
+     {
+      "en": "Most people, however, agree that cars should become environmentally cleaner, so car companies are likely to replace the engines we have now with ones that can use clean fuels and other types of green energy.",
+      "type": "宾语从句+结果状语从句+定语从句",
+      "analysis": "that引导agree的宾语从句；so引导结果状语从句；we have now是省略关系词的定语从句修饰engines；that can use...修饰ones；replace A with B结构。",
+      "cn": "然而，大多数人认为汽车应该变得更环保，所以汽车公司很可能用能使用清洁燃料和其他绿色能源的发动机替换现在的发动机。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "情态动词表推测",
+      "example": "it's likely that future cars will actually be very different",
+      "explain": "be likely that / could be / will 都可表示对未来的推测，程度不同：will较肯定，could可能性较小。"
+     },
+     {
+      "point": "it作形式主语",
+      "example": "it's likely that... / It's certain that...",
+      "explain": "真正主语是that从句，it只是占位，避免主语太长。PET常考句型。"
+     },
+     {
+      "point": "原因状语从句",
+      "example": "Because vehicles now a days create a number of serious problems...",
+      "explain": "Because引导原因，后面接完整句子；注意与because of+名词区分。"
+     },
+     {
+      "point": "结果状语从句",
+      "example": "..., so car companies are likely to replace...",
+      "explain": "so连接结果，前面是原因；阅读中常用来判断因果逻辑。"
+     },
+     {
+      "point": "非限制性定语从句",
+      "example": "..., which will travel several metres above the ground!",
+      "explain": "which指代前面的flying car，用逗号隔开，补充说明而非限定。"
+     },
+     {
+      "point": "with复合结构",
+      "example": "with computers becoming even more important",
+      "explain": "with+宾语+现在分词，表示伴随情况，分词与宾语是主动关系。"
+     },
+     {
+      "point": "replace A with B",
+      "example": "replace the engines we have now with ones that can use clean fuels",
+      "explain": "固定搭配，表示“用B替换A”；ones代指engines，避免重复。"
+     },
+     {
+      "point": "省略关系词的定语从句",
+      "example": "the engines we have now",
+      "explain": "engines后省略了that/which，we have now修饰engines，阅读时注意识别。"
+     }
+    ],
+    "tips": [
+     "完形填空先通读全文抓主旨：未来汽车更科技化、更环保。",
+     "注意情态动词推测语气：will（较肯定）、could（可能）、are likely to（很可能），选项常考语气差别。",
+     "遇到which/that/ones等代词，回看前文找指代对象，避免断章取义。",
+     "replace A with B、a number of、be likely to等固定搭配要整体记忆。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "a number of",
+     "cn": "许多；大量",
+     "pos": "phr."
+    },
+    {
+     "en": "serious problems",
+     "cn": "严重问题",
+     "pos": "phr."
+    },
+    {
+     "en": "on our roads",
+     "cn": "在我们的道路上",
+     "pos": "phr."
+    },
+    {
+     "en": "it's likely that",
+     "cn": "很可能……",
+     "pos": "phr."
+    },
+    {
+     "en": "future cars",
+     "cn": "未来的汽车",
+     "pos": "phr."
+    },
+    {
+     "en": "strongly influence",
+     "cn": "强烈影响",
+     "pos": "phr."
+    },
+    {
+     "en": "the design of future cars",
+     "cn": "未来汽车的设计",
+     "pos": "phr."
+    },
+    {
+     "en": "even more important",
+     "cn": "更加重要",
+     "pos": "phr."
+    },
+    {
+     "en": "some kind of",
+     "cn": "某种",
+     "pos": "phr."
+    },
+    {
+     "en": "flying car",
+     "cn": "飞行汽车",
+     "pos": "phr."
+    },
+    {
+     "en": "several metres above the ground",
+     "cn": "离地面几米高",
+     "pos": "phr."
+    },
+    {
+     "en": "most people",
+     "cn": "大多数人",
+     "pos": "phr."
+    },
+    {
+     "en": "car companies",
+     "cn": "汽车公司",
+     "pos": "phr."
+    },
+    {
+     "en": "replace the engines",
+     "cn": "更换发动机",
+     "pos": "phr."
+    },
+    {
+     "en": "clean fuels",
+     "cn": "清洁燃料",
+     "pos": "phr."
+    },
+    {
+     "en": "other types of",
+     "cn": "其他类型的",
+     "pos": "phr."
+    },
+    {
+     "en": "green energy",
+     "cn": "绿色能源",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "6": {
+   "hash": "50c14774471dbc38",
+   "kind": "开放式完形（每空一词）",
+   "analysis": {
+    "overview": "本文是一篇戏剧评论，作者认为该剧故事极有趣但演技一般，仍因故事精彩和结局出人意料而推荐观看。语言难度为B1，含让步状语从句、条件句和宾语从句等PET常考结构。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍剧中一台非凡机器及其用途，并举例说明它能重现重要药物被发现时的情景。"
+     },
+     {
+      "label": "第2段",
+      "cn": "指出故事虽有趣，但部分演技不佳，演员不出名，主角若由更有经验的人出演会更好。"
+     },
+     {
+      "label": "第3段",
+      "cn": "尽管如此，因故事精彩、结局出人意料，作者仍强烈推荐去看。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "They then use this machine in order to see exactly what happened when important medicines were discovered.",
+      "type": "目的状语+宾语从句+时间状语从句",
+      "analysis": "主句They use this machine；in order to see...作目的状语；see后接what引导的宾语从句；when引导时间状语从句，were discovered为被动语态。",
+      "cn": "然后他们用这台机器来确切了解重要药物被发现时发生了什么。"
+     },
+     {
+      "en": "Although the story is extremely interesting, some of the acting is not so good.",
+      "type": "让步状语从句",
+      "analysis": "Although引导让步状语从句，主句为some of the acting is not so good；not so good意为“不太好”。",
+      "cn": "尽管故事极其有趣，但有些表演不太好。"
+     },
+     {
+      "en": "None of the actors are very well known, and I think the play would be a bit better if it had more experienced people in the main roles.",
+      "type": "并列句+宾语从句+虚拟条件句",
+      "analysis": "and连接两个分句；I think后接宾语从句；从句中would be...if it had...为与现在事实相反的虚拟条件句。",
+      "cn": "没有一个演员很有名，我认为如果主角由更有经验的人出演，这部剧会好一些。"
+     },
+     {
+      "en": "Despite this, I would definitely recommend you to go and see it because of the fantastic story, and the rather surprising ending.",
+      "type": "介词短语作状语+原因状语",
+      "analysis": "Despite this作让步状语；主句I would recommend you to go and see it；because of...作原因状语，后接两个并列名词短语。",
+      "cn": "尽管如此，由于故事精彩、结局相当出人意料，我绝对会推荐你去看。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "in order to + 动词原形",
+      "example": "in order to see exactly what happened",
+      "explain": "表示目的，意为“为了做某事”，后接动词原形，PET完形常考。"
+     },
+     {
+      "point": "what引导的宾语从句",
+      "example": "see exactly what happened",
+      "explain": "what在从句中作主语，意为“……的事情”，不能换成that。"
+     },
+     {
+      "point": "被动语态（一般过去时）",
+      "example": "important medicines were discovered",
+      "explain": "be动词过去式+过去分词，表示“被……”，注意主语与动词的被动关系。"
+     },
+     {
+      "point": "Although引导让步状语从句",
+      "example": "Although the story is extremely interesting",
+      "explain": "意为“尽管”，后面接完整句子，主句前不能再加but。"
+     },
+     {
+      "point": "None of + 复数名词",
+      "example": "None of the actors are",
+      "explain": "表示“没有一个……”，谓语通常用复数（口语中也可用单数），注意主谓一致。"
+     },
+     {
+      "point": "虚拟条件句（与现在事实相反）",
+      "example": "would be a bit better if it had",
+      "explain": "if从句用一般过去时，主句用would+动词原形，表示与现在事实相反的假设。"
+     },
+     {
+      "point": "recommend sb to do sth",
+      "example": "recommend you to go and see it",
+      "explain": "意为“推荐某人做某事”，后接宾语+不定式；也可用recommend doing sth。"
+     },
+     {
+      "point": "because of + 名词短语",
+      "example": "because of the fantastic story",
+      "explain": "because of后接名词或名词短语，because后接句子，注意区分。"
+     }
+    ],
+    "tips": [
+     "完形填空每空一词，注意固定搭配如in order to、because of、recommend sb to do sth。",
+     "注意让步状语从句Although与主句不能同时用but。",
+     "None of the actors作主语时，谓语动词通常用复数are。",
+     "虚拟条件句if it had...主句用would be...，注意时态搭配。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "in order to",
+     "cn": "为了",
+     "pos": "phr."
+    },
+    {
+     "en": "For example",
+     "cn": "例如",
+     "pos": "phr."
+    },
+    {
+     "en": "what happened",
+     "cn": "发生了什么",
+     "pos": "phr."
+    },
+    {
+     "en": "important medicines",
+     "cn": "重要药物",
+     "pos": "phr."
+    },
+    {
+     "en": "some of the acting",
+     "cn": "部分表演",
+     "pos": "phr."
+    },
+    {
+     "en": "not so good",
+     "cn": "不太好",
+     "pos": "phr."
+    },
+    {
+     "en": "None of the actors",
+     "cn": "没有一个演员",
+     "pos": "phr."
+    },
+    {
+     "en": "very well known",
+     "cn": "非常有名",
+     "pos": "phr."
+    },
+    {
+     "en": "a bit better",
+     "cn": "好一点",
+     "pos": "phr."
+    },
+    {
+     "en": "more experienced people",
+     "cn": "更有经验的人",
+     "pos": "phr."
+    },
+    {
+     "en": "in the main roles",
+     "cn": "在主要角色中",
+     "pos": "phr."
+    },
+    {
+     "en": "Despite this",
+     "cn": "尽管如此",
+     "pos": "phr."
+    },
+    {
+     "en": "would definitely recommend",
+     "cn": "绝对会推荐",
+     "pos": "phr."
+    },
+    {
+     "en": "go and see",
+     "cn": "去看",
+     "pos": "phr."
+    },
+    {
+     "en": "because of",
+     "cn": "由于",
+     "pos": "phr."
+    },
+    {
+     "en": "the fantastic story",
+     "cn": "精彩的故事",
+     "pos": "phr."
+    },
+    {
+     "en": "the rather surprising ending",
+     "cn": "相当出人意料的结局",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

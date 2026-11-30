@@ -1,0 +1,1041 @@
+{
+ "schema": 1,
+ "exam": "ket",
+ "test_no": 101,
+ "parts": {
+  "1": {
+   "hash": "b27f2be413771c04",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文由多则KET短文本通知/告示组成，涉及动物园票价、音乐会购票邮件、车站电梯提示、儿童菜单、心理援助热线和钢琴演出时间变更。整体为A2基础难度，以一般现在时和一般将来时为主，句子简短，但含少量省略句和条件句。",
+    "structure": [
+     {
+      "label": "第1则",
+      "cn": "动物园票价及儿童票优惠"
+     },
+     {
+      "label": "第2则",
+      "cn": "Harry给Jack的邮件，询问是否帮其兄弟买音乐会票及票价"
+     },
+     {
+      "label": "第3则",
+      "cn": "奥克兰车站提示：行李多可乘电梯"
+     },
+     {
+      "label": "第4则",
+      "cn": "餐厅提示：成人可为13岁以下儿童点儿童菜单"
+     },
+     {
+      "label": "第5则",
+      "cn": "心理援助热线：随时倾听，提供电话号码"
+     },
+     {
+      "label": "第6则",
+      "cn": "钢琴演出改至较晚时间2:15，地点不变"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Buy two child tickets to receive a third for free.",
+      "type": "祈使句+不定式目的状语",
+      "analysis": "祈使句以动词原形Buy开头，two child tickets作宾语；to receive a third for free为不定式短语作目的状语，for free表示“免费”。",
+      "cn": "买两张儿童票即可免费获得第三张。"
+     },
+     {
+      "en": "I'll buy our concert tickets.",
+      "type": "一般将来时",
+      "analysis": "主语I，will buy构成一般将来时，our concert tickets作宾语，表示将要去买音乐会票。",
+      "cn": "我会去买我们的音乐会票。"
+     },
+     {
+      "en": "Shall I get one for your brother too?",
+      "type": "情态动词疑问句",
+      "analysis": "Shall I...?表示征求对方意见；get one中one代指a concert ticket，for your brother为介词短语表示对象，too表示“也”。",
+      "cn": "我要不要也给你兄弟买一张？"
+     },
+     {
+      "en": "If adults want to order something from our children's menu for under 13s, just ask!",
+      "type": "if条件状语从句+祈使句",
+      "analysis": "If引导条件状语从句，主语adults，谓语want，to order something为不定式作宾语；from our children's menu为介词短语，for under 13s表示“为13岁以下儿童”；主句just ask为祈使句。",
+      "cn": "如果成人想为13岁以下儿童点儿童菜单上的东西，尽管问我们！"
+     },
+     {
+      "en": "Today's piano performance will take place at the later time of 2:15.",
+      "type": "一般将来时+介词短语",
+      "analysis": "主语Today's piano performance，will take place为一般将来时谓语，at the later time of 2:15为介词短语作时间状语，later表示“较晚的”。",
+      "cn": "今天的钢琴演出将在较晚的2:15举行。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般将来时 will + 动词原形",
+      "example": "I'll buy our concert tickets.",
+      "explain": "表示将来要做的动作，KET常考。I'll是I will的缩写。"
+     },
+     {
+      "point": "Shall I...? 征求建议",
+      "example": "Shall I get one for your brother too?",
+      "explain": "用于主动提出帮忙或征求对方意见，后接动词原形。"
+     },
+     {
+      "point": "if 条件状语从句",
+      "example": "If adults want to order something...",
+      "explain": "if表示“如果”，从句用一般现在时，主句常用祈使句或将来时。"
+     },
+     {
+      "point": "不定式表目的",
+      "example": "Buy two child tickets to receive a third for free.",
+      "explain": "to + 动词原形可表示“为了……”，说明做前面动作的目的。"
+     },
+     {
+      "point": "介词 for 表示对象/用途",
+      "example": "one for your brother / for under 13s",
+      "explain": "for后可接人表示“给某人”，也可接群体表示“为……”。"
+     },
+     {
+      "point": "省略句",
+      "example": "Too much luggage?",
+      "explain": "省略了Do you have，完整为Do you have too much luggage? 口语告示中常见。"
+     },
+     {
+      "point": "It's + 形容词 + to do",
+      "example": "It's OK not to be OK.",
+      "explain": "it为形式主语，真正主语是not to be OK；表示“不OK也没关系”。"
+     },
+     {
+      "point": "介词 at 表示时间点",
+      "example": "at the later time of 2:15",
+      "explain": "具体钟点前用at，如at 2:15；later表示“更晚的”。"
+     }
+    ],
+    "tips": [
+     "注意告示中的省略句，如Too much luggage? 要还原为完整问句理解。",
+     "Shall I...? 是征求对方意见，不是单纯将来时，注意语境。",
+     "for free表示“免费”，for under 13s表示“为13岁以下儿童”，for的用法要结合上下文。",
+     "时间变更题要抓住later time和still in Room 11，确认“时间变了、地点没变”。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "under 16",
+     "cn": "16岁以下",
+     "pos": "phr."
+    },
+    {
+     "en": "for free",
+     "cn": "免费",
+     "pos": "phr."
+    },
+    {
+     "en": "concert tickets",
+     "cn": "音乐会票",
+     "pos": "phr."
+    },
+    {
+     "en": "too much luggage",
+     "cn": "太多行李",
+     "pos": "phr."
+    },
+    {
+     "en": "take the lift",
+     "cn": "乘电梯",
+     "pos": "phr."
+    },
+    {
+     "en": "children's menu",
+     "cn": "儿童菜单",
+     "pos": "phr."
+    },
+    {
+     "en": "talk to us",
+     "cn": "和我们谈谈",
+     "pos": "phr."
+    },
+    {
+     "en": "any time",
+     "cn": "任何时候",
+     "pos": "phr."
+    },
+    {
+     "en": "piano performance",
+     "cn": "钢琴演出",
+     "pos": "phr."
+    },
+    {
+     "en": "take place",
+     "cn": "举行",
+     "pos": "phr."
+    },
+    {
+     "en": "the later time",
+     "cn": "较晚的时间",
+     "pos": "phr."
+    },
+    {
+     "en": "Room 11",
+     "cn": "11号房间",
+     "pos": "phr."
+    },
+    {
+     "en": "See you there",
+     "cn": "那里见",
+     "pos": "phr."
+    },
+    {
+     "en": "order something",
+     "cn": "点东西",
+     "pos": "phr."
+    },
+    {
+     "en": "sit at the front",
+     "cn": "坐在前排",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "c78e1d2844ef71aa",
+   "kind": "匹配",
+   "analysis": {
+    "overview": "本文介绍三个不同国家的海滩（希腊Golden Sands、泰国Candy Beach、南非Deep Water Beach），分别说明各自的特点、活动和注意事项。语言为A2水平，以一般现在时为主，含少量条件句和定语从句，整体难度适中。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍希腊Golden Sands海滩：电影取景地、可开船进入、适合帆船钓鱼、有古老城堡。"
+     },
+     {
+      "label": "第2段",
+      "cn": "介绍泰国Candy Beach：只能坐船到达、可租船、适合风帆冲浪和休闲、禁止带宠物。"
+     },
+     {
+      "label": "第3段",
+      "cn": "介绍南非Deep Water Beach：可观鲸、邻近现代城镇、平日安静周末热闹、风大不宜游泳但可踢球。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "If you've seen the movie Another Camera, you might remember that beautiful beach.",
+      "type": "条件状语从句",
+      "analysis": "If引导条件状语从句，用现在完成时have seen；主句用情态动词might + 动词原形remember，表示可能性。",
+      "cn": "如果你看过电影《另一台相机》，你也许记得那个美丽的海滩。"
+     },
+     {
+      "en": "Well, that was actually Golden Sands, which is one of the most popular beaches in Greece.",
+      "type": "非限制性定语从句",
+      "analysis": "主句that was actually Golden Sands为主系表结构；which引导非限制性定语从句，修饰Golden Sands，从句中one of the most popular beaches为表语。",
+      "cn": "嗯，那其实就是Golden Sands，它是希腊最受欢迎的海滩之一。"
+     },
+     {
+      "en": "They repetition let visitors drive onto the beach with their boats, so they can go sailing and fishing.",
+      "type": "并列复合句（so连接结果）",
+      "analysis": "前半句主语They，谓语let，宾语visitors，宾补drive onto the beach；so连接结果状语从句，can go sailing and fishing为谓语部分。",
+      "cn": "他们允许游客把船开到海滩上，这样他们就可以去帆船和钓鱼。"
+     },
+     {
+      "en": "The only way to go there is by sea.",
+      "type": "不定式作定语",
+      "analysis": "主语The only way，不定式to go there作后置定语；系动词is，表语by sea表示方式。",
+      "cn": "去那里唯一的方式是走海路。"
+     },
+     {
+      "en": "Just remember that they don't allow any dogs or pets on the beach.",
+      "type": "宾语从句",
+      "analysis": "祈使句remember后接that引导的宾语从句；从句主语they，谓语don't allow，宾语any dogs or pets，地点状语on the beach。",
+      "cn": "只要记住他们不允许任何狗或宠物上海滩。"
+     },
+     {
+      "en": "If you're there, you'll probably see them, which is fantastic.",
+      "type": "条件句+非限制性定语从句",
+      "analysis": "If引导条件状语从句用一般现在时；主句用一般将来时will see；which引导非限制性定语从句，指代前面整件事。",
+      "cn": "如果你在那里，你很可能会看到它们，这太棒了。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "条件状语从句（if）",
+      "example": "If you've seen the movie Another Camera, you might remember that beautiful beach.",
+      "explain": "if表示“如果”，从句常用一般现在时或现在完成时，主句用情态动词或将来时。"
+     },
+     {
+      "point": "非限制性定语从句（which）",
+      "example": "which is one of the most popular beaches in Greece",
+      "explain": "which指代前面整个名词或整句话，用逗号隔开，补充说明信息。"
+     },
+     {
+      "point": "one of the + 最高级 + 复数名词",
+      "example": "one of the most popular beaches",
+      "explain": "表示“最……的之一”，后面名词必须用复数。"
+     },
+     {
+      "point": "allow sb to do sth",
+      "example": "let visitors drive onto the beach",
+      "explain": "allow/let表示“允许”，allow sb to do sth，let sb do sth（不带to）。"
+     },
+     {
+      "point": "不定式作后置定语",
+      "example": "The only way to go there",
+      "explain": "to do放在名词后修饰该名词，表示“去做……的方式”。"
+     },
+     {
+      "point": "宾语从句（that）",
+      "example": "remember that they don't allow any dogs or pets",
+      "explain": "that引导宾语从句，that可省略，从句用陈述语序。"
+     },
+     {
+      "point": "一般将来时（will）",
+      "example": "you'll probably see them",
+      "explain": "will + 动词原形表示将来可能发生的事，probably表示“很可能”。"
+     },
+     {
+      "point": "too...to...结构",
+      "example": "It's often too windy to swim",
+      "explain": "too + 形容词 + to do表示“太……而不能做某事”。"
+     }
+    ],
+    "tips": [
+     "注意三个海滩的匹配信息：活动、交通方式、规定（如禁止宠物）容易混淆。",
+     "if条件句主将从现是KET常考点，注意从句不用will。",
+     "which引导的非限制性定语从句常考指代对象，要看清修饰的是名词还是整句。",
+     "too...to...表示否定结果，不要理解为“太……去做”。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "one of the most popular beaches",
+     "cn": "最受欢迎的海滩之一",
+     "pos": "phr."
+    },
+    {
+     "en": "drive onto the beach",
+     "cn": "把车开到海滩上",
+     "pos": "phr."
+    },
+    {
+     "en": "go sailing and fishing",
+     "cn": "去帆船和钓鱼",
+     "pos": "phr."
+    },
+    {
+     "en": "amazing views of the coast",
+     "cn": "海岸的迷人景色",
+     "pos": "phr."
+    },
+    {
+     "en": "just behind the beach",
+     "cn": "就在海滩后面",
+     "pos": "phr."
+    },
+    {
+     "en": "the only way to go there",
+     "cn": "去那里的唯一方式",
+     "pos": "phr."
+    },
+    {
+     "en": "by sea",
+     "cn": "走海路",
+     "pos": "phr."
+    },
+    {
+     "en": "rent them",
+     "cn": "租它们",
+     "pos": "phr."
+    },
+    {
+     "en": "a perfect place to go windsurfing",
+     "cn": "去风帆冲浪的完美地方",
+     "pos": "phr."
+    },
+    {
+     "en": "sit on the beach",
+     "cn": "坐在海滩上",
+     "pos": "phr."
+    },
+    {
+     "en": "allow any dogs or pets",
+     "cn": "允许任何狗或宠物",
+     "pos": "phr."
+    },
+    {
+     "en": "come very close to this beach",
+     "cn": "来到离这个海滩很近的地方",
+     "pos": "phr."
+    },
+    {
+     "en": "the modern town",
+     "cn": "现代城镇",
+     "pos": "phr."
+    },
+    {
+     "en": "at weekends",
+     "cn": "在周末",
+     "pos": "phr."
+    },
+    {
+     "en": "have a barbecue with family and friends",
+     "cn": "和家人朋友烧烤",
+     "pos": "phr."
+    },
+    {
+     "en": "too windy to swim",
+     "cn": "风太大不能游泳",
+     "pos": "phr."
+    },
+    {
+     "en": "playing football on the beach",
+     "cn": "在海滩上踢足球",
+     "pos": "phr."
+    },
+    {
+     "en": "having fun",
+     "cn": "玩得开心",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "696a544cb49e03c0",
+   "kind": "长篇阅读",
+   "analysis": {
+    "overview": "本文是一篇介绍马拉拉·优素福扎伊的人物短文，讲述她为女孩受教育权发声、遭遇危险、获得成就并持续帮助他人的经历。语言以一般过去时和一般现在时为主，含少量定语从句、宾语从句和非谓语结构，整体难度适合 KET 长篇阅读。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍马拉拉出生在巴基斯坦，以及她小时候因女孩被禁止上学而感到不公。"
+     },
+     {
+      "label": "第2段",
+      "cn": "她开始为这件事发声，写博客、遭遇危险但被医生救活。"
+     },
+     {
+      "label": "第3段",
+      "cn": "作者赞叹马拉拉的成就：16岁在联合国演讲、写书、17岁获诺贝尔奖。"
+     },
+     {
+      "label": "第4段",
+      "cn": "马拉拉继续为女孩受教育权努力，作者表达敬佩与感激。"
+     },
+     {
+      "label": "第5段",
+      "cn": "引用马拉拉的话，强调教育和书本、笔的力量。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "When she was a young girl, she enjoyed attending school in her home town.",
+      "type": "时间状语从句",
+      "analysis": "主句为 she enjoyed attending school in her home town，主语 she，谓语 enjoyed，宾语 attending school（动名词作宾语）；When she was a young girl 为时间状语从句。",
+      "cn": "她小时候很喜欢在家乡上学。"
+     },
+     {
+      "en": "But one day, all the children were told that girls had to stop coming to class.",
+      "type": "宾语从句+被动语态",
+      "analysis": "主句为 all the children were told，被动语态；that girls had to stop coming to class 为宾语从句，had to 表示“不得不”，stop coming 为 stop doing 结构。",
+      "cn": "但有一天，所有孩子都被告知女孩必须停止来上课。"
+     },
+     {
+      "en": "She wrote blogs about it in English, and in Pashto, her local language.",
+      "type": "同位语",
+      "analysis": "主语 She，谓语 wrote，宾语 blogs；about it 为介词短语作定语；in English and in Pashto 为方式状语；her local language 是 Pashto 的同位语。",
+      "cn": "她用英语和她的当地语言普什图语写关于这件事的博客。"
+     },
+     {
+      "en": "She also wrote a book about her life (with the help of a British journalist) that year!",
+      "type": "介词短语+定语从句",
+      "analysis": "主句为 She wrote a book；about her life 为介词短语作定语；with the help of a British journalist 为方式状语；that year 为时间状语。",
+      "cn": "那年她还在一位英国记者的帮助下写了一本关于自己生活的书！"
+     },
+     {
+      "en": "I'm grateful that there are people like Malala who make a real difference in the world.",
+      "type": "宾语从句+定语从句",
+      "analysis": "主句为 I'm grateful；that there are people like Malala 为宾语从句；who make a real difference in the world 为定语从句修饰 people。",
+      "cn": "我很感激有像马拉拉这样的人，真正地改变了世界。"
+     },
+     {
+      "en": "Malala has said ‘Let us pick up our books and our pens.",
+      "type": "直接引语+祈使句",
+      "analysis": "主句为 Malala has said，现在完成时；引语中 Let us pick up... 为祈使句，pick up 为动副短语。",
+      "cn": "马拉拉说过：“让我们拿起书本和笔。”"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "She wrote blogs about it in English.",
+      "explain": "描述过去发生的动作，KET 阅读中常见，注意动词过去式形式。"
+     },
+     {
+      "point": "被动语态",
+      "example": "all the children were told that...",
+      "explain": "be + 过去分词表示“被告诉”，强调动作承受者而非执行者。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "she wasn't afraid... People said it was dangerous.",
+      "explain": "said 后接 that 从句（that 可省略），从句用陈述语序。"
+     },
+     {
+      "point": "定语从句 who",
+      "example": "people like Malala who make a real difference",
+      "explain": "who 引导定语从句修饰人，从句谓语与先行词一致。"
+     },
+     {
+      "point": "stop doing 结构",
+      "example": "girls had to stop coming to class",
+      "explain": "stop doing 表示“停止做某事”，区别于 stop to do“停下来去做某事”。"
+     },
+     {
+      "point": "动名词作宾语",
+      "example": "she enjoyed attending school",
+      "explain": "enjoy 后接动名词，不接不定式，是 KET 高频搭配。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "I've read about how she raises money",
+      "explain": "have/has + 过去分词表示过去动作对现在的影响，常与 already、ever 等连用。"
+     },
+     {
+      "point": "let us 祈使句",
+      "example": "Let us pick up our books and our pens.",
+      "explain": "Let us/Let's + 动词原形表示建议或号召。"
+     }
+    ],
+    "tips": [
+     "注意时间线：出生→小时候上学→被禁止→发声写博客→遇险→联合国演讲、写书、获诺奖→继续努力，按顺序定位信息。",
+     "区分 stop doing（停止做）与 stop to do（停下来去做），本题相关句是 stop coming to class。",
+     "遇到 with the help of、make a difference、fight for 等固定搭配要整体记忆，不要逐词翻译。",
+     "引语部分注意标点和祈使句，理解作者引用是为了强调教育的重要性。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "was born in",
+     "cn": "出生于",
+     "pos": "phr."
+    },
+    {
+     "en": "enjoyed attending school",
+     "cn": "喜欢上学",
+     "pos": "phr."
+    },
+    {
+     "en": "home town",
+     "cn": "家乡",
+     "pos": "phr."
+    },
+    {
+     "en": "stop coming to class",
+     "cn": "停止来上课",
+     "pos": "phr."
+    },
+    {
+     "en": "speak about",
+     "cn": "谈论；就……发声",
+     "pos": "phr."
+    },
+    {
+     "en": "wasn't afraid",
+     "cn": "不害怕",
+     "pos": "phr."
+    },
+    {
+     "en": "local language",
+     "cn": "当地语言",
+     "pos": "phr."
+    },
+    {
+     "en": "became angry with",
+     "cn": "对……生气",
+     "pos": "phr."
+    },
+    {
+     "en": "tried to hurt",
+     "cn": "试图伤害",
+     "pos": "phr."
+    },
+    {
+     "en": "saved her life",
+     "cn": "救了她的命",
+     "pos": "phr."
+    },
+    {
+     "en": "give a talk",
+     "cn": "作演讲",
+     "pos": "phr."
+    },
+    {
+     "en": "with the help of",
+     "cn": "在……的帮助下",
+     "pos": "phr."
+    },
+    {
+     "en": "won the Nobel Prize",
+     "cn": "获得诺贝尔奖",
+     "pos": "phr."
+    },
+    {
+     "en": "became an adult",
+     "cn": "成为成年人",
+     "pos": "phr."
+    },
+    {
+     "en": "fight for",
+     "cn": "为……而奋斗",
+     "pos": "phr."
+    },
+    {
+     "en": "the right to education",
+     "cn": "受教育权",
+     "pos": "phr."
+    },
+    {
+     "en": "raises money",
+     "cn": "筹钱",
+     "pos": "phr."
+    },
+    {
+     "en": "make a real difference",
+     "cn": "产生真正的影响",
+     "pos": "phr."
+    },
+    {
+     "en": "pick up",
+     "cn": "拿起",
+     "pos": "phr."
+    },
+    {
+     "en": "the only solution",
+     "cn": "唯一的解决办法",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "c0cca2998c9ec63f",
+   "kind": "完形填空",
+   "analysis": {
+    "overview": "本文介绍塑料来自石油、对环境有害，但衣服中也大量使用塑料；同时指出用旧塑料做新衣服是可能的，问题是顾客是否愿意购买。整体为A2说明文，句子不长，含少量被动语态、定语从句和比较结构。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "说明塑料来自石油，因此对环境有害，尤其是一次性塑料。"
+     },
+     {
+      "label": "第2段",
+      "cn": "指出塑料也存在于衣柜里，很多衣服由塑料制成，并举例。"
+     },
+     {
+      "label": "第3段",
+      "cn": "说明塑料用于冬夏服装，服装工厂耗油量大，并用西班牙作比较。"
+     },
+     {
+      "label": "第4段",
+      "cn": "提出用旧塑料做新衣服是可能的，但顾客是否愿意买仍是问题。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "This is why plastic is bad for the environment, especially single-use plastic like bags and bottles.",
+      "type": "表语从句+介词短语",
+      "analysis": "主句 This is why... 中 why 引导表语从句；从句主语 plastic，系动词 is，表语 bad for the environment；especially single-use plastic like... 作补充说明，like 为介词。",
+      "cn": "这就是塑料对环境有害的原因，尤其像袋子和瓶子这样的一次性塑料。"
+     },
+     {
+      "en": "Half your clothes are probably made from plastic.",
+      "type": "被动语态",
+      "analysis": "主语 Half your clothes，谓语 are made from（be made from 表示“由……制成”），probably 作状语。",
+      "cn": "你一半的衣服可能都是由塑料制成的。"
+     },
+     {
+      "en": "Plastic is used for warm winter clothes, as well as things that keep you cool in summer.",
+      "type": "被动语态+定语从句",
+      "analysis": "主句 Plastic is used for... 为被动语态；as well as 连接并列宾语；things 后接 that 引导的定语从句 that keep you cool in summer。",
+      "cn": "塑料被用于保暖的冬衣，也用于夏天让你保持凉爽的东西。"
+     },
+     {
+      "en": "Across the world, clothes factories take nearly 1.5% of all the oil that is used in a year.",
+      "type": "定语从句",
+      "analysis": "Across the world 作地点状语；主语 clothes factories，谓语 take，宾语 nearly 1.5% of all the oil；that is used in a year 为定语从句修饰 oil，从句为被动语态。",
+      "cn": "全世界服装工厂消耗的石油约占一年所用石油的1.5%。"
+     },
+     {
+      "en": "But it's now possible to use old plastic to make new clothes.",
+      "type": "形式主语+不定式",
+      "analysis": "it 为形式主语，真正主语是 to use old plastic to make new clothes；possible 作表语；to make new clothes 表目的。",
+      "cn": "但现在用旧塑料制作新衣服是可能的。"
+     },
+     {
+      "en": "The question is, will customers want to buy them?",
+      "type": "表语从句/疑问句作表语",
+      "analysis": "主句 The question is...；逗号后 will customers want to buy them? 为疑问句形式作表语，说明 question 的内容；them 指 new clothes。",
+      "cn": "问题是，顾客会想买它们吗？"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时被动语态",
+      "example": "Plastic is used for warm winter clothes.",
+      "explain": "be + 过去分词表示“被……使用”，说明客观事实。"
+     },
+     {
+      "point": "be made from",
+      "example": "Half your clothes are probably made from plastic.",
+      "explain": "表示“由……制成”，通常成品看不出原材料。"
+     },
+     {
+      "point": "why 引导表语从句",
+      "example": "This is why plastic is bad for the environment.",
+      "explain": "This is why... 表示“这就是……的原因”，why 后接完整句子。"
+     },
+     {
+      "point": "that 引导定语从句",
+      "example": "things that keep you cool in summer",
+      "explain": "that 指代前面的 things，在从句中作主语，从句谓语用复数 keep。"
+     },
+     {
+      "point": "as well as 并列连接",
+      "example": "warm winter clothes, as well as things...",
+      "explain": "表示“以及、还有”，连接两个并列成分。"
+     },
+     {
+      "point": "形式主语 it",
+      "example": "it's now possible to use old plastic...",
+      "explain": "it 作形式主语，真正主语是不定式短语 to use...。"
+     },
+     {
+      "point": "不定式表目的",
+      "example": "to use old plastic to make new clothes",
+      "explain": "第二个 to make 表示目的“为了制作新衣服”。"
+     },
+     {
+      "point": "比较结构 more than",
+      "example": "That's more than Spain uses.",
+      "explain": "more than 表示“多于”，后接比较对象 Spain uses（西班牙所用的量）。"
+     }
+    ],
+    "tips": [
+     "注意 be made from 与 be made of 的区别：from 常指经过加工、看不出原材料。",
+     "看到 that 引导定语从句时，先找先行词，再判断从句缺什么成分。",
+     "it's possible to do sth 是常见句型，it 不是真正主语。",
+     "阅读时注意代词 them 指代前文的 new clothes，避免理解错。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "comes from",
+     "cn": "来自",
+     "pos": "phr."
+    },
+    {
+     "en": "bad for the environment",
+     "cn": "对环境有害",
+     "pos": "phr."
+    },
+    {
+     "en": "single-use plastic",
+     "cn": "一次性塑料",
+     "pos": "phr."
+    },
+    {
+     "en": "like bags and bottles",
+     "cn": "像袋子和瓶子这样的",
+     "pos": "phr."
+    },
+    {
+     "en": "in our wardrobes",
+     "cn": "在我们的衣柜里",
+     "pos": "phr."
+    },
+    {
+     "en": "made from plastic",
+     "cn": "由塑料制成",
+     "pos": "phr."
+    },
+    {
+     "en": "For example",
+     "cn": "例如",
+     "pos": "phr."
+    },
+    {
+     "en": "nylon shorts",
+     "cn": "尼龙短裤",
+     "pos": "phr."
+    },
+    {
+     "en": "an acrylic dress",
+     "cn": "一条腈纶连衣裙",
+     "pos": "phr."
+    },
+    {
+     "en": "a polyester coat",
+     "cn": "一件涤纶外套",
+     "pos": "phr."
+    },
+    {
+     "en": "is used for",
+     "cn": "被用于",
+     "pos": "phr."
+    },
+    {
+     "en": "warm winter clothes",
+     "cn": "保暖的冬衣",
+     "pos": "phr."
+    },
+    {
+     "en": "as well as",
+     "cn": "以及；还有",
+     "pos": "phr."
+    },
+    {
+     "en": "keep you cool",
+     "cn": "让你保持凉爽",
+     "pos": "phr."
+    },
+    {
+     "en": "in summer",
+     "cn": "在夏天",
+     "pos": "phr."
+    },
+    {
+     "en": "Across the world",
+     "cn": "全世界",
+     "pos": "phr."
+    },
+    {
+     "en": "clothes factories",
+     "cn": "服装工厂",
+     "pos": "phr."
+    },
+    {
+     "en": "nearly 1.5% of all the oil",
+     "cn": "全部石油的近1.5%",
+     "pos": "phr."
+    },
+    {
+     "en": "in a year",
+     "cn": "一年内",
+     "pos": "phr."
+    },
+    {
+     "en": "more than",
+     "cn": "多于",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "a644ea7772eb0c59",
+   "kind": "开放式完形",
+   "analysis": {
+    "overview": "本文是一封学生写给老师的请假便条，属于KET开放式完形材料，语言简单、格式正式但内容日常，难度为A2。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "邮件抬头：发件人Julia Hamilton，收件人Mr Elphick。"
+     },
+     {
+      "label": "第2段",
+      "cn": "正文：Julia说明明天下午2:30要看医生，因此地理课需要提前离校，并请求2:20离开。"
+     },
+     {
+      "label": "第3段",
+      "cn": "结尾：礼貌结束语和署名，注明班级5B。"
+     },
+     {
+      "label": "第4段",
+      "cn": "页面上的两条学习提示（介词away和感谢用语），属于练习提示。"
+     },
+     {
+      "label": "第5段",
+      "cn": "第二封邮件抬头：Mr Elphick回复Julia。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "I have an appointment with the doctor tomorrow at 2:30.",
+      "type": "简单句（含时间状语）",
+      "analysis": "主语I + 谓语have + 宾语an appointment + 介词短语with the doctor作后置定语 + 时间状语tomorrow at 2:30。",
+      "cn": "我明天2:30和医生有预约。"
+     },
+     {
+      "en": "This means that I need to leave school during our geography lesson.",
+      "type": "宾语从句",
+      "analysis": "主语This + 谓语means + 宾语从句that I need to leave school during our geography lesson；从句中need to do表示“需要做”，during our geography lesson为时间状语。",
+      "cn": "这意味着我在地理课期间需要离开学校。"
+     },
+     {
+      "en": "The doctor's surgery is ten minutes away from school, so may I leave at 2.20, please?",
+      "type": "并列句（so连接）+ 委婉请求",
+      "analysis": "前一分句主系表：The doctor's surgery + is + ten minutes away from school；so连接后一分句，may I leave为情态动词may引导的礼貌请求句，at 2.20为时间状语。",
+      "cn": "诊所离学校有十分钟路程，所以我可以在2:20离开吗？"
+     },
+     {
+      "en": "What preposition can you use after away?",
+      "type": "特殊疑问句",
+      "analysis": "What preposition作use的宾语，can为情态动词，you为主语，use为谓语，after away为介词短语作状语。",
+      "cn": "away后面可以用什么介词？"
+     },
+     {
+      "en": "Can you remember a polite phrase to say thank you?",
+      "type": "一般疑问句（含不定式作定语）",
+      "analysis": "Can you remember为情态动词引导的一般疑问句，a polite phrase为宾语，to say thank you为不定式短语作后置定语修饰phrase。",
+      "cn": "你能记得一个表示感谢的礼貌用语吗？"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时",
+      "example": "I have an appointment with the doctor tomorrow at 2:30.",
+      "explain": "表示已安排好的将来事情，常与tomorrow等将来时间连用。"
+     },
+     {
+      "point": "need to do",
+      "example": "I need to leave school",
+      "explain": "need to + 动词原形，表示“需要做某事”，是KET高频结构。"
+     },
+     {
+      "point": "宾语从句 that",
+      "example": "This means that I need to leave school",
+      "explain": "that引导宾语从句，说明means的具体内容，that在口语中可省略。"
+     },
+     {
+      "point": "情态动词may表请求",
+      "example": "may I leave at 2.20, please?",
+      "explain": "may I...? 是礼貌请求许可的句型，比can更正式。"
+     },
+     {
+      "point": "介词away from",
+      "example": "ten minutes away from school",
+      "explain": "away from表示“离……有多远”，常与距离连用。"
+     },
+     {
+      "point": "时间介词at",
+      "example": "at 2:30 / at 2.20",
+      "explain": "具体钟点前用at，如at 2:30、at 2.20。"
+     },
+     {
+      "point": "during + 名词",
+      "example": "during our geography lesson",
+      "explain": "during表示“在……期间”，后接名词短语，不接句子。"
+     },
+     {
+      "point": "不定式作后置定语",
+      "example": "a polite phrase to say thank you",
+      "explain": "to do短语放在名词后，说明该名词的用途，意为“用来……的”。"
+     }
+    ],
+    "tips": [
+     "注意区分at（钟点）、on（具体某天）、in（月份/年份）等时间介词。",
+     "may I...? 是礼貌请求，回答常用Yes, you may. / No, you may not. 或更委婉的表达。",
+     "away from是固定搭配，不要漏掉from。",
+     "写便条请假时，要说明原因、时间和请求，并用Best wishes等礼貌结尾。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "an appointment with",
+     "cn": "与……的预约",
+     "pos": "phr."
+    },
+    {
+     "en": "the doctor",
+     "cn": "医生",
+     "pos": "n."
+    },
+    {
+     "en": "leave school",
+     "cn": "离开学校",
+     "pos": "phr."
+    },
+    {
+     "en": "during our geography lesson",
+     "cn": "在我们的地理课期间",
+     "pos": "phr."
+    },
+    {
+     "en": "ten minutes away from school",
+     "cn": "离学校十分钟路程",
+     "pos": "phr."
+    },
+    {
+     "en": "may I leave",
+     "cn": "我可以离开吗",
+     "pos": "phr."
+    },
+    {
+     "en": "at 2.20",
+     "cn": "在2:20",
+     "pos": "phr."
+    },
+    {
+     "en": "Best wishes",
+     "cn": "祝好（信末问候）",
+     "pos": "phr."
+    },
+    {
+     "en": "class 5 B",
+     "cn": "5B班",
+     "pos": "phr."
+    },
+    {
+     "en": "What preposition",
+     "cn": "什么介词",
+     "pos": "phr."
+    },
+    {
+     "en": "after away",
+     "cn": "在away之后",
+     "pos": "phr."
+    },
+    {
+     "en": "a polite phrase",
+     "cn": "一个礼貌用语",
+     "pos": "phr."
+    },
+    {
+     "en": "say thank you",
+     "cn": "说谢谢",
+     "pos": "phr."
+    },
+    {
+     "en": "From: Julia Hamilton",
+     "cn": "发件人：Julia Hamilton",
+     "pos": "phr."
+    },
+    {
+     "en": "To: Mr Elphick",
+     "cn": "收件人：Elphick先生",
+     "pos": "phr."
+    },
+    {
+     "en": "Dear Mr Elphick",
+     "cn": "尊敬的Elphick先生",
+     "pos": "phr."
+    },
+    {
+     "en": "Dear Julia",
+     "cn": "亲爱的Julia",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

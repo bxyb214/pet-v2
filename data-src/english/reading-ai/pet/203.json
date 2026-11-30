@@ -1,0 +1,1193 @@
+{
+ "schema": 1,
+ "exam": "pet",
+ "test_no": 203,
+ "parts": {
+  "1": {
+   "hash": "1dccb4e4db5a27cb",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文由四则校园生活类短通知/留言组成，涉及调课、还书、交通留言和露营报名，整体为B1基础难度，句子不长但含较多被动语态、定语从句和祈使句。",
+    "structure": [
+     {
+      "label": "第1则",
+      "cn": "化学课因实验室用于员工培训而换地点，让学生在197室等老师通知。"
+     },
+     {
+      "label": "第2则",
+      "cn": "图书馆通知：学期最后一天前必须归还借的书，之后馆员会把名字从待还书名单中删去。"
+     },
+     {
+      "label": "第3则",
+      "cn": "妈妈留言：今天堵车严重不能开车接你，建议走路回家比坐公交快。"
+     },
+     {
+      "label": "第4则",
+      "cn": "露营报名表通知：填写需避开的食物、勾选想参加的活动，并须家长签字。"
+     },
+     {
+      "label": "第5则",
+      "cn": "招聘周末保姆：照看两个小孩赚零花钱，需15岁以上、可靠负责，无需经验。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "This morning's chemistry lesson has moved because the Science laboratory is needed for staff training today.",
+      "type": "原因状语从句+被动语态",
+      "analysis": "主句为This morning's chemistry lesson has moved（现在完成时）；because引导原因状语从句，从句为被动结构is needed for staff training。",
+      "cn": "今天上午的化学课换地方了，因为科学实验室今天要用于员工培训。"
+     },
+     {
+      "en": "Wait in Room 197 until your teacher arrives and tells you where to go for your class.",
+      "type": "祈使句+时间状语从句+宾语从句",
+      "analysis": "Wait为祈使句谓语；until引导时间状语从句，从句中arrives和tells并列；where to go为tells的宾语。",
+      "cn": "在197室等候，直到老师到来并告诉你去哪里上课。"
+     },
+     {
+      "en": "Any books borrowed from the library must be returned by the last day of term.",
+      "type": "被动语态+过去分词作定语",
+      "analysis": "主语Any books后接过去分词短语borrowed from the library作后置定语；谓语为must be returned（情态动词被动）。",
+      "cn": "从图书馆借的任何书都必须在学期最后一天前归还。"
+     },
+     {
+      "en": "Library staff will then take your name off the list of students who still need to return books.",
+      "type": "定语从句",
+      "analysis": "主句为Library staff will take your name off the list；who引导定语从句修饰students，从句谓语need to return。",
+      "cn": "图书馆工作人员随后会把你的名字从仍需还书的学生名单上删去。"
+     },
+     {
+      "en": "There are terrible traffic jams today, so I can't drive to school to pick you up as usual.",
+      "type": "there be句型+so并列句",
+      "analysis": "前半句为There be句型；so连接结果分句，can't drive后接目的不定式to pick you up。",
+      "cn": "今天堵车很严重，所以我不能像往常一样开车到学校接你。"
+     },
+     {
+      "en": "Please fill in the camping trip form, entering any food you need to avoid and ticking the activities you'd like to try.",
+      "type": "祈使句+现在分词状语+定语从句",
+      "analysis": "fill in为祈使句谓语；entering和ticking为现在分词作伴随/方式状语；两个省略关系代词that/which的定语从句分别修饰food和activities。",
+      "cn": "请填写露营活动表，写上你需要避开的食物，并勾选你想尝试的活动。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "现在完成时表变化",
+      "example": "has moved",
+      "explain": "表示已经发生的改变，常与already、just等连用；这里说明课程地点已变。"
+     },
+     {
+      "point": "被动语态",
+      "example": "is needed for staff training",
+      "explain": "be+过去分词，强调动作承受者；考试中常考一般现在时和情态动词的被动。"
+     },
+     {
+      "point": "until引导时间状语从句",
+      "example": "until your teacher arrives",
+      "explain": "until表示“直到……为止”，从句用一般现在时表将来。"
+     },
+     {
+      "point": "过去分词作后置定语",
+      "example": "books borrowed from the library",
+      "explain": "单个分词常前置，短语作定语要放在名词后，相当于which were borrowed。"
+     },
+     {
+      "point": "who引导定语从句",
+      "example": "students who still need to return books",
+      "explain": "who指人，在从句中作主语，不能省略。"
+     },
+     {
+      "point": "so连接结果句",
+      "example": "There are terrible traffic jams today, so I can't drive to school",
+      "explain": "so表示“所以”，连接两个并列分句，前因后果。"
+     },
+     {
+      "point": "现在分词作状语",
+      "example": "entering any food... and ticking the activities...",
+      "explain": "分词短语说明填写表格的具体方式，逻辑主语与主句主语一致。"
+     },
+     {
+      "point": "省略关系代词的定语从句",
+      "example": "any food you need to avoid",
+      "explain": "先行词food在从句中作avoid的宾语，关系代词that/which可省略。"
+     }
+    ],
+    "tips": [
+     "通知类文本先看标题和首句，快速判断是调课、还书、留言还是招聘。",
+     "注意被动语态和情态动词must/can't，它们常是理解条件的关键。",
+     "定语从句中先找先行词，再看从句缺什么成分，帮助理解句意。",
+     "招聘/报名类通知要抓must、need、remember等词，这些是条件或要求。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "chemistry lesson",
+     "cn": "化学课",
+     "pos": "phr."
+    },
+    {
+     "en": "staff training",
+     "cn": "员工培训",
+     "pos": "phr."
+    },
+    {
+     "en": "wait in Room 197",
+     "cn": "在197室等候",
+     "pos": "phr."
+    },
+    {
+     "en": "borrowed from the library",
+     "cn": "从图书馆借的",
+     "pos": "phr."
+    },
+    {
+     "en": "by the last day of term",
+     "cn": "在学期最后一天前",
+     "pos": "phr."
+    },
+    {
+     "en": "take your name off the list",
+     "cn": "把你的名字从名单上删去",
+     "pos": "phr."
+    },
+    {
+     "en": "traffic jams",
+     "cn": "交通堵塞",
+     "pos": "phr."
+    },
+    {
+     "en": "pick you up",
+     "cn": "接你",
+     "pos": "phr."
+    },
+    {
+     "en": "walk home",
+     "cn": "步行回家",
+     "pos": "phr."
+    },
+    {
+     "en": "rather than",
+     "cn": "而不是",
+     "pos": "phr."
+    },
+    {
+     "en": "fill in the camping trip form",
+     "cn": "填写露营旅行表格",
+     "pos": "phr."
+    },
+    {
+     "en": "need to avoid",
+     "cn": "需要避开",
+     "pos": "phr."
+    },
+    {
+     "en": "ticking the activities",
+     "cn": "勾选活动",
+     "pos": "phr."
+    },
+    {
+     "en": "signed by your parents",
+     "cn": "由你父母签字",
+     "pos": "phr."
+    },
+    {
+     "en": "earn a little money",
+     "cn": "挣一点钱",
+     "pos": "phr."
+    },
+    {
+     "en": "looking after our two young children",
+     "cn": "照看我们的两个年幼孩子",
+     "pos": "phr."
+    },
+    {
+     "en": "over 15",
+     "cn": "15岁以上",
+     "pos": "phr."
+    },
+    {
+     "en": "reliable and responsible",
+     "cn": "可靠且负责",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "c48051e5b9e74646",
+   "kind": "信息匹配",
+   "analysis": {
+    "overview": "本文介绍八个海滩的一日游特色，属于PET阅读Part信息匹配类材料，语言难度B1，以一般现在时描述地点与活动为主。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍Eastlee Beach：沙滩大、适合各年龄、可划皮艇、有救生员和海鲜餐馆。"
+     },
+     {
+      "label": "第2段",
+      "cn": "介绍Hatton Beach：热闹、有本地鱼餐馆、适合冲浪但不宜初学者、沙丘通向多种水上运动点。"
+     },
+     {
+      "label": "第3段",
+      "cn": "介绍North Beach：适合日光浴、沙雕和观鲸，上午可上冲浪课，俱乐部前有儿童活动。"
+     },
+     {
+      "label": "第4段",
+      "cn": "介绍Maryland Beach：西海岸最大沙滩度假地，有水上运动、水上乐园、各年龄游戏和现场娱乐。"
+     },
+     {
+      "label": "第5段",
+      "cn": "介绍Dunley Town Beach：可看海、海湾和14世纪城堡，有安静家庭海滩，城堡大厅晚间有古典音乐会。"
+     },
+     {
+      "label": "第6段",
+      "cn": "介绍Manou Beach：海滨咖啡馆和酒店适合家庭，不宜游泳但全天有排球赛，可出海捕鲑鱼、观海豚、参观博物馆。"
+     },
+     {
+      "label": "第7段",
+      "cn": "介绍Kaloa Beach：东海岸白沙滩、棕榈树、平静蓝水，适合冲浪者、水上运动爱好者和家庭。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Walking on the sand, listening to the waves and passing the wonderful selection of coffee shops and fish restaurants, it is easy to see why Eastlee Beach is so popular.",
+      "type": "非谓语作状语+宾语从句",
+      "analysis": "三个现在分词短语Walking...、listening...、passing...作伴随/原因状语；主句it is easy to see why...中it为形式主语，why引导宾语从句。",
+      "cn": "走在沙滩上，听着海浪，路过琳琅满目的咖啡店和鱼餐馆，就不难明白Eastlee Beach为何如此受欢迎。"
+     },
+     {
+      "en": "The beach's sandy dunes lead down to several surfing, fishing, diving and water-sking spots that are considered to be some of the finest in the area.",
+      "type": "定语从句+被动结构",
+      "analysis": "主句The beach's sandy dunes lead down to several...spots；that引导定语从句修饰spots，are considered to be为被动结构。",
+      "cn": "这片海滩的沙丘向下延伸，通向几处冲浪、钓鱼、潜水和滑水点，这些地点被认为是该地区最好的地点之一。"
+     },
+     {
+      "en": "On this part of the coast, sunbathers, sand sculptors and in the summer months, whale watchers all enjoy the sand and sea.",
+      "type": "并列主语+介词短语",
+      "analysis": "介词短语On this part of the coast作地点状语；主语为三个并列名词短语sunbathers、sand sculptors、whale watchers，in the summer months为插入的时间状语。",
+      "cn": "在这一段海岸，日光浴者、沙雕爱好者和夏季的观鲸者都享受沙滩和大海。"
+     },
+     {
+      "en": "North Beach is a good place to have a surfing lesson in the morning, when the waves are smaller.",
+      "type": "不定式作定语+定语从句",
+      "analysis": "主句North Beach is a good place；不定式to have a surfing lesson作place的定语；when引导非限制性定语从句修饰in the morning。",
+      "cn": "North Beach是上午上冲浪课的好地方，那时海浪较小。"
+     },
+     {
+      "en": "Take a trip on a boat to try and catch salmon out at sea (we'll always be back before lunch time), take a dolphin-watching cruise, or visit the town museum.",
+      "type": "祈使句并列",
+      "analysis": "三个祈使句由or连接：Take...、take...、visit...；to try and catch salmon为不定式表目的；括号内为补充说明。",
+      "cn": "乘船出海试着捕鲑鱼（我们总会在午饭前回来），参加观海豚游船，或参观镇上的博物馆。"
+     },
+     {
+      "en": "With its soft white sand, palm trees and clear, calm blue water, this beach is a natural choice for surf lovers, water sports enthusiasts and families in search of safe, sandy fun and games.",
+      "type": "with复合结构+介词短语作定语",
+      "analysis": "With its...water为with复合结构作状语；主句this beach is a natural choice；for...families为介词短语；in search of...作families的后置定语。",
+      "cn": "凭借柔软的白沙、棕榈树和清澈平静的蓝水，这片海滩是冲浪爱好者、水上运动爱好者和寻求安全沙滩乐趣的家庭的自然之选。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时描述事实",
+      "example": "The beach resort overlooks the bay.",
+      "explain": "介绍地点特色时常用一般现在时，表示经常性、客观情况。"
+     },
+     {
+      "point": "现在分词作状语",
+      "example": "Walking on the sand, listening to the waves...",
+      "explain": "现在分词短语可作伴随或原因状语，逻辑主语通常与主句主语一致。"
+     },
+     {
+      "point": "定语从句",
+      "example": "spots that are considered to be some of the finest",
+      "explain": "that/which/who引导定语从句，紧跟先行词，补充说明其特点。"
+     },
+     {
+      "point": "被动语态",
+      "example": "are also on offer / are considered to be",
+      "explain": "be+过去分词表示被动；阅读中看到被动要抓住动作承受者。"
+     },
+     {
+      "point": "不定式作定语/目的状语",
+      "example": "a good place to have a surfing lesson / to try and catch salmon",
+      "explain": "不定式可修饰名词（作定语），也可表目的（为了……）。"
+     },
+     {
+      "point": "with复合结构",
+      "example": "With its soft white sand, palm trees and clear, calm blue water",
+      "explain": "with+名词+介词短语/形容词等，常作状语，表示伴随情况。"
+     },
+     {
+      "point": "并列结构",
+      "example": "surfing, fishing, diving and water-sking spots",
+      "explain": "多个名词或短语并列时，注意最后一个用and连接，前面用逗号分隔。"
+     },
+     {
+      "point": "形式主语it",
+      "example": "it is easy to see why Eastlee Beach is so popular",
+      "explain": "it作形式主语，真正主语是后面的不定式或从句，避免头重脚轻。"
+     }
+    ],
+    "tips": [
+     "信息匹配题先圈出每个海滩的独特活动（如kayaking、castle、whale watchers），再回原文定位。",
+     "注意否定与限制表达：not suitable for beginners / not suitable for swimming，避免选错。",
+     "留意时间与年龄限定：in the morning、in the summer months、for different age groups。",
+     "短语题要求逐字出现，答题时以原文拼写为准，不要自行改写。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "full of colourful fish",
+     "cn": "满是色彩斑斓的鱼",
+     "pos": "phr."
+    },
+    {
+     "en": "popular for kayaking",
+     "cn": "因划皮艇而受欢迎",
+     "pos": "phr."
+    },
+    {
+     "en": "all day long",
+     "cn": "一整天",
+     "pos": "phr."
+    },
+    {
+     "en": "locally-caught fish",
+     "cn": "本地捕捞的鱼",
+     "pos": "phr."
+    },
+    {
+     "en": "not suitable for beginners",
+     "cn": "不适合初学者",
+     "pos": "phr."
+    },
+    {
+     "en": "lead down to",
+     "cn": "向下通向",
+     "pos": "phr."
+    },
+    {
+     "en": "considered to be",
+     "cn": "被认为是",
+     "pos": "phr."
+    },
+    {
+     "en": "in the summer months",
+     "cn": "在夏季月份",
+     "pos": "phr."
+    },
+    {
+     "en": "a good place to have a surfing lesson",
+     "cn": "上冲浪课的好地方",
+     "pos": "phr."
+    },
+    {
+     "en": "live entertainment",
+     "cn": "现场娱乐",
+     "pos": "phr."
+    },
+    {
+     "en": "on a trip to",
+     "cn": "在去……的旅行中",
+     "pos": "phr."
+    },
+    {
+     "en": "held in the castle's Great Hall",
+     "cn": "在城堡的大厅举行",
+     "pos": "phr."
+    },
+    {
+     "en": "popular with families",
+     "cn": "受家庭欢迎",
+     "pos": "phr."
+    },
+    {
+     "en": "not suitable for swimming",
+     "cn": "不适合游泳",
+     "pos": "phr."
+    },
+    {
+     "en": "organised for different age groups",
+     "cn": "为不同年龄组组织",
+     "pos": "phr."
+    },
+    {
+     "en": "in search of",
+     "cn": "寻找",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "4938cecea6140858",
+   "kind": "长文理解",
+   "analysis": {
+    "overview": "本文是一篇青少年自述类长文，15岁的单板滑雪运动员Vanessa讲述自己从8岁开始接触单板滑雪、逐渐爱上这项运动并在比赛中取得成绩的经历，以及夏季训练安排和对未来的思考。语言以一般过去时、现在时和现在完成时为主，含较多从句和非谓语结构，整体难度为PET B1 中等偏上。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍出生地、8岁开始滑雪的经过，以及爸爸如何说服她上板。"
+     },
+     {
+      "label": "第2段",
+      "cn": "讲述爱上这项运动、参赛和获胜带来的动力，以及一次获得满分的经历增强自信。"
+     },
+     {
+      "label": "第3段",
+      "cn": "说明夏天无雪时的训练与学习安排，以及和朋友相处如何帮助她度过不能滑雪的日子。"
+     },
+     {
+      "label": "第4段",
+      "cn": "表达对未来的思考：滑雪虽重要，但也想有别的出路，考虑学医但担心时间不够。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "I was born in Denver, USA, and started snowboarding aged eight when my dad took me to a resort in the mountains, about two hours from Denver.",
+      "type": "时间状语从句+非谓语",
+      "analysis": "主句为 I was born... and started snowboarding...；aged eight 是过去分词短语作状语；when 引导时间状语从句，从句中 took me to a resort 为动宾结构；about two hours from Denver 为后置定语修饰 resort。",
+      "cn": "我出生在美国丹佛，八岁时开始单板滑雪，当时爸爸带我去了山里一个离丹佛大约两小时的度假地。"
+     },
+     {
+      "en": "The hill looked unbelievably steep and scary, so my dad had to do a lot of persuading to get me on a board.",
+      "type": "并列句+不定式",
+      "analysis": "由 so 连接的并列句；前半句 look 作系动词接形容词；后半句 have to do 表示不得不，to get me on a board 为不定式作目的状语。",
+      "cn": "那个山坡看起来陡得难以置信，也很吓人，所以爸爸费了好大劲说服我才让我站上滑雪板。"
+     },
+     {
+      "en": "Because I was so young, I hadn't even thought of asking him if I could start snowboarding, but he was already into it and wanted me to love it too - he made it look so simple.",
+      "type": "原因状语从句+宾语从句+并列句",
+      "analysis": "Because 引导原因状语从句；主句为 I hadn't thought of asking him...；if 引导宾语从句作 asking 的宾语；but 连接并列分句；wanted me to love it 为 want sb to do 结构；破折号后 made it look so simple 为 make+宾语+宾补。",
+      "cn": "因为我还太小，甚至没想到去问他我能不能开始单板滑雪，但他已经迷上了这项运动，也想让我爱上它——他让它看起来那么简单。"
+     },
+     {
+      "en": "I enjoy not having a fixed plan, and sometimes this goes well, like when I became the first female ever to get a perfect 100 at a local competition.",
+      "type": "动名词+时间状语从句",
+      "analysis": "enjoy 后接动名词否定式 not having a fixed plan；and 连接并列分句；like when... 中 when 引导时间状语从句；the first female ever to get... 中不定式作后置定语。",
+      "cn": "我喜欢没有固定计划，有时这样效果很好，比如我成为当地比赛中第一位拿到满分100分的女性。"
+     },
+     {
+      "en": "Although I train daily, it's nice not having to stick to quite a strict diet like I do in the winter.",
+      "type": "让步状语从句+动名词",
+      "analysis": "Although 引导让步状语从句；主句 it's nice 中 it 为形式主语，真正主语是动名词短语 not having to stick to...；like I do in the winter 为比较状语从句。",
+      "cn": "虽然我每天训练，但不用像冬天那样严格遵守相当严格的饮食，这很不错。"
+     },
+     {
+      "en": "I'm wondering whether becoming a doctor is a possibility, if my active life allows time for doing a college degree.",
+      "type": "宾语从句+条件状语从句",
+      "analysis": "主句 I'm wondering 后接 whether 引导的宾语从句，从句主语为动名词 becoming a doctor；if 引导条件状语从句，allows time for doing 为 allow time for sth/doing 结构。",
+      "cn": "我在想当医生是否有可能，如果我的活跃生活能留出时间攻读大学学位的话。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时叙述经历",
+      "example": "I was born in Denver... and started snowboarding aged eight",
+      "explain": "讲述过去发生的经历和动作，用一般过去时，注意动词过去式形式。"
+     },
+     {
+      "point": "when 引导时间状语从句",
+      "example": "when my dad took me to a resort in the mountains",
+      "explain": "when 表示“当……时”，从句用陈述语序，主从句时态要呼应。"
+     },
+     {
+      "point": "have to / had to 表示不得不",
+      "example": "my dad had to do a lot of persuading",
+      "explain": "have to 表示客观需要“不得不”，过去式为 had to，后接动词原形。"
+     },
+     {
+      "point": "动名词作主语和宾语",
+      "example": "not having a fixed plan / not having to stick to a strict diet",
+      "explain": "动词 ing 形式可作主语或宾语，否定式在动名词前加 not。"
+     },
+     {
+      "point": "although 引导让步状语从句",
+      "example": "Although I train daily, it's nice...",
+      "explain": "although 表示“虽然”，引导让步从句，不能与 but 同时使用。"
+     },
+     {
+      "point": "whether / if 引导宾语从句",
+      "example": "I'm wondering whether becoming a doctor is a possibility",
+      "explain": "whether/if 表示“是否”，引导宾语从句时用陈述语序。"
+     },
+     {
+      "point": "不定式作后置定语",
+      "example": "the first female ever to get a perfect 100",
+      "explain": "序数词或 the first/last 后常用不定式作定语，表示“第一个做……的人”。"
+     },
+     {
+      "point": "make + 宾语 + 动词原形",
+      "example": "he made it look so simple",
+      "explain": "make sb/sth do sth 表示“使某人/某物做某事”，宾补用动词原形。"
+     }
+    ],
+    "tips": [
+     "注意区分一般过去时（讲述过去经历）和现在完成时（强调到现在为止的变化），如 I'd developed、has got stronger。",
+     "阅读时抓住时间线：8岁开始→后来爱上并参赛→夏天训练学习→思考未来，有助于整体理解。",
+     "遇到 although、because、so、but 等连接词要标记，理清主从句和逻辑关系。",
+     "注意动名词结构（enjoy not having、it's nice not having）在句中的成分，避免误读主语。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "started snowboarding",
+     "cn": "开始单板滑雪",
+     "pos": "phr."
+    },
+    {
+     "en": "in the mountains",
+     "cn": "在山里",
+     "pos": "phr."
+    },
+    {
+     "en": "do a lot of persuading",
+     "cn": "费很多口舌说服",
+     "pos": "phr."
+    },
+    {
+     "en": "get me on a board",
+     "cn": "让我站上滑雪板",
+     "pos": "phr."
+    },
+    {
+     "en": "thought of asking",
+     "cn": "想到去问",
+     "pos": "phr."
+    },
+    {
+     "en": "was already into it",
+     "cn": "已经迷上它",
+     "pos": "phr."
+    },
+    {
+     "en": "made it look so simple",
+     "cn": "让它看起来很简单",
+     "pos": "phr."
+    },
+    {
+     "en": "in the end",
+     "cn": "最后",
+     "pos": "phr."
+    },
+    {
+     "en": "managed just fine",
+     "cn": "应付得很好",
+     "pos": "phr."
+    },
+    {
+     "en": "developed a love of",
+     "cn": "培养出对……的热爱",
+     "pos": "phr."
+    },
+    {
+     "en": "taking part",
+     "cn": "参与",
+     "pos": "phr."
+    },
+    {
+     "en": "push myself harder",
+     "cn": "更努力地鞭策自己",
+     "pos": "phr."
+    },
+    {
+     "en": "a fixed plan",
+     "cn": "固定的计划",
+     "pos": "phr."
+    },
+    {
+     "en": "goes well",
+     "cn": "进展顺利",
+     "pos": "phr."
+    },
+    {
+     "en": "set off",
+     "cn": "出发",
+     "pos": "phr."
+    },
+    {
+     "en": "increased my trust in",
+     "cn": "增强了我对……的信心",
+     "pos": "phr."
+    },
+    {
+     "en": "focus on training",
+     "cn": "专注于训练",
+     "pos": "phr."
+    },
+    {
+     "en": "stick to",
+     "cn": "坚持；遵守",
+     "pos": "phr."
+    },
+    {
+     "en": "spend lots of time with my friends",
+     "cn": "花很多时间和朋友在一起",
+     "pos": "phr."
+    },
+    {
+     "en": "just in case",
+     "cn": "以防万一",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "4c083de94c0310c3",
+   "kind": "七选五（句子还原）",
+   "analysis": {
+    "overview": "本文介绍发明家兼商人 Clarence Birdseye 如何从加拿大北部居民快速冷冻鱼的做法中获得启发，并最终发明快速冷冻食品机器，但受家用冰箱稀少影响，其发明多年后才被广泛使用。文章为 PET 阅读七选五说明文，句子结构以时间顺序和因果、转折关系为主，整体难度中等。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍 Birdseye 的出生、早年兴趣和大学因学费不足而辍学，随后在加拿大北部担任自然学家。"
+     },
+     {
+      "label": "第2段",
+      "cn": "讲述他在 Labrador 观察当地人冰湖捕鱼，鱼在极冷空气中迅速冻结并能长期保存、解冻后仍新鲜，他由此认识到快速冷冻是关键，并对比缓慢冷冻产生冰晶破坏食物的问题。"
+     },
+     {
+      "label": "第3段",
+      "cn": "说明他回美国后发明用两块冰冷金属板压食物的机器，1930 年投入生产，但因家用冰箱稀少，冷冻食品少人购买，约 25 年后其发明才被广泛使用。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "When he was working in Labrador in 1912, Birdseye watched local people fishing through holes cut in an icy lake.",
+      "type": "时间状语从句 + 非谓语",
+      "analysis": "主句为 Birdseye watched local people fishing；When 引导时间状语从句，cut in an icy lake 是过去分词短语作后置定语修饰 holes；watch sb doing 表示“观看某人正在做某事”。",
+      "cn": "1912 年他在拉布拉多工作时，伯兹艾观看当地人在冰湖上凿洞捕鱼。"
+     },
+     {
+      "en": "He noticed that they could then be kept for long periods and, when the families wanted some to eat, they could defrost them without losing any of the freshness or flavour.",
+      "type": "宾语从句 + 时间状语从句 + 非谓语",
+      "analysis": "主句谓语 noticed 后接 that 引导的宾语从句；从句中 and 连接两个并列分句，第二个分句含 when 引导的时间状语从句；without losing 是介词加动名词结构作方式状语。",
+      "cn": "他注意到，这些鱼随后可以长期保存；当家里有人想吃时，他们可以把鱼解冻，而不会失去任何新鲜度或风味。"
+     },
+     {
+      "en": "When food is frozen in this way, long sharp crystals of ice, shaped like knives, start to grow inside it.",
+      "type": "时间状语从句 + 非谓语",
+      "analysis": "When 引导时间状语从句；主句主语为 long sharp crystals of ice，shaped like knives 是过去分词短语作插入性定语；start to grow 为动词不定式作宾语。",
+      "cn": "当食物以这种方式冷冻时，形状像刀一样的长而锋利的冰晶开始在食物内部生长。"
+     },
+     {
+      "en": "When Birdseye returned to the US, he invented a machine which pressed food between two very cold metal plates.",
+      "type": "时间状语从句 + 定语从句",
+      "analysis": "When 引导时间状语从句；主句为 he invented a machine；which 引导限制性定语从句修饰 machine，从句谓语 pressed 表示“压”。",
+      "cn": "伯兹艾回到美国后，发明了一台把食物压在两块冰冷金属板之间的机器。"
+     },
+     {
+      "en": "It was another 25 years before Birdseye's invention was widely used.",
+      "type": "固定句型 + 时间状语从句",
+      "analysis": "It was + 时间段 + before... 表示“过了多久才……”，before 引导时间状语从句；was widely used 为被动语态。",
+      "cn": "又过了 25 年，伯兹艾的发明才被广泛使用。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "被动语态",
+      "example": "these immediately froze in the extremely cold air / they could then be kept for long periods",
+      "explain": "说明食物“被保存”时用 be + 过去分词；注意 freeze 的过去式 froze 是不规则变化。"
+     },
+     {
+      "point": "定语从句",
+      "example": "a machine which pressed food between two very cold metal plates",
+      "explain": "which 指代前面的 machine，在从句中作主语；PET 七选五常靠这种代词和名词复现判断衔接。"
+     },
+     {
+      "point": "时间状语从句",
+      "example": "When he was working in Labrador in 1912, Birdseye watched local people fishing",
+      "explain": "when 引导时间状语从句，说明主句动作发生的时间；注意从句用进行时表示当时正在发生。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "He noticed that they could then be kept for long periods",
+      "explain": "that 引导宾语从句，作 noticed 的宾语；从句用 could 表示过去的能力或可能性。"
+     },
+     {
+      "point": "非谓语动词作定语",
+      "example": "holes cut in an icy lake / crystals of ice, shaped like knives",
+      "explain": "过去分词短语放在名词后作定语，表示被动或状态，可理解为“被凿出的洞”“形状像刀的冰晶”。"
+     },
+     {
+      "point": "介词 + 动名词",
+      "example": "without losing any of the freshness or flavour",
+      "explain": "介词 without 后接动名词 losing，表示“没有失去……”；注意介词后不能用动词原形。"
+     },
+     {
+      "point": "固定句型 It was ... before ...",
+      "example": "It was another 25 years before Birdseye's invention was widely used.",
+      "explain": "表示“过了……时间才……”，before 后接从句；阅读中看到 It was ... before 要抓住“时间 + 才发生”的含义。"
+     },
+     {
+      "point": "因果与转折连接",
+      "example": "However, home freezers were very rare at this time. As a result, few people wanted to buy frozen food.",
+      "explain": "However 表转折，As a result 表结果；七选五中这些连接词常提示前后句逻辑关系。"
+     }
+    ],
+    "tips": [
+     "七选五先抓时间线：born → 1907 上大学 → 在加拿大工作 → 1912 观察 → 回美国发明 → 1930 生产 → 25 年后广泛使用。",
+     "注意代词和名词复现：they、these、this way、this freezing method 等常指代前文的鱼、冰晶或冷冻方式，是选句衔接的关键。",
+     "区分快速冷冻与缓慢冷冻：快速冷冻能保持新鲜，缓慢冷冻会产生刀状冰晶破坏食物，这是第2段的核心对比。",
+     "警惕因果与转折：home freezers were very rare 导致 few people wanted to buy frozen food，however 和 as a result 附近常是设空重点。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "from a young age",
+     "cn": "从小",
+     "pos": "phr."
+    },
+    {
+     "en": "for long periods",
+     "cn": "长期地",
+     "pos": "phr."
+    },
+    {
+     "en": "the key to success",
+     "cn": "成功的关键",
+     "pos": "phr."
+    },
+    {
+     "en": "in warmer climates",
+     "cn": "在较温暖的气候中",
+     "pos": "phr."
+    },
+    {
+     "en": "start to grow",
+     "cn": "开始生长",
+     "pos": "phr."
+    },
+    {
+     "en": "break up",
+     "cn": "碎裂；分解",
+     "pos": "phr."
+    },
+    {
+     "en": "as well as",
+     "cn": "以及；和",
+     "pos": "phr."
+    },
+    {
+     "en": "go into production",
+     "cn": "投入生产",
+     "pos": "phr."
+    },
+    {
+     "en": "at this time",
+     "cn": "此时；当时",
+     "pos": "phr."
+    },
+    {
+     "en": "as a result",
+     "cn": "结果；因此",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "b99b584e9045e5af",
+   "kind": "完形填空（三选一）",
+   "analysis": {
+    "overview": "本文介绍美国加州红杉（redwoods）的惊人高度，重点说明世界最高树 Hyperion 的发现、命名与生长原因。文章为说明文，句子结构以主从复合句为主，难度中等（PET B1）。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "红杉可长到约91米高，其中一棵巨树超过所有红杉，2006年被发现并测量。"
+     },
+     {
+      "label": "第2段",
+      "cn": "国家公园管理局宣布它高115.7米，是世界最高树，如今名为 Hyperion。"
+     },
+     {
+      "label": "第3段",
+      "cn": "加州还有其他巨杉只比 Hyperion 稍矮；并提到红杉寿命及生长环境。"
+     },
+     {
+      "label": "第4段",
+      "cn": "国家公园管理局称红杉的高大主要归因于加州气候：每年雨量大、气温温和。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Among the enormous redwoods, one giant tree beats them all.",
+      "type": "介词短语前置+主谓宾",
+      "analysis": "Among the enormous redwoods 为介词短语作状语置于句首；主语 one giant tree，谓语 beats，宾语 them all（them 指代 redwoods）。",
+      "cn": "在巨大的红杉之中，有一棵巨树胜过它们所有。"
+     },
+     {
+      "en": "This tree was discovered and measured in 2006.",
+      "type": "被动语态并列谓语",
+      "analysis": "主语 This tree；was discovered and measured 为两个过去分词并列构成一般过去时被动语态；in 2006 为时间状语。",
+      "cn": "这棵树于2006年被发现并测量。"
+     },
+     {
+      "en": "The National Park Service then announced that at 115.7 metres, it was the tallest tree in the world.",
+      "type": "宾语从句",
+      "analysis": "主句主语 The National Park Service，谓语 announced，后接 that 引导的宾语从句；从句中 at 115.7 metres 为状语，it 为主语，was 为系动词，the tallest tree in the world 为表语。",
+      "cn": "国家公园管理局随后宣布，它高115.7米，是世界最高的树。"
+     },
+     {
+      "en": "Now it is so famous that it even has a name, 'Hyperion'.",
+      "type": "so...that 结果状语从句",
+      "analysis": "主句为 it is so famous；so...that 引导结果状语从句 it even has a name；'Hyperion' 为 name 的同位语。",
+      "cn": "现在它如此有名，甚至有了一个名字——'Hyperion'。"
+     },
+     {
+      "en": "In California there are other giant redwoods which are just a little shorter than Hyperion.",
+      "type": "there be 句型+定语从句",
+      "analysis": "In California 为地点状语；there are 为存在句型；which are just a little shorter than Hyperion 为定语从句修饰 redwoods，a little 修饰比较级 shorter。",
+      "cn": "在加州还有其他巨杉，它们只比 Hyperion 稍矮一点。"
+     },
+     {
+      "en": "The National Park Service says that the redwoods' great height is mainly due to the climate in California; there is heavy rain every year and the temperatures are mild.",
+      "type": "宾语从句+并列句",
+      "analysis": "主句谓语 says 后接 that 宾语从句；从句主语 the redwoods' great height，系动词 is，表语 mainly due to the climate in California；分号后为并列句，含 there is 句型与 and 连接的并列分句。",
+      "cn": "国家公园管理局说，红杉的高大主要归因于加州的气候；那里每年雨量大，气温温和。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "被动语态",
+      "example": "This tree was discovered and measured in 2006.",
+      "explain": "主语是动作的承受者时用被动语态，结构为 be + 过去分词；这里两个动作并列共用 was。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "The National Park Service then announced that at 115.7 metres, it was the tallest tree in the world.",
+      "explain": "that 引导宾语从句，作 announced 的宾语；从句要用陈述语序。"
+     },
+     {
+      "point": "so...that 结果状语从句",
+      "example": "Now it is so famous that it even has a name, 'Hyperion'.",
+      "explain": "so + 形容词/副词 + that 从句，表示“如此……以至于……”。"
+     },
+     {
+      "point": "定语从句",
+      "example": "other giant redwoods which are just a little shorter than Hyperion",
+      "explain": "which 引导定语从句修饰前面的名词 redwoods，说明是哪一类红杉。"
+     },
+     {
+      "point": "比较级修饰",
+      "example": "just a little shorter than Hyperion",
+      "explain": "a little 可修饰比较级，表示程度“稍微、一点”；than 后接比较对象。"
+     },
+     {
+      "point": "there be 句型",
+      "example": "there is heavy rain every year",
+      "explain": "there be 表示“某处有某物”，be 动词与后面名词的数保持一致。"
+     },
+     {
+      "point": "介词短语作原因状语",
+      "example": "mainly due to the climate in California",
+      "explain": "due to 表示“由于、归因于”，后接名词或名词短语说明原因。"
+     },
+     {
+      "point": "并列句",
+      "example": "there is heavy rain every year and the temperatures are mild",
+      "explain": "and 连接两个并列分句，前后结构相对独立，阅读时注意分别找主语和谓语。"
+     }
+    ],
+    "tips": [
+     "阅读时先抓每段主题句，如第一段讲“最高红杉”，最后一段讲“高大原因”。",
+     "注意被动语态 was discovered and measured，不要误认为 tree 主动发出动作。",
+     "so...that 结构中 that 后是结果，不要与 such...that 混淆。",
+     "due to 后接名词，because of 也接名词，但 because 后要接句子，注意区分。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "reach heights of",
+     "cn": "达到……的高度",
+     "pos": "phr."
+    },
+    {
+     "en": "around 91 metres",
+     "cn": "约91米",
+     "pos": "phr."
+    },
+    {
+     "en": "one giant tree",
+     "cn": "一棵巨树",
+     "pos": "phr."
+    },
+    {
+     "en": "beats them all",
+     "cn": "胜过它们所有",
+     "pos": "phr."
+    },
+    {
+     "en": "The National Park Service",
+     "cn": "国家公园管理局",
+     "pos": "phr."
+    },
+    {
+     "en": "the tallest tree in the world",
+     "cn": "世界上最高的树",
+     "pos": "phr."
+    },
+    {
+     "en": "so famous that",
+     "cn": "如此有名以至于",
+     "pos": "phr."
+    },
+    {
+     "en": "a little shorter than",
+     "cn": "比……稍矮一点",
+     "pos": "phr."
+    },
+    {
+     "en": "the exact location",
+     "cn": "确切位置",
+     "pos": "phr."
+    },
+    {
+     "en": "a typical redwood tree",
+     "cn": "一棵典型的红杉",
+     "pos": "phr."
+    },
+    {
+     "en": "lives for 500 to 700 years",
+     "cn": "寿命为500到700年",
+     "pos": "phr."
+    },
+    {
+     "en": "great height",
+     "cn": "高大的身材/高度",
+     "pos": "phr."
+    },
+    {
+     "en": "is mainly due to",
+     "cn": "主要归因于",
+     "pos": "phr."
+    },
+    {
+     "en": "the climate in California",
+     "cn": "加州的气候",
+     "pos": "phr."
+    },
+    {
+     "en": "heavy rain",
+     "cn": "大雨",
+     "pos": "phr."
+    },
+    {
+     "en": "every year",
+     "cn": "每年",
+     "pos": "phr."
+    },
+    {
+     "en": "the temperatures are mild",
+     "cn": "气温温和",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "6": {
+   "hash": "c8dee2dea28465d0",
+   "kind": "开放式完形（每空一词）",
+   "analysis": {
+    "overview": "这是一则学校音乐社团的招募通知，号召有兴趣的学生周二放学后到音乐室参加活动，并特别需要电吉他手。语言为B1日常校园通知，句子不长，但含较多固定搭配、从句和非谓语结构。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "用问句吸引读者，说明音乐社团欢迎有相似兴趣的学生周二放学后到音乐室参加。"
+     },
+     {
+      "label": "第2段",
+      "cn": "介绍目前有八名成员、演奏多种乐器，老师很棒，但还需要更多人，尤其是电吉他手。"
+     },
+     {
+      "label": "第3段",
+      "cn": "说明社团希望在期末演出中表演，老师会负责技术安排和音响系统。"
+     },
+     {
+      "label": "第4段",
+      "cn": "给出联系方式：午休时来问“我”，或当天直接来，但别忘了带乐器。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "If you do, come and join us on Tuesdays after school in the music room.",
+      "type": "条件状语从句 + 祈使句",
+      "analysis": "If you do 是条件状语从句，do 代替前文的 have similar interests；主句是祈使句 come and join us，on Tuesdays after school in the music room 为时间地点状语。",
+      "cn": "如果你有兴趣，周二放学后到音乐室来加入我们吧。"
+     },
+     {
+      "en": "At the moment, there are eight of us playing quite a wide range of instruments.",
+      "type": "there be 句型 + 现在分词作后置定语",
+      "analysis": "there are 是存在句；eight of us 是主语；playing quite a wide range of instruments 是现在分词短语，修饰 eight of us，表示主动进行的动作。",
+      "cn": "目前我们有八个人在演奏多种多样的乐器。"
+     },
+     {
+      "en": "We're having such a great time and Mr Jones is an amazing jazz teacher, but we need more people, especially electric guitarists!",
+      "type": "并列复合句",
+      "analysis": "由 and 和 but 连接三个分句；such a great time 中 such 修饰名词短语；especially electric guitarists 是补充说明，强调最需要的人。",
+      "cn": "我们玩得很开心，琼斯先生是一位很棒的爵士乐老师，但我们需要更多人，尤其是电吉他手！"
+     },
+     {
+      "en": "We're hoping to perform in the end-of-term show and Mr Jones said he'll deal with all the technical arrangements and the sound system, which is great!",
+      "type": "宾语从句 + 非限制性定语从句",
+      "analysis": "We're hoping to perform 中 to perform 作 hoping 的宾语；said 后接省略 that 的宾语从句 he'll deal with...；which is great 是非限制性定语从句，指代前面整件事。",
+      "cn": "我们希望能在期末演出中表演，琼斯先生说他会负责所有技术安排和音响系统，这太好了！"
+     },
+     {
+      "en": "Either come and ask me for more details during one of the lunch breaks, or just turn up on the day.",
+      "type": "either...or... 并列祈使句",
+      "analysis": "Either...or... 连接两个祈使句；come and ask 是并列动词；for more details 表示目的；during one of the lunch breaks 是时间状语；turn up 是固定短语。",
+      "cn": "要么在某个午休时间来问我更多细节，要么当天直接来。"
+     },
+     {
+      "en": "But don't forget to bring your instrument!",
+      "type": "否定祈使句 + 动词不定式作宾语",
+      "analysis": "don't forget 是否定祈使句；to bring your instrument 是动词不定式，作 forget 的宾语。",
+      "cn": "但别忘了带你的乐器！"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "条件状语从句 If...",
+      "example": "If you do, come and join us...",
+      "explain": "if 引导条件从句，表示“如果……”。do 在这里代替前面的动词，避免重复。"
+     },
+     {
+      "point": "there be 句型",
+      "example": "there are eight of us",
+      "explain": "there be 表示“有”，be 后面的名词是真正主语；这里 eight of us 表示“我们中的八个人”。"
+     },
+     {
+      "point": "现在分词作后置定语",
+      "example": "eight of us playing quite a wide range of instruments",
+      "explain": "playing... 修饰前面的 eight of us，表示这些人正在演奏，动作是主动的。"
+     },
+     {
+      "point": "such 修饰名词短语",
+      "example": "such a great time",
+      "explain": "such + a/an + 形容词 + 名词，表示“如此……的……”。have a great time 是固定搭配。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "Mr Jones said he'll deal with...",
+      "explain": "said 后面接句子作宾语，这里省略了 that；从句用 will 表示将来。"
+     },
+     {
+      "point": "非限制性定语从句 which",
+      "example": "..., which is great!",
+      "explain": "which 指代前面整句话的内容，逗号隔开，补充说明“这件事很棒”。"
+     },
+     {
+      "point": "either...or...",
+      "example": "Either come and ask me..., or just turn up...",
+      "explain": "either...or... 表示“要么……要么……”，连接两个并列的祈使句。"
+     },
+     {
+      "point": "动词不定式作宾语",
+      "example": "don't forget to bring your instrument",
+      "explain": "forget to do 表示“忘记去做某事”；to bring 作 forget 的宾语。"
+     }
+    ],
+    "tips": [
+     "注意 do 在 If you do 中代替前文动词，阅读时要回看上一句理解意思。",
+     "such a great time 中 such 的位置容易错，记住 such + a + 形容词 + 名词。",
+     "which is great 指代前面整件事，不要误以为只指 sound system。",
+     "turn up 是“出现、到场”的意思，不是“调高音量”。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "similar interests",
+     "cn": "相似的兴趣",
+     "pos": "phr."
+    },
+    {
+     "en": "come and join us",
+     "cn": "来加入我们",
+     "pos": "phr."
+    },
+    {
+     "en": "after school",
+     "cn": "放学后",
+     "pos": "phr."
+    },
+    {
+     "en": "at the moment",
+     "cn": "目前；现在",
+     "pos": "phr."
+    },
+    {
+     "en": "a wide range of",
+     "cn": "各种各样的；范围广泛的",
+     "pos": "phr."
+    },
+    {
+     "en": "deal with",
+     "cn": "处理；负责",
+     "pos": "phr."
+    },
+    {
+     "en": "the sound system",
+     "cn": "音响系统",
+     "pos": "phr."
+    },
+    {
+     "en": "ask me for more details",
+     "cn": "向我询问更多细节",
+     "pos": "phr."
+    },
+    {
+     "en": "during one of the lunch breaks",
+     "cn": "在某个午休期间",
+     "pos": "phr."
+    },
+    {
+     "en": "turn up",
+     "cn": "出现；到场",
+     "pos": "phr."
+    },
+    {
+     "en": "on the day",
+     "cn": "当天",
+     "pos": "phr."
+    },
+    {
+     "en": "don't forget to",
+     "cn": "别忘了去……",
+     "pos": "phr."
+    },
+    {
+     "en": "end-of-term show",
+     "cn": "期末演出",
+     "pos": "phr."
+    },
+    {
+     "en": "technical arrangements",
+     "cn": "技术安排",
+     "pos": "phr."
+    },
+    {
+     "en": "electric guitarists",
+     "cn": "电吉他手",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

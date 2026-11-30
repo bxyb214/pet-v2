@@ -1,0 +1,1192 @@
+{
+ "schema": 1,
+ "exam": "pet",
+ "test_no": 105,
+ "parts": {
+  "2": {
+   "hash": "1a3a7fd659076803",
+   "kind": "信息匹配",
+   "analysis": {
+    "overview": "本文是一组海滩介绍告示，分别说明各海滩的适合人群、水上活动、设施与交通提示。整体为PET信息匹配类阅读，句子多为一般现在时，含较多定语从句、动名词和被动结构，难度中等。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Holly Bay Franscombe：海湾水清静但很深，适合游泳健将；有沙画师、租马，咖啡店供餐，停车远。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Barmouth Beach：有沙制动物和鸟的展示并可学习制作；适合晒太阳、徒步小径、看风景。"
+     },
+     {
+      "label": "第3段",
+      "cn": "Westley Beach：各水平可参加游泳、帆船、冲浪课程；周末有沙雕展示；从停车场穿树林可达。"
+     },
+     {
+      "label": "第4段",
+      "cn": "Minton Strand：安全游泳和帆船，适合初学者；青少年俱乐部有骑车、排球、沙滩棋；适合交友。"
+     },
+     {
+      "label": "第5段",
+      "cn": "South Beach：安全游泳和帆船，适合初学者；附近有游乐场和花园，可自带食物，停车方便。"
+     },
+     {
+      "label": "第6段",
+      "cn": "Silver Sands：水温略高、浪缓，适合儿童；有游戏带领者、冲浪帆船课程；小吃店好。"
+     },
+     {
+      "label": "第7段",
+      "cn": "Maple Sands：成人喜欢骑马；退潮形成温水浅池适合儿童；远处水深适合挑战性游泳；青少年俱乐部有沙雕等活动。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "The water's calm in the bay, perfect for people wanting to swim across it - around 2 kms!",
+      "type": "非谓语作定语",
+      "analysis": "主句为The water is calm in the bay；perfect for...是形容词短语作补充说明；wanting to swim across it是现在分词短语作后置定语修饰people；around 2 kms是补充说明距离。",
+      "cn": "海湾里的水很平静，非常适合想横渡它的人——大约2公里！"
+     },
+     {
+      "en": "However, it's very deep, so is only suitable for strong swimmers.",
+      "type": "并列句+省略",
+      "analysis": "it指代前面的水/海湾；so连接结果分句，后一分句省略主语it，完整为so it is only suitable for strong swimmers。",
+      "cn": "然而，水非常深，所以只适合游泳能力强的人。"
+     },
+     {
+      "en": "There are distance swimming, sailing and surfing sessions for people of all levels, and the beach is also famous for sculptures made of sand, which artists display every weekend!",
+      "type": "并列句+定语从句+过去分词",
+      "analysis": "There are...是存在句；for people of all levels作后置定语；and连接两个并列分句；made of sand是过去分词短语作后置定语修饰sculptures；which引导非限制性定语从句修饰sculptures。",
+      "cn": "这里有适合各水平人群的长距离游泳、帆船和冲浪课程，这个海滩也以沙雕闻名，艺术家们每个周末都会展示！"
+     },
+     {
+      "en": "It's easily reached from the car park through a lovely wood, which you can explore on foot when it gets cooler.",
+      "type": "被动语态+定语从句+时间状语从句",
+      "analysis": "主句为It is easily reached from the car park through a lovely wood，使用被动语态；which引导非限制性定语从句修饰wood；when it gets cooler是时间状语从句。",
+      "cn": "从停车场穿过一片美丽的树林就能轻松到达，天气变凉时你可以步行探索这片树林。"
+     },
+     {
+      "en": "At certain times, the sea leaves warm-water pools on the beach, perfect for children to play in, but the water further out is deeper, for more challenging swimming.",
+      "type": "并列句+形容词短语+比较级",
+      "analysis": "but连接两个并列分句；perfect for children to play in是形容词短语作补充说明，逻辑主语为pools；further out是后置修饰water；deeper是比较级。",
+      "cn": "在某些时候，海水会在海滩上留下温水浅池，非常适合孩子们玩耍，但更远的水域更深，适合更具挑战性的游泳。"
+     },
+     {
+      "en": "And the teenagers' beach club offers group activities, like making sand sculptures - great for making new friends!",
+      "type": "动名词作宾语+形容词短语",
+      "analysis": "主句为the teenagers' beach club offers group activities；like making sand sculptures是介词like+动名词作举例；great for making new friends是形容词短语作补充评价。",
+      "cn": "青少年海滩俱乐部还提供集体活动，比如制作沙雕——非常适合结交新朋友！"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时描述事实",
+      "example": "The café here serves delicious meals and sandwiches!",
+      "explain": "介绍海滩的常规服务与特点，考生要注意这是普遍情况，不是过去发生的事。"
+     },
+     {
+      "point": "现在分词作后置定语",
+      "example": "people wanting to swim across it",
+      "explain": "wanting...修饰people，等于people who want...；PET阅读中常见，先找被修饰名词再理解。"
+     },
+     {
+      "point": "过去分词作后置定语",
+      "example": "sculptures made of sand",
+      "explain": "made of sand修饰sculptures，表示“由沙制成的”；被动含义，不是主动动作。"
+     },
+     {
+      "point": "which引导非限制性定语从句",
+      "example": "which artists display every weekend",
+      "explain": "which指代前面的sculptures，补充说明艺术家每周末展示它们；逗号后which不能换成that。"
+     },
+     {
+      "point": "被动语态",
+      "example": "It's easily reached from the car park",
+      "explain": "be+过去分词表示“被到达/可到达”；阅读时抓主语和动作关系即可。"
+     },
+     {
+      "point": "动名词作介词宾语",
+      "example": "like making sand sculptures",
+      "explain": "介词like后接动名词，表示“比如做沙雕”；注意like在此是“像/例如”。"
+     },
+     {
+      "point": "形容词短语作补充说明",
+      "example": "perfect for children to play in",
+      "explain": "perfect for...补充说明前面的pools；不是完整句子，阅读时把它看作附加信息。"
+     },
+     {
+      "point": "比较级",
+      "example": "the water further out is deeper",
+      "explain": "deeper表示“更远的水更深”；further out是后置修饰，帮助定位水域位置。"
+     }
+    ],
+    "tips": [
+     "信息匹配题先圈出每个海滩的“适合人群”和“活动/设施”，再与题干关键词对应。",
+     "注意转折词However、but后的限制条件，如“very deep”“nearest car park is quite a walk away”，这些常是易错点。",
+     "遇到which、made of、wanting to等后置修饰时，先找被修饰的名词，避免把修饰成分误当主句。",
+     "区分“适合初学者”和“只适合强游泳者”等程度信息，不要只看到swimming就选。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "popular with",
+     "cn": "受……欢迎",
+     "pos": "phr."
+    },
+    {
+     "en": "strong swimmers",
+     "cn": "游泳能力强的人",
+     "pos": "phr."
+    },
+    {
+     "en": "swim across",
+     "cn": "横渡；游过",
+     "pos": "phr."
+    },
+    {
+     "en": "picnic area",
+     "cn": "野餐区",
+     "pos": "phr."
+    },
+    {
+     "en": "learn how to do",
+     "cn": "学习如何做",
+     "pos": "phr."
+    },
+    {
+     "en": "lying in the sun",
+     "cn": "晒太阳；日光浴",
+     "pos": "phr."
+    },
+    {
+     "en": "on foot",
+     "cn": "步行",
+     "pos": "phr."
+    },
+    {
+     "en": "distance swimming",
+     "cn": "长距离游泳",
+     "pos": "phr."
+    },
+    {
+     "en": "of all levels",
+     "cn": "各水平的",
+     "pos": "phr."
+    },
+    {
+     "en": "famous for",
+     "cn": "以……闻名",
+     "pos": "phr."
+    },
+    {
+     "en": "made of sand",
+     "cn": "由沙子制成的",
+     "pos": "phr."
+    },
+    {
+     "en": "safe swimming",
+     "cn": "安全游泳",
+     "pos": "phr."
+    },
+    {
+     "en": "plenty to do",
+     "cn": "有很多可做的事",
+     "pos": "phr."
+    },
+    {
+     "en": "getting to know each other",
+     "cn": "互相认识",
+     "pos": "phr."
+    },
+    {
+     "en": "slightly higher than",
+     "cn": "略高于",
+     "pos": "phr."
+    },
+    {
+     "en": "gentle waves",
+     "cn": "平缓的波浪",
+     "pos": "phr."
+    },
+    {
+     "en": "keen on",
+     "cn": "热衷于",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "1": {
+   "hash": "fa585ce56708c199",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文是 PET 阅读 Part 1 的短文本理解材料，包含多则校园通知、告示和留言，考查学生抓取具体信息（时间、地点、人物、要求）的能力。整体为 B1 基础难度，句子不长，但含被动语态、不定式、宾语从句等结构。",
+    "structure": [
+     {
+      "label": "第1则",
+      "cn": "Evans 老师通知所有学生：今天下午 4 点在学校大厅集合，进行明天家长演出的最后排练。"
+     },
+     {
+      "label": "第2则",
+      "cn": "湖边告示：禁止喂鸭子面包，商店内出售专用鸟食。"
+     },
+     {
+      "label": "第3则",
+      "cn": "妈妈留言：游泳教练来电询问 Tim 伤后明天能否游泳，妈妈让 Tim 回复教练。"
+     },
+     {
+      "label": "第4则",
+      "cn": "Jade 留言：她丢了一只新耳环，问 Lucy 是否记得在哪家店买的，打算再买一对。"
+     },
+     {
+      "label": "第5则",
+      "cn": "美术课改到 B16 教室，因为美术室供暖有问题；找 Mr James 确认上课地点。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Could everyone involved in the school performance for parents tomorrow please meet in the hall at 4 p.m. today for the final practice?",
+      "type": "长句（后置定语+祈使疑问句）",
+      "analysis": "Could ... please meet 是礼貌祈使句；involved in the school performance for parents tomorrow 是过去分词短语作后置定语修饰 everyone；for the final practice 为目的状语。",
+      "cn": "请所有参加明天家长演出的同学今天下午4点在大厅集合，进行最后一次排练，好吗？"
+     },
+     {
+      "en": "If you need bread during your visit, it's available for sale inside the shop.",
+      "type": "条件状语从句",
+      "analysis": "If 引导条件状语从句；主句 it's available for sale 为主系表结构，for sale 作状语，inside the shop 为地点状语。",
+      "cn": "如果你参观期间需要面包，商店内有售。"
+     },
+     {
+      "en": "He wants to know if you're swimming tomorrow, after your injury.",
+      "type": "宾语从句",
+      "analysis": "主句 He wants to know；if 引导宾语从句作 know 的宾语；after your injury 为时间状语。",
+      "cn": "他想知道受伤之后你明天是否去游泳。"
+     },
+     {
+      "en": "I wasn't sure if you felt your leg was fully recovered, so can you let him know?",
+      "type": "宾语从句+并列句",
+      "analysis": "I wasn't sure 后接 if 引导的宾语从句；从句中 felt 后又接省略 that 的宾语从句 your leg was fully recovered；so 连接结果，can you let him know 为祈使疑问句。",
+      "cn": "我不确定你是否觉得腿已经完全康复了，所以你能告诉他吗？"
+     },
+     {
+      "en": "I discovered when I got home that one of my new earrings was missing from my ear.",
+      "type": "时间状语从句+宾语从句",
+      "analysis": "when I got home 为时间状语从句；that 引导宾语从句作 discovered 的宾语；one of my new earrings 是从句主语，was missing 为系表结构。",
+      "cn": "我到家时发现我的一只新耳环从耳朵上不见了。"
+     },
+     {
+      "en": "To find out which room to go to for art lessons, ask Mr James.",
+      "type": "不定式目的状语+疑问词+不定式",
+      "analysis": "To find out ... 为目的状语；which room to go to 为疑问词+不定式结构作 find out 的宾语；主句 ask Mr James 为祈使句。",
+      "cn": "要了解美术课去哪个教室，请问 James 老师。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "被动语态",
+      "example": "SPECIAL FOOD PERMITTED FOR BIRDS",
+      "explain": "permitted 是过去分词表被动，意为“允许、许可”，告示中常省略 be 动词。"
+     },
+     {
+      "point": "过去分词作后置定语",
+      "example": "everyone involved in the school performance",
+      "explain": "involved in ... 放在名词后修饰 everyone，等于“参与……的每个人”。"
+     },
+     {
+      "point": "if 引导宾语从句",
+      "example": "He wants to know if you're swimming tomorrow.",
+      "explain": "if 在动词后表示“是否”，不是“如果”，注意与条件状语从句区分。"
+     },
+     {
+      "point": "不定式表目的",
+      "example": "To find out which room to go to for art lessons, ask Mr James.",
+      "explain": "To do 放句首常表示“为了……”，说明做后面动作的目的。"
+     },
+     {
+      "point": "疑问词+不定式",
+      "example": "which room to go to",
+      "explain": "which/how/what + to do 可作宾语，相当于一个名词性从句，PET 中常见。"
+     },
+     {
+      "point": "情态动词 could 表礼貌请求",
+      "example": "Could everyone ... please meet in the hall ...?",
+      "explain": "Could you please ...? 是礼貌请求句型，此处主语为 everyone，语气仍为请求。"
+     },
+     {
+      "point": "系表结构表状态",
+      "example": "your leg was fully recovered",
+      "explain": "be + 形容词/过去分词表示状态，recovered 此处意为“康复的”。"
+     },
+     {
+      "point": "one of + 复数名词",
+      "example": "one of my new earrings",
+      "explain": "one of 后接复数名词，表示“……之一”，谓语通常用单数。"
+     }
+    ],
+    "tips": [
+     "Part 1 先看问题关键词（who/what/when/where），再回原文定位，不要逐词翻译。",
+     "注意通知中的时间词 today/tomorrow 和地点 hall/Room B16，选项常在此设陷阱。",
+     "if 在 know/sure 后多表示“是否”，在句首多表示“如果”，要分清。",
+     "告示类文本常省略主语和 be 动词，如 NO FOOD PERMITTED，阅读时补全意思即可。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "school performance",
+     "cn": "学校演出",
+     "pos": "phr."
+    },
+    {
+     "en": "for parents",
+     "cn": "为家长（举办）的",
+     "pos": "phr."
+    },
+    {
+     "en": "final practice",
+     "cn": "最后排练",
+     "pos": "phr."
+    },
+    {
+     "en": "available for sale",
+     "cn": "可供出售",
+     "pos": "phr."
+    },
+    {
+     "en": "inside the shop",
+     "cn": "商店内",
+     "pos": "phr."
+    },
+    {
+     "en": "feed bread to the ducks",
+     "cn": "给鸭子喂面包",
+     "pos": "phr."
+    },
+    {
+     "en": "special permission",
+     "cn": "特别许可",
+     "pos": "phr."
+    },
+    {
+     "en": "apart from",
+     "cn": "除……之外",
+     "pos": "phr."
+    },
+    {
+     "en": "swimming coach",
+     "cn": "游泳教练",
+     "pos": "phr."
+    },
+    {
+     "en": "after your injury",
+     "cn": "你受伤之后",
+     "pos": "phr."
+    },
+    {
+     "en": "fully recovered",
+     "cn": "完全康复",
+     "pos": "phr."
+    },
+    {
+     "en": "let him know",
+     "cn": "告诉他",
+     "pos": "phr."
+    },
+    {
+     "en": "one of my new earrings",
+     "cn": "我的一只新耳环",
+     "pos": "phr."
+    },
+    {
+     "en": "get another pair",
+     "cn": "再买一对",
+     "pos": "phr."
+    },
+    {
+     "en": "heating problems",
+     "cn": "供暖问题",
+     "pos": "phr."
+    },
+    {
+     "en": "find out",
+     "cn": "查明；了解",
+     "pos": "phr."
+    },
+    {
+     "en": "art lessons",
+     "cn": "美术课",
+     "pos": "phr."
+    },
+    {
+     "en": "go to for art lessons",
+     "cn": "去上美术课（的地点）",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "64d4c07b085e74cb",
+   "kind": "长文理解",
+   "analysis": {
+    "overview": "本文是校报编辑Michael Williams的第一人称记叙文，讲述校报从创办到获奖、作者加入团队、写体育报道、担任编辑的成长经历。语言为B1级，含较多定语从句、非谓语和状语从句，整体难度中等。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "校长Mrs Waters创办校报，希望学生和家长通过文章更多了解学校生活，学生认真投入并获奖。"
+     },
+     {
+      "label": "第2段",
+      "cn": "朋友加入团队，作者因喜欢创意写作和画漫画而报名；当记者的爸爸支持并常来提建议。"
+     },
+     {
+      "label": "第3段",
+      "cn": "作者第一份工作是写体育报道，爸爸提醒他这与写故事相似，作者逐渐形成专业风格。"
+     },
+     {
+      "label": "第4段",
+      "cn": "有时稿件或漫画不能用、按时完成有困难，但作者不太在意并通常能完成。"
+     },
+     {
+      "label": "第5段",
+      "cn": "作者现在是编辑之一，负责决定内容、改错，觉得有压力但能应对，并从中获得经验。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "She felt the newspaper would help them learn more about school life, through articles on things like sports achievements and arts projects, which not all students know about if they're not taking part.",
+      "type": "宾语从句+非限制性定语从句+条件状语从句",
+      "analysis": "主句She felt后接省略that的宾语从句the newspaper would help them learn...；through articles...为方式状语；which引导非限制性定语从句修饰things like...，从句中又含if条件状语从句。",
+      "cn": "她觉得校报能通过关于体育成绩、艺术项目等内容的文章，帮助他们更多地了解学校生活，而这些是没参加的学生不一定知道的。"
+     },
+     {
+      "en": "My dad, who's a journalist, was pleased - he thought that even though I wasn't keen on a job like his, the newspaper would be a great opportunity for me.",
+      "type": "非限制性定语从句+宾语从句+让步状语从句",
+      "analysis": "who's a journalist为非限制性定语从句修饰My dad；破折号后he thought接that宾语从句；宾语从句中even though引导让步状语从句。",
+      "cn": "我爸爸是记者，他很高兴——他觉得虽然我不喜欢他那样的工作，但校报对我来说会是个好机会。"
+     },
+     {
+      "en": "My first job was writing a report about a sports event - a writing style I'd never attempted before.",
+      "type": "表语+同位语+省略关系词的定语从句",
+      "analysis": "主语My first job，系动词was，表语writing a report...；破折号后a writing style为同位语，后接省略that/which的定语从句I'd never attempted before。",
+      "cn": "我的第一份工作是写一篇关于体育赛事的报道——一种我以前从未尝试过的写作风格。"
+     },
+     {
+      "en": "Once I'd understood that, there was no stopping me - and after my first efforts, I developed quite a professional style, which was brilliant.",
+      "type": "时间状语从句+there be结构+非限制性定语从句",
+      "analysis": "Once引导时间状语从句；there was no stopping me为there be结构表“无法阻止我”；after my first efforts为时间状语；which引导非限制性定语从句修饰前面整件事。",
+      "cn": "一旦我明白了这一点，就没人能阻止我了——在我的最初尝试之后，我形成了相当专业的风格，这很棒。"
+     },
+     {
+      "en": "We also correct mistakes in people's articles, which we all had to get used to, but we were soon doing it without thinking - and in our own schoolwork, too.",
+      "type": "非限制性定语从句+并列句",
+      "analysis": "主句We also correct mistakes...；which引导非限制性定语从句修饰前面整件事；but连接并列分句；破折号后and in our own schoolwork, too为补充。",
+      "cn": "我们还改正别人文章中的错误，这是我们所有人都必须习惯的，但我们很快就做得很自然了——而且在自己的作业里也是这样。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "非限制性定语从句",
+      "example": "My dad, who's a journalist, was pleased",
+      "explain": "用逗号隔开，补充说明先行词，不能译为“的”字结构，常译为“我爸爸是记者，他很高兴”。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "She felt the newspaper would help them learn more about school life",
+      "explain": "feel/think等动词后接that从句，that常省略；注意从句用陈述语序。"
+     },
+     {
+      "point": "让步状语从句",
+      "example": "even though I wasn't keen on a job like his",
+      "explain": "even though/although引导让步，表示“虽然”，不能与but连用。"
+     },
+     {
+      "point": "条件状语从句",
+      "example": "if they're not taking part",
+      "explain": "if引导条件，主句常用will/can等；注意主将从现。"
+     },
+     {
+      "point": "there be结构",
+      "example": "there was no stopping me",
+      "explain": "there was no doing sth表示“无法做某事/阻止不了某事”，是固定表达。"
+     },
+     {
+      "point": "get used to",
+      "example": "which we all had to get used to",
+      "explain": "get used to sth/doing sth表示“习惯于”，to是介词，后接名词或动名词。"
+     },
+     {
+      "point": "put off",
+      "example": "I still put off calling people outside school",
+      "explain": "put off doing sth表示“推迟做某事”，off后接动名词。"
+     },
+     {
+      "point": "省略关系词的定语从句",
+      "example": "a writing style I'd never attempted before",
+      "explain": "先行词a writing style后省略that/which，从句I'd never attempted before修饰它。"
+     }
+    ],
+    "tips": [
+     "注意which引导的非限制性定语从句常指代前面整句话，翻译时不要只理解为修饰紧挨的名词。",
+     "get used to中to是介词，后面要接动名词，不要与used to do（过去常常）混淆。",
+     "put off、without thinking等固定搭配要整体记忆，阅读时不要逐词硬译。",
+     "时间线：创办校报→作者加入→写体育报道→当编辑，理清顺序有助于做细节题。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "school newspaper",
+     "cn": "校报",
+     "pos": "phr."
+    },
+    {
+     "en": "head teacher",
+     "cn": "校长",
+     "pos": "phr."
+    },
+    {
+     "en": "as many students as possible",
+     "cn": "尽可能多的学生",
+     "pos": "phr."
+    },
+    {
+     "en": "take on the job",
+     "cn": "承担这项工作",
+     "pos": "phr."
+    },
+    {
+     "en": "school life",
+     "cn": "学校生活",
+     "pos": "phr."
+    },
+    {
+     "en": "sports achievements",
+     "cn": "体育成绩",
+     "pos": "phr."
+    },
+    {
+     "en": "arts projects",
+     "cn": "艺术项目",
+     "pos": "phr."
+    },
+    {
+     "en": "prize-winning",
+     "cn": "获奖的",
+     "pos": "adj."
+    },
+    {
+     "en": "creative writing",
+     "cn": "创意写作",
+     "pos": "phr."
+    },
+    {
+     "en": "give advice",
+     "cn": "提建议",
+     "pos": "phr."
+    },
+    {
+     "en": "in the right order",
+     "cn": "按正确顺序",
+     "pos": "phr."
+    },
+    {
+     "en": "on time",
+     "cn": "按时",
+     "pos": "phr."
+    },
+    {
+     "en": "get used to",
+     "cn": "习惯于",
+     "pos": "phr."
+    },
+    {
+     "en": "put off",
+     "cn": "推迟",
+     "pos": "phr."
+    },
+    {
+     "en": "without thinking",
+     "cn": "不假思索地",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "671e5a21643b7350",
+   "kind": "七选五（句子还原）",
+   "analysis": {
+    "overview": "本文介绍英国公司 Pavegen 研发的一种可利用行人踩踏发电的特殊地板，说明其原理、创意来源、实际效果、其他用途与成本问题。文章为 PET 阅读 Part 4 七选五说明文，句子结构中等，含较多定语从句、被动语态与非谓语结构。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "引出话题：人们一直寻找更清洁、更高效的发电方式。"
+     },
+     {
+      "label": "第2段",
+      "cn": "介绍 Pavegen 公司研发的特殊地板及其发电原理。"
+     },
+     {
+      "label": "第3段",
+      "cn": "说明发明者 Laurence Kemball-Cook 的创意来源：学生时期实习时研究利用太阳能为市中心提供路灯照明。"
+     },
+     {
+      "label": "第4段",
+      "cn": "解释该方案不可行的原因（市中心高楼多、阳光不足），于是他想到更好的方案——利用人们的脚发电。"
+     },
+     {
+      "label": "第5段",
+      "cn": "说明地板设计非常有效，已在人流密集的商场和机场等地使用。"
+     },
+     {
+      "label": "第6段",
+      "cn": "介绍地板的其他用途（记录客流时间）以及主要问题——成本。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Ever since the This new system should work even better. th century, when people were developing different ways of creating electricity, companies have looked for improved ways of producing power, using cleaner and more efficient methods.",
+      "type": "时间状语从句+非谓语",
+      "analysis": "Ever since 引导时间状语从句，when 引导定语从句修饰 century；主句为 companies have looked for improved ways，现在完成时；using... 为现在分词短语作方式状语。",
+      "cn": "自从人们开始研发不同发电方式的那个世纪以来，各公司一直在寻找更完善的发电方式，使用更清洁、更高效的方法。"
+     },
+     {
+      "en": "The company has developed a special type of floor, made of square tiles.",
+      "type": "非谓语（过去分词）",
+      "analysis": "主句为 The company has developed a special type of floor，现在完成时；made of square tiles 为过去分词短语作后置定语，修饰 floor。",
+      "cn": "该公司研发出一种特殊地板，由方形地砖组成。"
+     },
+     {
+      "en": "Underneath each square, there's a system that can produce a certain amount of electricity very cheaply - from the energy created every time someone steps on it!",
+      "type": "定语从句+非谓语",
+      "analysis": "there be 句型；that 引导定语从句修饰 system；created every time someone steps on it 为过去分词短语作后置定语修饰 energy，其中 every time 引导时间状语从句。",
+      "cn": "每块方砖下面都有一个系统，能非常廉价地产生一定量的电——来自每次有人踩上去时产生的能量！"
+     },
+     {
+      "en": "The creator of the floor, Laurence Kemball-Cook, came up with the idea when he was a student, and did some work experience with an energy company.",
+      "type": "时间状语从句",
+      "analysis": "主句为 The creator came up with the idea and did some work experience；Laurence Kemball-Cook 为同位语；when 引导时间状语从句。",
+      "cn": "这种地板的发明者劳伦斯·肯博尔-库克在学生时期想到这个主意，并在一家能源公司做过实习。"
+     },
+     {
+      "en": "One reason was that many city centres don't get enough sun light, because of all the tall buildings.",
+      "type": "表语从句",
+      "analysis": "主句为 One reason was；that 引导表语从句；because of 为介词短语作原因状语。",
+      "cn": "一个原因是许多市中心因为高楼林立而得不到充足的阳光。"
+     },
+     {
+      "en": "And the reason is that a lot of energy is produced simply because of the large numbers of people walking across the floor.",
+      "type": "表语从句+非谓语",
+      "analysis": "that 引导表语从句；从句中 is produced 为被动语态；walking across the floor 为现在分词短语作后置定语修饰 people。",
+      "cn": "原因是仅仅因为大量的人走过地板，就能产生大量能量。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "现在完成时",
+      "example": "companies have looked for improved ways of producing power",
+      "explain": "have/has + 过去分词，表示过去开始并持续到现在或对现在有影响的动作，常与 ever since 连用。"
+     },
+     {
+      "point": "被动语态",
+      "example": "a lot of energy is produced",
+      "explain": "be + 过去分词，强调动作的承受者；说明文中介绍产品或现象时常用。"
+     },
+     {
+      "point": "定语从句（that/which/who）",
+      "example": "a system that can produce a certain amount of electricity",
+      "explain": "that 引导定语从句修饰前面的名词，从句紧跟先行词之后。"
+     },
+     {
+      "point": "表语从句",
+      "example": "One reason was that many city centres don't get enough sun light",
+      "explain": "that 引导从句放在 be 动词后作表语，说明主语内容，that 不能省略。"
+     },
+     {
+      "point": "过去分词作后置定语",
+      "example": "the energy created every time someone steps on it",
+      "explain": "过去分词短语放在名词后，表示被动或已完成的动作，相当于定语从句的省略。"
+     },
+     {
+      "point": "现在分词作后置定语",
+      "example": "the large numbers of people walking across the floor",
+      "explain": "现在分词短语修饰名词，表示主动、正在进行的动作。"
+     },
+     {
+      "point": "时间状语从句",
+      "example": "when he was a student",
+      "explain": "when 引导时间状语从句，说明主句动作发生的时间。"
+     },
+     {
+      "point": "介词短语作原因状语",
+      "example": "because of all the tall buildings",
+      "explain": "because of + 名词/名词短语，表示原因；后接句子时用 because。"
+     }
+    ],
+    "tips": [
+     "七选五要先通读全文，抓住每段主题和逻辑关系（原因、转折、举例等）。",
+     "注意代词和指代关系，如 this、these、it 指代前文内容，帮助判断句子位置。",
+     "留意连接词 however、such as、for example 等，它们常提示上下文关系。",
+     "文中 cost、customer numbers 等词提示问题与用途的转折，注意段落内部逻辑。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "a new way of making electricity",
+     "cn": "一种新的发电方式",
+     "pos": "phr."
+    },
+    {
+     "en": "ways of creating electricity",
+     "cn": "发电的方法",
+     "pos": "phr."
+    },
+    {
+     "en": "looked for",
+     "cn": "寻找",
+     "pos": "phr."
+    },
+    {
+     "en": "improved ways of producing power",
+     "cn": "更完善的发电方式",
+     "pos": "phr."
+    },
+    {
+     "en": "cleaner and more efficient methods",
+     "cn": "更清洁、更高效的方法",
+     "pos": "phr."
+    },
+    {
+     "en": "has been working on",
+     "cn": "一直在从事/研究",
+     "pos": "phr."
+    },
+    {
+     "en": "widely used in the future",
+     "cn": "未来被广泛使用",
+     "pos": "phr."
+    },
+    {
+     "en": "a special type of floor",
+     "cn": "一种特殊地板",
+     "pos": "phr."
+    },
+    {
+     "en": "made of square tiles",
+     "cn": "由方形地砖制成",
+     "pos": "phr."
+    },
+    {
+     "en": "a certain amount of electricity",
+     "cn": "一定量的电",
+     "pos": "phr."
+    },
+    {
+     "en": "came up with the idea",
+     "cn": "想到这个主意",
+     "pos": "phr."
+    },
+    {
+     "en": "did some work experience",
+     "cn": "做了一些实习",
+     "pos": "phr."
+    },
+    {
+     "en": "ways of providing street lighting",
+     "cn": "提供路灯照明的方法",
+     "pos": "phr."
+    },
+    {
+     "en": "using energy from the sun",
+     "cn": "利用太阳能",
+     "pos": "phr."
+    },
+    {
+     "en": "don't get enough sun light",
+     "cn": "得不到充足的阳光",
+     "pos": "phr."
+    },
+    {
+     "en": "thought of a better plan",
+     "cn": "想到一个更好的方案",
+     "pos": "phr."
+    },
+    {
+     "en": "extremely effective",
+     "cn": "极其有效",
+     "pos": "phr."
+    },
+    {
+     "en": "walking across the floor",
+     "cn": "走过地板",
+     "pos": "phr."
+    },
+    {
+     "en": "in several locations",
+     "cn": "在几个地点",
+     "pos": "phr."
+    },
+    {
+     "en": "have other uses too",
+     "cn": "也有其他用途",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "35ba739694dd9e08",
+   "kind": "完形填空（三选一）",
+   "analysis": {
+    "overview": "本文讨论涂色活动对成年人心理的益处：每天十分钟涂色可改善情绪、让人更平静，并解释原因在于自由绘画可能带来压力，而给现成图画上色更轻松。语言难度为B1，含宾语从句、原因状语从句和非谓语结构。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "引出话题：人们把蜡笔永远收进柜子，但心理学研究者认为成年人每天涂色十分钟也有巨大好处。"
+     },
+     {
+      "label": "第2段",
+      "cn": "举例说明益处：涂色能让人更愉快、更平静，从而暂时改善情绪。"
+     },
+     {
+      "label": "第3段",
+      "cn": "解释原因：绘画等艺术活动可能带来压力，尤其当你觉得自己不擅长时；而给已有图画上色则不同。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "However, psychology researchers now think that even for adults, spending as little as ten minutes a day colouring pictures in this way can bring huge benefits.",
+      "type": "宾语从句+动名词主语",
+      "analysis": "主句主语 psychology researchers，谓语 think，后接 that 引导的宾语从句；从句主语为动名词短语 spending as little as ten minutes a day colouring pictures in this way，谓语 can bring，宾语 huge benefits；even for adults 为插入的介词短语作状语。",
+      "cn": "然而，心理学研究者现在认为，即使对成年人来说，每天只用十分钟这样给图画涂色也能带来巨大好处。"
+     },
+     {
+      "en": "For example, some people say that it improves their mood for a while by making them feel more cheerful and generally calmer.",
+      "type": "宾语从句+介词短语作方式状语",
+      "analysis": "主句 some people say，后接 that 宾语从句；从句主语 it，谓语 improves，宾语 their mood；for a while 时间状语；by making them feel more cheerful and generally calmer 为介词 by + 动名词短语作方式状语，其中 make sb. feel + 形容词作宾补。",
+      "cn": "例如，有些人说，涂色能让他们感到更愉快、整体更平静，从而暂时改善情绪。"
+     },
+     {
+      "en": "One reason for this may be that other activities connected with art, such as drawing or painting, can actually be quite stressful, especially if you don't feel very successful at it.",
+      "type": "表语从句+过去分词定语+条件状语从句",
+      "analysis": "主句主语 One reason for this，系动词 may be，后接 that 引导的表语从句；从句主语 other activities connected with art（connected with art 为过去分词短语作后置定语），such as drawing or painting 为举例插入语，谓语 can be，表语 quite stressful；especially if you don't feel very successful at it 为条件状语从句。",
+      "cn": "其中一个原因可能是，与艺术相关的其他活动，比如素描或绘画，实际上可能相当有压力，尤其是当你觉得自己做得不太成功时。"
+     },
+     {
+      "en": "But adding colour to a picture that's already ...",
+      "type": "动名词主语+定语从句",
+      "analysis": "But 连接转折；主语为动名词短语 adding colour to a picture，其中 that's already ... 为定语从句修饰 picture；句子因原文截断未完整，谓语部分未出现。",
+      "cn": "但是，给一幅已经……的图画上色……"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "that 引导的宾语从句",
+      "example": "psychology researchers now think that ... can bring huge benefits",
+      "explain": "think、say、believe 等动词后常用 that 从句作宾语，that 可省略；从句要用陈述语序。"
+     },
+     {
+      "point": "动名词作主语",
+      "example": "spending as little as ten minutes a day colouring pictures in this way can bring huge benefits",
+      "explain": "动词 ing 形式可作主语，谓语用单数；spend time doing sth. 表示“花时间做某事”。"
+     },
+     {
+      "point": "as little as 的用法",
+      "example": "as little as ten minutes a day",
+      "explain": "as little as + 数量表示“少到只有……”，强调数量之少，常含惊讶语气。"
+     },
+     {
+      "point": "by + 动名词作方式状语",
+      "example": "by making them feel more cheerful",
+      "explain": "by doing sth. 表示“通过做某事”，说明方法或手段。"
+     },
+     {
+      "point": "make + 宾语 + 形容词作宾补",
+      "example": "making them feel more cheerful and generally calmer",
+      "explain": "make sb. do/feel + 形容词，表示“使某人感到……”，形容词作宾语补足语。"
+     },
+     {
+      "point": "过去分词短语作后置定语",
+      "example": "other activities connected with art",
+      "explain": "过去分词短语放在名词后作定语，相当于定语从句 which are connected with art，表示被动关系。"
+     },
+     {
+      "point": "such as 举例",
+      "example": "such as drawing or painting",
+      "explain": "such as 后接名词或动名词，表示“例如”，列举同类事物中的几个例子。"
+     },
+     {
+      "point": "if 引导的条件状语从句",
+      "example": "especially if you don't feel very successful at it",
+      "explain": "if 从句表示条件，主句常用情态动词或一般现在时；feel successful at sth. 表示“在某事上觉得成功/擅长”。"
+     }
+    ],
+    "tips": [
+     "注意 however、but 等转折词，它们常提示前后意思相反，是完形填空的重要线索。",
+     "spend time doing sth. 是固定搭配，完形中常考动词后接动名词的形式。",
+     "such as 后接名词或动名词，不要误选动词原形。",
+     "注意 make sb. feel + 形容词结构，feel 后接形容词而非副词。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "put their crayons away",
+     "cn": "把他们的蜡笔收起来",
+     "pos": "phr."
+    },
+    {
+     "en": "in the cupboard",
+     "cn": "在柜子里",
+     "pos": "phr."
+    },
+    {
+     "en": "psychology researchers",
+     "cn": "心理学研究者",
+     "pos": "phr."
+    },
+    {
+     "en": "as little as",
+     "cn": "少到只有",
+     "pos": "phr."
+    },
+    {
+     "en": "ten minutes a day",
+     "cn": "每天十分钟",
+     "pos": "phr."
+    },
+    {
+     "en": "in this way",
+     "cn": "用这种方式",
+     "pos": "phr."
+    },
+    {
+     "en": "bring huge benefits",
+     "cn": "带来巨大好处",
+     "pos": "phr."
+    },
+    {
+     "en": "for example",
+     "cn": "例如",
+     "pos": "phr."
+    },
+    {
+     "en": "for a while",
+     "cn": "暂时；一会儿",
+     "pos": "phr."
+    },
+    {
+     "en": "feel more cheerful",
+     "cn": "感到更愉快",
+     "pos": "phr."
+    },
+    {
+     "en": "one reason for this",
+     "cn": "其中一个原因",
+     "pos": "phr."
+    },
+    {
+     "en": "connected with art",
+     "cn": "与艺术相关的",
+     "pos": "phr."
+    },
+    {
+     "en": "such as",
+     "cn": "例如",
+     "pos": "phr."
+    },
+    {
+     "en": "be quite stressful",
+     "cn": "相当有压力",
+     "pos": "phr."
+    },
+    {
+     "en": "feel very successful at it",
+     "cn": "觉得自己在这方面很成功/擅长",
+     "pos": "phr."
+    },
+    {
+     "en": "adding colour to a picture",
+     "cn": "给图画上色",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "6": {
+   "hash": "e1d7258f1169a599",
+   "kind": "开放式完形（每空一词）",
+   "analysis": {
+    "overview": "本文是一篇个人经历分享，讲述作者从对运动不感兴趣到参加足球训练并首次参赛进球的经历，语言难度适合PET B1水平。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "作者表达终于报名参加想做已久的事情的喜悦。"
+     },
+     {
+      "label": "第2段",
+      "cn": "作者回忆父母对自己突然对足球感兴趣感到惊讶，并说明是因为看了电视上的女足比赛而爱上足球。"
+     },
+     {
+      "label": "第3段",
+      "cn": "作者描述每周参加训练，上周六首次参赛并进球的兴奋经历，虽然没赢但教练很满意。"
+     },
+     {
+      "label": "第4段",
+      "cn": "作者提到下一场比赛日期，并邀请对方来看比赛。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "I think my parents were a bit surprised, though, as I'd never really taken very much interest in sport, but after watching a women's football match on TV, I just knew it was for me.",
+      "type": "复合句（宾语从句+原因状语从句+时间状语从句+宾语从句）",
+      "analysis": "主句为 I think + 宾语从句；though 为插入语表转折；as 引导原因状语从句，其中 I'd never really taken very much interest in sport 为主谓宾结构；but 连接并列分句；after watching... 为介词短语作时间状语；I just knew 后接省略 that 的宾语从句 it was for me。",
+      "cn": "我觉得我父母有点惊讶，因为我以前对运动从来没多大兴趣，但在电视上看了一场女足比赛后，我就知道这适合我。"
+     },
+     {
+      "en": "I've attended football training every week since then, and last Saturday I played in my first match.",
+      "type": "并列句（现在完成时+一般过去时）",
+      "analysis": "and 连接两个并列分句；第一分句用现在完成时 have attended 表示从过去持续到现在的动作，since then 为时间状语；第二分句用一般过去时 played，last Saturday 为时间状语。",
+      "cn": "从那以后我每周都参加足球训练，上周六我参加了我的第一场比赛。"
+     },
+     {
+      "en": "And one of the best things was that I actually scored a goal!",
+      "type": "表语从句",
+      "analysis": "主语 one of the best things；系动词 was；that 引导表语从句 I actually scored a goal，其中 actually 为副词修饰 scored。",
+      "cn": "最棒的事情之一是我竟然进了一个球！"
+     },
+     {
+      "en": "We didn't go on to win the match, but our coach was still really pleased with our performance.",
+      "type": "并列句（否定+转折）",
+      "analysis": "but 连接两个并列分句；第一分句 go on to do 表示接着做某事，否定形式 didn't go on to win；第二分句为主系表结构，be pleased with 表示对……满意。",
+      "cn": "我们没能接着赢下比赛，但我们的教练仍然对我们的表现很满意。"
+     },
+     {
+      "en": "You're not on holiday with your parents then, are you?",
+      "type": "反意疑问句",
+      "analysis": "主句为否定陈述 You're not on holiday with your parents then；附加疑问部分 are you 用肯定形式，符合前否后肯规则。",
+      "cn": "那你没有和父母去度假，对吧？"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "现在完成时",
+      "example": "I've finally signed up. / I've attended football training every week since then.",
+      "explain": "表示过去发生的动作对现在造成影响，或从过去持续到现在的动作；常与 since、for 连用。"
+     },
+     {
+      "point": "过去完成时",
+      "example": "I'd never really taken very much interest in sport.",
+      "explain": "表示在过去某个时间点之前已经完成的动作，即“过去的过去”；此处指在父母惊讶之前作者一直没兴趣。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "I think my parents were a bit surprised. / I just knew it was for me.",
+      "explain": "think、know 等动词后接 that 引导的宾语从句，that 常可省略；从句用陈述语序。"
+     },
+     {
+      "point": "原因状语从句",
+      "example": "...as I'd never really taken very much interest in sport...",
+      "explain": "as 引导原因状语从句，表示“因为”，语气比 because 弱，常置于主句之后。"
+     },
+     {
+      "point": "表语从句",
+      "example": "One of the best things was that I actually scored a goal!",
+      "explain": "that 引导的从句放在系动词 was 之后作表语，说明主语的内容。"
+     },
+     {
+      "point": "反意疑问句",
+      "example": "You're not on holiday with your parents then, are you?",
+      "explain": "前否后肯：陈述部分为否定，附加疑问部分用肯定形式，用于确认信息或期待对方同意。"
+     },
+     {
+      "point": "介词后接动名词",
+      "example": "...after watching a women's football match on TV...",
+      "explain": "介词 after 后接动词时要用 -ing 形式，即动名词。"
+     },
+     {
+      "point": "go on to do sth",
+      "example": "We didn't go on to win the match.",
+      "explain": "go on to do 表示完成某事之后接着做另一件事；注意与 go on doing（继续做同一件事）区分。"
+     }
+    ],
+    "tips": [
+     "注意现在完成时与一般过去时的区别：since then 常与现在完成时连用，last Saturday 与一般过去时连用。",
+     "反意疑问句遵循“前肯后否、前否后肯”原则，注意陈述部分有 not 时附加部分用肯定。",
+     "take interest in 表示“对……感兴趣”，interest 前可有 much、very much 等修饰。",
+     "be pleased with 表示“对……满意”，注意介词 with 不要误用为 about 或 for。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "for ages",
+     "cn": "很长时间",
+     "pos": "phr."
+    },
+    {
+     "en": "a bit",
+     "cn": "有点，稍微",
+     "pos": "phr."
+    },
+    {
+     "en": "women's football match",
+     "cn": "女足比赛",
+     "pos": "phr."
+    },
+    {
+     "en": "on TV",
+     "cn": "在电视上",
+     "pos": "phr."
+    },
+    {
+     "en": "football training",
+     "cn": "足球训练",
+     "pos": "phr."
+    },
+    {
+     "en": "since then",
+     "cn": "从那以后",
+     "pos": "phr."
+    },
+    {
+     "en": "one of the best things",
+     "cn": "最棒的事情之一",
+     "pos": "phr."
+    },
+    {
+     "en": "go on to",
+     "cn": "接着做（另一件事）",
+     "pos": "phr."
+    },
+    {
+     "en": "on holiday",
+     "cn": "在度假",
+     "pos": "phr."
+    },
+    {
+     "en": "with your parents",
+     "cn": "和你的父母一起",
+     "pos": "phr."
+    },
+    {
+     "en": "why don't you",
+     "cn": "你为什么不……（提建议）",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}
