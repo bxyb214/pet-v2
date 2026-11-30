@@ -128,6 +128,7 @@ import { NButton, NCard, NProgress, NTag } from "naive-ui";
 import BackButton from "../components/BackButton.vue";
 import LoadingBlock from "../components/LoadingBlock.vue";
 import { loadBanks } from "../core/banks";
+import { registerQuizShortcuts } from "../core/keyboard";
 import { fromWordBanks, loadVocabBank } from "../core/vocabBank";
 import {
   BANK_SHORT, EXAM_SHARE, PASS_RATE, PER_EXAM, VERDICT_LABEL, buildVocabTest, loadVocabResult,
@@ -163,6 +164,17 @@ const examCards = computed<ExamScore[]>(() =>
   result.value ? [result.value.ket, result.value.pet] : [],
 );
 
+/** 键盘：1–9 选择即判分；判分动画期间不响应，随后自动进入下一题 */
+const keyboard = registerQuizShortcuts({
+  active: () => stage.value === "quiz" && !!q.value && !locked.value,
+  kind: () => "choice",
+  choiceCount: () => q.value?.options.length ?? 0,
+  select: (index) => {
+    const opt = q.value?.options[index];
+    if (opt) answer(opt);
+  },
+});
+
 onMounted(async () => {
   last.value = loadVocabResult(owner.value);
   let b = await loadVocabBank();
@@ -173,7 +185,10 @@ onMounted(async () => {
   bank.value = b;
   banksReady.value = true;
 });
-onUnmounted(() => window.clearTimeout(timer));
+onUnmounted(() => {
+  window.clearTimeout(timer);
+  keyboard();
+});
 
 function start(): void {
   if (!banksReady.value || !bank.value) return;

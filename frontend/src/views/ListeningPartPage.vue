@@ -77,9 +77,10 @@
 </template>
 
 <script setup lang="ts">
-import { computed, nextTick, onMounted, ref, watch } from "vue";
+import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from "vue";
 import { useRoute } from "vue-router";
 import { activeSentenceIdx, loadListening, type LTest } from "../core/listening";
+import { registerPlayerShortcuts } from "../core/keyboard";
 import { useAuthStore } from "../stores/auth";
 import BackButton from "../components/BackButton.vue";
 import LoadingBlock from "../components/LoadingBlock.vue";
@@ -192,6 +193,35 @@ function jump(t: number): void {
   a.currentTime = t;
   if (a.paused) void a.play().catch(() => { playing.value = false; });
 }
+
+function seekBy(seconds: number): void {
+  const a = audioEl.value;
+  if (!a || !Number.isFinite(a.duration)) return;
+  a.currentTime = Math.min(Math.max(a.currentTime + seconds, 0), a.duration);
+}
+
+function volumeBy(delta: number): void {
+  const a = audioEl.value;
+  if (!a) return;
+  a.muted = false;
+  a.volume = Math.min(1, Math.max(0, a.volume + delta));
+}
+
+function toggleMute(): void {
+  const a = audioEl.value;
+  if (a) a.muted = !a.muted;
+}
+
+/** 空格播放暂停、方向键快退快进、上下键音量、M 静音 */
+const keyboard = registerPlayerShortcuts({
+  kind: "audio",
+  active: () => !!audioEl.value,
+  toggle: togglePlay,
+  seekBy,
+  volumeBy,
+  toggleMute,
+});
+onBeforeUnmount(keyboard);
 
 function fmtTime(t: number): string {
   if (!Number.isFinite(t) || t < 0) t = 0;

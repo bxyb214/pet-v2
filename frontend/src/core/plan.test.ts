@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import {
-  splitPlan, validatePlan, buildReadingPlan, validateReadingPlan, readingDayOf, readingParts,
+  isPlanComplete, splitPlan, validatePlan, buildReadingPlan, validateReadingPlan, readingDayOf, readingParts,
   type WordBanks,
 } from "./plan";
 
@@ -137,6 +137,31 @@ describe("validatePlan 不变量（不重不漏、集合一致、每库均匀）
     plan[0].banks.bimo.push(extra);
     plan[29].banks.bimo.pop();
     expect(validatePlan(petBanks, plan)).toBe(false);
+  });
+});
+
+describe("isPlanComplete（词汇计划完成判定）", () => {
+  it("空计划 / 非法天数不算完成", () => {
+    expect(isPlanComplete(0, [])).toBe(false);
+    expect(isPlanComplete(-1, ["1"])).toBe(false);
+    expect(isPlanComplete(Number.NaN, ["1"])).toBe(false);
+    expect(isPlanComplete(3.5, ["1", "2", "3"])).toBe(false);
+  });
+
+  it("必须覆盖 1..length 的每一天", () => {
+    expect(isPlanComplete(3, ["1", "2"])).toBe(false);
+    expect(isPlanComplete(3, ["1", "2", "3"])).toBe(true);
+    expect(isPlanComplete(3, [1, 2, 3])).toBe(true);
+  });
+
+  it("重复与越界值不补足缺失天", () => {
+    expect(isPlanComplete(3, ["1", "1", "2"])).toBe(false);
+    expect(isPlanComplete(3, ["0", "1", "2", "9"])).toBe(false);
+    expect(isPlanComplete(3, ["1", "2", "3", "99"])).toBe(true);
+  });
+
+  it("计划变长后旧打卡不算完成", () => {
+    expect(isPlanComplete(4, ["1", "2", "3"])).toBe(false);
   });
 });
 

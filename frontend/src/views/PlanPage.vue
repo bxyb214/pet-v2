@@ -5,14 +5,14 @@
         <span class="hd">词汇计划</span>
       </template>
       <template #header-extra>
-        <n-tag v-if="hasPlan" type="success" size="small" round :bordered="false">进行中</n-tag>
+        <n-tag v-if="hasPlan" type="success" size="small" round :bordered="false">{{ planComplete ? "已完成" : "进行中" }}</n-tag>
       </template>
 
       <!-- 空状态：与创建表单分开，只给一个主动作 -->
       <div v-if="!hasPlan && !creating && !previewDays.length" class="empty">
         <p class="empty-t">还没有词汇计划</p>
         <p class="empty-s">按天数把词库不重不漏切好，每天学一部分，完成后自动打勾</p>
-        <n-button type="primary" size="large" @click="creating = true">创建词汇计划</n-button>
+        <n-button type="primary" size="large" @click="startCreate">创建词汇计划</n-button>
       </div>
 
       <template v-if="hasPlan">
@@ -25,9 +25,10 @@
           学习和测试都可以按词库分别进行。
         </p>
 
-        <div class="actions">
-          <n-button secondary @click="goLearn">学习第 {{ nextPlanDay }} 天</n-button>
-          <n-button type="primary" @click="goTest">测试第 {{ nextPlanDay }} 天</n-button>
+        <div v-if="!creating" class="actions">
+          <n-button v-if="planComplete" type="primary" @click="startCreate">新建计划</n-button>
+          <n-button secondary @click="goLearn">{{ planComplete ? "复习" : "学习" }}第 {{ nextPlanDay }} 天</n-button>
+          <n-button type="primary" :secondary="planComplete" @click="goTest">{{ planComplete ? "重测" : "测试" }}第 {{ nextPlanDay }} 天</n-button>
           <n-button type="error" strong class="del-plan" @click="delOpen = true">
             <template #icon>
               <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -92,10 +93,13 @@
             </div>
           </n-tab-pane>
         </n-tabs>
+        <p v-if="hasPlan" class="hint replace-tip">
+          确认新建会替换当前计划：每日打卡清零，掌握与错题记录保留。
+        </p>
         <div class="genrow">
           <n-button secondary :disabled="!validForm" @click="preview">预览</n-button>
-          <n-button v-if="previewDays.length && validateOk" type="primary" @click="confirmPlan">确认生成</n-button>
-          <n-button v-if="!hasPlan" quaternary @click="cancelCreate">取消</n-button>
+          <n-button v-if="previewDays.length && validateOk" type="primary" @click="confirmPlan">{{ hasPlan ? "确认新建" : "确认生成" }}</n-button>
+          <n-button quaternary @click="cancelCreate">取消</n-button>
         </div>
         <LoadingBlock v-if="!banksReady" plain text="词库加载中…" />
         <p v-if="previewDays.length" class="muted">
@@ -122,14 +126,14 @@
 <script setup lang="ts">
 import { computed, ref, watch } from "vue";
 import { useRouter } from "vue-router";
-import { NButton, NCard, NCheckbox, NInputNumber, NTabPane, NTabs, NTag } from "naive-ui";
+import { NButton, NCard, NCheckbox, NInputNumber, NTabPane, NTabs, NTag, useMessage } from "naive-ui";
 import { useLearningStore } from "../stores/learning";
 import PlanWall from "../components/PlanWall.vue";
 import LoadingBlock from "../components/LoadingBlock.vue";
 import DeletePlanModal from "../components/DeletePlanModal.vue";
 import { availableBankKeys, loadBanks, EMPTY_BANKS, type BankMeta } from "../core/banks";
 import { useAuthStore } from "../stores/auth";
-import { splitPlan, validatePlan, type PlanDay, type WordBanks } from "../core/plan";
+import { isPlanComplete, splitPlan, validatePlan, type PlanDay, type WordBanks } from "../core/plan";
 import {
   ALL_DIMS, DIM_LABEL, bankDimLabel, isSynonymBank, normalizeDims, planDimsForBank,
   testDimsForBank, type QuizDim,
@@ -145,6 +149,7 @@ const validateOk = ref(false);
 const creating = ref(false);
 const delOpen = ref(false);
 const auth = useAuthStore();
+const message = useMessage();
 
 /** 当前级别下要参与计划的词库（PET / KET 均为四库），顺序即切分顺序 */
 const activeKeys = ref<string[]>([]);
@@ -163,6 +168,7 @@ void loadBanks()
       activeKeys.value.map((k) => [k, testDimsForBank(k, r.bankMeta[k]?.dims)]),
     );
     activeBank.value = activeKeys.value[0] ?? "";
+    if (creating.value && hasPlan.value) fillFormFromPlan();
   })
   .finally(() => {
     banksReady.value = true;
@@ -222,6 +228,7 @@ const selectedBankDims = computed(() =>
 
 const hasPlan = computed(() => learning.data.plan.length > 0);
 const planLen = computed(() => learning.data.plan.length);
+const planComplete = computed(() => isPlanComplete(planLen.value, learning.data.plan.days_done));
 /** 已生成计划实际使用的词库：优先计划创建时的选择，空/失效则回退当前级别全部词库 */
 const planKeys = computed(() => {
   const chosen = new Set(learning.data.plan.banks ?? []);
@@ -299,14 +306,32 @@ function resetPreview(): void {
 }
 // 改天数后旧预览失效，避免「确认生成」沿用上一次的天数
 watch(days, resetPreview);
+
+/** 完成计划后新建：沿用当前计划的天数、词库与题型，仍可修改 */
+function fillFormFromPlan(): void {
+  days.value = Math.min(Math.max(planLen.value, 1), 180);
+  formBanks.value = [...planKeys.value];
+  formBankDims.value = Object.fromEntries(planKeys.value.map((k) => [k, planBankDims(k)]));
+  activeBank.value = planKeys.value[0] ?? "";
+}
+function startCreate(): void {
+  creating.value = true;
+  resetPreview();
+  if (hasPlan.value && banksReady.value) fillFormFromPlan();
+}
 function confirmPlan(): void {
+  const replacing = hasPlan.value;
   learning.setPlan(previewDays.value.length, [...formKeys.value], selectedBankDims.value);
   resetPreview();
   creating.value = false;
+  message.success(
+    replacing ? "新计划已生成，打卡重新开始" : "词汇计划已生成",
+    { duration: 2000 },
+  );
 }
 function cancelCreate(): void {
   creating.value = false;
-  previewDays.value = [];
+  resetPreview();
 }
 function deletePlan(): void {
   learning.deletePlan();
@@ -343,7 +368,8 @@ function goTest(): void {
 .empty-s { margin: 0 0 16px; font-size: 13.5px; color: var(--c-text-2); }
 .muted { color: var(--c-text-2); font-size: 13.5px; }
 .plan-gen { margin: 10px 0 0; line-height: 1.6; }
-.actions { display: flex; gap: 12px; margin-top: 14px; align-items: center; }
+.actions { display: flex; gap: 12px; margin-top: 14px; align-items: center; flex-wrap: wrap; }
+.replace-tip { margin: 12px 0 0; color: var(--c-accent); }
 /* 删除计划：填充红 + 图标 + 投影，避免被当成普通文字按钮 */
 .del-plan { min-height: 42px; padding: 0 18px; box-shadow: 0 6px 14px rgba(220, 38, 38, 0.18); }
 .del-plan:hover { box-shadow: 0 8px 18px rgba(220, 38, 38, 0.26); }

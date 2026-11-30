@@ -46,6 +46,29 @@ describe("learning store（无网络，纯本地逻辑）", () => {
     expect(s.data.plan.plan_updated_at).toBeGreaterThan(0);
   });
 
+  it("setPlan 在已完成计划上新建：重置打卡，保留掌握与错题", () => {
+    const s = useLearningStore();
+    s.setPlan(3, ["bimo"], { bimo: ["spell", "w2m"] });
+    s.markPlanDayDone(1);
+    s.markPlanDayDone(2);
+    s.markPlanDayDone(3);
+    s.recordMastery("w1", ["w2m"]);
+    s.recordWrong("w2", ["spell"]);
+    const before = s.data.plan.plan_updated_at ?? 0;
+
+    s.setPlan(5, ["gaopin"], { gaopin: ["w2m"] });
+
+    expect(s.data.plan).toMatchObject({
+      length: 5,
+      days_done: [],
+      banks: ["gaopin"],
+      bank_dims: { gaopin: ["w2m"] },
+    });
+    expect(s.data.plan.plan_updated_at).toBeGreaterThanOrEqual(before);
+    expect(s.data.mastery).toHaveLength(1);
+    expect(s.data.mistakes).toHaveLength(1);
+  });
+
   it("deletePlan 只删词汇计划，阅读计划保留", () => {
     const s = useLearningStore();
     s.setReadingPlan(20, ["t1"]);

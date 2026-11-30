@@ -26,6 +26,7 @@
       </button>
 
       <div v-if="errorMsg" class="verr">{{ errorMsg }}</div>
+      <div v-if="osd" class="osd" aria-live="polite">{{ osd }}</div>
     </div>
 
     <div class="controls">
@@ -71,6 +72,7 @@ import { onBeforeUnmount, onMounted, ref } from "vue";
 import { NIcon, NSlider } from "naive-ui";
 import { ExpandOutline, PauseOutline, PlayOutline, TvOutline } from "@vicons/ionicons5";
 import { formatTime, SPEEDS } from "../core/math";
+import { registerPlayerShortcuts } from "../core/keyboard";
 
 const props = defineProps<{
   /** 稳定标识：离开页面/切课时用它写进度，避免拿错当前课 */
@@ -92,11 +94,13 @@ const playing = ref(false);
 const current = ref(0);
 const duration = ref(0);
 const errorMsg = ref("");
+const osd = ref("");
 const castSupported = ref(false);
 const rate = ref(readRate());
 
 let lastEmit = 0;
 let doneEmitted = false;
+let osdTimer = 0;
 
 type CastVideo = HTMLVideoElement & {
   webkitShowPlaybackTargetPicker?: () => void;
@@ -169,6 +173,45 @@ function seek(raw: number | number[]): void {
   current.value = sec;
 }
 
+/** 键盘操作时的短暂反馈（音量 / 快进快退），不打断播放 */
+function flash(text: string): void {
+  osd.value = text;
+  window.clearTimeout(osdTimer);
+  osdTimer = window.setTimeout(() => { osd.value = ""; }, 900);
+}
+
+function seekBy(seconds: number): void {
+  const v = video.value;
+  if (!v || !Number.isFinite(v.duration)) return;
+  seek(Math.min(Math.max(v.currentTime + seconds, 0), v.duration));
+  flash(`${seconds > 0 ? "快进" : "快退"} ${Math.abs(seconds)} 秒`);
+}
+
+function volumeBy(delta: number): void {
+  const v = video.value;
+  if (!v) return;
+  v.muted = false;
+  v.volume = Math.min(1, Math.max(0, v.volume + delta));
+  flash(`音量 ${Math.round(v.volume * 100)}%`);
+}
+
+function toggleMute(): void {
+  const v = video.value;
+  if (!v) return;
+  v.muted = !v.muted;
+  flash(v.muted ? "已静音" : `音量 ${Math.round(v.volume * 100)}%`);
+}
+
+const keyboard = registerPlayerShortcuts({
+  kind: "video",
+  active: () => !!video.value,
+  toggle,
+  seekBy,
+  volumeBy,
+  toggleMute,
+  fullscreen,
+});
+
 function setRate(r: number): void {
   rate.value = r;
   localStorage.setItem(RATE_KEY, String(r));
@@ -238,6 +281,8 @@ onMounted(() => {
 });
 
 onBeforeUnmount(() => {
+  keyboard();
+  window.clearTimeout(osdTimer);
   document.removeEventListener("visibilitychange", saveOnHide);
   const v = video.value;
   if (v && v.currentTime > 0) emit("save", props.lessonId, v.currentTime, false);
@@ -262,6 +307,13 @@ onBeforeUnmount(() => {
 .verr {
   position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
   color: var(--c-surface); font-size: var(--fs-body); text-align: center; padding: 20px;
+}
+.osd {
+  position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%);
+  padding: 7px 15px; border-radius: 999px;
+  background: rgba(12, 28, 20, 0.78); color: #fff;
+  font-size: 13px; font-weight: 700; letter-spacing: 0.02em;
+  pointer-events: none; white-space: nowrap;
 }
 
 .controls {

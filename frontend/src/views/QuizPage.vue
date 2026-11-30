@@ -120,6 +120,7 @@
         <!-- 拼写：横线式大字号输入，答案居中 -->
         <div v-if="q.dim === 'spell'" class="spellrow">
           <input
+            ref="spellEl"
             v-model="typed"
             class="spellinput"
             :class="{ error: answered && !lastCorrect }"
@@ -272,7 +273,7 @@
 </template>
 
 <script setup lang="ts">
-import { computed, onMounted, onUnmounted, ref, watch } from "vue";
+import { computed, nextTick, onUnmounted, ref, watch } from "vue";
 import {
   NButton, NCard, NCheckbox, NInput, NRadioButton,
   NRadioGroup, NTag,
@@ -281,6 +282,7 @@ import { useRoute } from "vue-router";
 import { useLearningStore } from "../stores/learning";
 import BackButton from "../components/BackButton.vue";
 import { useImmersive } from "../core/immersive";
+import { registerQuizShortcuts } from "../core/keyboard";
 import { availableBankKeys, loadBanks, type BankMeta } from "../core/banks";
 import { useAuthStore } from "../stores/auth";
 import {
@@ -934,26 +936,35 @@ function playExample(word: PlanWord): void {
   if (text) say(text);
 }
 
-/** 键盘：数字键选选项，Enter 下一题 */
-function onKey(e: KeyboardEvent): void {
-  const tag = (e.target as HTMLElement | null)?.tagName;
-  if (tag === "INPUT" || tag === "TEXTAREA") return;
-  if (!q.value || finished.value) return;
-  if (!answered.value) {
-    if (/^[1-9]$/.test(e.key) && q.value.options.length) {
-      const opt = q.value.options[Number(e.key) - 1];
-      if (opt) submit(opt);
-    }
-    return;
-  }
-  if (e.key === "Enter" || e.key === " ") {
-    e.preventDefault();
-    next();
-  }
-}
-onMounted(() => window.addEventListener("keydown", onKey));
+/** 键盘：数字键选选项，Enter 提交 / 已作答后下一题（由全局快捷键面板分发） */
+const keyboard = registerQuizShortcuts({
+  active: () => !!q.value && !finished.value,
+  kind: () => (q.value?.dim === "spell" ? "blank" : "choice"),
+  choiceCount: () => (q.value?.dim === "spell" ? 0 : q.value?.options.length ?? 0),
+  select: (index) => {
+    const opt = q.value?.options[index];
+    if (opt) submit(opt);
+  },
+  submit: () => {
+    if (q.value?.dim === "spell" && typed.value.trim()) submit(typed.value);
+  },
+  answered: () => answered.value,
+  next: () => next(),
+});
+
+/** 拼写题在桌面端自动聚焦输入框，进入下一题即可直接敲键盘 */
+const spellEl = ref<HTMLInputElement | null>(null);
+watch(
+  [() => q.value?.dim, answered, qIndex],
+  () => {
+    if (q.value?.dim !== "spell" || answered.value) return;
+    if (typeof window.matchMedia !== "function" || !window.matchMedia("(pointer: fine)").matches) return;
+    void nextTick(() => spellEl.value?.focus());
+  },
+  { immediate: true },
+);
 onUnmounted(() => {
-  window.removeEventListener("keydown", onKey);
+  keyboard();
   // 计划测试：退出前再确认一次当天是否已全部答完，避免只差一个收尾点击就没打勾
   if (roundMode.value === "plan") {
     saveActiveBankState();

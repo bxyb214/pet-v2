@@ -11,6 +11,7 @@
     </div>
 
     <GaosiAnswerStem
+      ref="stem"
       v-model="inputs"
       :q="q"
       :plan="plan"
@@ -78,11 +79,12 @@
 </template>
 
 <script setup lang="ts">
-import { computed, ref, watch } from "vue";
+import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from "vue";
 import { NButton } from "naive-ui";
 import type { GaosiQuestion } from "../core/gaosi";
 import type { AttemptStatus, GaosiAttempt } from "../core/gaosiPractice";
 import { answerPlan, judgeFields, normalizeAnswer } from "../core/gaosiAnswer";
+import { registerQuizShortcuts } from "../core/keyboard";
 import { useAuthStore } from "../stores/auth";
 import GaosiAnswerStem from "./GaosiAnswerStem.vue";
 import GaosiSolution from "./GaosiSolution.vue";
@@ -102,6 +104,7 @@ type Result = AttemptStatus | "self" | null;
 const plan = computed(() => answerPlan(props.q));
 const auth = useAuthStore();
 const isAdmin = computed(() => auth.isAdmin);
+const stem = ref<InstanceType<typeof GaosiAnswerStem> | null>(null);
 const inputs = ref<string[]>([]);
 const draft = ref("");
 const submitted = ref(false);
@@ -116,6 +119,18 @@ const fullVisible = computed(() => result.value === "correct"
   || result.value === "self"
   || revealedFull.value);
 const hintVisible = computed(() => result.value === "wrong" && !revealedFull.value);
+const keyboard = registerQuizShortcuts({
+  active: () => !submitted.value,
+  kind: () => (plan.value.options?.length ? "choice" : plan.value.textAnswer ? "text" : "blank"),
+  choiceCount: () => plan.value.options?.length ?? 0,
+  select: (index) => {
+    const opt = plan.value.options?.[index];
+    if (opt) inputs.value = [opt.label];
+  },
+  submit,
+  answered: () => submitted.value,
+});
+onBeforeUnmount(keyboard);
 
 const canSubmit = computed(() => inputs.value.length > 0 && inputs.value.every((v) => v.trim()));
 const answerHint = computed(() => (plan.value.options?.length
@@ -186,6 +201,15 @@ function resetFromAttempt(): void {
 }
 
 watch(() => props.q.id, resetFromAttempt, { immediate: true });
+
+/** 桌面端进入填空/选择题时无需先点输入框，直接可以敲键盘 */
+function focusBlank(): void {
+  if (submitted.value || plan.value.options?.length || plan.value.textAnswer) return;
+  if (typeof window.matchMedia !== "function" || !window.matchMedia("(pointer: fine)").matches) return;
+  void nextTick(() => stem.value?.focusFirstBlank());
+}
+
+onMounted(focusBlank);
 
 function startSelf(): void {
   revealed.value = false;
@@ -260,6 +284,7 @@ function redo(): void {
   gaveUp.value = false;
   result.value = null;
   selfJudged.value = false;
+  focusBlank();
 }
 </script>
 

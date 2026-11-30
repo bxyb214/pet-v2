@@ -85,7 +85,7 @@
 </template>
 
 <script setup lang="ts">
-import { computed, ref, watch } from "vue";
+import { computed, onBeforeUnmount, ref, watch } from "vue";
 import { useRoute, useRouter } from "vue-router";
 import { NButton } from "naive-ui";
 import {
@@ -96,6 +96,7 @@ import {
   loadPractice, recordAttempt, savePractice, statsFor,
   type AttemptStatus, type GaosiPractice,
 } from "../core/gaosiPractice";
+import { registerPageShortcuts } from "../core/keyboard";
 import { useAuthStore } from "../stores/auth";
 import BackButton from "../components/BackButton.vue";
 import GaosiPracticeCard from "../components/GaosiPracticeCard.vue";
@@ -133,6 +134,15 @@ function step(delta: number): void {
   const q = flat.value[currentIndex.value + delta];
   if (q) prepare(q.id);
 }
+
+/** 高思讲次没有播放器，左右方向键用于切题；输入框聚焦时让给光标 */
+const keyboardNav = registerPageShortcuts({
+  active: () => lecture.value?.kind === "questions",
+  prev: () => step(-1),
+  next: () => step(1),
+});
+onBeforeUnmount(keyboardNav);
+
 function onAnswered(p: { status: AttemptStatus; answers: string[]; correct: string[] }): void {
   if (!lecture.value || !currentEntry.value) return;
   const q = currentEntry.value;

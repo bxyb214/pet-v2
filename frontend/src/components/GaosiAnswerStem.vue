@@ -37,6 +37,7 @@
             :value="model[part.index] ?? ''"
             :disabled="disabled"
             :aria-label="`第 ${part.index + 1} 空`"
+            :ref="(el) => setBlankRef(part.index, el)"
             placeholder="填空"
             autocomplete="off"
             spellcheck="false"
@@ -72,6 +73,20 @@ defineEmits<{ (e: "submit"): void }>();
 
 const model = defineModel<string[]>({ required: true });
 const parts = computed(() => stemParts(props.q, props.plan));
+const blankEls: HTMLInputElement[] = [];
+
+function setBlankRef(index: number, el: unknown): void {
+  if (el instanceof HTMLInputElement) blankEls[index] = el;
+}
+
+/** 桌面端键盘作答：进入题目时把光标放进第一个空 */
+function focusFirstBlank(): void {
+  const el = blankEls.find((item) => item && !item.disabled);
+  el?.focus();
+  el?.select();
+}
+
+defineExpose({ focusFirstBlank });
 
 function onInput(index: number, event: Event): void {
   const next = [...model.value];

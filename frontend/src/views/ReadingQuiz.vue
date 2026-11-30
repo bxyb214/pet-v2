@@ -118,11 +118,12 @@
 </template>
 
 <script setup lang="ts">
-import { computed, onMounted, ref } from "vue";
+import { computed, onMounted, onUnmounted, ref } from "vue";
 import { useRoute, useRouter } from "vue-router";
 import { useLearningStore } from "../stores/learning";
 import { useAuthStore } from "../stores/auth";
 import BackButton from "../components/BackButton.vue";
+import { registerQuizShortcuts } from "../core/keyboard";
 import {
   clearReadingSession, loadReadingSession, saveReadingSession,
 } from "../core/readingQuizSession";
@@ -179,6 +180,17 @@ function setEmpty(title: string, desc: string, to = "/english/reading/home", lab
 
 const q = computed(() => items.value[idx.value] ?? null);
 const correctLabel = computed(() => q.value?.options.find((o) => o.correct)?.label ?? "");
+
+/** 键盘：1–9 / A–F 选择即判分；已作答后 Enter / 空格下一题 */
+const keyboard = registerQuizShortcuts({
+  active: () => ready.value && !finished.value && !!q.value,
+  kind: () => "choice",
+  choiceCount: () => q.value?.options.length ?? 0,
+  select: (index) => submit(index),
+  answered: () => answered.value,
+  next: () => next(),
+});
+onUnmounted(keyboard);
 
 const today = new Date().toISOString().slice(0, 10);
 
