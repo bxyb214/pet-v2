@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
-  emptyPractice, loadPractice, prefixStats, recordAttempt, removeMistake, savePractice,
-  sectionStats, statsFor,
+  clearMistakes, emptyPractice, loadPractice, prefixStats, recordAttempt, removeMistake,
+  savePractice, sectionStats, statsFor,
 } from "./gaosiPractice";
 
 const base = {
@@ -11,25 +11,40 @@ const base = {
   section: "兴趣篇",
   number: 1,
   answers: ["100"],
+  correct: ["100"],
 };
 
 describe("gaosiPractice 做题记录", () => {
-  it("答错入错题本，重做答对后移出", () => {
+  it("答错入错题本，重做答对后移出，历史都保留", () => {
     let p = emptyPractice();
     p = recordAttempt(p, { ...base, status: "wrong" }, "2026-11-29T00:00:00Z");
     expect(p.mistakes).toHaveLength(1);
     expect(p.attempts[base.qid].status).toBe("wrong");
+    expect(p.history).toHaveLength(1);
+    expect(p.history[0]).toMatchObject({ qid: base.qid, status: "wrong", correct: ["100"] });
 
     p = recordAttempt(p, { ...base, status: "correct", answers: ["100"] }, "2026-11-29T01:00:00Z");
     expect(p.mistakes).toHaveLength(0);
     expect(p.attempts[base.qid].status).toBe("correct");
+    expect(p.history).toHaveLength(2);
+    expect(p.history[0]).toMatchObject({ status: "correct", at: "2026-11-29T01:00:00Z" });
   });
 
-  it("手动移除错题不影响做题状态", () => {
+  it("手动移除错题不影响做题状态与历史", () => {
     let p = recordAttempt(emptyPractice(), { ...base, status: "wrong" });
     p = removeMistake(p, base.qid);
     expect(p.mistakes).toHaveLength(0);
     expect(p.attempts[base.qid].status).toBe("wrong");
+    expect(p.history).toHaveLength(1);
+  });
+
+  it("清空错题本不删历史记录", () => {
+    let p = recordAttempt(emptyPractice(), { ...base, status: "wrong" });
+    p = recordAttempt(p, { ...base, qid: "301-X-02", status: "wrong" });
+    expect(p.mistakes).toHaveLength(2);
+    p = clearMistakes(p);
+    expect(p.mistakes).toHaveLength(0);
+    expect(p.history).toHaveLength(2);
   });
 
   it("讲次进度按 qid 前缀统计", () => {
@@ -57,6 +72,15 @@ describe("gaosiPractice 做题记录", () => {
     const p = recordAttempt(emptyPractice(), { ...base, status: "wrong" });
     savePractice(p, "alice");
     expect(loadPractice("alice").mistakes).toHaveLength(1);
+    expect(loadPractice("alice").history).toHaveLength(1);
     expect(loadPractice("bob").mistakes).toHaveLength(0);
+  });
+
+  it("旧记录没有 history 字段时兼容", () => {
+    localStorage.setItem(
+      "pet_gaosi_practice:old",
+      JSON.stringify({ attempts: {}, mistakes: [] }),
+    );
+    expect(loadPractice("old").history).toEqual([]);
   });
 });

@@ -53,6 +53,10 @@ class CfgIn(BaseModel):
     value: str = Field(default="", max_length=4000)
 
 
+class GaosiAnswerIn(BaseModel):
+    enabled: bool
+
+
 def _mask(key: str, value: str) -> str:
     if key in _SECRET_KEYS and value:
         return "****" + value[-4:]
@@ -207,6 +211,7 @@ def _user_row(db: Session, u: User) -> dict:
         "is_admin": u.is_admin,
         "created_at": u.created_at.isoformat() if getattr(u, "created_at", None) else None,
         "ai_enabled": bool(u.ai_enabled),
+        "gaosi_answer_enabled": bool(u.gaosi_answer_enabled),
         "unlimited": st["unlimited"],
         "ai_credit_milli": u.ai_credit_milli,
         "credit_custom": u.ai_credit_milli is not None,
@@ -216,6 +221,22 @@ def _user_row(db: Session, u: User) -> dict:
         "remaining_milli": st["remaining_milli"],
         "alert_stage": st["alert_stage"],
     }
+
+
+@router.put("/users/{user_id}/gaosi-answer")
+def set_user_gaosi_answer(
+    user_id: int,
+    body: GaosiAnswerIn,
+    _admin: object = Depends(require_admin),
+    db: Session = Depends(get_db),
+) -> dict:
+    """开通/关闭高思答案权限：关闭时错题步骤走完也不显示答案与完整解析。"""
+    u = db.get(User, user_id)
+    if u is None:
+        raise HTTPException(404, "用户不存在")
+    u.gaosi_answer_enabled = bool(body.enabled)
+    db.commit()
+    return _user_row(db, u)
 
 
 @router.delete("/users/{user_id}")

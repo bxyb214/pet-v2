@@ -30,6 +30,7 @@ def _token_out(user: User) -> TokenOut:
         is_admin=user.is_admin,
         exam=user.exam or "pet",
         ai_enabled=bool(user.ai_enabled),
+        gaosi_answer_enabled=bool(user.gaosi_answer_enabled),
     )
 
 

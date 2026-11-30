@@ -49,6 +49,7 @@ export type AdminUserRow = {
   is_admin: boolean;
   created_at: string | null;
   ai_enabled: boolean;
+  gaosi_answer_enabled: boolean;
   unlimited: boolean;
   ai_credit_milli: number | null;
   credit_custom: boolean;

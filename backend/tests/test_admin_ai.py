@@ -88,6 +88,48 @@ def test_quota_requires_admin():
     assert r.status_code == 403
 
 
+def test_set_user_gaosi_answer_permission():
+    admin = _claim_admin()
+    kid, uid = _register_kid()
+    H = _h(admin)
+
+    rows = client.get("/api/v1/admin/users", headers=H).json()
+    row = next(r for r in rows if r["id"] == uid)
+    assert row["gaosi_answer_enabled"] is False
+
+    r = client.put(
+        f"/api/v1/admin/users/{uid}/gaosi-answer",
+        json={"enabled": True},
+        headers=H,
+    )
+    assert r.status_code == 200, r.text
+    assert r.json()["gaosi_answer_enabled"] is True
+    me = client.get("/api/v1/auth/me", headers=_h(kid)).json()
+    assert me["gaosi_answer_enabled"] is True
+
+    r = client.put(
+        f"/api/v1/admin/users/{uid}/gaosi-answer",
+        json={"enabled": False},
+        headers=H,
+    )
+    assert r.status_code == 200, r.text
+    assert r.json()["gaosi_answer_enabled"] is False
+
+    r = client.put(
+        "/api/v1/admin/users/99999/gaosi-answer",
+        json={"enabled": True},
+        headers=H,
+    )
+    assert r.status_code == 404
+
+    r = client.put(
+        f"/api/v1/admin/users/{uid}/gaosi-answer",
+        json={"enabled": True},
+        headers=_h(kid),
+    )
+    assert r.status_code == 403
+
+
 def test_prices_and_budget_config():
     admin = _claim_admin()
     H = _h(admin)

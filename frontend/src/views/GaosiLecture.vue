@@ -133,7 +133,7 @@ function step(delta: number): void {
   const q = flat.value[currentIndex.value + delta];
   if (q) prepare(q.id);
 }
-function onAnswered(p: { status: AttemptStatus; answers: string[] }): void {
+function onAnswered(p: { status: AttemptStatus; answers: string[]; correct: string[] }): void {
   if (!lecture.value || !currentEntry.value) return;
   const q = currentEntry.value;
   practice.value = recordAttempt(practice.value, {
@@ -144,6 +144,7 @@ function onAnswered(p: { status: AttemptStatus; answers: string[] }): void {
     number: q.number,
     status: p.status,
     answers: p.answers,
+    correct: p.correct,
   });
   savePractice(practice.value, auth.username);
 }
