@@ -19,9 +19,23 @@ export type GaosiMistake = {
   at: string;
 };
 
+/** 做题历史：移出错题/清空错题本不会删除，用于以后分析 */
+export type GaosiHistoryEntry = {
+  qid: string;
+  no: number;
+  lectureTitle: string;
+  section: string;
+  number: number | null;
+  status: AttemptStatus;
+  answers: string[];
+  correct: string[];
+  at: string;
+};
+
 export type GaosiPractice = {
   attempts: Record<string, GaosiAttempt>;
   mistakes: GaosiMistake[];
+  history: GaosiHistoryEntry[];
 };
 
 export type AttemptInput = {
@@ -32,16 +46,19 @@ export type AttemptInput = {
   number: number | null;
   status: AttemptStatus;
   answers: string[];
+  /** 正确答案（历史记录用，旧调用可不传） */
+  correct?: string[];
 };
 
 export const PRACTICE_KEY_PREFIX = "pet_gaosi_practice:";
+export const MAX_HISTORY = 1500;
 
 export function practiceKey(username?: string): string {
   return PRACTICE_KEY_PREFIX + (username || "anon");
 }
 
 export function emptyPractice(): GaosiPractice {
-  return { attempts: {}, mistakes: [] };
+  return { attempts: {}, mistakes: [], history: [] };
 }
 
 function validPractice(raw: unknown): GaosiPractice {
@@ -49,7 +66,10 @@ function validPractice(raw: unknown): GaosiPractice {
   const obj = raw as Partial<GaosiPractice>;
   const attempts = obj.attempts && typeof obj.attempts === "object" ? obj.attempts : {};
   const mistakes = Array.isArray(obj.mistakes) ? obj.mistakes : [];
-  return { attempts, mistakes };
+  const history = Array.isArray(obj.history)
+    ? obj.history.filter((h): h is GaosiHistoryEntry => !!h && typeof h === "object")
+    : [];
+  return { attempts, mistakes, history };
 }
 
 export function loadPractice(username?: string): GaosiPractice {
@@ -98,7 +118,19 @@ export function recordAttempt(
       at,
     }, ...mistakes];
   }
-  return { attempts, mistakes };
+  const entry: GaosiHistoryEntry = {
+    qid: input.qid,
+    no: input.no,
+    lectureTitle: input.lectureTitle,
+    section: input.section,
+    number: input.number,
+    status: input.status,
+    answers: [...input.answers],
+    correct: [...(input.correct ?? [])],
+    at,
+  };
+  const history = [entry, ...(data.history ?? [])].slice(0, MAX_HISTORY);
+  return { attempts, mistakes, history };
 }
 
 export function removeMistake(data: GaosiPractice, qid: string): GaosiPractice {

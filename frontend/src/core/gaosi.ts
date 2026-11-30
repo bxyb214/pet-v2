@@ -11,6 +11,8 @@ export type GaosiSolution = {
   official_match: string;
 };
 
+export type GaosiOption = string | { label?: string; text?: string };
+
 export type GaosiQuestion = {
   id: string;
   section: string;
@@ -19,6 +21,8 @@ export type GaosiQuestion = {
   text: string;
   items: { index: number | null; text: string }[];
   images: { src: string; caption: string }[];
+  /** 显式选择题选项；旧数据没有，前端会从题干推断 */
+  options?: GaosiOption[];
   solution?: GaosiSolution;
   reference?: GaosiRef;
 };

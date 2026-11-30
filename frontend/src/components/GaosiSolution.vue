@@ -2,21 +2,21 @@
   <section class="detail">
     <header class="d-head">
       <span class="dot" aria-hidden="true"></span>
-      <b>解析</b>
+      <b>{{ part === "hint" ? "提示" : "解析" }}</b>
       <span class="d-sub">{{ q.section }}<template v-if="q.number"> · 第 {{ q.number }} 题</template></span>
     </header>
 
-    <div v-if="knowledge && hasContent" class="blk">
+    <div v-if="knowledge" class="blk">
       <h4>知识点</h4>
       <span class="kn">{{ knowledge }}</span>
     </div>
 
-    <div v-if="hasContent && (analysis || !steps.length)" class="blk">
+    <div v-if="analysis || part !== 'full' || !steps.length" class="blk">
       <h4>思路</h4>
-      <p>{{ analysis || "这题以画图或操作为主，先按题目要求画一画、摆一摆，再对照答案检查。" }}</p>
+      <p>{{ analysis || (part === 'hint' ? "先回忆相关知识点，再自己试着推导；点「重做」再试一次。" : "这题以画图或操作为主，先按题目要求画一画、摆一摆，再对照答案检查。") }}</p>
     </div>
 
-    <div v-if="steps.length" class="blk">
+    <div v-if="part === 'full' && steps.length" class="blk">
       <h4>步骤</h4>
       <ol class="steps">
         <li v-for="(st, si) in steps" :key="si">
@@ -26,16 +26,16 @@
       </ol>
     </div>
 
-    <div v-if="verification && hasContent" class="blk">
+    <div v-if="part === 'full' && verification && hasContent" class="blk">
       <h4>检验</h4>
       <p class="verify">{{ verification }}</p>
     </div>
 
-    <div v-if="answerText && showAnswer" class="answer">
+    <div v-if="part === 'full' && answerText && showAnswer" class="answer">
       <span>答案</span><b>{{ answerText }}</b>
     </div>
 
-    <p v-if="!hasContent" class="no-sol">这题暂无整理好的详解，可先自己推导，再对照答案。</p>
+    <p v-if="part === 'full' && !hasContent" class="no-sol">这题暂无整理好的详解，可先自己推导，再对照答案。</p>
   </section>
 </template>
 
@@ -43,8 +43,13 @@
 import { computed } from "vue";
 import type { GaosiQuestion } from "../core/gaosi";
 
-const props = withDefaults(defineProps<{ q: GaosiQuestion; showAnswer?: boolean }>(), {
+const props = withDefaults(defineProps<{
+  q: GaosiQuestion;
+  showAnswer?: boolean;
+  part?: "full" | "hint";
+}>(), {
   showAnswer: true,
+  part: "full",
 });
 
 const knowledge = computed(() => props.q.solution?.knowledge ?? "");

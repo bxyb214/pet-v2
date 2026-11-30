@@ -231,6 +231,12 @@ def _stem_text(s: str) -> str:
     return re.sub(r"^\s*(?:\d+\s*)?[*★✦]+\s*", "", text).strip()
 
 
+def _is_front_matter(sol: dict[str, Any], ref: dict[str, Any]) -> bool:
+    """教材页眉/课前知识卡片被 OCR 当成题目收录时，答案会写「不是题目」；直接跳过。"""
+    answers = [str(x) for x in (sol.get("answer") or []) + (ref.get("answers") or [])]
+    return any("不是题目" in a for a in answers)
+
+
 def _question(item: dict[str, Any], sol: dict[str, Any], ref: dict[str, Any]) -> dict[str, Any]:
     qid = item["id"]
     no = int(qid.split("-")[0])
@@ -257,6 +263,9 @@ def _question(item: dict[str, Any], sol: dict[str, Any], ref: dict[str, Any]) ->
         "items": sub_items,
         "images": images,
     }
+    # 源数据若显式给出选择题选项，原样透传（旧数据没有，前端会从题干推断）
+    if item.get("options"):
+        out["options"] = item["options"]
     if sol:
         out["solution"] = {
             "knowledge": _knowledge(no, item, sol),
@@ -309,7 +318,11 @@ def build_lecture(no: int, title: str) -> tuple[dict[str, Any], dict[str, Any]]:
 
     sections: dict[str, list[dict[str, Any]]] = {}
     for item in questions:
-        q = _question(item, sol_map.get(item["id"], {}), ref_map.get(item["id"], {}))
+        sol = sol_map.get(item["id"], {})
+        ref = ref_map.get(item["id"], {})
+        if _is_front_matter(sol, ref):
+            continue
+        q = _question(item, sol, ref)
         sections.setdefault(q["section"], []).append(q)
 
     secs = []
@@ -335,7 +348,7 @@ def build_lecture(no: int, title: str) -> tuple[dict[str, Any], dict[str, Any]]:
         "slug": str(no),
         "title": title,
         "kind": "questions",
-        "count": len(questions),
+        "count": sum(len(s["questions"]) for s in secs),
         "sections": [{"name": s["name"], "count": len(s["questions"])} for s in secs],
     }
     return data, index

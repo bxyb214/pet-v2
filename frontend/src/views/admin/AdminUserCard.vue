@@ -26,6 +26,22 @@
       />
     </div>
 
+    <div class="uc-perm">
+      <span class="uc-perm-txt">
+        <b>高思答案</b>
+        <i>做错后可手动查看答案与解析</i>
+      </span>
+      <n-switch
+        v-if="!u.is_admin"
+        size="small"
+        :value="u.gaosi_answer_enabled"
+        :loading="answerBusy"
+        :aria-label="`${u.username} 的高思答案权限`"
+        @update:value="(v: boolean) => emit('toggle-gaosi-answer', u, v)"
+      />
+      <span v-else class="uc-always">始终可看</span>
+    </div>
+
     <div class="uc-quota">
       <div class="uc-qrow">
         <span>总额度</span>
@@ -64,9 +80,16 @@ import { NButton, NSwitch } from "naive-ui";
 import { fmtYuan, fmtYuanShort } from "./format";
 import type { AdminUserRow } from "./types";
 
-const props = defineProps<{ u: AdminUserRow; busy?: boolean; resetBusy?: boolean; deleteBusy?: boolean }>();
+const props = defineProps<{
+  u: AdminUserRow;
+  busy?: boolean;
+  answerBusy?: boolean;
+  resetBusy?: boolean;
+  deleteBusy?: boolean;
+}>();
 const emit = defineEmits<{
   (e: "toggle-ai", u: AdminUserRow, on: boolean): void;
+  (e: "toggle-gaosi-answer", u: AdminUserRow, on: boolean): void;
   (e: "open-quota", u: AdminUserRow): void;
   (e: "import-words", u: AdminUserRow): void;
   (e: "reset-password", u: AdminUserRow): void;
@@ -142,6 +165,7 @@ const tone = computed(() => {
 .uc-perm-txt { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
 .uc-perm-txt b { font-size: 12.5px; color: var(--c-text); }
 .uc-perm-txt i { font-style: normal; font-size: 11.5px; color: var(--c-text-3); }
+.uc-always { font-size: 12px; color: var(--c-text-3); flex: none; }
 
 .uc-quota { display: flex; flex-direction: column; gap: 6px; }
 .uc-qrow { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; font-size: 12px; color: var(--c-text-2); }

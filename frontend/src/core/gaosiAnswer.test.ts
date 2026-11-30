@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import {
-  answerPlan, canonicalAnswers, isAutoJudgeable, judgeResponse, normalizeAnswer,
+  answerPlan, canonicalAnswers, isAutoJudgeable, judgeFields, judgeResponse, normalizeAnswer,
 } from "./gaosiAnswer";
 import type { GaosiQuestion } from "./gaosi";
 
@@ -23,6 +23,7 @@ describe("gaosiAnswer 归一化", () => {
     expect(normalizeAnswer("２０×５")).toBe("20*5");
     expect(normalizeAnswer("答案：100。")).toBe("100");
     expect(normalizeAnswer("5，10；15")).toBe("5;10;15");
+    expect(normalizeAnswer("60°")).toBe("60");
   });
 });
 
@@ -95,5 +96,129 @@ describe("gaosiAnswer 判分", () => {
   it("优先取详解答案，其次书末答案", () => {
     expect(canonicalAnswers(q({ solution: { answer: ["7"], knowledge: "", analysis: "", steps: [], verification: "", official_match: "" } }))).toEqual(["7"]);
     expect(canonicalAnswers(q({ reference: { answers: ["9"], hint: "" } }))).toEqual(["9"]);
+  });
+});
+
+describe("gaosiAnswer 选择题", () => {
+  function sol(answer: string[]) {
+    return {
+      knowledge: "", analysis: "", steps: [], verification: "",
+      answer, official_match: "一致",
+    };
+  }
+
+  it("枚举项几选一 → 选项为枚举项，按字母判分", () => {
+    const item = q({
+      text: "正三角形,正方形和正五边形中,哪个图形的内角最大",
+      solution: sol(["正五边形（内角108°）"]),
+    });
+    const plan = answerPlan(item);
+    expect(plan.options?.map((o) => [o.label, o.text])).toEqual([
+      ["A", "正三角形"], ["B", "正方形"], ["C", "正五边形"],
+    ]);
+    expect(plan.expected).toEqual([["C"]]);
+    expect(plan.auto).toBe(true);
+    expect(judgeFields(["C"], plan)).toBe(true);
+    expect(judgeFields(["A"], plan)).toBe(false);
+  });
+
+  it("题干提到 A–E、答案是字母时 → 字母选项", () => {
+    const item = q({
+      text: "将自然数从1开始顺次写在A,B,C,D,E这五个字母下面.问:208会出现在哪个字母下面？",
+      reference: { answers: ["C字母下面"], hint: "" },
+    });
+    const plan = answerPlan(item);
+    expect(plan.options?.map((o) => o.label)).toEqual(["A", "B", "C", "D", "E"]);
+    expect(plan.expected).toEqual([["C"]]);
+  });
+
+  it("题干内联 A./B. 选项 → 拆成选项并保留选项前的题干", () => {
+    const item = q({
+      text: "下面哪个算式正确？A.1+1=3 B.1+1=2",
+      solution: sol(["B"]),
+    });
+    const plan = answerPlan(item);
+    expect(plan.options?.map((o) => [o.label, o.text])).toEqual([
+      ["A", "1+1=3"], ["B", "1+1=2"],
+    ]);
+    expect(plan.stemText).toBe("下面哪个算式正确？");
+    expect(plan.expected).toEqual([["B"]]);
+  });
+
+  it("数据显式 options 优先", () => {
+    const item = q({
+      text: "选择正确答案",
+      options: ["3", "4", "5"],
+      solution: sol(["4"]),
+    });
+    const plan = answerPlan(item);
+    expect(plan.options?.map((o) => [o.label, o.text])).toEqual([
+      ["A", "3"], ["B", "4"], ["C", "5"],
+    ]);
+    expect(plan.expected).toEqual([["B"]]);
+  });
+
+  it("解释性选项包含标准答案时也能匹配", () => {
+    const item = q({
+      text: "请你说一说他们是怎么想的？",
+      options: ["逐个把书加起来", "四个书柜同样多：十位和个位组合相同", "只比十位", "只比个位"],
+      solution: sol(["四个书柜同样多"]),
+    });
+    const plan = answerPlan(item);
+    expect(plan.expected).toEqual([["B"]]);
+    expect(plan.textAnswer).toBe(false);
+  });
+
+  it("只是「有多少种选择」或多选问法时不改为选择题", () => {
+    const counting = q({
+      text: "从甲,乙,丙3人中选出2人,有多少种选择？",
+      solution: sol(["3种"]),
+    });
+    expect(answerPlan(counting).options).toBeUndefined();
+
+    const multi = q({
+      text: "A,B,C,D中哪些是偶数？",
+      solution: sol(["A", "C"]),
+    });
+    expect(answerPlan(multi).options).toBeUndefined();
+  });
+
+  it("枚举项与答案对不上时退回填空", () => {
+    const item = q({
+      text: "苹果,香蕉和橘子中,哪个最甜",
+      solution: sol(["西瓜"]),
+    });
+    expect(answerPlan(item).options).toBeUndefined();
+  });
+});
+
+describe("gaosiAnswer 文字答案", () => {
+  function sol(answer: string[]) {
+    return {
+      knowledge: "", analysis: "", steps: [], verification: "",
+      answer, official_match: "一致",
+    };
+  }
+
+  it("文字说明答案走自评", () => {
+    const item = q({
+      text: "哪个书柜里的书多一些？",
+      solution: sol(["四个书柜同样多"]),
+    });
+    expect(answerPlan(item).textAnswer).toBe(true);
+  });
+
+  it("数字和带单位答案仍可输入", () => {
+    expect(answerPlan(q({ solution: sol(["31笔"]) })).textAnswer).toBe(false);
+    expect(answerPlan(q({ solution: sol(["(1)20个", "(2)21个"]) })).textAnswer).toBe(false);
+    expect(answerPlan(q({ solution: sol(["26，30"]) })).textAnswer).toBe(false);
+    expect(answerPlan(q({ solution: sol(["16条棱", "9个面"]) })).textAnswer).toBe(false);
+  });
+
+  it("文字与数字混合也走自评", () => {
+    const item = q({
+      solution: sol(["9种", "小高1分、墨莫9分；小高2分、墨莫8分"]),
+    });
+    expect(answerPlan(item).textAnswer).toBe(true);
   });
 });

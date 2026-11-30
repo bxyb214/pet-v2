@@ -16,6 +16,7 @@
         <span class="logo-txt">火焰学习</span>
       </router-link>
       <div class="spacer"></div>
+      <KeyboardHelp />
       <PwaInstallHint />
       <n-dropdown
         v-if="auth.username"
@@ -113,6 +114,7 @@ import SiderNav from "./SiderNav.vue";
 import MobileTabBar from "../components/MobileTabBar.vue";
 import ModuleEmpty from "../components/ModuleEmpty.vue";
 import MicCompanion from "../components/MicCompanion.vue";
+import KeyboardHelp from "../components/KeyboardHelp.vue";
 import PwaInstallHint from "../components/PwaInstallHint.vue";
 import { modulesForSubject } from "./navModules";
 import { moduleAvailable } from "../core/examContent";

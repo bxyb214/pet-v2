@@ -87,6 +87,19 @@ export function validatePlan(banks: WordBanks, plan: PlanDay[], keys?: BankKey[]
   return true;
 }
 
+/** 词汇计划是否已完成：1..length 的每一天都有打卡；无计划或天数非法返回 false。 */
+export function isPlanComplete(
+  length: number,
+  daysDone: ReadonlyArray<string | number> | undefined,
+): boolean {
+  if (!Number.isInteger(length) || length <= 0) return false;
+  const done = new Set((daysDone ?? []).map(String));
+  for (let d = 1; d <= length; d += 1) {
+    if (!done.has(String(d))) return false;
+  }
+  return true;
+}
+
 /** 阅读计划（R9）：单位是 Part，按顺序 ceil(parts/N) 切分，末天吸收余量。 */
 export interface ReadingPartRef {
   book: string;

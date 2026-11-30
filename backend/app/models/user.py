@@ -26,6 +26,8 @@ class User(Base):
     exam: Mapped[str] = mapped_column(String(16), default="pet")
     # AI 权限总开关：普通账号注册时默认关闭，管理员按需开通；管理员账号默认开通
     ai_enabled: Mapped[bool] = mapped_column(Boolean, default=False)
+    # 高思答案权限：管理员在「用户与额度」按需开启；关闭时走完步骤也不显示答案/详解
+    gaosi_answer_enabled: Mapped[bool] = mapped_column(Boolean, default=False)
     # 一次性 AI 总额度覆盖（0.001 元）；NULL = 使用全局 ai.budget.credit_milli
     ai_credit_milli: Mapped[int | None] = mapped_column(Integer, nullable=True)
     created_at: Mapped[datetime] = mapped_column(DateTime, default=_now)

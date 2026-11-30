@@ -10,40 +10,42 @@
       <button v-if="submitted" type="button" class="redo" @click="redo">重做</button>
     </div>
 
-    <GaosiStem :q="q" />
+    <GaosiAnswerStem
+      ref="stem"
+      v-model="inputs"
+      :q="q"
+      :plan="plan"
+      :disabled="submitted"
+      :reveal="fullVisible"
+      :status="result"
+      @submit="submit"
+    />
 
     <div v-if="!submitted" class="answer-area">
-      <label v-for="(_, fi) in inputs" :key="fi" class="field">
-        <span class="flabel">{{ inputs.length > 1 ? `(${fi + 1})` : "你的答案" }}</span>
+      <div v-if="plan.textAnswer" class="self-start">
+        <p>这道题的答案是文字说明。先写下你的想法（不必和标准答案一致），再对照答案自评。</p>
         <textarea
-          v-if="plan.long"
-          v-model="inputs[fi]"
-          class="ans-input area"
-          rows="2"
-          placeholder="写下最终结果"
-          autocomplete="off"
+          v-model="draft"
+          class="self-draft"
+          rows="3"
+          placeholder="先写下你的思路或结论"
           spellcheck="false"
         ></textarea>
-        <input
-          v-else
-          v-model="inputs[fi]"
-          class="ans-input"
-          type="text"
-          :placeholder="inputs.length > 1 ? `第 ${fi + 1} 个答案` : '填最终结果'"
-          autocomplete="off"
-          spellcheck="false"
-          @keyup.enter="submit"
-        />
-      </label>
-      <div class="actions">
+        <div class="actions">
+          <n-button type="primary" :disabled="!draft.trim()" @click="startSelf">对照答案自评</n-button>
+          <n-button quaternary @click="notSure">不会做</n-button>
+        </div>
+      </div>
+      <div v-else class="actions">
         <n-button type="primary" :disabled="!canSubmit" @click="submit">提交</n-button>
+        <n-button quaternary @click="notSure">不会做</n-button>
         <span class="hint">{{ answerHint }}</span>
       </div>
       <div v-if="revealed" class="peek">
         <div class="compare">
           <span>正确答案</span><b>{{ correctText || "见详解" }}</b>
         </div>
-        <GaosiSolution :q="q" :show-answer="!correctText" />
+        <GaosiSolution :q="q" />
       </div>
     </div>
 
@@ -55,7 +57,9 @@
 
       <div class="compare">
         <span>你的答案</span><b>{{ userText || "（空）" }}</b>
-        <span>正确答案</span><b>{{ correctText || "见详解" }}</b>
+        <template v-if="fullVisible">
+          <span>正确答案</span><b>{{ correctText || "见详解" }}</b>
+        </template>
       </div>
 
       <div v-if="result === 'self' && !selfJudged" class="selfjudge">
@@ -64,19 +68,25 @@
         <n-button size="small" @click="selfJudge(false)">做错了</n-button>
       </div>
 
-      <GaosiSolution :q="q" :show-answer="!correctText" />
+      <GaosiSolution v-if="hintVisible" :q="q" part="hint" />
+      <div v-if="hintVisible && canViewAnswer" class="hint-actions">
+        <n-button size="small" secondary @click="revealFull">查看答案与解析</n-button>
+      </div>
+
+      <GaosiSolution v-if="fullVisible" :q="q" />
     </div>
   </article>
 </template>
 
 <script setup lang="ts">
-import { computed, ref, watch } from "vue";
+import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from "vue";
 import { NButton } from "naive-ui";
 import type { GaosiQuestion } from "../core/gaosi";
 import type { AttemptStatus, GaosiAttempt } from "../core/gaosiPractice";
-import { answerPlan, judgeFields } from "../core/gaosiAnswer";
+import { answerPlan, judgeFields, normalizeAnswer } from "../core/gaosiAnswer";
+import { registerQuizShortcuts } from "../core/keyboard";
 import { useAuthStore } from "../stores/auth";
-import GaosiStem from "./GaosiStem.vue";
+import GaosiAnswerStem from "./GaosiAnswerStem.vue";
 import GaosiSolution from "./GaosiSolution.vue";
 
 const props = defineProps<{
@@ -86,7 +96,7 @@ const props = defineProps<{
 }>();
 
 const emit = defineEmits<{
-  (e: "answered", p: { status: AttemptStatus; answers: string[] }): void;
+  (e: "answered", p: { status: AttemptStatus; answers: string[]; correct: string[] }): void;
 }>();
 
 type Result = AttemptStatus | "self" | null;
@@ -94,17 +104,48 @@ type Result = AttemptStatus | "self" | null;
 const plan = computed(() => answerPlan(props.q));
 const auth = useAuthStore();
 const isAdmin = computed(() => auth.isAdmin);
+const stem = ref<InstanceType<typeof GaosiAnswerStem> | null>(null);
 const inputs = ref<string[]>([]);
+const draft = ref("");
 const submitted = ref(false);
 const revealed = ref(false);
+const revealedFull = ref(false);
+const gaveUp = ref(false);
 const result = ref<Result>(null);
 const selfJudged = ref(false);
 
+const canViewAnswer = computed(() => auth.isAdmin || auth.gaosiAnswerEnabled);
+const fullVisible = computed(() => result.value === "correct"
+  || result.value === "self"
+  || revealedFull.value);
+const hintVisible = computed(() => result.value === "wrong" && !revealedFull.value);
+const keyboard = registerQuizShortcuts({
+  active: () => !submitted.value,
+  kind: () => (plan.value.options?.length ? "choice" : plan.value.textAnswer ? "text" : "blank"),
+  choiceCount: () => plan.value.options?.length ?? 0,
+  select: (index) => {
+    const opt = plan.value.options?.[index];
+    if (opt) inputs.value = [opt.label];
+  },
+  submit,
+  answered: () => submitted.value,
+});
+onBeforeUnmount(keyboard);
+
 const canSubmit = computed(() => inputs.value.length > 0 && inputs.value.every((v) => v.trim()));
-const answerHint = computed(() => (plan.value.expected.length > 1
-  ? "按小问分别填写最终结果，单位可省略"
-  : "填最终结果即可，单位可省略"));
-const userText = computed(() => inputs.value.join("；").trim());
+const answerHint = computed(() => (plan.value.options?.length
+  ? "选一个选项后提交"
+  : "在题目的空里填写最终结果，单位可省略"));
+const userText = computed(() => {
+  if (gaveUp.value) return "不会做";
+  const values = inputs.value.map((v) => v.trim());
+  if (plan.value.textAnswer) return values.join("；").trim();
+  if (plan.value.options?.length) {
+    const opt = plan.value.options.find((o) => o.label === values[0]);
+    if (opt) return opt.text ? `${opt.label}. ${opt.text}` : opt.label;
+  }
+  return values.join("；").trim();
+});
 const correctText = computed(() => plan.value.canonical.join("；"));
 const resultClass = computed(() => result.value ?? "");
 const verdictTitle = computed(() => {
@@ -113,58 +154,137 @@ const verdictTitle = computed(() => {
   return "请自评";
 });
 const verdictSub = computed(() => {
-  if (result.value === "correct") return "答对了，继续保持";
-  if (result.value === "wrong") return "已加入错题本，可稍后重做";
-  return "对照下方详解，给每一问判分";
+  if (result.value === "correct") return "答对了，下面是完整解析";
+  if (result.value === "wrong") {
+    return hintVisible.value
+      ? "已加入错题本；先看知识点和思路，点「重做」再试一次"
+      : "已加入错题本，可稍后重做";
+  }
+  return "对照详解，判断是否做对";
 });
+
+function inputsFromAttempt(answers: string[]): string[] {
+  if (plan.value.options?.length) {
+    const raw = answers[0] ?? "";
+    const key = normalizeAnswer(raw);
+    const opt = plan.value.options.find((o) => o.label === raw
+      || key.startsWith(normalizeAnswer(o.label))
+      || (!!o.text && key.startsWith(normalizeAnswer(o.text))));
+    return [opt?.label ?? raw];
+  }
+  return answers.length === plan.value.expected.length
+    ? [...answers]
+    : [answers.join("；")];
+}
 
 function resetFromAttempt(): void {
   revealed.value = false;
+  revealedFull.value = false;
   const a = props.attempt;
   if (a) {
-    inputs.value = a.answers.length === plan.value.expected.length
-      ? [...a.answers]
-      : [a.answers.join("；")];
+    inputs.value = plan.value.textAnswer ? [...a.answers] : inputsFromAttempt(a.answers);
+    draft.value = plan.value.textAnswer ? a.answers.join("；") : "";
+    gaveUp.value = a.answers.includes("不会做");
     submitted.value = true;
     result.value = a.status;
     selfJudged.value = true;
   } else {
-    inputs.value = Array.from({ length: plan.value.expected.length }, () => "");
+    inputs.value = plan.value.textAnswer
+      ? []
+      : Array.from({ length: plan.value.expected.length }, () => "");
+    draft.value = "";
+    gaveUp.value = false;
     submitted.value = false;
     result.value = null;
     selfJudged.value = false;
   }
 }
 
-watch([() => props.q.id, () => props.attempt], resetFromAttempt, { immediate: true });
+watch(() => props.q.id, resetFromAttempt, { immediate: true });
+
+/** 桌面端进入填空/选择题时无需先点输入框，直接可以敲键盘 */
+function focusBlank(): void {
+  if (submitted.value || plan.value.options?.length || plan.value.textAnswer) return;
+  if (typeof window.matchMedia !== "function" || !window.matchMedia("(pointer: fine)").matches) return;
+  void nextTick(() => stem.value?.focusFirstBlank());
+}
+
+onMounted(focusBlank);
+
+function startSelf(): void {
+  revealed.value = false;
+  revealedFull.value = false;
+  gaveUp.value = false;
+  inputs.value = draft.value.trim() ? [draft.value.trim()] : [];
+  submitted.value = true;
+  result.value = "self";
+  selfJudged.value = false;
+}
 
 function submit(): void {
   if (!canSubmit.value) return;
   const ok = judgeFields(inputs.value, plan.value);
+  submitted.value = true;
+  revealed.value = false;
+  revealedFull.value = false;
+  gaveUp.value = false;
   if (ok === null) {
-    submitted.value = true;
     result.value = "self";
     selfJudged.value = false;
     return;
   }
-  submitted.value = true;
   selfJudged.value = true;
   result.value = ok ? "correct" : "wrong";
-  emit("answered", { status: result.value, answers: [...inputs.value] });
+  emit("answered", {
+    status: result.value,
+    answers: [...inputs.value],
+    correct: [...plan.value.canonical],
+  });
+}
+
+function notSure(): void {
+  submitted.value = true;
+  revealed.value = false;
+  revealedFull.value = false;
+  gaveUp.value = true;
+  selfJudged.value = true;
+  result.value = "wrong";
+  emit("answered", {
+    status: "wrong",
+    answers: ["不会做"],
+    correct: [...plan.value.canonical],
+  });
 }
 
 function selfJudge(ok: boolean): void {
   result.value = ok ? "correct" : "wrong";
   selfJudged.value = true;
-  emit("answered", { status: result.value, answers: [...inputs.value] });
+  const answers = plan.value.textAnswer
+    ? (inputs.value.length ? [...inputs.value] : ["自评"])
+    : [...inputs.value];
+  emit("answered", {
+    status: result.value,
+    answers,
+    correct: [...plan.value.canonical],
+  });
+}
+
+function revealFull(): void {
+  if (canViewAnswer.value) revealedFull.value = true;
 }
 
 function redo(): void {
-  inputs.value = Array.from({ length: plan.value.expected.length }, () => "");
+  inputs.value = plan.value.textAnswer
+    ? []
+    : Array.from({ length: plan.value.expected.length }, () => "");
+  draft.value = "";
   submitted.value = false;
   revealed.value = false;
+  revealedFull.value = false;
+  gaveUp.value = false;
   result.value = null;
   selfJudged.value = false;
+  focusBlank();
 }
 </script>
 
@@ -191,16 +311,19 @@ function redo(): void {
 .redo:hover { border-color: var(--c-primary); color: var(--c-primary-strong); }
 
 .answer-area { margin-top: 14px; padding-top: 12px; border-top: 1px dashed var(--c-line-strong); }
-.field { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
-.flabel { flex: none; min-width: 44px; color: var(--c-text-2); font-size: 12.5px; font-weight: 700; }
-.ans-input {
-  flex: 1; min-width: 0; min-height: 44px; padding: 9px 12px;
-  border: 1.5px solid var(--c-line-strong); border-radius: var(--r-btn);
-  background: #fff; color: var(--c-text); font: inherit; font-size: 15px;
-  transition: border-color 0.15s, box-shadow 0.15s;
+.self-start { display: flex; align-items: flex-start; gap: 12px; flex-wrap: wrap; }
+.self-start p {
+  flex: 1 1 260px; margin: 0; color: var(--c-text-2);
+  font-size: 13.5px; line-height: 1.7;
 }
-.ans-input.area { resize: vertical; line-height: 1.6; }
-.ans-input:focus { outline: none; border-color: var(--c-primary); box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.12); }
+.self-draft {
+  flex: 1 1 100%; width: 100%; min-height: 84px; padding: 9px 12px;
+  border: 1.5px solid var(--c-line-strong); border-radius: var(--r-btn);
+  background: #fff; color: var(--c-text); font: inherit; font-size: 14.5px;
+  line-height: 1.7; resize: vertical;
+}
+.self-draft:focus { outline: none; border-color: var(--c-primary); box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.12); }
+.hint-actions { margin-top: 10px; }
 .actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 10px; }
 .hint { color: var(--c-text-3); font-size: 12px; }
 

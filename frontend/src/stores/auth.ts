@@ -13,6 +13,7 @@ interface TokenResp {
   display_name: string;
   is_admin: boolean;
   exam: string;
+  gaosi_answer_enabled?: boolean;
 }
 
 export const useAuthStore = defineStore("auth", {
@@ -22,6 +23,8 @@ export const useAuthStore = defineStore("auth", {
     isAdmin: false,
     /** 当前学习的考试级别：pet / ket / fce / junior */
     exam: "pet",
+    /** 高思答案权限：管理员在「用户与额度」按人开通；管理员账号始终可看 */
+    gaosiAnswerEnabled: false,
   }),
   actions: {
     async login(username: string, password: string): Promise<void> {
@@ -34,6 +37,7 @@ export const useAuthStore = defineStore("auth", {
       this.displayName = resp.display_name;
       this.isAdmin = resp.is_admin;
       this.exam = resp.exam || "pet";
+      this.gaosiAnswerEnabled = !!resp.gaosi_answer_enabled;
       // 登录后建立同步引擎（首次 pull 合并 + 45s 静默拉取），本地快照按用户隔离
       await useLearningStore().connect(resp.username);
     },
@@ -44,6 +48,7 @@ export const useAuthStore = defineStore("auth", {
       this.displayName = "";
       this.isAdmin = false;
       this.exam = "pet";
+      this.gaosiAnswerEnabled = false;
     },
     logout(): void {
       useLearningStore().disconnect();
@@ -70,11 +75,15 @@ export const useAuthStore = defineStore("auth", {
       }
       if (!this.username) {
         try {
-          const me = await api<{ username: string; display_name: string; is_admin: boolean; exam: string }>("/auth/me");
+          const me = await api<{
+            username: string; display_name: string; is_admin: boolean;
+            exam: string; gaosi_answer_enabled?: boolean;
+          }>("/auth/me");
           this.username = me.username;
           this.displayName = me.display_name;
           this.isAdmin = me.is_admin;
           this.exam = me.exam || "pet";
+          this.gaosiAnswerEnabled = !!me.gaosi_answer_enabled;
         } catch (e) {
           // token 失效 → 清会话；网络错误也保持未登录，路由守卫统一回登录页
           if ((e as { status?: number }).status === 401) this.logout();

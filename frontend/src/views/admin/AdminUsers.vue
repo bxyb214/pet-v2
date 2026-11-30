@@ -34,8 +34,10 @@
       <div v-if="filteredUsers.length" class="ucards">
         <AdminUserCard
           v-for="u in filteredUsers" :key="u.id" :u="u"
-          :busy="aiBusy === u.id" :reset-busy="resetBusy === u.id"
+          :busy="aiBusy === u.id" :answer-busy="answerBusy === u.id"
+          :reset-busy="resetBusy === u.id"
           @toggle-ai="toggleAi"
+          @toggle-gaosi-answer="toggleGaosiAnswer"
           @open-quota="openQuota"
           @import-words="openImport"
           @reset-password="resetPwd"
@@ -152,6 +154,7 @@ const codeCount = ref(3);
 const making = ref(false);
 const loading = ref(false);
 const aiBusy = ref(0);
+const answerBusy = ref(0);
 const query = ref("");
 const filter = ref<FilterId>("all");
 
@@ -245,6 +248,21 @@ async function toggleAi(u: AdminUserRow, on: boolean): Promise<void> {
     message.error("修改失败：" + (e as Error).message);
   } finally {
     aiBusy.value = 0;
+  }
+}
+
+async function toggleGaosiAnswer(u: AdminUserRow, on: boolean): Promise<void> {
+  answerBusy.value = u.id;
+  try {
+    patch(await api<AdminUserRow>(`/admin/users/${u.id}/gaosi-answer`, {
+      method: "PUT",
+      body: JSON.stringify({ enabled: on }),
+    }));
+    message.success(on ? `已为 ${u.username} 开通高思答案` : `已关闭 ${u.username} 的高思答案`);
+  } catch (e) {
+    message.error("修改失败：" + (e as Error).message);
+  } finally {
+    answerBusy.value = 0;
   }
 }
 
