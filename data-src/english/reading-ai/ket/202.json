@@ -1,0 +1,987 @@
+{
+ "schema": 1,
+ "exam": "ket",
+ "test_no": 202,
+ "parts": {
+  "1": {
+   "hash": "063e81b6899c2277",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文由六则KET短文本（告示、便条、广告）组成，话题贴近日常生活，句子以一般现在时和一般将来时为主，难度为A2。重点考查学生抓取具体信息（时间、原因、请求）和理解简短便条的能力。",
+    "structure": [
+     {
+      "label": "第1则",
+      "cn": "服装店告示：请保留收据，否则无法退货。"
+     },
+     {
+      "label": "第2则",
+      "cn": "Sally给Luke的便条：感谢邀请看电影，但因作业太多不能去，改天再约。"
+     },
+     {
+      "label": "第3则",
+      "cn": "Jessica的寻物留言：有人误拿了她的生物课本，她愿意去取回。"
+     },
+     {
+      "label": "第4则",
+      "cn": "Nathan给Laila的便条：周末要去看祖父母，无法一起完成美术作业，问周四是否有空。"
+     },
+     {
+      "label": "第5则",
+      "cn": "24小时促销广告：下载10首歌99便士，之后每首1.99英镑。"
+     },
+     {
+      "label": "第6则",
+      "cn": "Stella给Aaron的便条：感谢借自行车，修好自己的车后尽快归还，可能下周末修好。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Please keep the receipt - you cannot return anything without it.",
+      "type": "祈使句+条件隐含句",
+      "analysis": "Please keep the receipt 是祈使句；破折号后 you cannot return anything without it 为主谓宾结构，without it 为介词短语作条件状语，相当于 if you don't have it。",
+      "cn": "请保留收据——没有它你无法退任何东西。"
+     },
+     {
+      "en": "Thanks for asking me to go to the cinema.",
+      "type": "介词短语+动名词复合结构",
+      "analysis": "Thanks for 后接动名词 asking；asking me to go to the cinema 中 ask sb to do sth 为固定结构，me 是 asking 的宾语，to go 作宾语补足语。",
+      "cn": "谢谢你邀请我去看电影。"
+     },
+     {
+      "en": "It sounds fun, but I'm afraid I've got too much homework.",
+      "type": "并列句+宾语从句",
+      "analysis": "It sounds fun 为主系表结构；but 连接并列分句；I'm afraid 后接省略 that 的宾语从句 I've got too much homework，too much 修饰不可数名词 homework。",
+      "cn": "听起来很有趣，但恐怕我作业太多了。"
+     },
+     {
+      "en": "Did anyone pick up my biology textbook by mistake after our science lesson in the library?",
+      "type": "一般疑问句+多个介词短语",
+      "analysis": "Did 引导一般疑问句，主语 anyone，谓语 pick up，宾语 my biology textbook；by mistake 作方式状语，after our science lesson 作时间状语，in the library 作地点状语。",
+      "cn": "有人在图书馆上完科学课后误拿了我的生物课本吗？"
+     },
+     {
+      "en": "I'm visiting my grandparents this weekend so I can't meet you to finish our art project.",
+      "type": "现在进行时表将来+原因状语从句",
+      "analysis": "I'm visiting 用现在进行时表示已安排好的将来；so 引导结果/原因分句 I can't meet you；to finish our art project 为不定式作目的状语。",
+      "cn": "我这周末要去看祖父母，所以不能见你一起完成美术作业。"
+     },
+     {
+      "en": "I'll bring it back as soon as mine is repaired.",
+      "type": "时间状语从句+被动语态",
+      "analysis": "主句 I'll bring it back 为一般将来时；as soon as 引导时间状语从句 mine is repaired，mine 为名词性物主代词，is repaired 为一般现在时被动语态。",
+      "cn": "我的车一修好我就把它还回来。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "祈使句",
+      "example": "Please keep the receipt",
+      "explain": "表示请求或命令，动词用原形，常加 please 使语气礼貌。"
+     },
+     {
+      "point": "动名词作介词宾语",
+      "example": "Thanks for asking me",
+      "explain": "介词 for 后接动词时要加 -ing，构成动名词短语。"
+     },
+     {
+      "point": "ask sb to do sth",
+      "example": "asking me to go to the cinema",
+      "explain": "表示“请某人做某事”，to 后接动词原形。"
+     },
+     {
+      "point": "too much + 不可数名词",
+      "example": "too much homework",
+      "explain": "homework 不可数，用 too much 修饰；可数名词复数用 too many。"
+     },
+     {
+      "point": "现在进行时表将来",
+      "example": "I'm visiting my grandparents this weekend",
+      "explain": "表示已安排好的近期计划，常与 this weekend 等将来时间连用。"
+     },
+     {
+      "point": "as soon as 引导时间状语从句",
+      "example": "as soon as mine is repaired",
+      "explain": "表示“一……就……”，从句常用一般现在时代替将来时。"
+     },
+     {
+      "point": "被动语态",
+      "example": "mine is repaired",
+      "explain": "be + 过去分词，表示“被修好”，此处 mine 指 my bike。"
+     },
+     {
+      "point": "by mistake",
+      "example": "pick up my biology textbook by mistake",
+      "explain": "固定介词短语，表示“错误地、无意中”。"
+     }
+    ],
+    "tips": [
+     "便条类文本要快速定位“谁写给谁、为什么写、时间地点”等关键信息。",
+     "注意 too much 与 too many 的区别：homework 不可数，用 too much。",
+     "as soon as 从句中不用 will，用一般现在时表示将来。",
+     "广告中的价格表达 for 99p、1.99 per song 要区分总价与单价。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "keep the receipt",
+     "cn": "保留收据",
+     "pos": "phr."
+    },
+    {
+     "en": "return anything",
+     "cn": "退还任何东西",
+     "pos": "phr."
+    },
+    {
+     "en": "go to the cinema",
+     "cn": "去看电影",
+     "pos": "phr."
+    },
+    {
+     "en": "too much homework",
+     "cn": "太多作业",
+     "pos": "phr."
+    },
+    {
+     "en": "some other time",
+     "cn": "改天",
+     "pos": "phr."
+    },
+    {
+     "en": "pick up",
+     "cn": "拿起；误拿",
+     "pos": "phr."
+    },
+    {
+     "en": "by mistake",
+     "cn": "错误地；无意中",
+     "pos": "phr."
+    },
+    {
+     "en": "science lesson",
+     "cn": "科学课",
+     "pos": "phr."
+    },
+    {
+     "en": "this weekend",
+     "cn": "这个周末",
+     "pos": "phr."
+    },
+    {
+     "en": "art project",
+     "cn": "美术作业/项目",
+     "pos": "phr."
+    },
+    {
+     "en": "this Thursday",
+     "cn": "这个星期四",
+     "pos": "phr."
+    },
+    {
+     "en": "24 hour sale",
+     "cn": "24小时促销",
+     "pos": "phr."
+    },
+    {
+     "en": "per song",
+     "cn": "每首歌",
+     "pos": "phr."
+    },
+    {
+     "en": "as usual",
+     "cn": "像往常一样",
+     "pos": "phr."
+    },
+    {
+     "en": "lending me your bike",
+     "cn": "把你的自行车借给我",
+     "pos": "phr."
+    },
+    {
+     "en": "bring it back",
+     "cn": "把它还回来",
+     "pos": "phr."
+    },
+    {
+     "en": "as soon as",
+     "cn": "一……就……",
+     "pos": "phr."
+    },
+    {
+     "en": "by next weekend",
+     "cn": "到下周末",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "82c177b7b51ad03b",
+   "kind": "匹配",
+   "analysis": {
+    "overview": "文章介绍三位年轻DJ（DJ Fire、DJ Goldrock、DJ Mango）的成长经历和成为DJ的过程，属于KET匹配题阅读材料，语言难度为A2，以一般过去时和现在完成时为主。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "标题：三位年轻人如何成为DJ"
+     },
+     {
+      "label": "第2段",
+      "cn": "介绍俄罗斯DJ Fire：随父母巡演长大，学钢琴和鼓，20岁为流行乐队写歌，后转向电子音乐。"
+     },
+     {
+      "label": "第3段",
+      "cn": "介绍南非DJ Goldrock：5岁学钢琴，15岁在表亲生日派对放歌，建网站获粉丝，现主持国家电台节目并全球巡演。"
+     },
+     {
+      "label": "第4段",
+      "cn": "介绍巴西DJ Mango：15岁获电脑和DJ设备，在本地舞会放音乐赚外快，童年梦想是弹电吉他但不够好。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "This Russian DJ grew up travelling with his parents who were in a rock band.",
+      "type": "定语从句+非谓语",
+      "analysis": "主句主语This Russian DJ，谓语grew up，travelling with his parents为现在分词作伴随状语；who were in a rock band为定语从句修饰parents。",
+      "cn": "这位俄罗斯DJ从小跟随在摇滚乐队工作的父母四处旅行长大。"
+     },
+     {
+      "en": "As a at 20, a music company started paying him to write songs for pop bands-and some have been on the radio.",
+      "type": "时间状语+现在完成时",
+      "analysis": "As a at 20为时间状语（原文有缺词），主句a music company started paying him to write songs；start doing sth表示开始做某事；some have been on the radio为现在完成时，some指代songs。",
+      "cn": "20岁时，一家音乐公司开始付钱让他为流行乐队写歌，其中一些歌曲已在电台播放。"
+     },
+     {
+      "en": "He started a website where he played his favourite songs, and soon had lots of fans.",
+      "type": "定语从句",
+      "analysis": "主句He started a website；where引导定语从句修饰website；and连接并列谓语had lots of fans。",
+      "cn": "他建了一个网站播放自己最喜欢的歌曲，很快拥有了大量粉丝。"
+     },
+     {
+      "en": "For the past three years, he's spent his summers going around the world playing dance music at festivals.",
+      "type": "现在完成时+非谓语",
+      "analysis": "For the past three years为时间状语，常与现在完成时连用；he's spent his summers going...为spend time doing结构；playing dance music为现在分词作伴随状语。",
+      "cn": "过去三年里，他夏天都在世界各地在音乐节上播放舞曲。"
+     },
+     {
+      "en": "He said that as a child his dream was to play the electric guitar for a rock group, but he wasn't good enough!",
+      "type": "宾语从句+表语从句",
+      "analysis": "He said后接that引导的宾语从句；从句中as a child为时间状语，his dream was to play...为表语从句（不定式作表语）；but连接转折分句。",
+      "cn": "他说小时候的梦想是为摇滚乐队弹电吉他，但他不够出色！"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "He started learning piano at four, and drums at twelve.",
+      "explain": "描述过去发生的动作或经历，KET阅读中常见于人物介绍。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "some have been on the radio",
+      "explain": "表示过去发生但对现在有影响的动作，常与already、ever、for、since连用。"
+     },
+     {
+      "point": "定语从句（who/where）",
+      "example": "his parents who were in a rock band / a website where he played his favourite songs",
+      "explain": "who指人，where指地点，用来补充说明名词，是A2重点语法。"
+     },
+     {
+      "point": "spend time doing sth",
+      "example": "he's spent his summers going around the world",
+      "explain": "表示“花时间做某事”，spend后接时间，动词用-ing形式。"
+     },
+     {
+      "point": "start doing sth",
+      "example": "He started learning piano / started playing it in clubs",
+      "explain": "start后接动名词，表示开始做某事，与start to do意思相近。"
+     },
+     {
+      "point": "不定式作表语",
+      "example": "his dream was to play the electric guitar",
+      "explain": "be动词后可用不定式说明主语内容，常见于dream、plan等词。"
+     },
+     {
+      "point": "介词+时间表达",
+      "example": "At 15 / For the past three years",
+      "explain": "At+年龄表示“在几岁时”；For the past+时间段常与现在完成时连用。"
+     },
+     {
+      "point": "形容词+enough",
+      "example": "he wasn't good enough",
+      "explain": "enough修饰形容词时放在其后，表示“足够……”。"
+     }
+    ],
+    "tips": [
+     "注意三个人物的国籍、年龄和关键事件，匹配题常考细节对应。",
+     "留意时间状语（at four, at 15, for the past three years）帮助判断时态和顺序。",
+     "spend time doing和start doing是高频搭配，注意动词形式。",
+     "阅读时圈出人名、地名、数字等关键词，便于快速定位信息。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "grew up",
+     "cn": "长大",
+     "pos": "phr."
+    },
+    {
+     "en": "rock band",
+     "cn": "摇滚乐队",
+     "pos": "n."
+    },
+    {
+     "en": "write songs for pop bands",
+     "cn": "为流行乐队写歌",
+     "pos": "phr."
+    },
+    {
+     "en": "on the radio",
+     "cn": "在电台播放",
+     "pos": "phr."
+    },
+    {
+     "en": "became interested in",
+     "cn": "对……产生兴趣",
+     "pos": "phr."
+    },
+    {
+     "en": "electronic music",
+     "cn": "电子音乐",
+     "pos": "n."
+    },
+    {
+     "en": "birthday party",
+     "cn": "生日派对",
+     "pos": "n."
+    },
+    {
+     "en": "at that moment",
+     "cn": "就在那一刻",
+     "pos": "phr."
+    },
+    {
+     "en": "a normal job",
+     "cn": "一份普通工作",
+     "pos": "phr."
+    },
+    {
+     "en": "lots of fans",
+     "cn": "大量粉丝",
+     "pos": "phr."
+    },
+    {
+     "en": "on national radio",
+     "cn": "在国家电台",
+     "pos": "phr."
+    },
+    {
+     "en": "dance music",
+     "cn": "舞曲",
+     "pos": "n."
+    },
+    {
+     "en": "electric guitar",
+     "cn": "电吉他",
+     "pos": "n."
+    },
+    {
+     "en": "good enough",
+     "cn": "足够好",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "7f88551e02fa1921",
+   "kind": "长篇阅读",
+   "analysis": {
+    "overview": "这是一篇13岁女孩Kara Finch介绍加拿大横贯步道The Great Trail的说明记叙文，语言为A2水平，含少量定语从句和宾语从句。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍作者及文章主题：横贯加拿大的步道。"
+     },
+     {
+      "label": "第2段",
+      "cn": "步道的基本信息：长度、世界之最、修建时间及开放年份。"
+     },
+     {
+      "label": "第3段",
+      "cn": "步道由多条小路连接而成，可骑行、步行或骑马，部分路段与公路重合。"
+     },
+     {
+      "label": "第4段",
+      "cn": "作者和父亲在步道上遇到熊的经历。"
+     },
+     {
+      "label": "第5段",
+      "cn": "午餐时与老人交谈，谈到步道带来的游客和户外乐趣。"
+     },
+     {
+      "label": "第6段",
+      "cn": "对未来的展望及建议：步道缺少标识，需要增加路标。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "The Great Trail goes from one side of Canada to the other.",
+      "type": "简单句",
+      "analysis": "主语The Great Trail + 谓语goes + 介词短语from one side of Canada to the other作状语。",
+      "cn": "这条步道从加拿大的一端延伸到另一端。"
+     },
+     {
+      "en": "The Great Trail project began in 1992 and took 25 years to complete.",
+      "type": "并列句",
+      "analysis": "两个并列谓语began和took，主语同为The Great Trail project；took 25 years to complete中to complete作目的状语。",
+      "cn": "大步道项目始于1992年，花了25年才完成。"
+     },
+     {
+      "en": "You can cycle, walk or horse-ride on others where the trail is part of the highway, which doesn't sound very safe to me.",
+      "type": "含定语从句的复合句",
+      "analysis": "主句You can cycle, walk or horse-ride on others；where引导定语从句修饰others；which引导非限制性定语从句指代前面整件事。",
+      "cn": "在其他路段你可以骑车、步行或骑马，那里步道是公路的一部分，这在我看来不太安全。"
+     },
+     {
+      "en": "My father and I spent a day walking along part of The Great Trail that was surprisingly busy.",
+      "type": "含定语从句的复合句",
+      "analysis": "主语My father and I + 谓语spent + 宾语a day + 现在分词短语walking along...作状语；that引导定语从句修饰part。",
+      "cn": "我和父亲花了一天时间沿着大步道的一段走，那段路出奇地繁忙。"
+     },
+     {
+      "en": "We were told you don't usually see bears when there are lots of people, but we did.",
+      "type": "含宾语从句和状语从句的并列句",
+      "analysis": "We were told后接省略that的宾语从句；when引导时间状语从句；but连接并列分句，did替代see bears。",
+      "cn": "有人告诉我们人多的时候通常看不到熊，但我们却看到了。"
+     },
+     {
+      "en": "Dad asked him if he thought the path would bring tourists.",
+      "type": "含宾语从句的复合句",
+      "analysis": "主句Dad asked him；if引导宾语从句；从句中he thought后又接省略that的宾语从句the path would bring tourists。",
+      "cn": "爸爸问他是否认为这条步道会带来游客。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "The Great Trail project began in 1992 and took 25 years to complete.",
+      "explain": "描述过去发生并完成的动作，常与具体过去时间连用。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "We've always loved to be outdoors.",
+      "explain": "表示从过去持续到现在的状态或经历，结构为have/has+过去分词。"
+     },
+     {
+      "point": "一般将来时",
+      "example": "it will bring us tourists from around the world",
+      "explain": "will+动词原形表示对未来的预测或将要发生的事。"
+     },
+     {
+      "point": "定语从句（that/where/which）",
+      "example": "part of The Great Trail that was surprisingly busy",
+      "explain": "that/which指代先行词作主语或宾语；where指代地点作状语。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "Dad asked him if he thought the path would bring tourists.",
+      "explain": "if/whether引导一般疑问句式的宾语从句；陈述句用that引导（常省略）。"
+     },
+     {
+      "point": "被动语态",
+      "example": "We were told you don't usually see bears...",
+      "explain": "be+过去分词表示被动，强调动作承受者。"
+     },
+     {
+      "point": "动名词作宾语",
+      "example": "spent a day walking along part of The Great Trail",
+      "explain": "spend time doing sth表示花时间做某事，doing为动名词。"
+     },
+     {
+      "point": "情态动词表推测",
+      "example": "the path will probably change, and new parts may open",
+      "explain": "may/will+动词原形表示可能性或将来推测，probably表示程度。"
+     }
+    ],
+    "tips": [
+     "注意区分定语从句中that、which、where的用法：指物作主语/宾语用that/which，指地点作状语用where。",
+     "spend time doing sth是固定搭配，不要误用to do。",
+     "were told后接宾语从句，注意从句用陈述语序。",
+     "阅读时关注时间数字（1992、25 years、2017、150 years）等细节题常考点。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "from one side of Canada to the other",
+     "cn": "从加拿大的一端到另一端",
+     "pos": "phr."
+    },
+    {
+     "en": "the longest trail in the world",
+     "cn": "世界上最长的步道",
+     "pos": "phr."
+    },
+    {
+     "en": "took 25 years to complete",
+     "cn": "花了25年完成",
+     "pos": "phr."
+    },
+    {
+     "en": "lots of paths joined together",
+     "cn": "许多小路连接在一起",
+     "pos": "phr."
+    },
+    {
+     "en": "part of the highway",
+     "cn": "公路的一部分",
+     "pos": "phr."
+    },
+    {
+     "en": "spent a day walking",
+     "cn": "花了一天时间步行",
+     "pos": "phr."
+    },
+    {
+     "en": "surprisingly busy",
+     "cn": "出奇地繁忙",
+     "pos": "phr."
+    },
+    {
+     "en": "when there are lots of people",
+     "cn": "当有很多人的时候",
+     "pos": "phr."
+    },
+    {
+     "en": "quite close to us",
+     "cn": "离我们相当近",
+     "pos": "phr."
+    },
+    {
+     "en": "a little afraid",
+     "cn": "有点害怕",
+     "pos": "phr."
+    },
+    {
+     "en": "at lunchtime",
+     "cn": "在午餐时间",
+     "pos": "phr."
+    },
+    {
+     "en": "on the trail",
+     "cn": "在步道上",
+     "pos": "phr."
+    },
+    {
+     "en": "loved to be outdoors",
+     "cn": "喜欢待在户外",
+     "pos": "phr."
+    },
+    {
+     "en": "tourists from around the world",
+     "cn": "来自世界各地的游客",
+     "pos": "phr."
+    },
+    {
+     "en": "in the future",
+     "cn": "在未来",
+     "pos": "phr."
+    },
+    {
+     "en": "a shame",
+     "cn": "遗憾的事",
+     "pos": "phr."
+    },
+    {
+     "en": "on the website",
+     "cn": "在网站上",
+     "pos": "phr."
+    },
+    {
+     "en": "add some signs",
+     "cn": "增加一些路标",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "e8dab9916c3e49ef",
+   "kind": "开放式完形",
+   "analysis": {
+    "overview": "这是一封Riley写给Kris的便条，邀请Kris一起去看冰球比赛，因为多出一张票。语言为A2日常便条，句子简短，含少量从句和非谓语结构。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Riley告诉Kris：爸爸买了三张下周三冰球比赛的票，原本给弟弟一张，但弟弟那天没空，所以多出一张，问Kris想不想去。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Riley补充：爸爸想4点从家里出发，请Kris尽快回复。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "My dad's three tickets for the hockey match next Wednesday.",
+      "type": "省略句（便条常见）",
+      "analysis": "My dad's = My dad has，has got的缩写；three tickets for the hockey match next Wednesday为宾语，next Wednesday作后置时间定语。",
+      "cn": "我爸爸有三张下周三冰球比赛的票。"
+     },
+     {
+      "en": "One was for my brother, but now he's not free that day, so we have an extra one.",
+      "type": "并列复合句",
+      "analysis": "One was for my brother为主系表结构；but连接转折分句he's not free that day（主系表）；so连接结果分句we have an extra one（主谓宾）。",
+      "cn": "一张本来是给我弟弟的，但他那天没空，所以我们多出一张。"
+     },
+     {
+      "en": "Do you want to come?",
+      "type": "一般疑问句",
+      "analysis": "助动词Do提前构成疑问；主语you，谓语want，后接不定式to come作宾语。",
+      "cn": "你想来吗？"
+     },
+     {
+      "en": "Dad would like to leave our house at 4 o'clock.",
+      "type": "简单句（不定式作宾语）",
+      "analysis": "主语Dad，谓语would like，to leave our house作宾语，at 4 o'clock为时间状语。",
+      "cn": "爸爸想4点从我们家出发。"
+     },
+     {
+      "en": "Let me know as soon as possible.",
+      "type": "祈使句",
+      "analysis": "Let me know为祈使句，let sb do sth结构；as soon as possible为固定短语作状语。",
+      "cn": "请尽快告诉我。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "have got的缩写",
+      "example": "My dad's three tickets",
+      "explain": "便条中's常是has的缩写，My dad's = My dad has (got)，表示“有”。注意与is的缩写区分。"
+     },
+     {
+      "point": "一般过去时",
+      "example": "One was for my brother",
+      "explain": "was是be动词的过去式，说明票原来是给弟弟的，现在情况已变。"
+     },
+     {
+      "point": "一般现在时否定",
+      "example": "he's not free",
+      "explain": "he's = he is，is not free表示“没空”，描述现在的状态。"
+     },
+     {
+      "point": "转折与结果连词",
+      "example": "but ... so ...",
+      "explain": "but表示转折“但是”，so表示结果“所以”，连接两个分句时前面常加逗号。"
+     },
+     {
+      "point": "would like to do",
+      "example": "Dad would like to leave",
+      "explain": "would like to do sth = want to do sth，表示“想要做某事”，语气更礼貌。"
+     },
+     {
+      "point": "不定式作宾语",
+      "example": "want to come / would like to leave",
+      "explain": "want和would like后接动词不定式to do，不能直接接动词原形。"
+     },
+     {
+      "point": "祈使句Let sb do",
+      "example": "Let me know",
+      "explain": "Let me know = Tell me，let后接宾语加动词原形，常用于便条中请对方告知。"
+     },
+     {
+      "point": "时间状语表达",
+      "example": "next Wednesday / at 4 o'clock / that day",
+      "explain": "next Wednesday表示下周某天，at加钟点，that day指前文提到的那一天。"
+     }
+    ],
+    "tips": [
+     "便条中's可能是is也可能是has，要根据后面内容判断：接名词多为has（有），接形容词/名词表语多为is。",
+     "注意but和so连接的并列句，阅读时先找两个分句的主谓，再判断逻辑关系。",
+     "as soon as possible是固定表达，意为“尽快”，不要逐字翻译。",
+     "邀请类便条常含时间、地点、事件三要素，读题时圈出next Wednesday、4 o'clock等关键信息。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "three tickets",
+     "cn": "三张票",
+     "pos": "phr."
+    },
+    {
+     "en": "the hockey match",
+     "cn": "冰球比赛",
+     "pos": "phr."
+    },
+    {
+     "en": "next Wednesday",
+     "cn": "下周三",
+     "pos": "phr."
+    },
+    {
+     "en": "One was for",
+     "cn": "一张是给……的",
+     "pos": "phr."
+    },
+    {
+     "en": "my brother",
+     "cn": "我弟弟/哥哥",
+     "pos": "phr."
+    },
+    {
+     "en": "not free",
+     "cn": "没空",
+     "pos": "phr."
+    },
+    {
+     "en": "that day",
+     "cn": "那天",
+     "pos": "phr."
+    },
+    {
+     "en": "an extra one",
+     "cn": "多出的一张",
+     "pos": "phr."
+    },
+    {
+     "en": "Do you want to come",
+     "cn": "你想来吗",
+     "pos": "phr."
+    },
+    {
+     "en": "would like to",
+     "cn": "想要",
+     "pos": "phr."
+    },
+    {
+     "en": "leave our house",
+     "cn": "离开我们家/从家出发",
+     "pos": "phr."
+    },
+    {
+     "en": "at 4 o'clock",
+     "cn": "在4点钟",
+     "pos": "phr."
+    },
+    {
+     "en": "Let me know",
+     "cn": "告诉我/让我知道",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "3d3352bbe03928bb",
+   "kind": "完形填空",
+   "analysis": {
+    "overview": "本文是一篇关于美国首位女宇航员Sally Ride的短文，语言为A2水平，含少量从句和非谓语结构，适合KET完形填空训练。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Sally Ride去斯坦福大学学物理，在校报上看到招募女性加入美国太空计划的广告，包括她在内的六名女性争取成为宇航员。"
+     },
+     {
+      "label": "第2段",
+      "cn": "1983年6月18日Sally成为首位进入太空的美国女性，六天后决定返回地球。"
+     },
+     {
+      "label": "第3段",
+      "cn": "1987年Sally结束宇航员工作后到加州大学任教，想方设法让更多人（尤其是女孩）对科学和数学感兴趣，还抽时间写儿童科普书。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "While she was there, she saw an advertisement in her university newspaper A women to join the US space programme.",
+      "type": "时间状语从句",
+      "analysis": "While引导时间状语从句，主句为she saw an advertisement；in her university newspaper为地点状语；A women to join...为广告内容，to join为不定式作后置修饰。",
+      "cn": "当她在那里时，她在校报上看到一则招募女性加入美国太空计划的广告。"
+     },
+     {
+      "en": "Six women, including Sally, were looking to become astronauts.",
+      "type": "插入语+不定式",
+      "analysis": "主语Six women，including Sally为插入语补充说明；谓语were looking，to become astronauts为不定式作目的/补足成分。",
+      "cn": "包括Sally在内的六名女性正争取成为宇航员。"
+     },
+     {
+      "en": "On 18th June 1983, Sally became the first American woman to fly into space.",
+      "type": "不定式作定语",
+      "analysis": "On 18th June 1983为时间状语；主语Sally，系动词became，表语the first American woman；to fly into space为不定式作后置定语修饰woman。",
+      "cn": "1983年6月18日，Sally成为第一位飞入太空的美国女性。"
+     },
+     {
+      "en": "When Sally arrived working as an astronaut in 1987, she started teaching at the University of California.",
+      "type": "时间状语从句+动名词",
+      "analysis": "When引导时间状语从句，arrived后接working as an astronaut作伴随/方式说明；主句she started teaching，teaching为动名词作宾语。",
+      "cn": "1987年Sally结束宇航员工作时，她开始在加州大学任教。"
+     },
+     {
+      "en": "She wanted to find ways to get more people, ended girls, interested in studying science and mathematics.",
+      "type": "不定式+过去分词",
+      "analysis": "主语She，谓语wanted，to find ways为不定式作宾语；to get...interested为不定式短语，get sb interested为“使某人感兴趣”结构；studying为动名词作介词in的宾语。",
+      "cn": "她想找到办法让更多人（尤其是女孩）对学习科学和数学产生兴趣。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "while引导时间状语从句",
+      "example": "While she was there, she saw an advertisement...",
+      "explain": "while表示“当……时”，从句常用进行时，主句说明同时发生的事。"
+     },
+     {
+      "point": "不定式作后置定语",
+      "example": "the first American woman to fly into space",
+      "explain": "to do放在名词后修饰该名词，说明其动作或特征，如the first...to do。"
+     },
+     {
+      "point": "including的用法",
+      "example": "Six women, including Sally, were looking...",
+      "explain": "including为介词，意为“包括”，后接名词，常作插入语补充说明。"
+     },
+     {
+      "point": "start doing结构",
+      "example": "she started teaching at the University of California",
+      "explain": "start后接动名词表示开始做某事，也可接不定式，意思基本相同。"
+     },
+     {
+      "point": "get sb interested in",
+      "example": "get more people...interested in studying science",
+      "explain": "get+宾语+形容词表示“使某人变得……”，interested in后接名词或动名词。"
+     },
+     {
+      "point": "find time to do",
+      "example": "She also found time to write science books",
+      "explain": "find time to do sth表示“抽时间做某事”，to do为不定式作定语。"
+     },
+     {
+      "point": "介词后接动名词",
+      "example": "interested in studying science and mathematics",
+      "explain": "介词in后接动词时要用-ing形式，如in studying。"
+     }
+    ],
+    "tips": [
+     "注意while从句与主句的时态搭配，从句常用进行时。",
+     "the first ... to do是固定表达，to do不能换成doing。",
+     "including前常有逗号，作插入语，不影响主句结构。",
+     "interested in后接动名词，不要误用动词原形。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "to Stanford University",
+     "cn": "去斯坦福大学",
+     "pos": "phr."
+    },
+    {
+     "en": "study physics",
+     "cn": "学习物理",
+     "pos": "phr."
+    },
+    {
+     "en": "While she was there",
+     "cn": "当她在那里时",
+     "pos": "phr."
+    },
+    {
+     "en": "an advertisement",
+     "cn": "一则广告",
+     "pos": "phr."
+    },
+    {
+     "en": "in her university newspaper",
+     "cn": "在她的校报上",
+     "pos": "phr."
+    },
+    {
+     "en": "the US space programme",
+     "cn": "美国太空计划",
+     "pos": "phr."
+    },
+    {
+     "en": "including Sally",
+     "cn": "包括Sally",
+     "pos": "phr."
+    },
+    {
+     "en": "looking to become astronauts",
+     "cn": "希望成为宇航员",
+     "pos": "phr."
+    },
+    {
+     "en": "On 18 th June 1983",
+     "cn": "1983年6月18日",
+     "pos": "phr."
+    },
+    {
+     "en": "the first American woman",
+     "cn": "第一位美国女性",
+     "pos": "phr."
+    },
+    {
+     "en": "fly into space",
+     "cn": "飞入太空",
+     "pos": "phr."
+    },
+    {
+     "en": "Six days later",
+     "cn": "六天后",
+     "pos": "phr."
+    },
+    {
+     "en": "decided to Earth",
+     "cn": "决定返回地球（原文完形填空缺词）",
+     "pos": "phr."
+    },
+    {
+     "en": "working as an astronaut",
+     "cn": "作为宇航员工作",
+     "pos": "phr."
+    },
+    {
+     "en": "started teaching",
+     "cn": "开始教书",
+     "pos": "phr."
+    },
+    {
+     "en": "at the University of California",
+     "cn": "在加州大学",
+     "pos": "phr."
+    },
+    {
+     "en": "find ways",
+     "cn": "找到方法",
+     "pos": "phr."
+    },
+    {
+     "en": "interested in studying science and mathematics",
+     "cn": "对学习科学和数学感兴趣",
+     "pos": "phr."
+    },
+    {
+     "en": "found time to write",
+     "cn": "抽时间写作",
+     "pos": "phr."
+    },
+    {
+     "en": "science books for children",
+     "cn": "儿童科普书",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

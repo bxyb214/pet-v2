@@ -1,8 +1,8 @@
 import { describe, expect, it } from "vitest";
 import {
   makeQuestion, makeRound, makeTestRound, seedFrom, testDimsForBank, stemOf, enPart,
-  checkAnswer, ALL_DIMS, bankDimLabel, isSynonymBank, SYN_DIM_LABEL, normalizeDims,
-  planDimsForBank, type QuizDim,
+  checkAnswer, checkVariant, ALL_DIMS, bankDimLabel, isSynonymBank, isIrregularBank,
+  isIrregularWord, SYN_DIM_LABEL, normalizeDims, planDimsForBank, type QuizDim,
 } from "./quiz";
 import type { PlanWord } from "./plan";
 
@@ -218,6 +218,66 @@ describe("makeTestRound（计划测试按词出多题）", () => {
     const c = makeTestRound(bank, words, testDimsForBank("gaopin"), seedFrom(200, 1, "gaopin"));
     expect(a).toEqual(b);
     expect(a[0].options).not.toEqual(c[0].options);
+  });
+});
+
+describe("动变库（不规则动词）", () => {
+  const bank: PlanWord[] = [
+    { id: "pv001", en: "go", cn: "去", past: "went", pp: "gone" },
+    { id: "pv002", en: "be", cn: "是", past: "was / were", pp: "been" },
+    { id: "pv003", en: "cut", cn: "切", past: "cut", pp: "cut" },
+    { id: "pv004", en: "take", cn: "拿", past: "took", pp: "taken" },
+  ];
+
+  it("按词库 id 识别动变库，按字段识别动变词", () => {
+    expect(isIrregularBank("pirv")).toBe(true);
+    expect(isIrregularBank("kirv")).toBe(true);
+    expect(isIrregularBank("bimo")).toBe(false);
+    expect(isIrregularWord(bank[0])).toBe(true);
+    expect(isIrregularWord({ id: "x", en: "apple", cn: "苹果" })).toBe(false);
+  });
+
+  it("动变库只考选择题 / 默写题", () => {
+    expect(testDimsForBank("pirv")).toEqual(["choice", "write"]);
+    expect(testDimsForBank("kirv")).toEqual(["choice", "write"]);
+    expect(normalizeDims(["write", "choice", "bad"])).toEqual(["choice", "write"]);
+  });
+
+  it("题干为原型；普通库题干规则不受影响", () => {
+    expect(stemOf(bank[0], "choice")).toBe("go");
+    expect(stemOf(bank[0], "write")).toBe("go");
+    expect(stemOf({ id: "x", en: "apple", cn: "苹果" }, "m2w")).toBe("苹果");
+  });
+
+  it("选择题：选项是「过去式 / 过去分词」配对，含正确答案且不重复", () => {
+    const q = makeQuestion(bank, bank[0], "choice");
+    expect(q.answer).toBe("went / gone");
+    expect(q.options).toHaveLength(4);
+    expect(q.options).toContain("went / gone");
+    expect(new Set(q.options).size).toBe(4);
+    expect(q.options.every((o) => o.includes(" / "))).toBe(true);
+  });
+
+  it("默写题：两个空分别存过去式 / 过去分词", () => {
+    const q = makeQuestion(bank, bank[1], "write");
+    expect(q.options).toEqual([]);
+    expect(q.blanks).toEqual(["was / were", "been"]);
+  });
+
+  it("默写判分接受「 / 」并列写法，忽略大小写", () => {
+    expect(checkVariant("was", "was / were")).toBe(true);
+    expect(checkVariant(" Were ", "was / were")).toBe(true);
+    expect(checkVariant("been", "was / were")).toBe(false);
+    expect(checkVariant("", "was / were")).toBe(false);
+  });
+
+  it("计划测试：每个词一题选择 + 一题默写", () => {
+    const round = makeTestRound(bank, bank, testDimsForBank("pirv"), 3);
+    expect(round).toHaveLength(8);
+    for (const w of bank) {
+      const dims = round.filter((q) => q.word.id === w.id).map((q) => q.dim).sort();
+      expect(dims).toEqual(["choice", "write"]);
+    }
   });
 });
 

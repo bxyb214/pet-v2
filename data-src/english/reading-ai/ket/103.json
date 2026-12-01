@@ -1,0 +1,968 @@
+{
+ "schema": 1,
+ "exam": "ket",
+ "test_no": 103,
+ "parts": {
+  "1": {
+   "hash": "5206444d8a070766",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文由五则KET Part 1短文本组成（短信、邮件、告示、通知），话题贴近学生日常：作业、旅行、带自行车乘火车、遛狗、比赛延迟、健身房使用规则。句子以一般现在时和一般将来时为主，含少量原因状语从句和条件句，整体为A2难度。",
+    "structure": [
+     {
+      "label": "第1则",
+      "cn": "Alexandra给Luke的短信：刚做完作业，晚上没事做，明天见。"
+     },
+     {
+      "label": "第2则",
+      "cn": "Hammonds先生给九年级学生的邮件：提醒明天旅行自带午餐，因为离最近的商店有好几公里。"
+     },
+     {
+      "label": "第3则",
+      "cn": "自行车乘火车告示：请确认某些火车上有你和自行车的空间，带自行车不额外收费。"
+     },
+     {
+      "label": "第4则",
+      "cn": "寻狗主人告示：狗叫Spot，友好可爱，主人暂时不能遛狗，能帮忙者请打电话。"
+     },
+     {
+      "label": "第5则",
+      "cn": "Ashcroft先生给4B班家长的通知：从Elston学校回来的大巴晚点30分钟，请在校外等学生。"
+     },
+     {
+      "label": "第6则",
+      "cn": "健身房告示：有时很忙，若有人等候，使用器材不要超过十分钟，希望大家保持健康。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Please come with your own lunch, because we'll be several kilometres from the nearest shop.",
+      "type": "祈使句+原因状语从句",
+      "analysis": "主句为祈使句 Please come with your own lunch；because 引导原因状语从句，从句主语 we，谓语 will be，表语 several kilometres from the nearest shop。",
+      "cn": "请自带午餐，因为我们会离最近的商店有好几公里。"
+     },
+     {
+      "en": "Please check if there's enough space for you and your bicycle on certain trains.",
+      "type": "祈使句+宾语从句",
+      "analysis": "主句为祈使句 Please check；if 引导宾语从句，there be 句型 there's enough space，for you and your bicycle 作后置定语，on certain trains 为地点状语。",
+      "cn": "请确认某些火车上有足够的空间放你和你的自行车。"
+     },
+     {
+      "en": "Please don't use equipment for more than ten minutes if someone's waiting.",
+      "type": "否定祈使句+条件状语从句",
+      "analysis": "主句为否定祈使句 Please don't use equipment；for more than ten minutes 为时间状语；if 引导条件状语从句 someone's waiting（现在进行时）。",
+      "cn": "如果有人正在等候，请使用器材不要超过十分钟。"
+     },
+     {
+      "en": "The coach back from our match at Elston School is delayed by 30 minutes.",
+      "type": "被动语态长句",
+      "analysis": "主语 The coach，后置定语 back from our match at Elston School；谓语 is delayed 为一般现在时被动语态；by 30 minutes 表示延迟的幅度。",
+      "cn": "我们从Elston学校比赛后返回的大巴晚点30分钟。"
+     },
+     {
+      "en": "Unfortunately I can't take him for a walk at the moment.",
+      "type": "简单句（否定情态动词）",
+      "analysis": "主语 I，情态动词否定 can't，谓语动词 take，宾语 him，take sb for a walk 为固定搭配；at the moment 为时间状语。",
+      "cn": "遗憾的是，我现在不能带他去散步。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "现在完成时",
+      "example": "I've just finished my homework.",
+      "explain": "have/has + 过去分词，表示刚完成的动作；just 常放在have和过去分词之间，意为“刚刚”。"
+     },
+     {
+      "point": "have got 表示“有”",
+      "example": "now I've got nothing to do",
+      "explain": "have got = have，口语常用；nothing to do 中 to do 作后置定语修饰 nothing。"
+     },
+     {
+      "point": "一般将来时 will",
+      "example": "we'll be several kilometres from the nearest shop",
+      "explain": "will + 动词原形表示将来；be 后接距离短语表示位置。"
+     },
+     {
+      "point": "because 引导原因状语从句",
+      "example": "because we'll be several kilometres from the nearest shop",
+      "explain": "because 说明原因，后面接完整句子（主语+谓语）。"
+     },
+     {
+      "point": "if 引导宾语从句",
+      "example": "Please check if there's enough space",
+      "explain": "if 在此意为“是否”，引导宾语从句，从句用陈述语序。"
+     },
+     {
+      "point": "if 引导条件状语从句",
+      "example": "if someone's waiting",
+      "explain": "if 意为“如果”，条件从句中用现在进行时表示正在发生的动作，主句为祈使句。"
+     },
+     {
+      "point": "一般现在时被动语态",
+      "example": "The coach ... is delayed by 30 minutes.",
+      "explain": "be + 过去分词表示被动；by 引出程度或执行者，此处表示晚点30分钟。"
+     },
+     {
+      "point": "祈使句",
+      "example": "Please come with your own lunch. / Please don't use equipment ...",
+      "explain": "祈使句以动词原形开头，表示请求或命令；否定用 don't + 动词原形，please 使语气礼貌。"
+     }
+    ],
+    "tips": [
+     "注意 have got 与 have 同义，阅读中不要误解为“得到”。",
+     "if 既可表示“是否”（宾语从句），也可表示“如果”（条件从句），要根据句意判断。",
+     "被动语态 is delayed by 30 minutes 中 by 表示程度，不是“被某人”。",
+     "告示类文本常省略主语，看到 Please... 要理解为对读者的请求。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "nothing to do",
+     "cn": "无事可做",
+     "pos": "phr."
+    },
+    {
+     "en": "all evening",
+     "cn": "整个晚上",
+     "pos": "phr."
+    },
+    {
+     "en": "See you tomorrow",
+     "cn": "明天见",
+     "pos": "phr."
+    },
+    {
+     "en": "come with your own lunch",
+     "cn": "自带午餐来",
+     "pos": "phr."
+    },
+    {
+     "en": "several kilometres",
+     "cn": "好几公里",
+     "pos": "phr."
+    },
+    {
+     "en": "the nearest shop",
+     "cn": "最近的商店",
+     "pos": "phr."
+    },
+    {
+     "en": "enough space",
+     "cn": "足够的空间",
+     "pos": "phr."
+    },
+    {
+     "en": "on certain trains",
+     "cn": "在某些火车上",
+     "pos": "phr."
+    },
+    {
+     "en": "no extra cost",
+     "cn": "无额外费用",
+     "pos": "phr."
+    },
+    {
+     "en": "take him for a walk",
+     "cn": "带他去散步",
+     "pos": "phr."
+    },
+    {
+     "en": "at the moment",
+     "cn": "目前，现在",
+     "pos": "phr."
+    },
+    {
+     "en": "the coach back from our match",
+     "cn": "我们从比赛返回的大巴",
+     "pos": "phr."
+    },
+    {
+     "en": "wait for pupils outside school",
+     "cn": "在校外等学生",
+     "pos": "phr."
+    },
+    {
+     "en": "use equipment",
+     "cn": "使用器材",
+     "pos": "phr."
+    },
+    {
+     "en": "more than ten minutes",
+     "cn": "超过十分钟",
+     "pos": "phr."
+    },
+    {
+     "en": "stay fit",
+     "cn": "保持健康",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "0e4c25be45369df0",
+   "kind": "匹配",
+   "analysis": {
+    "overview": "本文介绍三本面向青少年的自然类书籍，分别讲动物年鉴、动物饮食和水中生物，语言为A2水平，句子多为简单句和少量定语从句、条件句。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "总标题：面向年轻人的自然类书籍"
+     },
+     {
+      "label": "第2段",
+      "cn": "介绍《动物之年》：每天一种动物，配有插图，并呼吁保护野生动物"
+     },
+     {
+      "label": "第3段",
+      "cn": "介绍《动物吃什么》：科普动物饮食知识，举例说明老鼠、蛇和老鼠之间的关系"
+     },
+     {
+      "label": "第4段",
+      "cn": "介绍《水下生活》：描述江河湖海中的动物，并提到塑料污染对动物的危害"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "This book has an article about a different animal on every page.",
+      "type": "简单句",
+      "analysis": "主语This book + 谓语has + 宾语an article；about a different animal为介词短语作后置定语修饰article；on every page为地点状语。",
+      "cn": "这本书每一页都有一篇关于不同动物的文章。"
+     },
+     {
+      "en": "These are the things that all animals need.",
+      "type": "定语从句",
+      "analysis": "主句These are the things；that all animals need为定语从句修饰things，that在从句中作need的宾语。",
+      "cn": "这些是所有动物都需要的东西。"
+     },
+     {
+      "en": "If we don't try to save them, says writer Marla Semmens, who will?",
+      "type": "条件句+插入语",
+      "analysis": "If引导条件状语从句；says writer Marla Semmens为插入语，主句为who will (try to save them)，省略了重复部分。",
+      "cn": "作家玛拉·塞门斯说，如果我们不努力拯救它们，那谁来拯救呢？"
+     },
+     {
+      "en": "It includes many amazing bits of information that you probably didn't know.",
+      "type": "定语从句",
+      "analysis": "主句It includes many amazing bits of information；that you probably didn't know为定语从句修饰information，that在从句中作know的宾语。",
+      "cn": "它包含许多你可能不知道的惊人信息。"
+     },
+     {
+      "en": "If snakes eat some of the rats, this helps the mice because there are fewer rats.",
+      "type": "条件句+原因状语从句",
+      "analysis": "If引导条件状语从句；主句this helps the mice；because引导原因状语从句，说明帮助老鼠的原因。",
+      "cn": "如果蛇吃掉一些老鼠，这对小鼠有帮助，因为老鼠变少了。"
+     },
+     {
+      "en": "Several of these are described in detail in this new book from nature writer Ionut Burca, who also took some of the photographs.",
+      "type": "非限制性定语从句+被动语态",
+      "analysis": "主句Several of these are described in detail；in this new book为地点状语；from nature writer Ionut Burca为后置定语修饰book；who also took some of the photographs为非限制性定语从句修饰writer。",
+      "cn": "其中几种在这本由自然作家约努特·布尔卡撰写的新书中有详细描述，他还拍摄了其中一些照片。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时",
+      "example": "This book has an article about a different animal on every page.",
+      "explain": "描述书籍内容和客观事实时常用一般现在时，注意主语是第三人称单数时动词加-s。"
+     },
+     {
+      "point": "定语从句（that/who）",
+      "example": "These are the things that all animals need.",
+      "explain": "that/who引导定语从句，放在名词后补充说明；that可指物也可指人，who只指人。"
+     },
+     {
+      "point": "条件状语从句（if）",
+      "example": "If we don't try to save them, says writer Marla Semmens, who will?",
+      "explain": "if引导条件从句，主句可用一般将来时或情态动词；从句用一般现在时表示将来。"
+     },
+     {
+      "point": "原因状语从句（because）",
+      "example": "this helps the mice because there are fewer rats.",
+      "explain": "because引导原因状语从句，说明主句动作发生的原因，不能与so同时使用。"
+     },
+     {
+      "point": "被动语态（are described）",
+      "example": "Several of these are described in detail in this new book.",
+      "explain": "be+过去分词构成被动语态，强调动作承受者；by短语说明动作执行者。"
+     },
+     {
+      "point": "非限制性定语从句（who）",
+      "example": "who also took some of the photographs.",
+      "explain": "who引导非限制性定语从句，用逗号与主句隔开，补充说明前面的人，不能换成that。"
+     },
+     {
+      "point": "介词短语作后置定语",
+      "example": "an article about a different animal",
+      "explain": "介词短语放在名词后修饰该名词，如about...修饰article，from...修饰book。"
+     },
+     {
+      "point": "比较级（fewer/less）",
+      "example": "wild animals have less space, less food to eat and less water to drink",
+      "explain": "less修饰不可数名词，fewer修饰可数名词复数；注意区分less和fewer的用法。"
+     }
+    ],
+    "tips": [
+     "阅读匹配题时先看每本书的标题和首句，快速抓住主题，再回文找细节。",
+     "注意定语从句和插入语可能把句子拆开，先找主句的主谓宾，再处理修饰成分。",
+     "条件句if和原因句because是KET常考点，注意主将从现和逻辑关系。",
+     "短语题要逐字回原文核对，注意介词搭配，如in detail、be full of、try to do等。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "for young people",
+     "cn": "面向年轻人的",
+     "pos": "phr."
+    },
+    {
+     "en": "on every page",
+     "cn": "在每一页上",
+     "pos": "phr."
+    },
+    {
+     "en": "one for every day of the year",
+     "cn": "一年中每天一个",
+     "pos": "phr."
+    },
+    {
+     "en": "lovely drawings",
+     "cn": "可爱的图画",
+     "pos": "phr."
+    },
+    {
+     "en": "an important message",
+     "cn": "一个重要的信息",
+     "pos": "phr."
+    },
+    {
+     "en": "less food to eat",
+     "cn": "更少的食物可吃",
+     "pos": "phr."
+    },
+    {
+     "en": "less water to drink",
+     "cn": "更少的水可喝",
+     "pos": "phr."
+    },
+    {
+     "en": "try to save",
+     "cn": "努力拯救",
+     "pos": "phr."
+    },
+    {
+     "en": "helps us to understand",
+     "cn": "帮助我们理解",
+     "pos": "phr."
+    },
+    {
+     "en": "bits of information",
+     "cn": "一些信息",
+     "pos": "phr."
+    },
+    {
+     "en": "for example",
+     "cn": "例如",
+     "pos": "phr."
+    },
+    {
+     "en": "some kinds of rat",
+     "cn": "某些种类的老鼠",
+     "pos": "phr."
+    },
+    {
+     "en": "of all shapes and sizes",
+     "cn": "各种形状和大小的",
+     "pos": "phr."
+    },
+    {
+     "en": "in detail",
+     "cn": "详细地",
+     "pos": "phr."
+    },
+    {
+     "en": "think it is food",
+     "cn": "认为它是食物",
+     "pos": "phr."
+    },
+    {
+     "en": "make them very ill",
+     "cn": "使它们病得很重",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "21d5a9e5df9d5f3d",
+   "kind": "长篇阅读",
+   "analysis": {
+    "overview": "这是一篇介绍美国体操运动员加比·道格拉斯（Gabby Douglas）的人物短文，按时间顺序讲述她开始练体操、为训练搬家、进入奥运队并成名的经历。语言以一般过去时为主，含少量定语从句、原因从句和非谓语结构，整体难度适合 KET（A2）长篇阅读。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍加比的身份（美国体操运动员、三枚奥运金牌得主）和家庭，以及她六岁开始练体操的原因。"
+     },
+     {
+      "label": "第2段",
+      "cn": "讲她八岁已赢比赛，为跟成功教练训练而搬到艾奥瓦州，父母和姐姐留在弗吉尼亚。"
+     },
+     {
+      "label": "第3段",
+      "cn": "说她在艾奥瓦继续比赛表现出色，但家人不在身边有时很难，她靠大量训练不断进步。"
+     },
+     {
+      "label": "第4段",
+      "cn": "她进入奥运队、出名并写书，书中说明想在自己热爱的运动中做到最好就要一直尽最大努力。"
+     },
+     {
+      "label": "第5段",
+      "cn": "她在音乐会上表演体操，歌手改歌词提到她，观众很喜欢。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "This was because Joyelle asked their mother to pay for classes for Gabby at a gym near their home in Virginia.",
+      "type": "表语从句 + 不定式作宾补",
+      "analysis": "主句 This was because...，because 引导表语从句；从句主语 Joyelle，谓语 asked，宾语 their mother，to pay for classes 作宾语补足语；for Gabby 表示受益者；at a gym near their home in Virginia 为地点状语，near their home 修饰 gym。",
+      "cn": "这是因为乔伊尔让她们的母亲为加比在弗吉尼亚家附近的一家健身房支付课程费用。"
+     },
+     {
+      "en": "So she moved to lowa, but her parents stayed with her sisters in Virginia, while they finished school.",
+      "type": "并列句 + 时间状语从句",
+      "analysis": "由 but 连接两个并列分句；前句 she moved to lowa；后句 her parents stayed with her sisters in Virginia；while they finished school 为时间状语从句，they 指她的姐姐们。",
+      "cn": "于是她搬到了艾奥瓦州，但她的父母和姐姐们留在弗吉尼亚，因为她们要完成学业。"
+     },
+     {
+      "en": "The reason was for Gabby to begin training with a very successful coach there, called Liang Chow who had a gym in a town called Des Moines.",
+      "type": "定语从句 + 过去分词短语",
+      "analysis": "主句 The reason was for Gabby to begin training...，for Gabby to begin 表示目的/对象；with a very successful coach there 为方式状语；called Liang Chow 为过去分词短语作后置定语；who had a gym in a town called Des Moines 为定语从句修饰 Liang Chow，其中 called Des Moines 又是过去分词修饰 town。",
+      "cn": "原因是让加比在那里跟随一位非常成功的教练开始训练，他叫梁周，在一个叫得梅因的小镇有一家健身房。"
+     },
+     {
+      "en": "Not having her family near was sometimes hard for her, especially because she was still so young.",
+      "type": "动名词短语作主语 + 原因状语从句",
+      "analysis": "Not having her family near 为动名词的否定形式作主语；was 为谓语，sometimes hard for her 为表语；especially because she was still so young 为原因状语从句，especially 加强语气。",
+      "cn": "家人不在身边有时让她很难受，尤其因为她那时还那么小。"
+     },
+     {
+      "en": "In it, she explains that to win and to be the best people at a sport you love, you need to always try your hardest.",
+      "type": "宾语从句 + 不定式作目的状语",
+      "analysis": "主句 she explains，that 引导宾语从句；从句中 to win and to be the best people at a sport you love 为目的状语，其中 you love 是省略关系词的定语从句修饰 sport；主句 you need to always try your hardest，to try 作 need 的宾语。",
+      "cn": "在书中她解释说，要赢，要成为你所热爱的运动中最优秀的人，你需要一直尽最大努力。"
+     },
+     {
+      "en": "She even did her gymnastics on stage at a music concert while singer Alicia Keys and rapper Nicki Minaj performed the song Girl on Fire.",
+      "type": "时间状语从句",
+      "analysis": "主句 She even did her gymnastics on stage at a music concert；while 引导时间状语从句，主语 singer Alicia Keys and rapper Nicki Minaj，谓语 performed，宾语 the song Girl on Fire。",
+      "cn": "她甚至在一场音乐会的舞台上表演体操，同时歌手艾丽西亚·凯斯和说唱歌手妮琪·米娜演唱了歌曲《Girl on Fire》。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "She moved to lowa, but her parents stayed with her sisters in Virginia.",
+      "explain": "叙述过去发生的事用一般过去时，注意 move→moved、stay→stayed 等规则变化，以及 was/were、began 等不规则形式。"
+     },
+     {
+      "point": "because 引导原因状语从句",
+      "example": "This was because Joyelle asked their mother to pay for classes for Gabby.",
+      "explain": "because 用来说明原因；This was because... 是常见句式，表示“这是因为……”。"
+     },
+     {
+      "point": "while 引导时间状语从句",
+      "example": "while they finished school",
+      "explain": "while 表示“当……的时候/在……期间”，从句常用进行时或一般时，注意与 when 的区别。"
+     },
+     {
+      "point": "定语从句（who/that 等）",
+      "example": "a very successful coach there, called Liang Chow who had a gym in a town called Des Moines",
+      "explain": "who 引导定语从句修饰人，说明这个人是怎样的；KET 阶段要能识别 who 指代前面的名词。"
+     },
+     {
+      "point": "过去分词作后置定语",
+      "example": "a town called Des Moines",
+      "explain": "called + 名字 表示“叫……的”，放在名词后修饰它，相当于 which is called..."
+     },
+     {
+      "point": "动名词作主语",
+      "example": "Not having her family near was sometimes hard for her.",
+      "explain": "动词 ing 形式可以作主语，表示一件事；否定形式在动名词前加 not。"
+     },
+     {
+      "point": "不定式作目的状语",
+      "example": "to win and to be the best people at a sport you love",
+      "explain": "to + 动词原形 可表示目的“为了……”，阅读中要能判断它说明做某事的原因/目的。"
+     },
+     {
+      "point": "形容词/副词比较级",
+      "example": "she trained a lot and just got better and better at gymnastics",
+      "explain": "better and better 表示“越来越好”，是“比较级 and 比较级”结构，表示程度不断加深。"
+     }
+    ],
+    "tips": [
+     "注意时间线：六岁开始、八岁赢比赛、搬到艾奥瓦、进入奥运队、写书、音乐会表演，按顺序理解事件。",
+     "lowa 应为 Iowa（艾奥瓦州），是原文拼写问题，阅读时按州名理解即可。",
+     "注意代词指代：they 可能指姐姐们，it 可能指书或歌曲，要结合上下文判断。",
+     "遇到 called / who 等修饰成分时，先找主句的主谓宾，再把修饰部分当作补充信息，避免被长句绕晕。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "an American gymnast",
+     "cn": "一名美国体操运动员",
+     "pos": "phr."
+    },
+    {
+     "en": "the winner of three Olympic gold medals",
+     "cn": "三枚奥运金牌得主",
+     "pos": "phr."
+    },
+    {
+     "en": "at the age of six",
+     "cn": "在六岁时",
+     "pos": "phr."
+    },
+    {
+     "en": "pay for classes",
+     "cn": "支付课程费用",
+     "pos": "phr."
+    },
+    {
+     "en": "near their home",
+     "cn": "在他们家附近",
+     "pos": "phr."
+    },
+    {
+     "en": "winning gymnastics competitions",
+     "cn": "赢得体操比赛",
+     "pos": "phr."
+    },
+    {
+     "en": "moved to lowa",
+     "cn": "搬到艾奥瓦州",
+     "pos": "phr."
+    },
+    {
+     "en": "stayed with her sisters",
+     "cn": "和她的姐姐们待在一起",
+     "pos": "phr."
+    },
+    {
+     "en": "begin training",
+     "cn": "开始训练",
+     "pos": "phr."
+    },
+    {
+     "en": "a very successful coach",
+     "cn": "一位非常成功的教练",
+     "pos": "phr."
+    },
+    {
+     "en": "do well in competitions",
+     "cn": "在比赛中表现出色",
+     "pos": "phr."
+    },
+    {
+     "en": "hard for her",
+     "cn": "对她来说很难",
+     "pos": "phr."
+    },
+    {
+     "en": "trained a lot",
+     "cn": "大量训练",
+     "pos": "phr."
+    },
+    {
+     "en": "got better and better",
+     "cn": "变得越来越好",
+     "pos": "phr."
+    },
+    {
+     "en": "good enough to join the Olympic team",
+     "cn": "足够优秀，能加入奥运队",
+     "pos": "phr."
+    },
+    {
+     "en": "wrote a book",
+     "cn": "写了一本书",
+     "pos": "phr."
+    },
+    {
+     "en": "try your hardest",
+     "cn": "尽你最大努力",
+     "pos": "phr."
+    },
+    {
+     "en": "on stage",
+     "cn": "在舞台上",
+     "pos": "phr."
+    },
+    {
+     "en": "at a music concert",
+     "cn": "在一场音乐会上",
+     "pos": "phr."
+    },
+    {
+     "en": "The audience loved it",
+     "cn": "观众很喜欢它",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "5447220d3ac69acb",
+   "kind": "完形填空",
+   "analysis": {
+    "overview": "这是一篇关于Ed Sheeran歌迷Luke的完形填空短文，讲述他在演唱会上被偶像邀请上台合唱的经历，语言为A2难度，以一般过去时为主。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍Luke是Ed Sheeran的歌迷，会唱他的歌并上传到网上。"
+     },
+     {
+      "label": "第2段",
+      "cn": "上周Luke在演唱会上被Ed Sheeran发现并邀请上台，两人一起唱歌，Luke非常开心。"
+     },
+     {
+      "label": "第3段",
+      "cn": "演唱会结束后，Luke解释自己上传歌曲的原因。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Luke also sings the songs of Ed Sheeran himself, and he posts these online.",
+      "type": "并列句",
+      "analysis": "主语Luke + 谓语sings + 宾语the songs of Ed Sheeran himself；and连接第二个分句he posts these online，主谓宾+状语。",
+      "cn": "Luke也唱Ed Sheeran本人的歌，并把这些上传到网上。"
+     },
+     {
+      "en": "Last week, Luke was at an Ed Sheeran concert.",
+      "type": "简单句",
+      "analysis": "时间状语Last week + 主语Luke + be动词was + 地点状语at an Ed Sheeran concert。",
+      "cn": "上周，Luke在一场Ed Sheeran的演唱会上。"
+     },
+     {
+      "en": "Ed saw Luke in the crowd, and told everybody 'This guy's Luke and he sings my songs.'",
+      "type": "并列句+宾语从句",
+      "analysis": "主语Ed + 谓语saw + 宾语Luke + 状语in the crowd；and连接told everybody + 宾语从句（This guy's Luke and he sings my songs）。",
+      "cn": "Ed在人群中看到了Luke，并告诉大家：“这个人是Luke，他唱我的歌。”"
+     },
+     {
+      "en": "Sheeran then asked Luke to come on stage to join him.",
+      "type": "简单句+不定式",
+      "analysis": "主语Sheeran + 副词then + 谓语asked + 宾语Luke + 宾补to come on stage + 目的状语to join him。",
+      "cn": "Sheeran随后邀请Luke上台加入他。"
+     },
+     {
+      "en": "They were smiling at each other, and it was clear to everyone that Luke was having lots of fun.",
+      "type": "并列句+主语从句",
+      "analysis": "第一分句主语They + 过去进行时were smiling + 状语at each other；and连接第二分句it was clear to everyone + that引导的主语从句（真正主语）。",
+      "cn": "他们互相微笑，大家都清楚Luke玩得很开心。"
+     },
+     {
+      "en": "After the concert, Luke explained why he posts his songs online.",
+      "type": "简单句+宾语从句",
+      "analysis": "时间状语After the concert + 主语Luke + 谓语explained + 宾语从句why he posts his songs online。",
+      "cn": "演唱会结束后，Luke解释了他为什么把歌上传到网上。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "Luke was at an Ed Sheeran concert.",
+      "explain": "描述过去发生的动作或状态，KET阅读中常见叙事时态。"
+     },
+     {
+      "point": "并列句and连接",
+      "example": "Luke also sings..., and he posts these online.",
+      "explain": "and连接两个对等分句，注意前后时态一致。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "told everybody 'This guy's Luke and he sings my songs.'",
+      "explain": "tell/explain/say后接从句，注意从句用陈述语序。"
+     },
+     {
+      "point": "不定式作宾补",
+      "example": "asked Luke to come on stage",
+      "explain": "ask sb to do sth，表示邀请某人做某事。"
+     },
+     {
+      "point": "过去进行时",
+      "example": "They were smiling at each other.",
+      "explain": "表示过去某一时刻正在进行的动作，常与when/while连用。"
+     },
+     {
+      "point": "形式主语it",
+      "example": "it was clear to everyone that Luke was having lots of fun.",
+      "explain": "it作形式主语，真正主语是that从句，避免头重脚轻。"
+     },
+     {
+      "point": "介词短语作状语",
+      "example": "in the crowd / After the concert",
+      "explain": "介词短语表示地点或时间，放在句首或句末。"
+     }
+    ],
+    "tips": [
+     "注意叙事文常用一般过去时，完形填空先判断时态。",
+     "and连接并列句时，前后结构要对称。",
+     "ask sb to do sth是高频搭配，注意to不能省略。",
+     "it was clear to everyone that...是固定句型，that从句不能丢。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "a fan of",
+     "cn": "……的粉丝",
+     "pos": "phr."
+    },
+    {
+     "en": "pop star",
+     "cn": "流行歌星",
+     "pos": "n."
+    },
+    {
+     "en": "posts these online",
+     "cn": "把这些上传到网上",
+     "pos": "phr."
+    },
+    {
+     "en": "Last week",
+     "cn": "上周",
+     "pos": "phr."
+    },
+    {
+     "en": "in the crowd",
+     "cn": "在人群中",
+     "pos": "phr."
+    },
+    {
+     "en": "all the time",
+     "cn": "一直，总是",
+     "pos": "phr."
+    },
+    {
+     "en": "come on stage",
+     "cn": "上台",
+     "pos": "phr."
+    },
+    {
+     "en": "join him",
+     "cn": "加入他",
+     "pos": "phr."
+    },
+    {
+     "en": "lots of fun",
+     "cn": "很多乐趣",
+     "pos": "phr."
+    },
+    {
+     "en": "After the concert",
+     "cn": "演唱会结束后",
+     "pos": "phr."
+    },
+    {
+     "en": "an amazing way",
+     "cn": "一种惊人的方式",
+     "pos": "phr."
+    },
+    {
+     "en": "what you can do",
+     "cn": "你能做什么",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "47c13fea020af538",
+   "kind": "开放式完形",
+   "analysis": {
+    "overview": "这是一封朋友间的非正式电子邮件，Jonas 向 Gerry 介绍一款新的电脑游戏《Train Driver》，并邀请他放学后一起玩。语言为 KET 日常交际难度，含现在完成时、定语从句、条件状语从句等基础语法。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "问候并介绍新游戏，说明写信目的：介绍游戏玩法。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说明游戏内容：在城市中开火车，安全送乘客并尽快完成行程。"
+     },
+     {
+      "label": "第3段",
+      "cn": "认为 Gerry 会喜欢这款游戏，邀请放学后一起玩，并请对方回复。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "I've had so much fun playing it that I want to tell you all about it.",
+      "type": "结果状语从句 + 动名词",
+      "analysis": "主句 I've had so much fun（现在完成时），playing it 为动名词作伴随/原因补充；so...that... 引导结果状语从句 I want to tell you all about it，tell sb. about sth. 结构。",
+      "cn": "我玩它玩得太开心了，所以想把它的一切都告诉你。"
+     },
+     {
+      "en": "It's called Train Driver, and you see what it's like to drive a train around a big city.",
+      "type": "并列句 + 宾语从句 + 不定式",
+      "analysis": "It's called... 为被动语态；and 连接并列分句 you see what it's like...；what it's like 为宾语从句，to drive a train around a big city 为不定式短语作真正主语（it 为形式主语）。",
+      "cn": "它叫《火车司机》，你能体验到在大城市里开火车是什么感觉。"
+     },
+     {
+      "en": "You have to get your passengers around the city safely, but you must also complete your journey as quickly as possible.",
+      "type": "并列句 + 副词/比较结构",
+      "analysis": "but 连接两个分句；have to 与 must 都表义务；get sb. around 为 get + 宾语 + 副词结构；safely 副词修饰动作；as quickly as possible 为 as...as possible 比较结构。",
+      "cn": "你必须安全地把乘客送到城市各处，但也必须尽可能快地完成行程。"
+     },
+     {
+      "en": "I think it's the kind of game that you would like.",
+      "type": "宾语从句 + 定语从句",
+      "analysis": "I think 后接宾语从句 it's the kind of game；that you would like 为定语从句修饰 game，that 作 like 的宾语；would like 表推测性喜好。",
+      "cn": "我觉得这是你会喜欢的那类游戏。"
+     },
+     {
+      "en": "If you have time, we can play a game together after school.",
+      "type": "条件状语从句",
+      "analysis": "If 引导条件状语从句用一般现在时 have，主句用情态动词 can + 动词原形 play，遵循“主将从现”类规则；after school 为时间状语。",
+      "cn": "如果你有时间，我们放学后可以一起玩一局。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "现在完成时",
+      "example": "I've had so much fun playing it",
+      "explain": "have/has + 过去分词，表示过去发生并影响现在的经历或状态；此处强调“到现在为止玩得很开心”。"
+     },
+     {
+      "point": "so...that... 结果状语从句",
+      "example": "so much fun ... that I want to tell you",
+      "explain": "so + 形容词/副词（+名词） + that 从句，表示“如此……以至于……”，注意 fun 是不可数名词。"
+     },
+     {
+      "point": "被动语态",
+      "example": "It's called Train Driver",
+      "explain": "be + 过去分词，表示“被称为/叫做”，介绍名称时常用。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "you see what it's like",
+      "explain": "what it's like 作 see 的宾语，从句用陈述语序（主语 it + 系动词 is + like）。"
+     },
+     {
+      "point": "定语从句 that",
+      "example": "the kind of game that you would like",
+      "explain": "that 引导定语从句修饰 game，在从句中作 like 的宾语，可省略。"
+     },
+     {
+      "point": "条件状语从句",
+      "example": "If you have time, we can play...",
+      "explain": "if 引导条件从句，从句用一般现在时，主句用 can/must 等情态动词或将来时。"
+     },
+     {
+      "point": "情态动词表义务",
+      "example": "You have to get... but you must also complete...",
+      "explain": "have to 和 must 都表示“必须”，must 更强调说话人主观要求，have to 偏客观需要。"
+     },
+     {
+      "point": "as...as possible",
+      "example": "as quickly as possible",
+      "explain": "表示“尽可能……”，中间用形容词/副词原级，如 as soon as possible 尽快。"
+     }
+    ],
+    "tips": [
+     "注意 so much fun 中 fun 不可数，不能写成 so many fun。",
+     "what it's like 是宾语从句，语序为陈述语序，不要写成 what is it like。",
+     "if 条件句遵循“主将从现”：从句用一般现在时，主句用 can/will 等。",
+     "get your passengers around 中 around 是副词，意为“到处、四处”，理解成“带乘客在城市各处走”。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "a new computer game",
+     "cn": "一款新电脑游戏",
+     "pos": "phr."
+    },
+    {
+     "en": "all about it",
+     "cn": "关于它的一切",
+     "pos": "phr."
+    },
+    {
+     "en": "drive a train",
+     "cn": "开火车",
+     "pos": "phr."
+    },
+    {
+     "en": "around a big city",
+     "cn": "在一座大城市里到处",
+     "pos": "phr."
+    },
+    {
+     "en": "get your passengers around",
+     "cn": "带你的乘客四处走",
+     "pos": "phr."
+    },
+    {
+     "en": "the city safely",
+     "cn": "安全地在城市里",
+     "pos": "phr."
+    },
+    {
+     "en": "complete your journey",
+     "cn": "完成你的行程",
+     "pos": "phr."
+    },
+    {
+     "en": "as quickly as possible",
+     "cn": "尽可能快地",
+     "pos": "phr."
+    },
+    {
+     "en": "the kind of game",
+     "cn": "那类游戏",
+     "pos": "phr."
+    },
+    {
+     "en": "would like",
+     "cn": "想要/喜欢",
+     "pos": "phr."
+    },
+    {
+     "en": "have time",
+     "cn": "有时间",
+     "pos": "phr."
+    },
+    {
+     "en": "play a game together",
+     "cn": "一起玩一局游戏",
+     "pos": "phr."
+    },
+    {
+     "en": "after school",
+     "cn": "放学后",
+     "pos": "phr."
+    },
+    {
+     "en": "Let me know",
+     "cn": "告诉我/让我知道",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

@@ -1,0 +1,965 @@
+{
+ "schema": 1,
+ "exam": "ket",
+ "test_no": 302,
+ "parts": {
+  "1": {
+   "hash": "eca1796835503eb0",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文由五则校园生活类短通知/留言组成，涉及野餐准备、自行车出售、校刊下载、图书馆借书截止和家庭留言，语言为A2日常表达，整体难度较低。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "学校野餐通知：带三明治、不带巧克力，提供水，提醒带外套。"
+     },
+     {
+      "label": "第2段",
+      "cn": "自行车出售广告：100英镑，两年车龄，新轮胎和车灯，适合城镇和乡村骑行，联系Kevin。"
+     },
+     {
+      "label": "第3段",
+      "cn": "本月校刊可下载，内容包括学生需要了解的学校信息。"
+     },
+     {
+      "label": "第4段",
+      "cn": "图书馆通知：假期前想借书的话，周五是最后一天。"
+     },
+     {
+      "label": "第5段",
+      "cn": "Peter给Danny的留言：希望感冒好转，Morgan老师说历史作业可以上传不用带来。"
+     },
+     {
+      "label": "第6段",
+      "cn": "爸爸给Priti的留言：还在上班，奶奶接她回家吃晚饭，爸爸随后到。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Bring sandwiches, but sorry-no chocolate.",
+      "type": "祈使句+省略结构",
+      "analysis": "Bring是祈使句动词，sandwiches作宾语；but连接转折，sorry-no chocolate为口语省略表达，相当于I'm sorry, but don't bring chocolate。",
+      "cn": "带三明治，但抱歉——不要带巧克力。"
+     },
+     {
+      "en": "Two years old and has new tyres and lights.",
+      "type": "省略句+并列谓语",
+      "analysis": "省略主语It（指自行车）；Two years old作表语，has new tyres and lights为谓语和并列宾语。",
+      "cn": "（它）两年车龄，有新的轮胎和车灯。"
+     },
+     {
+      "en": "Includes everything students need to know about school.",
+      "type": "省略主语+定语从句",
+      "analysis": "省略主语It（指newsletter）；Includes为谓语，everything为宾语；students need to know about school是省略关系代词that的定语从句，修饰everything。",
+      "cn": "包括学生需要了解的关于学校的一切信息。"
+     },
+     {
+      "en": "If you would like to take out any books during the school holidays, Friday is the last day you can do this.",
+      "type": "条件状语从句+定语从句",
+      "analysis": "If引导条件状语从句，would like to take out表示想要借出；主句Friday is the last day；you can do this是省略关系代词when/on which的定语从句，修饰the last day。",
+      "cn": "如果你想在学校假期期间借书，周五是你最后一天可以这样做。"
+     },
+     {
+      "en": "Mr Morgan said don't worry about bringing your history project to class - you can upload it instead.",
+      "type": "宾语从句+祈使句",
+      "analysis": "Mr Morgan said后接省略that的宾语从句；从句为祈使句don't worry about...；about后接动名词bringing；破折号后you can upload it instead为补充说明。",
+      "cn": "Morgan老师说不用担心把历史作业带到班上——你可以改为上传。"
+     },
+     {
+      "en": "Grandma will meet you after school and take you back to her house for dinner.",
+      "type": "并列谓语",
+      "analysis": "主语Grandma；will meet和will take为并列谓语；after school为时间状语；back to her house for dinner为方向+目的状语。",
+      "cn": "奶奶会在放学后接你，并带你回她家吃晚饭。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "祈使句",
+      "example": "Bring sandwiches, but sorry-no chocolate.",
+      "explain": "表示命令、请求或建议，动词原形开头，常省略主语you。"
+     },
+     {
+      "point": "省略主语",
+      "example": "Two years old and has new tyres and lights.",
+      "explain": "广告和通知中常省略It is/It has等，阅读时根据上下文补出主语。"
+     },
+     {
+      "point": "定语从句（省略关系词）",
+      "example": "everything students need to know about school",
+      "explain": "修饰everything的从句中省略了that，students need to know about school说明everything的内容。"
+     },
+     {
+      "point": "条件状语从句",
+      "example": "If you would like to take out any books...",
+      "explain": "if引导条件，主句常用一般现在时或情态动词；would like to do表示想要做某事。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "Mr Morgan said don't worry about...",
+      "explain": "said后接说话内容，口语中可省略that，从句可用祈使句表达建议。"
+     },
+     {
+      "point": "动名词作介词宾语",
+      "example": "worry about bringing your history project",
+      "explain": "介词about后接动词时要用-ing形式，bringing是动名词。"
+     },
+     {
+      "point": "并列谓语",
+      "example": "will meet you... and take you back...",
+      "explain": "两个动作共用主语Grandma和情态动词will，第二个动词前省略will。"
+     },
+     {
+      "point": "情态动词can",
+      "example": "you can upload it instead",
+      "explain": "can表示允许或能力，后接动词原形，这里表示可以上传。"
+     }
+    ],
+    "tips": [
+     "通知类短文本常省略主语和be动词，阅读时先判断每则在说什么事。",
+     "注意but、instead、sorry等词表达的转折或否定信息，如no chocolate。",
+     "时间表达after school、Friday is the last day要准确理解截止时间。",
+     "留言中的人称和地点要理清，如Grandma接Priti回她家，Dad随后到。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "school picnic",
+     "cn": "学校野餐",
+     "pos": "phr."
+    },
+    {
+     "en": "bring sandwiches",
+     "cn": "带三明治",
+     "pos": "phr."
+    },
+    {
+     "en": "bottles of water",
+     "cn": "几瓶水",
+     "pos": "phr."
+    },
+    {
+     "en": "for everyone",
+     "cn": "给每个人",
+     "pos": "phr."
+    },
+    {
+     "en": "forget a jacket",
+     "cn": "忘记带外套",
+     "pos": "phr."
+    },
+    {
+     "en": "two years old",
+     "cn": "两岁/两年车龄",
+     "pos": "phr."
+    },
+    {
+     "en": "new tyres and lights",
+     "cn": "新轮胎和车灯",
+     "pos": "phr."
+    },
+    {
+     "en": "riding in town",
+     "cn": "在城里骑行",
+     "pos": "phr."
+    },
+    {
+     "en": "exploring the countryside",
+     "cn": "探索乡村",
+     "pos": "phr."
+    },
+    {
+     "en": "available to download",
+     "cn": "可下载的",
+     "pos": "phr."
+    },
+    {
+     "en": "take out any books",
+     "cn": "借出任何书",
+     "pos": "phr."
+    },
+    {
+     "en": "the last day",
+     "cn": "最后一天",
+     "pos": "phr."
+    },
+    {
+     "en": "history project",
+     "cn": "历史作业/项目",
+     "pos": "phr."
+    },
+    {
+     "en": "upload it instead",
+     "cn": "改为上传它",
+     "pos": "phr."
+    },
+    {
+     "en": "after school",
+     "cn": "放学后",
+     "pos": "phr."
+    },
+    {
+     "en": "for dinner",
+     "cn": "吃晚饭",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "ec31fe3129082404",
+   "kind": "匹配",
+   "analysis": {
+    "overview": "本文介绍三个适合学习冲浪的地点（哥斯达黎加诺萨拉、摩洛哥阿加迪尔、巴巴多斯因奇马洛），分别说明适合人群、季节、交通与费用等信息。语言为A2级，以一般现在时为主，含少量定语从句和状语从句，整体难度适中。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍哥斯达黎加诺萨拉：从镇上步行可达适合初学者的海滩，海水温暖、天气好、海滩安静，冲浪教练多且价格不高，还有野生动物公园。"
+     },
+     {
+      "label": "第2段",
+      "cn": "介绍摩洛哥阿加迪尔：初学者宜秋季前往，有经验的冲浪者宜冬季前往；从城市开车不到20分钟可达海滩，冲浪营地多且舒适便宜，建议至少预订三天。"
+     },
+     {
+      "label": "第3段",
+      "cn": "介绍巴巴多斯因奇马洛：南岸的Surfer's Point适合第一次尝试冲浪的人，有教练和摄影师；夏季多雨但水温暖，仍可冲浪。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "From the centre of the town of Nosara, you can easily walk to several good beaches for beginner surfers.",
+      "type": "简单句（含介词短语前置）",
+      "analysis": "介词短语 From the centre... 作地点状语置于句首；主语 you，情态动词 can + 副词 easily + 动词 walk；to several good beaches 作方向状语；for beginner surfers 作后置定语修饰 beaches。",
+      "cn": "从诺萨拉镇中心出发，你可以轻松步行到几处适合初学者的好海滩。"
+     },
+     {
+      "en": "The sea is warm all year round and the weather is beautiful, so you'll be surprised by how quiet the beaches always are.",
+      "type": "并列句+宾语从句",
+      "analysis": "由 and 连接两个并列分句（The sea is warm... / the weather is beautiful），so 引导结果分句；be surprised by 后接 how quiet the beaches always are 作介词宾语从句，从句为表语结构（how + 形容词）。",
+      "cn": "海水全年温暖，天气也很好，所以你会惊讶于这些海滩总是如此安静。"
+     },
+     {
+      "en": "Beginners need to go in autumn when the sea is safe and the water is nice and warm.",
+      "type": "时间状语从句",
+      "analysis": "主句 Beginners need to go in autumn（need to do 结构）；when 引导定语/时间从句修饰 autumn，从句内 the sea is safe 与 the water is nice and warm 由 and 并列。",
+      "cn": "初学者需要在秋季前往，那时海水安全，水温也温暖舒适。"
+     },
+     {
+      "en": "Experienced surfers will enjoy it more in winter when the waves are big and exciting.",
+      "type": "时间状语从句",
+      "analysis": "主语 Experienced surfers（形容词作定语），谓语 will enjoy，宾语 it，more 作程度状语，in winter 作时间状语；when 引导从句修饰 winter，从句为系表结构。",
+      "cn": "有经验的冲浪者在冬季会更享受，那时海浪又大又刺激。"
+     },
+     {
+      "en": "A surprising number of people haven't heard that the southern side of the island of Barbados at Surfer's Point, which is excellent for those who want to try the sport for the first time.",
+      "type": "宾语从句+非限制性定语从句+限制性定语从句",
+      "analysis": "主句主语 A surprising number of people，谓语 haven't heard，that 引导宾语从句；从句主语 the southern side of the island of Barbados，at Surfer's Point 作地点修饰；which 引导非限制性定语从句修饰 Surfer's Point，其中 who want to try the sport for the first time 为定语从句修饰 those。",
+      "cn": "数量惊人的人还不知道巴巴多斯岛南岸的冲浪者角，那里非常适合第一次尝试这项运动的人。"
+     },
+     {
+      "en": "As well as good teachers, there is always a photographer waiting to take a picture of you on your surfboard.",
+      "type": "there be 句型+非谓语",
+      "analysis": "As well as good teachers 作补充状语；there is 句型，主语 a photographer；waiting to take a picture... 为现在分词短语作后置定语；on your surfboard 作地点状语。",
+      "cn": "除了好教练，总有一位摄影师等着给你在冲浪板上拍照。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "情态动词 can 表能力/可能",
+      "example": "you can easily walk to several good beaches",
+      "explain": "can + 动词原形，表示“能够、可以”，常用于介绍地点时说明可做的事情。"
+     },
+     {
+      "point": "一般现在时描述客观情况",
+      "example": "The sea is warm all year round",
+      "explain": "介绍地点、天气、价格等长期不变的事实，常用一般现在时。"
+     },
+     {
+      "point": "will 表将来",
+      "example": "you'll be surprised",
+      "explain": "will + 动词原形表示将来会发生的事或预测，此处表示“你将会感到惊讶”。"
+     },
+     {
+      "point": "when 引导时间/定语从句",
+      "example": "when the sea is safe and the water is nice and warm",
+      "explain": "when 可引导从句说明时间，修饰前面的 autumn/winter，考生要注意从句中主谓完整。"
+     },
+     {
+      "point": "there be 句型",
+      "example": "there is always a photographer",
+      "explain": "表示“某处有某物”，be 动词与后面第一个名词单复数一致。"
+     },
+     {
+      "point": "现在分词作后置定语",
+      "example": "a photographer waiting to take a picture",
+      "explain": "waiting... 修饰 photographer，说明其正在做的事，相当于 who is waiting。"
+     },
+     {
+      "point": "比较级 more",
+      "example": "Experienced surfers will enjoy it more",
+      "explain": "多音节副词/形容词的比较级用 more + 原级，此处 more 作程度状语。"
+     },
+     {
+      "point": "make the most of",
+      "example": "to make the most of your time",
+      "explain": "固定搭配，意为“充分利用”，to 引导目的状语。"
+     }
+    ],
+    "tips": [
+     "注意三个地点各自的“适合人群+最佳季节”，匹配题常考对应关系。",
+     "注意否定与转折信息，如 haven't heard、In summer it rains a lot, but...，不要只看前半句。",
+     "价格与时间信息（prices aren't high、don't cost much、less than 20 minutes、at least three days）是常见考点。",
+     "遇到 which/who 引导的从句，先找先行词，再判断从句补充说明的是谁。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "all year round",
+     "cn": "全年",
+     "pos": "phr."
+    },
+    {
+     "en": "be surprised by",
+     "cn": "对……感到惊讶",
+     "pos": "phr."
+    },
+    {
+     "en": "nice and warm",
+     "cn": "温暖舒适",
+     "pos": "phr."
+    },
+    {
+     "en": "in less than 20 minutes",
+     "cn": "不到20分钟内",
+     "pos": "phr."
+    },
+    {
+     "en": "a large number of",
+     "cn": "大量的",
+     "pos": "phr."
+    },
+    {
+     "en": "surf camps",
+     "cn": "冲浪营地",
+     "pos": "phr."
+    },
+    {
+     "en": "at least",
+     "cn": "至少",
+     "pos": "phr."
+    },
+    {
+     "en": "make the most of",
+     "cn": "充分利用",
+     "pos": "phr."
+    },
+    {
+     "en": "a surprising number of",
+     "cn": "数量惊人的",
+     "pos": "phr."
+    },
+    {
+     "en": "for the first time",
+     "cn": "第一次",
+     "pos": "phr."
+    },
+    {
+     "en": "as well as",
+     "cn": "除……之外（还）",
+     "pos": "phr."
+    },
+    {
+     "en": "take a picture of",
+     "cn": "给……拍照",
+     "pos": "phr."
+    },
+    {
+     "en": "on your surfboard",
+     "cn": "在你的冲浪板上",
+     "pos": "phr."
+    },
+    {
+     "en": "beginner surfers",
+     "cn": "初学冲浪者",
+     "pos": "phr."
+    },
+    {
+     "en": "experienced surfers",
+     "cn": "有经验的冲浪者",
+     "pos": "phr."
+    },
+    {
+     "en": "wildlife park",
+     "cn": "野生动物公园",
+     "pos": "phr."
+    },
+    {
+     "en": "sea animals",
+     "cn": "海洋动物",
+     "pos": "phr."
+    },
+    {
+     "en": "good beaches",
+     "cn": "好海滩",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "feb8aef92ddc400e",
+   "kind": "长篇阅读",
+   "analysis": {
+    "overview": "这是一篇以第一人称回忆纳米比亚露营经历的记叙文，语言以一般过去时为主，穿插宾语从句、原因/时间状语从句和非谓语结构，整体难度为 KET A2。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍去年夏天和妈妈去纳米比亚露营，以及妈妈年轻时去过那里的背景。"
+     },
+     {
+      "label": "第2段",
+      "cn": "描述营地很美，有游泳池、真正的浴缸和营地厨师做饭。"
+     },
+     {
+      "label": "第3段",
+      "cn": "讲晚上很累、想睡小床，以及听到某种声音是假期最棒的事之一。"
+     },
+     {
+      "label": "第4段",
+      "cn": "讲看到很多动物，包括狮子一家，但因距离和导游限制没能拍到好照片。"
+     },
+     {
+      "label": "第5段",
+      "cn": "总结假期很棒、喜欢露营，打算明年夏天和朋友在本国再试一次。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "As a teenager she went travelling there with a cousin, and she always planned to go back one day.",
+      "type": "并列句+时间状语",
+      "analysis": "As a teenager 为时间状语；主句1 she went travelling there with a cousin 中 went travelling 为 go doing 结构；and 连接主句2 she always planned to go back one day，to go back 为不定式作宾语。",
+      "cn": "她十几岁时和一个表亲去那里旅行，她一直计划有一天再回去。"
+     },
+     {
+      "en": "Campsites usually have showers, but when we got there, we found that this one had a real bath - I couldn't believe it.",
+      "type": "并列句+时间状语从句+宾语从句",
+      "analysis": "but 连接两个分句；when we got there 为时间状语从句；we found 后接 that 引导的宾语从句 this one had a real bath；破折号后 I couldn't believe it 为补充说明。",
+      "cn": "营地通常有淋浴，但我们到那里时发现这个营地有一个真正的浴缸——我简直不敢相信。"
+     },
+     {
+      "en": "Also, we didn't need to make our own meals because there was a camp chef who cooked for us in an outdoor kitchen.",
+      "type": "原因状语从句+定语从句",
+      "analysis": "主句 we didn't need to make our own meals；because 引导原因状语从句 there was a camp chef；who cooked for us in an outdoor kitchen 为定语从句修饰 chef。",
+      "cn": "而且，我们不需要自己做饭，因为有一位营地厨师在户外厨房为我们做饭。"
+     },
+     {
+      "en": "Unfortunately, they were sleeping in long grass by a tree, and I couldn't get any good photos of them.",
+      "type": "并列句+过去进行时",
+      "analysis": "Unfortunately 为副词作状语；they were sleeping 为过去进行时；and 连接 I couldn't get any good photos of them。",
+      "cn": "不幸的是，它们正睡在一棵树旁的长草里，我拍不到任何好照片。"
+     },
+     {
+      "en": "Now I know how much fun it is, I think I'll try it in my own country with some friends, maybe as soon as next summer.",
+      "type": "宾语从句+时间状语",
+      "analysis": "Now I know 后接 how much fun it is 宾语从句；I think 后接省略 that 的宾语从句 I'll try it...；in my own country with some friends 为地点和伴随状语；maybe as soon as next summer 为时间状语。",
+      "cn": "现在我知道它有多有趣了，我想我会和一些朋友在我自己的国家试一试，也许最快明年夏天。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "Last summer Mum and I went camping in Namibia.",
+      "explain": "叙述过去发生的经历，动词用过去式，如 went、knew、found、saw。"
+     },
+     {
+      "point": "过去进行时",
+      "example": "Unfortunately, they were sleeping in long grass by a tree.",
+      "explain": "表示过去某一时刻正在进行的动作，结构为 was/were + doing。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "we found that this one had a real bath",
+      "explain": "动词后接 that 引导的从句作宾语，that 常可省略，从句用陈述语序。"
+     },
+     {
+      "point": "原因状语从句",
+      "example": "we didn't need to make our own meals because there was a camp chef",
+      "explain": "because 引导原因，说明主句动作发生的原因。"
+     },
+     {
+      "point": "时间状语从句",
+      "example": "when we got there, we found that...",
+      "explain": "when 引导时间状语从句，表示当……时候。"
+     },
+     {
+      "point": "定语从句",
+      "example": "a camp chef who cooked for us in an outdoor kitchen",
+      "explain": "who 引导定语从句，修饰前面表示人的名词 chef。"
+     },
+     {
+      "point": "不定式作宾语",
+      "example": "she always planned to go back one day",
+      "explain": "plan to do 表示计划做某事，to go back 作 planned 的宾语。"
+     },
+     {
+      "point": "go doing 结构",
+      "example": "she went travelling there",
+      "explain": "go + 动词-ing 表示去做某项活动，如 go camping、go travelling。"
+     }
+    ],
+    "tips": [
+     "注意时间标志词 Last summer、one day、next summer，判断时态。",
+     "遇到 that、who、because、when 等连接词，先找主句再拆从句。",
+     "go camping / go travelling 是固定搭配，不要写成 go to camp。",
+     "阅读时关注转折词 but、Unfortunately、However，它们常提示重要信息或态度变化。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "Last summer",
+     "cn": "去年夏天",
+     "pos": "phr."
+    },
+    {
+     "en": "went camping",
+     "cn": "去露营",
+     "pos": "phr."
+    },
+    {
+     "en": "first time",
+     "cn": "第一次",
+     "pos": "phr."
+    },
+    {
+     "en": "first visit",
+     "cn": "第一次参观/到访",
+     "pos": "phr."
+    },
+    {
+     "en": "As a teenager",
+     "cn": "十几岁时",
+     "pos": "phr."
+    },
+    {
+     "en": "go back",
+     "cn": "回去",
+     "pos": "phr."
+    },
+    {
+     "en": "one day",
+     "cn": "有一天",
+     "pos": "phr."
+    },
+    {
+     "en": "had to",
+     "cn": "不得不",
+     "pos": "phr."
+    },
+    {
+     "en": "check online",
+     "cn": "上网查",
+     "pos": "phr."
+    },
+    {
+     "en": "swimming pool",
+     "cn": "游泳池",
+     "pos": "phr."
+    },
+    {
+     "en": "got there",
+     "cn": "到达那里",
+     "pos": "phr."
+    },
+    {
+     "en": "make our own meals",
+     "cn": "自己做饭",
+     "pos": "phr."
+    },
+    {
+     "en": "outdoor kitchen",
+     "cn": "户外厨房",
+     "pos": "phr."
+    },
+    {
+     "en": "in the evenings",
+     "cn": "在晚上",
+     "pos": "phr."
+    },
+    {
+     "en": "couldn't wait to",
+     "cn": "迫不及待地要",
+     "pos": "phr."
+    },
+    {
+     "en": "one of the best things",
+     "cn": "最好的事情之一",
+     "pos": "phr."
+    },
+    {
+     "en": "a lot of animals",
+     "cn": "许多动物",
+     "pos": "phr."
+    },
+    {
+     "en": "stopped to watch",
+     "cn": "停下来观看",
+     "pos": "phr."
+    },
+    {
+     "en": "get close",
+     "cn": "靠近",
+     "pos": "phr."
+    },
+    {
+     "en": "as soon as",
+     "cn": "一……就……；最快",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "efbf0a93ca17394e",
+   "kind": "完形填空",
+   "analysis": {
+    "overview": "本文介绍印度海得拉巴的Nimrah Bakery及其著名的Osmania饼干，属于说明性短文，整体为A2难度，含定语从句、宾语从句等基础复合句。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍Nimrah Bakery的位置与Osmania饼干的原料及食用方式。"
+     },
+     {
+      "label": "第2段",
+      "cn": "介绍店主Aslam、销量、营业时间及生意成功的原因。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "If you ever visit Hyderabad in India, make sure you don't miss the Nimrah Bakery in the middle of the city.",
+      "type": "条件状语从句+宾语从句",
+      "analysis": "If引导条件状语从句；主句为祈使句make sure，后接省略that的宾语从句you don't miss...；in the middle of the city为地点状语。",
+      "cn": "如果你去印度海得拉巴，一定不要错过市中心的Nimrah Bakery。"
+     },
+     {
+      "en": "It is famous for 'Osmania' biscuits, which are made of milk, butter, and hot to customers.",
+      "type": "非限制性定语从句",
+      "analysis": "主句It is famous for...；which引导非限制性定语从句修饰biscuits，从句为被动语态are made of...。",
+      "cn": "它因Osmania饼干而出名，这种饼干由牛奶、黄油制成，并热着卖给顾客。"
+     },
+     {
+      "en": "Customers can eat them immediately with a cup of tea, or take them home to enjoy later.",
+      "type": "并列谓语+不定式",
+      "analysis": "主语Customers，情态动词can后接并列谓语eat和take；with a cup of tea作方式状语；to enjoy later为不定式作目的状语。",
+      "cn": "顾客可以马上配一杯茶吃，也可以带回家稍后享用。"
+     },
+     {
+      "en": "The bakery belongs to Aslam, who says that he sells 4,000 biscuits every day and 7,000 cups of tea.",
+      "type": "非限制性定语从句+宾语从句",
+      "analysis": "主句The bakery belongs to Aslam；who引导非限制性定语从句修饰Aslam，从句中says后接that引导的宾语从句，宾语从句含并列宾语4,000 biscuits和7,000 cups of tea。",
+      "cn": "这家面包店属于Aslam，他说他每天卖出4000块饼干和7000杯茶。"
+     },
+     {
+      "en": "There are always people waiting to buy biscuits outside his shop, which is open daily from 4:00 a.m. to midnight.",
+      "type": "There be句型+现在分词+非限制性定语从句",
+      "analysis": "There be句型；waiting to buy biscuits为现在分词短语作后置定语修饰people；which引导非限制性定语从句修饰shop。",
+      "cn": "他的店外总有人等着买饼干，这家店每天从凌晨4点营业到午夜。"
+     },
+     {
+      "en": "There are many other bakeries around the city selling Osmania biscuits, so Aslam is happy that his business is still so popular and successful.",
+      "type": "There be句型+现在分词+结果状语从句+宾语从句",
+      "analysis": "前半句There be句型，selling Osmania biscuits为现在分词作后置定语；so连接结果状语从句；happy后接that引导的宾语从句。",
+      "cn": "城里还有许多其他面包店也卖Osmania饼干，所以Aslam很高兴自己的生意仍然如此受欢迎和成功。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "条件状语从句",
+      "example": "If you ever visit Hyderabad in India, make sure...",
+      "explain": "if引导条件，主句常用祈使句或将来时；遵循“主将从现”原则。"
+     },
+     {
+      "point": "非限制性定语从句",
+      "example": "which are made of milk, butter...",
+      "explain": "which指代前面名词，用逗号隔开，补充说明信息。"
+     },
+     {
+      "point": "被动语态",
+      "example": "which are made of milk, butter",
+      "explain": "be made of表示“由……制成”，强调材料。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "he says that he sells 4,000 biscuits every day",
+      "explain": "that引导宾语从句，that可省略；从句用陈述语序。"
+     },
+     {
+      "point": "There be句型",
+      "example": "There are always people waiting to buy biscuits",
+      "explain": "表示“某地有某物”，be动词与后面名词单复数一致。"
+     },
+     {
+      "point": "现在分词作后置定语",
+      "example": "people waiting to buy biscuits",
+      "explain": "现在分词短语放在名词后，表示主动、正在进行的动作。"
+     },
+     {
+      "point": "不定式作目的状语",
+      "example": "take them home to enjoy later",
+      "explain": "to do表示目的，可译为“为了……”。"
+     },
+     {
+      "point": "结果状语从句",
+      "example": "so Aslam is happy that...",
+      "explain": "so连接结果，前因后果；注意与such...that区分。"
+     }
+    ],
+    "tips": [
+     "注意which引导的定语从句指代前面的名词，阅读时先找先行词。",
+     "be made of与be made from区别：前者看得出原料，后者看不出。",
+     "There be句型中真正的主语在be后面，注意单复数。",
+     "so...that与such...that易混，本文so连接结果状语从句，需结合上下文判断。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "make sure",
+     "cn": "确保；务必",
+     "pos": "phr."
+    },
+    {
+     "en": "in the middle of",
+     "cn": "在……中间",
+     "pos": "phr."
+    },
+    {
+     "en": "a cup of tea",
+     "cn": "一杯茶",
+     "pos": "phr."
+    },
+    {
+     "en": "take them home",
+     "cn": "把它们带回家",
+     "pos": "phr."
+    },
+    {
+     "en": "every day",
+     "cn": "每天",
+     "pos": "phr."
+    },
+    {
+     "en": "waiting to buy",
+     "cn": "等着买",
+     "pos": "phr."
+    },
+    {
+     "en": "from 4:00 a.m. to midnight",
+     "cn": "从凌晨4点到午夜",
+     "pos": "phr."
+    },
+    {
+     "en": "around the city",
+     "cn": "城市各处",
+     "pos": "phr."
+    },
+    {
+     "en": "so popular and successful",
+     "cn": "如此受欢迎和成功",
+     "pos": "phr."
+    },
+    {
+     "en": "Nimrah Bakery",
+     "cn": "尼姆拉面包店",
+     "pos": "phr."
+    },
+    {
+     "en": "Osmania biscuits",
+     "cn": "奥斯马尼亚饼干",
+     "pos": "phr."
+    },
+    {
+     "en": "a.m. to midnight",
+     "cn": "上午到午夜",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "6a656ac89c2b33a5",
+   "kind": "开放式完形",
+   "analysis": {
+    "overview": "这是一封Andy写给Tom的便条，邀请Tom明天去河边野餐，并分工准备食物和用品。语言为A2日常交际水平，以一般将来时和祈使/建议表达为主，难度较低。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Andy邀请Tom明天去河边野餐，并说明天气很好。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Andy分工：自己做三明治，请Tom带饮料，并说自己会带毯子。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Let's take a picnic with us when (O) .. go to the river tomorrow.",
+      "type": "时间状语从句",
+      "analysis": "祈使句Let's take...为主句，when引导时间状语从句，从句主语被挖空（应为we），谓语go，to the river为地点状语，tomorrow为时间状语。",
+      "cn": "明天我们去河边的时候，带上野餐去吧。"
+     },
+     {
+      "en": "I saw on TV that the weather is going to be really nice.",
+      "type": "宾语从句",
+      "analysis": "主句I saw on TV，that引导宾语从句；从句主语the weather，谓语is going to be，表语really nice。",
+      "cn": "我在电视上看到天气会非常好。"
+     },
+     {
+      "en": "I'll make a few sandwiches, so can you bring some drinks?",
+      "type": "并列句+请求",
+      "analysis": "前一分句用一般将来时I'll make；so连接结果，后一分句为can you...?的请求疑问句。",
+      "cn": "我会做一些三明治，所以你能带些饮料吗？"
+     },
+     {
+      "en": "I'll also bring my blanket for us to sit on.",
+      "type": "不定式作定语",
+      "analysis": "主句I'll bring my blanket；for us to sit on为不定式复合结构，作blanket的定语，on后省略了blanket。",
+      "cn": "我还会带我的毯子，让我们坐在上面。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "祈使句Let's...",
+      "example": "Let's take a picnic with us",
+      "explain": "Let's + 动词原形，表示提出建议，包括说话人和听话人一起做某事。"
+     },
+     {
+      "point": "when引导时间状语从句",
+      "example": "when (O) .. go to the river tomorrow",
+      "explain": "when表示“当……时”，从句用一般现在时表示将来，主句常为祈使句或将来时。"
+     },
+     {
+      "point": "一般将来时be going to",
+      "example": "the weather is going to be really nice",
+      "explain": "be going to + 动词原形，表示根据迹象或已知信息预测将来。"
+     },
+     {
+      "point": "一般将来时will",
+      "example": "I'll make a few sandwiches",
+      "explain": "will + 动词原形，表示临时决定或对将来的安排。"
+     },
+     {
+      "point": "that引导宾语从句",
+      "example": "I saw on TV that the weather is going to be really nice",
+      "explain": "that引导宾语从句，说明saw的内容，that在口语中可省略。"
+     },
+     {
+      "point": "so连接并列句",
+      "example": "I'll make a few sandwiches, so can you bring some drinks?",
+      "explain": "so表示结果或引出请求，连接两个分句。"
+     },
+     {
+      "point": "不定式复合结构作定语",
+      "example": "my blanket for us to sit on",
+      "explain": "for + 名词/代词 + to do，修饰前面的名词，说明用途。"
+     },
+     {
+      "point": "some与a few修饰可数名词",
+      "example": "a few sandwiches / some drinks",
+      "explain": "a few + 可数名词复数，表示“几个”；some + 可数名词复数或不可数名词，表示“一些”。"
+     }
+    ],
+    "tips": [
+     "注意when从句中主语被挖空，应根据上下文填we（Andy和Tom）。",
+     "区分will和be going to：前者多表示临时决定，后者多表示预测或计划。",
+     "for us to sit on中的on不能省略，因为sit on the blanket是固定搭配。",
+     "便条类阅读要抓住“谁做什么”的分工信息，如Andy做三明治、Tom带饮料。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "take a picnic",
+     "cn": "去野餐；带野餐",
+     "pos": "phr."
+    },
+    {
+     "en": "with us",
+     "cn": "和我们一起",
+     "pos": "phr."
+    },
+    {
+     "en": "go to the river",
+     "cn": "去河边",
+     "pos": "phr."
+    },
+    {
+     "en": "on TV",
+     "cn": "在电视上",
+     "pos": "phr."
+    },
+    {
+     "en": "really nice",
+     "cn": "非常好",
+     "pos": "phr."
+    },
+    {
+     "en": "a few",
+     "cn": "几个；一些",
+     "pos": "phr."
+    },
+    {
+     "en": "make a few sandwiches",
+     "cn": "做几个三明治",
+     "pos": "phr."
+    },
+    {
+     "en": "some drinks",
+     "cn": "一些饮料",
+     "pos": "phr."
+    },
+    {
+     "en": "sit on",
+     "cn": "坐在……上面",
+     "pos": "phr."
+    },
+    {
+     "en": "bring my blanket",
+     "cn": "带我的毯子",
+     "pos": "phr."
+    },
+    {
+     "en": "for us",
+     "cn": "给我们；为我们",
+     "pos": "phr."
+    },
+    {
+     "en": "tomorrow",
+     "cn": "明天",
+     "pos": "adv."
+    },
+    {
+     "en": "the weather",
+     "cn": "天气",
+     "pos": "n."
+    },
+    {
+     "en": "a picnic",
+     "cn": "一次野餐",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

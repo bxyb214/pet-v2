@@ -1,4 +1,5 @@
 /** 听力板块核心：加载 / 判分 / 错题键（纯函数，便于测试）。 */
+import { applyListeningEdits, loadListeningEdits } from "./contentEdits";
 
 export type LSentence = { t0: number; t1: number | null; text: string; no: number | null };
 
@@ -53,10 +54,14 @@ export function loadListening(exam = "pet"): Promise<ListeningData> {
   if (hit) return Promise.resolve(hit);
   let pending = loadings.get(exam);
   if (!pending) {
-    pending = fetch(listeningUrl(exam), { cache: "no-cache" })
-      .then(async (res) => {
+    pending = Promise.all([
+      fetch(listeningUrl(exam), { cache: "no-cache" }),
+      loadListeningEdits(exam),
+    ])
+      .then(async ([res, edits]) => {
         if (!res.ok) throw new Error("听力数据加载失败");
         const data = (await res.json()) as ListeningData;
+        applyListeningEdits(data, edits);
         caches.set(exam, data);
         return data;
       })
@@ -66,6 +71,17 @@ export function loadListening(exam = "pet"): Promise<ListeningData> {
     loadings.set(exam, pending);
   }
   return pending;
+}
+
+/** 管理员保存/恢复原文后清缓存，下次加载重新合并覆盖内容。 */
+export function resetListeningCache(exam?: string): void {
+  if (exam) {
+    caches.delete(exam);
+    loadings.delete(exam);
+    return;
+  }
+  caches.clear();
+  loadings.clear();
 }
 
 /** fill 判分：trim + 小写 + 连续空白归一为单空格 */

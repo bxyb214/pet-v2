@@ -72,7 +72,10 @@
         :q="currentEntry"
         :attempt="practice.attempts[currentEntry.id] ?? null"
         :section="section"
+        :lecture-no="lecture.no"
         @answered="onAnswered"
+        @edited="onEdited"
+        @reset="onResetEdit"
       />
 
       <nav class="pager" aria-label="题目切换">
@@ -89,9 +92,10 @@ import { computed, onBeforeUnmount, ref, watch } from "vue";
 import { useRoute, useRouter } from "vue-router";
 import { NButton } from "naive-ui";
 import {
-  loadGaosiLecture, sectionBySlug, sectionSlug,
+  loadGaosiLecture, resetGaosiLectureCache, sectionBySlug, sectionSlug,
   type GaosiLecture, type GaosiQuestion,
 } from "../core/gaosi";
+import { applyGaosiEdit, type GaosiEditPayload } from "../core/contentEdits";
 import {
   loadPractice, recordAttempt, savePractice, statsFor,
   type AttemptStatus, type GaosiPractice,
@@ -157,6 +161,22 @@ function onAnswered(p: { status: AttemptStatus; answers: string[]; correct: stri
     correct: p.correct,
   });
   savePractice(practice.value, auth.username);
+}
+
+/** 管理员保存题目修订：直接合并到当前讲次对象（也是模块缓存里的同一对象）。 */
+function onEdited(payload: GaosiEditPayload): void {
+  const q = currentEntry.value;
+  if (q) applyGaosiEdit(q, { ...payload, question_id: q.id });
+}
+
+/** 恢复默认题目：清讲次缓存并重新加载，保持当前题号。 */
+async function onResetEdit(): Promise<void> {
+  const no = lecture.value?.no;
+  if (!no) return;
+  const qid = currentEntry.value?.id;
+  resetGaosiLectureCache(no);
+  lecture.value = await loadGaosiLecture(no);
+  if (qid) prepare(qid);
 }
 
 async function fetchLecture(): Promise<void> {

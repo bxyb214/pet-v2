@@ -1,0 +1,1019 @@
+{
+ "schema": 1,
+ "exam": "ket",
+ "test_no": 102,
+ "parts": {
+  "1": {
+   "hash": "93b6ed3fdecff6b4",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文由多个短通知/告示组成，话题涉及车站指引、健身房借用器材、学校音乐会、剧院职业、公园花卉和展览参观规则，整体为 KET A2 短文本理解，句子简短、生活词汇多。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "火车站：前往主出口并跟随出租车指示牌。"
+     },
+     {
+      "label": "第2段",
+      "cn": "健身房：可借用运动器材，用后请归还。"
+     },
+     {
+      "label": "第3段",
+      "cn": "Holly 给 Ross 的便条：5月5日或6日有学校音乐会，可帮忙买票。"
+     },
+     {
+      "label": "第4段",
+      "cn": "剧院职业告示：表演、灯光、服装等职业，可向表演老师咨询。"
+     },
+     {
+      "label": "第5段",
+      "cn": "公园告示：今年种更多花供蜜蜂和昆虫。"
+     },
+     {
+      "label": "第6段",
+      "cn": "展览参观规则：可拍照，勿触摸展品，禁止饮食，咖啡厅有零食。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Follow signs for passengers who need taxis.",
+      "type": "定语从句",
+      "analysis": "祈使句；Follow 是谓语动词，signs 是宾语；for passengers 是介词短语；who need taxis 是定语从句修饰 passengers。",
+      "cn": "需要出租车的乘客请跟随指示牌走。"
+     },
+     {
+      "en": "We can lend you any sports equipment you need.",
+      "type": "省略关系词的定语从句",
+      "analysis": "主句 We can lend you any sports equipment；you need 是定语从句修饰 equipment，省略了关系代词 that。",
+      "cn": "我们可以借给你任何你需要的运动器材。"
+     },
+     {
+      "en": "Please return things when you finish.",
+      "type": "时间状语从句",
+      "analysis": "祈使句 Please return things；when you finish 是时间状语从句。",
+      "cn": "用完后请归还物品。"
+     },
+     {
+      "en": "There's a school concert on 5 or 6 May (not sure which).",
+      "type": "There be 句型",
+      "analysis": "There's 是 There is 的缩写；a school concert 是主语；on 5 or 6 May 是时间状语；括号内为补充说明。",
+      "cn": "5月5日或6日有一场学校音乐会（不确定是哪天）。"
+     },
+     {
+      "en": "I can get us tickets, if you're interested.",
+      "type": "条件状语从句",
+      "analysis": "主句 I can get us tickets；if you're interested 是条件状语从句。",
+      "cn": "如果你感兴趣，我可以帮我们买票。"
+     },
+     {
+      "en": "You're welcome to take photos of our pictures, but please don't touch them.",
+      "type": "并列句",
+      "analysis": "由 but 连接两个分句；前句 You're welcome to take photos of our pictures；后句为否定祈使句 please don't touch them。",
+      "cn": "欢迎拍摄我们的画作，但请不要触摸它们。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "祈使句",
+      "example": "Follow signs for passengers who need taxis.",
+      "explain": "表示指示或命令，动词原形开头，常用于告示中。"
+     },
+     {
+      "point": "定语从句 who",
+      "example": "passengers who need taxis",
+      "explain": "who 引导定语从句，修饰人，说明是哪类乘客。"
+     },
+     {
+      "point": "省略关系词的定语从句",
+      "example": "any sports equipment you need",
+      "explain": "先行词 equipment 后省略了 that/which，考生需能识别 you need 修饰 equipment。"
+     },
+     {
+      "point": "时间状语从句 when",
+      "example": "when you finish",
+      "explain": "when 引导时间状语从句，表示“当……时”。"
+     },
+     {
+      "point": "There be 句型",
+      "example": "There's a school concert",
+      "explain": "表示“某处有某物”，There is 后接单数名词。"
+     },
+     {
+      "point": "条件状语从句 if",
+      "example": "if you're interested",
+      "explain": "if 引导条件从句，表示“如果……”。"
+     },
+     {
+      "point": "并列句 but",
+      "example": "You're welcome to take photos..., but please don't touch them.",
+      "explain": "but 连接两个并列分句，表示转折。"
+     },
+     {
+      "point": "否定祈使句",
+      "example": "please don't touch them",
+      "explain": "don't + 动词原形构成否定祈使句，用于禁止或提醒。"
+     }
+    ],
+    "tips": [
+     "告示类文本先看标题和地点，再抓关键动词（follow, return, ask, take, touch）。",
+     "注意省略关系词的定语从句，如 equipment you need，不要误把 you need 当主句谓语。",
+     "if/when 引导的从句常放句末，先找主句再理解条件或时间。",
+     "否定祈使句 don't touch / No food or drink 是参观规则题的高频考点。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "Railway station",
+     "cn": "火车站",
+     "pos": "n."
+    },
+    {
+     "en": "This way to the main exit",
+     "cn": "通往主出口这边走",
+     "pos": "phr."
+    },
+    {
+     "en": "Follow signs for",
+     "cn": "跟随……的指示牌",
+     "pos": "phr."
+    },
+    {
+     "en": "passengers who need taxis",
+     "cn": "需要出租车的乘客",
+     "pos": "phr."
+    },
+    {
+     "en": "sports equipment",
+     "cn": "运动器材",
+     "pos": "n."
+    },
+    {
+     "en": "return things",
+     "cn": "归还物品",
+     "pos": "phr."
+    },
+    {
+     "en": "school concert",
+     "cn": "学校音乐会",
+     "pos": "n."
+    },
+    {
+     "en": "not sure which",
+     "cn": "不确定是哪个",
+     "pos": "phr."
+    },
+    {
+     "en": "get us tickets",
+     "cn": "给我们弄到票",
+     "pos": "phr."
+    },
+    {
+     "en": "if you're interested",
+     "cn": "如果你感兴趣",
+     "pos": "phr."
+    },
+    {
+     "en": "careers in theatre",
+     "cn": "剧院职业",
+     "pos": "phr."
+    },
+    {
+     "en": "and so on",
+     "cn": "等等",
+     "pos": "phr."
+    },
+    {
+     "en": "ask your acting teacher",
+     "cn": "问你的表演老师",
+     "pos": "phr."
+    },
+    {
+     "en": "more details",
+     "cn": "更多细节",
+     "pos": "n."
+    },
+    {
+     "en": "more flowers for bees and insects",
+     "cn": "为蜜蜂和昆虫种更多花",
+     "pos": "phr."
+    },
+    {
+     "en": "than ever before",
+     "cn": "比以往任何时候都",
+     "pos": "phr."
+    },
+    {
+     "en": "take photos of our pictures",
+     "cn": "拍摄我们的画作",
+     "pos": "phr."
+    },
+    {
+     "en": "No food or drink",
+     "cn": "禁止饮食",
+     "pos": "phr."
+    },
+    {
+     "en": "Snacks are available at the café",
+     "cn": "咖啡厅有零食供应",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "3ac33abed93b9a6d",
+   "kind": "匹配",
+   "analysis": {
+    "overview": "本文介绍三位有创意的年轻人：Richard 用旧摩托车灯驱赶狮子保护农场，Madison 发明可食用瓶子以减少塑料污染，Hannah 用海浪免费发电帮助朋友一家。文章为 A2 匹配题阅读，句子以一般过去时为主，含定语从句、宾语从句等基础复合句，难度适中。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "总标题：三位有聪明想法的年轻人。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Richard 住在肯尼亚农场，狮子夜里吃牛造成损失；他先试火失败，后用旧摩托车灯成功驱赶狮子。"
+     },
+     {
+      "label": "第3段",
+      "cn": "Madison 讨厌被塑料瓶覆盖的海滩，担心海龟等动物误食塑料，于是发明可食用瓶子，希望人们不再用塑料。"
+     },
+     {
+      "label": "第4段",
+      "cn": "Hannah 的朋友家没钱用电，她用海浪免费发电制作设备，并免费分享想法让任何人自己做。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Richard lives on a farm in Kenya which belongs to his mum and dad.",
+      "type": "定语从句",
+      "analysis": "主句 Richard lives on a farm in Kenya；which 引导定语从句修饰 farm，belongs to 意为“属于”。",
+      "cn": "Richard 住在肯尼亚一个属于他爸爸妈妈的农场里。"
+     },
+     {
+      "en": "They were losing money because lions often came and killed their cows at night for food.",
+      "type": "原因状语从句",
+      "analysis": "主句 They were losing money（过去进行时）；because 引导原因状语从句，从句中 came and killed 为并列谓语。",
+      "cn": "他们一直在亏钱，因为狮子经常夜里来咬死他们的牛当食物。"
+     },
+     {
+      "en": "Next, he decided to use lights from old motorbikes, which he connected to a battery.",
+      "type": "非谓语+定语从句",
+      "analysis": "主句 he decided to use lights（decide to do）；which 引导非限制性定语从句修饰 lights，connected...to... 意为“把……连接到……”。",
+      "cn": "接着，他决定用旧摩托车上的灯，并把它们连接到一块电池上。"
+     },
+     {
+      "en": "She knew that there is also plastic in the sea, and that sometimes, turtles and other sea animals might think it is food.",
+      "type": "宾语从句",
+      "analysis": "主句 She knew；后接两个 that 引导的并列宾语从句，第二个从句中 might think 后接省略 that 的宾语从句 it is food。",
+      "cn": "她知道海里也有塑料，而且有时海龟和其他海洋动物可能会把它当成食物。"
+     },
+     {
+      "en": "So Madison invented a bottle that people can safely eat after they have used it.",
+      "type": "定语从句+时间状语从句",
+      "analysis": "主句 Madison invented a bottle；that 引导定语从句修饰 bottle，从句中 after 引导时间状语从句，用现在完成时 have used。",
+      "cn": "所以 Madison 发明了一种人们用完后可以安全吃掉的瓶子。"
+     },
+     {
+      "en": "So Hannah made a piece of equipment for the family, which makes electricity from the waves in the sea for free.",
+      "type": "定语从句",
+      "analysis": "主句 Hannah made a piece of equipment；which 引导非限制性定语从句修饰 equipment，make...from... 意为“从……中制取”。",
+      "cn": "所以 Hannah 为这家人做了一件设备，它利用海浪免费发电。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "Richard wanted to do something.",
+      "explain": "讲述过去发生的事，动词用过去式，如 wanted、decided、invented、made。"
+     },
+     {
+      "point": "which 引导的定语从句",
+      "example": "a farm in Kenya which belongs to his mum and dad",
+      "explain": "which 指代前面的名词（先行词），在从句中作主语，说明“哪一个/什么样的”。"
+     },
+     {
+      "point": "because 引导原因状语从句",
+      "example": "They were losing money because lions often came and killed their cows.",
+      "explain": "because 后面接完整句子，说明原因，回答“为什么”。"
+     },
+     {
+      "point": "decide to do sth.",
+      "example": "he decided to use lights",
+      "explain": "decide 后接动词不定式 to do，表示“决定做某事”。"
+     },
+     {
+      "point": "that 引导宾语从句",
+      "example": "She knew that there is also plastic in the sea.",
+      "explain": "know、think、believe 等动词后可用 that 引导宾语从句，that 常可省略。"
+     },
+     {
+      "point": "after 引导时间状语从句",
+      "example": "after they have used it",
+      "explain": "after 后接句子表示“在……之后”，从句可用现在完成时强调动作完成。"
+     },
+     {
+      "point": "make...from...",
+      "example": "makes electricity from the waves",
+      "explain": "表示“从……中制取/获得……”，from 后接原材料或来源。"
+     },
+     {
+      "point": "let sb. do sth.",
+      "example": "She's letting anyone who wants to use her idea to make the equipment.",
+      "explain": "let 后接宾语+动词原形，表示“让某人做某事”。"
+     }
+    ],
+    "tips": [
+     "匹配题先抓每段核心人物+问题+解决办法，再回题干找同义替换。",
+     "注意定语从句 which/that 指代前面的名词，读懂它指什么才能理解句意。",
+     "区分“帮助父母”和“帮助朋友”：Richard 帮父母，Hannah 帮朋友一家，Madison 父母只是高兴。",
+     "注意动物相关细节：狮子杀牛 vs 海龟误食塑料，题干问“动物死亡与生存”要对应准确。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "lives on a farm",
+     "cn": "住在农场里",
+     "pos": "phr."
+    },
+    {
+     "en": "belongs to",
+     "cn": "属于",
+     "pos": "phr."
+    },
+    {
+     "en": "losing money",
+     "cn": "亏钱",
+     "pos": "phr."
+    },
+    {
+     "en": "at night",
+     "cn": "在夜里",
+     "pos": "phr."
+    },
+    {
+     "en": "wanted to do something",
+     "cn": "想做点什么",
+     "pos": "phr."
+    },
+    {
+     "en": "At first",
+     "cn": "起初",
+     "pos": "phr."
+    },
+    {
+     "en": "came back",
+     "cn": "回来",
+     "pos": "phr."
+    },
+    {
+     "en": "went on and off",
+     "cn": "（灯）忽明忽暗；开关",
+     "pos": "phr."
+    },
+    {
+     "en": "covered in",
+     "cn": "被……覆盖",
+     "pos": "phr."
+    },
+    {
+     "en": "plastic bottles",
+     "cn": "塑料瓶",
+     "pos": "phr."
+    },
+    {
+     "en": "sea animals",
+     "cn": "海洋动物",
+     "pos": "phr."
+    },
+    {
+     "en": "think it is food",
+     "cn": "把它当成食物",
+     "pos": "phr."
+    },
+    {
+     "en": "a better place",
+     "cn": "更好的地方",
+     "pos": "phr."
+    },
+    {
+     "en": "enough money",
+     "cn": "足够的钱",
+     "pos": "phr."
+    },
+    {
+     "en": "a piece of equipment",
+     "cn": "一件设备",
+     "pos": "phr."
+    },
+    {
+     "en": "for free",
+     "cn": "免费",
+     "pos": "phr."
+    },
+    {
+     "en": "make the equipment",
+     "cn": "制作设备",
+     "pos": "phr."
+    },
+    {
+     "en": "for themselves",
+     "cn": "为他们自己",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "b33e159dc38209d9",
+   "kind": "长篇阅读",
+   "analysis": {
+    "overview": "本文讲述 Charlotte 一家收养两只鸭子并给它们取名 Ham 和 Pea 的故事，以及鸭子因常去邻居家而远近闻名、视频走红网络。文章为 A2 记叙文，句子以简单句和并列句为主，含少量定语从句和时间状语从句，难度适中。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Charlotte 一家为两只鸭子取名 Ham 和 Pea 的经过。"
+     },
+     {
+      "label": "第2段",
+      "cn": "鸭子成为家庭一员，喜欢看电视、追垃圾车、陪孩子上学。"
+     },
+     {
+      "label": "第3段",
+      "cn": "鸭子常离开花园去邻居家，因而在镇上出名。"
+     },
+     {
+      "label": "第4段",
+      "cn": "Charlotte 分享鸭子视频，世界各地的人都很喜欢它们。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "When they were having ham and pea soup one day, her son said, 'Why don't we call them Ham and Pea?'",
+      "type": "时间状语从句+宾语从句",
+      "analysis": "When 引导时间状语从句，主句为 her son said；引号内 Why don't we... 是疑问句作 said 的宾语，Why don't we do... 表示提建议。",
+      "cn": "有一天他们喝火腿豌豆汤时，她儿子说：'我们为什么不叫它们 Ham 和 Pea 呢？'"
+     },
+     {
+      "en": "One of their favourite activities was chasing the rubbish lorry which came to the house every Tuesday.",
+      "type": "定语从句+动名词作表语",
+      "analysis": "主语 One of their favourite activities，系动词 was，表语为动名词短语 chasing the rubbish lorry；which 引导定语从句修饰 the rubbish lorry。",
+      "cn": "它们最喜欢的活动之一是追每周二来家里的垃圾车。"
+     },
+     {
+      "en": "They were also happy to join Charlotte when she walked with her kids to school.",
+      "type": "时间状语从句+形容词+不定式",
+      "analysis": "主句 They were happy to join Charlotte，be happy to do 表示乐意做某事；when 引导时间状语从句。",
+      "cn": "Charlotte 走路送孩子上学时，它们也乐意跟着。"
+     },
+     {
+      "en": "This is because they often leave her garden.",
+      "type": "表语从句",
+      "analysis": "主句 This is，because 引导表语从句说明原因，because 后为完整主谓宾结构 they often leave her garden。",
+      "cn": "这是因为它们经常离开她的花园。"
+     },
+     {
+      "en": "The first time the ducks went out, a neighbour saw them in his garden and brought them home.",
+      "type": "时间状语从句+并列谓语",
+      "analysis": "The first time 引导时间状语从句；主句主语 a neighbour，两个并列谓语 saw 和 brought，them 为宾语。",
+      "cn": "鸭子第一次出去时，一位邻居在他家花园里看到了它们，并把它们送回了家。"
+     },
+     {
+      "en": "It's lovely to know that people love them as much as we do.",
+      "type": "形式主语+宾语从句+比较结构",
+      "analysis": "It 为形式主语，真正主语是 to know that...；that 引导宾语从句；as much as we do 为同级比较，do 替代 love them。",
+      "cn": "知道人们像我们一样爱它们，真是太好了。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "when 引导的时间状语从句",
+      "example": "When they were having ham and pea soup one day, her son said...",
+      "explain": "when 表示'当……时'，从句常用过去进行时描述背景动作，主句用一般过去时表示发生的动作。"
+     },
+     {
+      "point": "why don't we... 提建议",
+      "example": "Why don't we call them Ham and Pea?",
+      "explain": "Why don't we + 动词原形，用于提出建议，意为'我们为什么不……呢'，相当于 Let's..."
+     },
+     {
+      "point": "one of + 复数名词",
+      "example": "One of their favourite activities was...",
+      "explain": "one of 后接可数名词复数，表示'……之一'，作主语时谓语通常用单数。"
+     },
+     {
+      "point": "which 引导的定语从句",
+      "example": "the rubbish lorry which came to the house every Tuesday",
+      "explain": "which 指代前面的物，在定语从句中作主语，从句谓语与先行词一致。"
+     },
+     {
+      "point": "be happy to do sth",
+      "example": "They were also happy to join Charlotte",
+      "explain": "be + 形容词 + to do 结构，表示做某事时的感受，如 happy/glad/sorry to do。"
+     },
+     {
+      "point": "because 引导表语从句",
+      "example": "This is because they often leave her garden.",
+      "explain": "This is because... 用于说明原因，because 后接完整句子，是 KET 常见的原因表达。"
+     },
+     {
+      "point": "The first time 引导时间状语从句",
+      "example": "The first time the ducks went out, a neighbour saw them...",
+      "explain": "the first time 可直接引导时间状语从句，意为'第一次……时'，主句用一般过去时。"
+     },
+     {
+      "point": "as...as 同级比较",
+      "example": "people love them as much as we do",
+      "explain": "as + 形容词/副词原级 + as 表示'和……一样'，do 替代前面的动词避免重复。"
+     }
+    ],
+    "tips": [
+     "注意 Ham and Pea 是两只鸭子的名字，不是食物，阅读时不要误解。",
+     "the first time 出现两次，都表示'第一次……时'，注意其后接从句而非介词短语。",
+     "as much as we do 中的 do 替代 love them，理解代词替代有助于读懂比较句。",
+     "文章按'取名—日常—出名—走红'的顺序展开，抓住时间线有助于做主旨和细节题。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "a present for her family",
+     "cn": "给她家人的礼物",
+     "pos": "phr."
+    },
+    {
+     "en": "ham and pea soup",
+     "cn": "火腿豌豆汤",
+     "pos": "phr."
+    },
+    {
+     "en": "one day",
+     "cn": "有一天",
+     "pos": "phr."
+    },
+    {
+     "en": "Everyone liked the idea",
+     "cn": "大家都喜欢这个主意",
+     "pos": "phr."
+    },
+    {
+     "en": "Before long",
+     "cn": "不久以后",
+     "pos": "phr."
+    },
+    {
+     "en": "part of the family",
+     "cn": "家庭的一员",
+     "pos": "phr."
+    },
+    {
+     "en": "One of their favourite activities",
+     "cn": "它们最喜欢的活动之一",
+     "pos": "phr."
+    },
+    {
+     "en": "chasing the rubbish lorry",
+     "cn": "追垃圾车",
+     "pos": "phr."
+    },
+    {
+     "en": "every Tuesday",
+     "cn": "每周二",
+     "pos": "phr."
+    },
+    {
+     "en": "walked with her kids to school",
+     "cn": "和她的孩子一起走路去学校",
+     "pos": "phr."
+    },
+    {
+     "en": "well known",
+     "cn": "著名的；众所周知的",
+     "pos": "phr."
+    },
+    {
+     "en": "leave her garden",
+     "cn": "离开她的花园",
+     "pos": "phr."
+    },
+    {
+     "en": "couldn't believe it",
+     "cn": "不敢相信",
+     "pos": "phr."
+    },
+    {
+     "en": "a high wall",
+     "cn": "一堵高墙",
+     "pos": "phr."
+    },
+    {
+     "en": "brought them home",
+     "cn": "把它们送回家",
+     "pos": "phr."
+    },
+    {
+     "en": "shares videos",
+     "cn": "分享视频",
+     "pos": "phr."
+    },
+    {
+     "en": "online fans",
+     "cn": "网络粉丝",
+     "pos": "phr."
+    },
+    {
+     "en": "make them smile",
+     "cn": "让他们微笑",
+     "pos": "phr."
+    },
+    {
+     "en": "as much as we do",
+     "cn": "像我们一样（多）",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "d4ba961dbc6f671c",
+   "kind": "完形填空",
+   "analysis": {
+    "overview": "本文介绍意大利医生Roberto Anfosso骑马出诊的故事，属于KET完形填空篇章，整体为一般现在时叙事，难度A2。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍Roberto是意大利Piedmont的医生，出诊时最喜欢骑马。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说明他每周骑马80到100公里，并回忆第一位病人见到他时的惊讶反应。"
+     },
+     {
+      "label": "第3段",
+      "cn": "讲述病人现在很喜欢他骑马出诊，认为医生更有时间陪他们，也常聊马。"
+     },
+     {
+      "label": "第4段",
+      "cn": "说明多数病人是自产食物的农民，常送他食物，他很难拒绝。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Roberto Anfosso is a doctor in Piedmont, in Italy.",
+      "type": "简单句",
+      "analysis": "主语Roberto Anfosso + 系动词is + 表语a doctor；in Piedmont, in Italy为地点状语。",
+      "cn": "Roberto Anfosso是意大利皮埃蒙特的一名医生。"
+     },
+     {
+      "en": "When he visits his patients in their homes, his favourite B is his horse.",
+      "type": "时间状语从句",
+      "analysis": "When引导时间状语从句，从句主语he，谓语visits，宾语his patients，in their homes为地点状语；主句主语his favourite B，系动词is，表语his horse。",
+      "cn": "当他在病人家里出诊时，他最喜欢的B是他的马。"
+     },
+     {
+      "en": "When I arrived, he looked at me in a ome way.",
+      "type": "时间状语从句",
+      "analysis": "When引导时间状语从句，主语I，谓语arrived；主句主语he，谓语looked at，宾语me，in a ome way为方式状语。",
+      "cn": "当我到达时，他用一种ome的方式看着我。"
+     },
+     {
+      "en": "When a doctor missing on a horse, the patients feel like he has more time for them.",
+      "type": "时间状语从句+宾语从句",
+      "analysis": "When引导时间状语从句，a doctor missing on a horse（此处missing为原文完形填空处）；主句主语the patients，谓语feel like，后接宾语从句he has more time for them。",
+      "cn": "当医生骑马missing时，病人觉得他有更多时间给他们。"
+     },
+     {
+      "en": "If a visit lasts 20 minutes, they goes ten minutes talking about the horse.",
+      "type": "条件状语从句",
+      "analysis": "If引导条件状语从句，主语a visit，谓语lasts，宾语20 minutes；主句主语they，谓语goes（原文形式），ten minutes talking about the horse作时间/伴随状语。",
+      "cn": "如果一次出诊持续20分钟，他们会花十分钟谈论那匹马。"
+     },
+     {
+      "en": "Most of Roberto's patents are farmers who produce their own food.",
+      "type": "定语从句",
+      "analysis": "主语Most of Roberto's patents，系动词are，表语farmers；who引导定语从句修饰farmers，从句主语who，谓语produce，宾语their own food。",
+      "cn": "Roberto的大多数病人是自产食物的农民。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时",
+      "example": "Roberto Anfosso is a doctor in Piedmont, in Italy.",
+      "explain": "描述身份、习惯和经常发生的事，主语是第三人称单数时动词加-s/-es。"
+     },
+     {
+      "point": "时间状语从句（when）",
+      "example": "When he visits his patients in their homes, his favourite B is his horse.",
+      "explain": "when表示“当……时”，从句用一般现在时，主句也用一般现在时描述习惯。"
+     },
+     {
+      "point": "条件状语从句（if）",
+      "example": "If a visit lasts 20 minutes, they goes ten minutes talking about the horse.",
+      "explain": "if表示“如果”，主句常表示结果；注意主将从现，但描述习惯时主从句都用一般现在时。"
+     },
+     {
+      "point": "定语从句（who）",
+      "example": "Most of Roberto's patents are farmers who produce their own food.",
+      "explain": "who指人，在定语从句中作主语，修饰前面的名词farmers。"
+     },
+     {
+      "point": "宾语从句（feel like + 从句）",
+      "example": "the patients feel like he has more time for them",
+      "explain": "feel like后接句子表示“觉得……”，从句用陈述语序。"
+     },
+     {
+      "point": "介词短语作地点状语",
+      "example": "in Piedmont, in Italy",
+      "explain": "in + 地点表示“在……”，可连续使用表示更具体的位置。"
+     },
+     {
+      "point": "spend + 时间 + doing",
+      "example": "they goes ten minutes talking about the horse",
+      "explain": "spend time doing sth表示“花时间做某事”，此处talking about the horse为动名词短语。"
+     },
+     {
+      "point": "不定式作宾语补足语",
+      "example": "didn't want to let me in",
+      "explain": "let sb in表示“让某人进来”，in为副词；want to do表示“想要做”。"
+     }
+    ],
+    "tips": [
+     "注意完形填空处（如B、ome、missing、goes、spend）是原文空格，分析时按上下文理解，不要自行改词。",
+     "注意一般现在时第三人称单数形式，如visits、lasts、goes。",
+     "注意when和if引导的从句与主句的时态搭配。",
+     "注意who引导的定语从句修饰人，先找先行词再理解从句。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "travels by horse",
+     "cn": "骑马出行",
+     "pos": "phr."
+    },
+    {
+     "en": "in Piedmont, in Italy",
+     "cn": "在意大利皮埃蒙特",
+     "pos": "phr."
+    },
+    {
+     "en": "visits his patients",
+     "cn": "看望他的病人",
+     "pos": "phr."
+    },
+    {
+     "en": "in their homes",
+     "cn": "在他们家里",
+     "pos": "phr."
+    },
+    {
+     "en": "Every week",
+     "cn": "每周",
+     "pos": "phr."
+    },
+    {
+     "en": "80 to 100 kilometres",
+     "cn": "80到100公里",
+     "pos": "phr."
+    },
+    {
+     "en": "on my horse",
+     "cn": "骑我的马",
+     "pos": "phr."
+    },
+    {
+     "en": "first ever patient",
+     "cn": "第一位病人",
+     "pos": "phr."
+    },
+    {
+     "en": "looked at me",
+     "cn": "看着我",
+     "pos": "phr."
+    },
+    {
+     "en": "in a ome way",
+     "cn": "以一种ome的方式",
+     "pos": "phr."
+    },
+    {
+     "en": "didn't want to let me in",
+     "cn": "不想让我进去",
+     "pos": "phr."
+    },
+    {
+     "en": "more time for them",
+     "cn": "给他们更多时间",
+     "pos": "phr."
+    },
+    {
+     "en": "are interested in",
+     "cn": "对……感兴趣",
+     "pos": "phr."
+    },
+    {
+     "en": "talking about the horse",
+     "cn": "谈论那匹马",
+     "pos": "phr."
+    },
+    {
+     "en": "Most of Roberto's patents",
+     "cn": "Roberto的大多数病人",
+     "pos": "phr."
+    },
+    {
+     "en": "produce their own food",
+     "cn": "生产自己的食物",
+     "pos": "phr."
+    },
+    {
+     "en": "Very often",
+     "cn": "经常",
+     "pos": "phr."
+    },
+    {
+     "en": "say no",
+     "cn": "拒绝",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "30e67133d02c6533",
+   "kind": "开放式完形",
+   "analysis": {
+    "overview": "这是一篇KET阅读Part 5（开放式完形）的示例文本，包含一条留言和一条回复，语言简单、口语化，主要考查日常交际用语和基础语法。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "TIP提示：Part 5有时会有两篇文本——一条留言和一条回复。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Amber给Jasmine的留言：想确认她周末是否有空，提议周日在Basildon Park打网球，并询问11点是否合适，之后可以一起去镇上。"
+     },
+     {
+      "label": "第3段",
+      "cn": "Amber回复的开头：同意11点打球然后去购物（文本在此中断）。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "I want (0) check if you're busy.",
+      "type": "宾语从句",
+      "analysis": "主句主语I + 谓语want + 宾语（to check...，此处to被挖空）；check后接if引导的宾语从句，从句主语you，系动词are，表语busy。",
+      "cn": "我想确认一下你忙不忙。"
+     },
+     {
+      "en": "How about a game of tennis at Basildon Park on Sunday?",
+      "type": "省略句/固定句型",
+      "analysis": "How about + 名词短语，表示提建议；a game of tennis为中心名词短语，at Basildon Park为地点状语，on Sunday为时间状语。",
+      "cn": "周日在Basildon Park打一场网球怎么样？"
+     },
+     {
+      "en": "I'm free all day, but I don't know what time is good for you.",
+      "type": "并列句+宾语从句",
+      "analysis": "由but连接两个分句；第一分句主系表（I'm free），all day为时间状语；第二分句主语I，谓语don't know，后接what time引导的宾语从句，从句中what time作主语，is为系动词，good为表语，for you为状语。",
+      "cn": "我一整天都有空，但不知道你什么时间方便。"
+     },
+     {
+      "en": "And then we can go into town afterwards if you like.",
+      "type": "条件状语从句",
+      "analysis": "主句主语we，情态动词can + 动词go，into town为地点状语，afterwards为时间状语；if you like为条件状语从句，主语you，谓语like。",
+      "cn": "然后如果你愿意，我们可以之后去镇上。"
+     },
+     {
+      "en": "Cool, let's have a game at 11 and then go shopping.",
+      "type": "祈使句/并列结构",
+      "analysis": "let's + 动词原形have构成祈使句，表示建议；a game为宾语，at 11为时间状语；and then连接go shopping，与have并列，go shopping为固定搭配。",
+      "cn": "好，我们11点打一场，然后去购物吧。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "want to do sth",
+      "example": "I want (0) check if you're busy.",
+      "explain": "want后接动词不定式to do，表示“想要做某事”；此处to被挖空，是完形考点。"
+     },
+     {
+      "point": "if引导的宾语从句",
+      "example": "check if you're busy",
+      "explain": "if在此表示“是否”，引导宾语从句，从句用陈述语序。"
+     },
+     {
+      "point": "How about + 名词/动名词",
+      "example": "How about a game of tennis...?",
+      "explain": "用于提出建议，后接名词、代词或动名词，不接动词原形。"
+     },
+     {
+      "point": "what引导的宾语从句",
+      "example": "I don't know what time is good for you.",
+      "explain": "what time在从句中作主语，从句用陈述语序，不用疑问语序。"
+     },
+     {
+      "point": "if引导的条件状语从句",
+      "example": "...if you like.",
+      "explain": "if表示“如果”，引导条件状语从句；主句用can + 动词原形，从句用一般现在时。"
+     },
+     {
+      "point": "let's + 动词原形",
+      "example": "let's have a game...",
+      "explain": "let's后接动词原形，表示提出建议，包括说话双方。"
+     },
+     {
+      "point": "go + 动名词（固定搭配）",
+      "example": "go shopping",
+      "explain": "go后接表示活动的-ing形式，如go shopping/go swimming，表示“去做某事”。"
+     },
+     {
+      "point": "一般现在时表将来安排",
+      "example": "Is 11 OK?",
+      "explain": "谈论日程安排时，可用一般现在时表示将来，口语中常见。"
+     }
+    ],
+    "tips": [
+     "Part 5完形重点考查固定搭配和基础语法，如want to、how about、let's等，平时要积累常见句型。",
+     "注意if的两种用法：引导宾语从句表示“是否”，引导条件状语从句表示“如果”，要根据语境判断。",
+     "宾语从句（如what time is good for you）要用陈述语序，不要写成疑问语序。",
+     "阅读留言类文本时，注意说话人的意图（提建议、询问、确认），这有助于判断所填词。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "all day",
+     "cn": "一整天",
+     "pos": "phr."
+    },
+    {
+     "en": "a game of tennis",
+     "cn": "一场网球比赛",
+     "pos": "phr."
+    },
+    {
+     "en": "at Basildon Park",
+     "cn": "在Basildon Park",
+     "pos": "phr."
+    },
+    {
+     "en": "on Sunday",
+     "cn": "在周日",
+     "pos": "phr."
+    },
+    {
+     "en": "go into town",
+     "cn": "去镇上",
+     "pos": "phr."
+    },
+    {
+     "en": "let me know",
+     "cn": "告诉我",
+     "pos": "phr."
+    },
+    {
+     "en": "go shopping",
+     "cn": "去购物",
+     "pos": "phr."
+    },
+    {
+     "en": "have a game",
+     "cn": "打一场（球）",
+     "pos": "phr."
+    },
+    {
+     "en": "at 11",
+     "cn": "在11点",
+     "pos": "phr."
+    },
+    {
+     "en": "if you like",
+     "cn": "如果你愿意",
+     "pos": "phr."
+    },
+    {
+     "en": "how about",
+     "cn": "……怎么样",
+     "pos": "phr."
+    },
+    {
+     "en": "what time",
+     "cn": "什么时间",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

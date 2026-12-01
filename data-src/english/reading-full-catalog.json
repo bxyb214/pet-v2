@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "updated": "2026-11-30",
+  "exams": {
+    "pet": {
+      "root": "data-src/教材/PET/01-PET-真题",
+      "file": "Test{n}_阅读原文.md",
+      "part_kinds": {
+        "1": "短文本理解",
+        "2": "信息匹配",
+        "3": "长文理解",
+        "4": "七选五（句子还原）",
+        "5": "完形填空（三选一）",
+        "6": "开放式完形（每空一词）"
+      },
+      "books": [
+        {
+          "id": "t1",
+          "name": "Trainer 1",
+          "desc": "2020 改版官方真题训练 1（6 套）",
+          "dir": "PET-Trainer1",
+          "test_base": 101,
+          "tests": 6,
+          "sentence": true
+        },
+        {
+          "id": "t2",
+          "name": "Trainer 2",
+          "desc": "官方真题训练 2（6 套）",
+          "dir": "PET-Trainer2",
+          "test_base": 1,
+          "tests": 6,
+          "sentence": true
+        },
+        {
+          "id": "teen1",
+          "name": "PET 真题 1（校园版）",
+          "desc": "校园版真题 1 · 4 套 · 仅全文",
+          "dir": "PET真题1-校园版",
+          "test_base": 201,
+          "tests": 4,
+          "sentence": false
+        },
+        {
+          "id": "teen2",
+          "name": "PET 真题 2（校园版）",
+          "desc": "校园版真题 2 · 4 套 · 仅全文",
+          "dir": "PET真题2-校园版",
+          "test_base": 301,
+          "tests": 4,
+          "sentence": false
+        },
+        {
+          "id": "teen3",
+          "name": "PET 真题 3（校园版）",
+          "desc": "校园版真题 3 · 4 套 · 仅全文",
+          "dir": "PET真题3-校园版",
+          "test_base": 401,
+          "tests": 4,
+          "sentence": false
+        }
+      ]
+    },
+    "ket": {
+      "root": "data-src/教材/KET/01-KET-真题",
+      "file": "Test{n}_阅读文章及题目.md",
+      "part_kinds": {
+        "1": "短文本理解",
+        "2": "匹配",
+        "3": "长篇阅读",
+        "4": "完形填空",
+        "5": "开放式完形"
+      },
+      "books": [
+        {
+          "id": "k-t1",
+          "name": "KET Trainer 1",
+          "desc": "官方真题训练 1 · 6 套",
+          "dir": "KET Trainer1",
+          "test_base": 1,
+          "tests": 6,
+          "sentence": true
+        },
+        {
+          "id": "k-t2",
+          "name": "KET Trainer 2",
+          "desc": "官方真题训练 2 · 6 套",
+          "dir": "KET Trainer2",
+          "test_base": 101,
+          "tests": 6,
+          "sentence": true
+        },
+        {
+          "id": "k-teen1",
+          "name": "2021 KET 青少版真题 1",
+          "desc": "2021 青少版真题 1 · 4 套",
+          "dir": "2021KET青少版真题1",
+          "test_base": 201,
+          "tests": 4,
+          "sentence": true
+        },
+        {
+          "id": "k-teen2",
+          "name": "2022 KET 青少版真题 2",
+          "desc": "2022 青少版真题 2 · 4 套",
+          "dir": "2022KET青少版真题2",
+          "test_base": 301,
+          "tests": 4,
+          "sentence": true
+        },
+        {
+          "id": "k-teen3",
+          "name": "2025 新版 KET 真题 3",
+          "desc": "2025 新版真题 3 · 4 套",
+          "dir": "2025新版KET真题3",
+          "test_base": 401,
+          "tests": 4,
+          "sentence": true
+        }
+      ]
+    }
+  }
+}

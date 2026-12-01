@@ -16,6 +16,9 @@ export interface PlanWord {
   /** 同义替换库：alt 为纯英文同义短语，alt_cn 为其中文释义 */
   alt?: string;
   alt_cn?: string;
+  /** 动变库（不规则动词）：过去式 / 过去分词，可含「 / 」分隔的多种写法 */
+  past?: string;
+  pp?: string;
   /** banks.json 附加字段（phonetic/pos/example/audio 等） */
   [k: string]: unknown;
 }

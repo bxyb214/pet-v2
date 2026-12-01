@@ -1,0 +1,984 @@
+{
+ "schema": 1,
+ "exam": "ket",
+ "test_no": 4,
+ "parts": {
+  "1": {
+   "hash": "79818f1a15087f7a",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文是KET阅读Part 1的短文本理解材料，包含多个通知、告示和留言，考查考生获取关键信息的能力。语言难度为A2，句子较短，但含被动语态、条件从句和不定式结构。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "电脑游戏展促销通知：买两张票第三张半价，优惠仅剩几天。"
+     },
+     {
+      "label": "第2段",
+      "cn": "学校旅行通知：需家长同意并填写表格。"
+     },
+     {
+      "label": "第3段",
+      "cn": "学校体育馆及户外场地使用说明。"
+     },
+     {
+      "label": "第4段",
+      "cn": "Mark给Jim的留言：想请Jim的妈妈放学后开车送他回家。"
+     },
+     {
+      "label": "第5段",
+      "cn": "学校歌唱团招募通知：欢迎全体师生，无需识谱。"
+     },
+     {
+      "label": "第6段",
+      "cn": "缺课通知：请同学转告所教内容。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Buy two tickets and get the third one half price.",
+      "type": "并列祈使句",
+      "analysis": "Buy two tickets 是祈使句；and 连接 get the third one half price，其中 half price 作宾语补足语，表示“以半价”。",
+      "cn": "买两张票，第三张半价。"
+     },
+     {
+      "en": "We can only take you on the school trip if your parents have said it's OK.",
+      "type": "条件状语从句",
+      "analysis": "主句 We can only take you on the school trip；if 引导条件状语从句 your parents have said it's OK，从句用现在完成时，it's OK 为宾语从句。",
+      "cn": "只有你父母同意，我们才能带你参加学校旅行。"
+     },
+     {
+      "en": "Please ask them to fill in the form.",
+      "type": "祈使句+不定式",
+      "analysis": "Please ask 为祈使句；them 是宾语；to fill in the form 作宾语补足语，ask sb to do sth 结构。",
+      "cn": "请让他们填写表格。"
+     },
+     {
+      "en": "The school's sports hall is used by all pupils for gym and indoor sports.",
+      "type": "被动语态",
+      "analysis": "主语 The school's sports hall；is used 为一般现在时被动语态；by all pupils 是动作执行者；for gym and indoor sports 表示用途。",
+      "cn": "学校体育馆供全体学生上体操课和进行室内运动使用。"
+     },
+     {
+      "en": "It doesn't matter if you can't read music.",
+      "type": "主语从句",
+      "analysis": "It 是形式主语；doesn't matter 是谓语；if you can't read music 是真正的主语从句。",
+      "cn": "你不会识谱也没关系。"
+     },
+     {
+      "en": "If you are not well and miss a class, please ask a classmate to tell you what was taught.",
+      "type": "条件状语从句+宾语从句",
+      "analysis": "If 引导条件状语从句，含并列谓语 are not well 和 miss a class；主句为祈使句 please ask a classmate to tell you；what was taught 是宾语从句，用被动语态。",
+      "cn": "如果你身体不舒服缺了一节课，请让同学告诉你老师教了什么。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "祈使句",
+      "example": "Buy two tickets and get the third one half price.",
+      "explain": "祈使句以动词原形开头，表示建议、命令或请求；and 连接两个连续动作。"
+     },
+     {
+      "point": "条件状语从句 if",
+      "example": "We can only take you on the school trip if your parents have said it's OK.",
+      "explain": "if 表示“如果”，引导条件从句；主句和从句的时态要合理搭配。"
+     },
+     {
+      "point": "被动语态",
+      "example": "The school's sports hall is used by all pupils.",
+      "explain": "be + 过去分词表示被动；by 后接动作的执行者。"
+     },
+     {
+      "point": "形式主语 it",
+      "example": "It doesn't matter if you can't read music.",
+      "explain": "it 作形式主语，真正的主语是后面的 if 从句；常用于 It doesn't matter if... 句型。"
+     },
+     {
+      "point": "ask sb to do sth",
+      "example": "Please ask them to fill in the form.",
+      "explain": "ask 后接宾语，再接不定式作宾语补足语，表示“请某人做某事”。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "...tell you what was taught.",
+      "explain": "what was taught 作 tell 的宾语从句；what 在从句中作主语，从句用被动语态。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "...your parents have said it's OK.",
+      "explain": "have/has + 过去分词表示已经完成的动作，强调对现在的影响。"
+     },
+     {
+      "point": "介词短语表用途",
+      "example": "...for gym and indoor sports.",
+      "explain": "for + 名词表示用途或目的，如 for gym（用于体操课）。"
+     }
+    ],
+    "tips": [
+     "Part 1 短文本题要先看问题，再带着问题找关键信息，不必逐词翻译。",
+     "注意通知中的条件（if）、否定（can't, not well）和时间（until the end of the week），这些常是出题点。",
+     "被动语态（is used, was taught）在通知中常见，要能还原动作的执行者。",
+     "留言类文本要注意说话人关系（如 Mark 对 Jim）和请求内容（ask sb to do sth）。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "half price",
+     "cn": "半价",
+     "pos": "phr."
+    },
+    {
+     "en": "last few days",
+     "cn": "最后几天",
+     "pos": "phr."
+    },
+    {
+     "en": "end of the week",
+     "cn": "周末；一周结束",
+     "pos": "phr."
+    },
+    {
+     "en": "school trip",
+     "cn": "学校旅行",
+     "pos": "phr."
+    },
+    {
+     "en": "fill in the form",
+     "cn": "填写表格",
+     "pos": "phr."
+    },
+    {
+     "en": "sports hall",
+     "cn": "体育馆",
+     "pos": "phr."
+    },
+    {
+     "en": "outdoor area",
+     "cn": "户外区域",
+     "pos": "phr."
+    },
+    {
+     "en": "take me home",
+     "cn": "送我回家",
+     "pos": "phr."
+    },
+    {
+     "en": "after school",
+     "cn": "放学后",
+     "pos": "phr."
+    },
+    {
+     "en": "bus ticket",
+     "cn": "公交车票",
+     "pos": "phr."
+    },
+    {
+     "en": "singing group",
+     "cn": "歌唱团",
+     "pos": "phr."
+    },
+    {
+     "en": "read music",
+     "cn": "识谱",
+     "pos": "phr."
+    },
+    {
+     "en": "all staff and pupils",
+     "cn": "全体师生",
+     "pos": "phr."
+    },
+    {
+     "en": "after lessons",
+     "cn": "课后",
+     "pos": "phr."
+    },
+    {
+     "en": "ask a classmate",
+     "cn": "请同学",
+     "pos": "phr."
+    },
+    {
+     "en": "tell you what was taught",
+     "cn": "告诉你所教的内容",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "514d76d50581a953",
+   "kind": "匹配",
+   "analysis": {
+    "overview": "本文介绍三本面向年轻人的烹饪书，分别说明作者背景、写作目的和书籍特点。语言为A2水平，以一般现在时为主，含少量定语从句、宾语从句和被动语态，整体难度适中。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "总起：本周介绍三本面向年轻人的烹饪书。"
+     },
+     {
+      "label": "第2段",
+      "cn": "介绍《My First Cookbook》：作者成功、专为孩子写、有阅读活动、说明烹饪是人人可享的爱好。"
+     },
+     {
+      "label": "第3段",
+      "cn": "介绍《Cooking for Students》：因两个儿子上大学不会做饭而写，食物简单易做又健康。"
+     },
+     {
+      "label": "第4段",
+      "cn": "介绍《Everybody Can Cook》：有“边看边做”照片、菜肴来自世界各地、获年度烹饪书奖。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Lenard Minnow's last cookery book was a huge success across the world.",
+      "type": "简单句（含所有格主语）",
+      "analysis": "主语Lenard Minnow's last cookery book，系动词was，表语a huge success，across the world为地点状语。",
+      "cn": "伦纳德·明诺上一本烹饪书在全世界大获成功。"
+     },
+     {
+      "en": "It has lots of lovely reading activities, so that children can get to know the names of more unusual foods.",
+      "type": "复合句（目的状语从句）",
+      "analysis": "主句It has lots of lovely reading activities；so that引导目的状语从句，从句主语children，情态动词can，谓语get to know，宾语the names of more unusual foods。",
+      "cn": "它有很多有趣的阅读活动，以便孩子们能认识更多不常见食物的名称。"
+     },
+     {
+      "en": "It explains in an easy-to-read way how to cook and makes it clear that cooking can be a hobby that young and old can really enjoy.",
+      "type": "长难句（宾语从句+形式宾语+定语从句）",
+      "analysis": "主语It，并列谓语explains和makes；in an easy-to-read way作方式状语；how to cook作explains的宾语；makes it clear that...中it为形式宾语，that从句为真正宾语；该从句中cooking can be a hobby又带that引导的定语从句修饰hobby。",
+      "cn": "它以易读的方式解释如何烹饪，并清楚说明烹饪可以是一项老少都能真正享受的爱好。"
+     },
+     {
+      "en": "The idea for this book came when Cormac O'Dally's two sons went away to university.",
+      "type": "复合句（时间状语从句）",
+      "analysis": "主句The idea for this book came；when引导时间状语从句，从句主语Cormac O'Dally's two sons，谓语went away，to university作方向状语。",
+      "cn": "这本书的想法源于科马克·奥达利的两个儿子去上大学的时候。"
+     },
+     {
+      "en": "Students who use this book won't win prizes for great new food ideas.",
+      "type": "复合句（定语从句）",
+      "analysis": "主句Students won't win prizes；who use this book为定语从句修饰Students；for great new food ideas作原因/方面状语。",
+      "cn": "使用这本书的学生不会因出色的新食物创意而获奖。"
+     },
+     {
+      "en": "The author received 4,000 when the book was chosen as Cookbook of the Year in a competition this year.",
+      "type": "复合句（时间状语从句+被动语态）",
+      "analysis": "主句The author received 4,000；when引导时间状语从句，从句主语the book，谓语was chosen为被动语态，as Cookbook of the Year作主语补足语。",
+      "cn": "今年这本书在比赛中被评为“年度烹饪书”时，作者获得了4000英镑。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时",
+      "example": "This week, we look at three books about cooking for young people.",
+      "explain": "表示当前的动作或普遍事实，本文介绍书籍内容时多用一般现在时。"
+     },
+     {
+      "point": "so that引导目的状语从句",
+      "example": "so that children can get to know the names of more unusual foods",
+      "explain": "so that表示“以便”，后接从句说明目的，常与can/may等情态动词连用。"
+     },
+     {
+      "point": "how to do结构（疑问词+不定式）",
+      "example": "how to cook",
+      "explain": "疑问词+不定式可在句中作宾语，相当于一个名词短语，意为“如何做某事”。"
+     },
+     {
+      "point": "形式宾语it",
+      "example": "makes it clear that cooking can be a hobby",
+      "explain": "当宾语是不定式或从句时，常用it作形式宾语，真正宾语放在形容词clear之后。"
+     },
+     {
+      "point": "定语从句（who/that）",
+      "example": "Students who use this book / a hobby that young and old can really enjoy",
+      "explain": "who指人、that指物，引导定语从句修饰前面的名词，从句紧跟先行词之后。"
+     },
+     {
+      "point": "被动语态",
+      "example": "when the book was chosen as Cookbook of the Year",
+      "explain": "was chosen为一般过去时的被动语态，结构为be+过去分词，强调书“被选中”。"
+     },
+     {
+      "point": "when引导时间状语从句",
+      "example": "when Cormac O'Dally's two sons went away to university",
+      "explain": "when表示“当……时”，引导时间状语从句，说明主句动作发生的时间。"
+     },
+     {
+      "point": "并列谓语",
+      "example": "It explains ... and makes it clear ...",
+      "explain": "同一主语后用and连接两个动词，构成并列谓语，注意时态保持一致。"
+     }
+    ],
+    "tips": [
+     "注意so that表目的，不要与so（所以）混淆。",
+     "makes it clear that...中it是形式宾语，真正宾语是that从句，别误认为it指代前文。",
+     "被动语态was chosen后接as...表示“被选为……”，as短语补充说明身份。",
+     "阅读匹配题先抓每本书的核心特点（对象、内容、获奖等），再回原文定位关键词。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "cookery books",
+     "cn": "烹饪书",
+     "pos": "phr."
+    },
+    {
+     "en": "for young people",
+     "cn": "面向年轻人的",
+     "pos": "phr."
+    },
+    {
+     "en": "a huge success",
+     "cn": "巨大的成功",
+     "pos": "phr."
+    },
+    {
+     "en": "across the world",
+     "cn": "全世界",
+     "pos": "phr."
+    },
+    {
+     "en": "reading activities",
+     "cn": "阅读活动",
+     "pos": "phr."
+    },
+    {
+     "en": "get to know",
+     "cn": "逐渐认识；了解",
+     "pos": "phr."
+    },
+    {
+     "en": "in an easy-to-read way",
+     "cn": "以易读的方式",
+     "pos": "phr."
+    },
+    {
+     "en": "young and old",
+     "cn": "老少；年轻人和老年人",
+     "pos": "phr."
+    },
+    {
+     "en": "went away to university",
+     "cn": "离家去上大学",
+     "pos": "phr."
+    },
+    {
+     "en": "on the cover",
+     "cn": "在封面上",
+     "pos": "phr."
+    },
+    {
+     "en": "win prizes",
+     "cn": "获奖",
+     "pos": "phr."
+    },
+    {
+     "en": "cheese on toast",
+     "cn": "奶酪烤面包",
+     "pos": "phr."
+    },
+    {
+     "en": "easy to prepare",
+     "cn": "容易准备",
+     "pos": "phr."
+    },
+    {
+     "en": "good for you",
+     "cn": "对你有益",
+     "pos": "phr."
+    },
+    {
+     "en": "look-as-you-cook",
+     "cn": "边看边做",
+     "pos": "phr."
+    },
+    {
+     "en": "all four corners of the world",
+     "cn": "世界各地",
+     "pos": "phr."
+    },
+    {
+     "en": "Cookbook of the Year",
+     "cn": "年度烹饪书",
+     "pos": "phr."
+    },
+    {
+     "en": "in a competition",
+     "cn": "在比赛中",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "b8bbbb3b75e82f4f",
+   "kind": "长篇阅读",
+   "analysis": {
+    "overview": "这是一篇酒店住宿体验的记叙文，语言为A2水平，以一般过去时为主，穿插现在完成时和定语从句，整体难度适中。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "交代去年六月在澳大利亚探望表亲后，回程途中在中东转机并过夜，作者迫不及待想入住酒店。"
+     },
+     {
+      "label": "第2段",
+      "cn": "描写酒店内部：玻璃多、灯全开、放着摇滚乐、前台人少，很快入住。"
+     },
+     {
+      "label": "第3段",
+      "cn": "写花园与预期不同，父亲带作者乘电梯到39层楼顶，发现泳池在楼顶，游泳体验很棒。"
+     },
+     {
+      "label": "第4段",
+      "cn": "总结这是住过最酷的酒店，照片看不出建筑之大，一切都很巨大，希望再来并多住些日子。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "We had to change planes in the Middle East on the way back and had to stay overnight.",
+      "type": "并列谓语简单句",
+      "analysis": "主语We；两个并列谓语had to change和had to stay，由and连接；in the Middle East和on the way back为地点/时间状语。",
+      "cn": "回程途中我们不得不在中东转机，并不得不过夜。"
+     },
+     {
+      "en": "There was also loud rock music playing, which I loved (but my parents didn't)!",
+      "type": "there be + 非谓语 + 非限制性定语从句",
+      "analysis": "There was为主句；loud rock music playing为there be结构中的现在分词作后置定语；which引导非限制性定语从句，指代前面整件事，作loved的宾语。",
+      "cn": "还有响亮的摇滚乐在播放，我很喜欢（但我父母不喜欢）！"
+     },
+     {
+      "en": "There weren't many people waiting at the reception, so we were soon in our rooms.",
+      "type": "there be + 现在分词 + so连接并列句",
+      "analysis": "前半句There weren't many people waiting，waiting作后置定语修饰people；so连接结果分句we were soon in our rooms。",
+      "cn": "前台等候的人不多，所以我们很快就进了房间。"
+     },
+     {
+      "en": "He took me back into the reception area and then up in the lift to the 39th floor and out onto the top of the building.",
+      "type": "并列谓语 + 连续方位状语",
+      "analysis": "主语He；谓语took；宾语me；back into...、up in the lift to...、out onto...为连续的方向/地点状语，表示移动路线。",
+      "cn": "他带我回到前台区域，然后乘电梯上到39层，再走到楼顶外面。"
+     },
+     {
+      "en": "I've stayed in some great hotels around the world, but nothing as cool as that one!",
+      "type": "现在完成时 + 省略结构",
+      "analysis": "I've stayed为现在完成时；but连接省略句nothing (was) as cool as that one，as...as比较结构。",
+      "cn": "我在世界各地住过一些很棒的酒店，但没有一家像那家那么酷！"
+     },
+     {
+      "en": "I saw photographs of it before I went, but they don't really show how large the building is.",
+      "type": "时间状语从句 + 宾语从句",
+      "analysis": "before I went为时间状语从句；but连接转折分句；how large the building is为show的宾语从句，用陈述语序。",
+      "cn": "我去之前看过它的照片，但照片并不能真正显示这栋建筑有多大。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "We had to change planes in the Middle East.",
+      "explain": "叙述过去发生的经历，用一般过去时；had to表示“不得不”。"
+     },
+     {
+      "point": "there be句型",
+      "example": "There was also loud rock music playing.",
+      "explain": "表示“某处有某物”；可加现在分词作后置定语，如music playing。"
+     },
+     {
+      "point": "现在分词作后置定语",
+      "example": "There weren't many people waiting at the reception.",
+      "explain": "waiting修饰people，相当于who were waiting，使句子更简洁。"
+     },
+     {
+      "point": "非限制性定语从句",
+      "example": "which I loved (but my parents didn't)",
+      "explain": "which指代前面整件事，用逗号隔开，补充说明，不限制主句意思。"
+     },
+     {
+      "point": "as...as比较结构",
+      "example": "nothing as cool as that one",
+      "explain": "表示“和……一样……”，否定语境中常表示“没有比……更……”。"
+     },
+     {
+      "point": "宾语从句的语序",
+      "example": "how large the building is",
+      "explain": "宾语从句用陈述语序，即“疑问词+主语+谓语”，不能倒装。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "I've stayed in some great hotels around the world.",
+      "explain": "表示到目前为止的经历，常与around the world等范围状语连用。"
+     },
+     {
+      "point": "不定式作目的/结果",
+      "example": "I hope we can go back again and stay for longer!",
+      "explain": "hope后接宾语从句；go back和stay为并列动词原形，for longer表示持续时间更长。"
+     }
+    ],
+    "tips": [
+     "注意had to表示“不得不”，不要与must混淆。",
+     "there be句型中be动词与后面第一个名词一致，如There was music / There weren't many people。",
+     "定语从句which前有逗号时为非限制性，只作补充信息。",
+     "宾语从句一定要用陈述语序，如how large the building is，不能写成is the building。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "say goodbye to",
+     "cn": "向……告别",
+     "pos": "phr."
+    },
+    {
+     "en": "last June",
+     "cn": "去年六月",
+     "pos": "phr."
+    },
+    {
+     "en": "change planes",
+     "cn": "转机",
+     "pos": "phr."
+    },
+    {
+     "en": "in the Middle East",
+     "cn": "在中东",
+     "pos": "phr."
+    },
+    {
+     "en": "on the way back",
+     "cn": "在回程途中",
+     "pos": "phr."
+    },
+    {
+     "en": "stay overnight",
+     "cn": "过夜",
+     "pos": "phr."
+    },
+    {
+     "en": "couldn't wait to",
+     "cn": "迫不及待要……",
+     "pos": "phr."
+    },
+    {
+     "en": "the first thing",
+     "cn": "第一件事",
+     "pos": "phr."
+    },
+    {
+     "en": "all the lights",
+     "cn": "所有的灯",
+     "pos": "phr."
+    },
+    {
+     "en": "rock music",
+     "cn": "摇滚乐",
+     "pos": "phr."
+    },
+    {
+     "en": "at the reception",
+     "cn": "在前台",
+     "pos": "phr."
+    },
+    {
+     "en": "in our rooms",
+     "cn": "在我们的房间里",
+     "pos": "phr."
+    },
+    {
+     "en": "what I expected",
+     "cn": "我所预料的",
+     "pos": "phr."
+    },
+    {
+     "en": "reception area",
+     "cn": "前台区域",
+     "pos": "phr."
+    },
+    {
+     "en": "in the lift",
+     "cn": "乘电梯",
+     "pos": "phr."
+    },
+    {
+     "en": "the top of the building",
+     "cn": "楼顶",
+     "pos": "phr."
+    },
+    {
+     "en": "around the world",
+     "cn": "世界各地",
+     "pos": "phr."
+    },
+    {
+     "en": "go back again",
+     "cn": "再回去",
+     "pos": "phr."
+    },
+    {
+     "en": "stay for longer",
+     "cn": "住更长时间",
+     "pos": "phr."
+    },
+    {
+     "en": "by the way",
+     "cn": "顺便说一下",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "62b45ee74ce60a95",
+   "kind": "完形填空",
+   "analysis": {
+    "overview": "本文介绍爱丁堡童年博物馆的展品、起源和开放信息，属于KET完形填空说明文，整体为一般现在时，难度A2。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍爱丁堡童年博物馆展品丰富多样。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说明博物馆由Patrick Murray创办及其收藏玩具的初衷。"
+     },
+     {
+      "label": "第3段",
+      "cn": "指出博物馆不只是玩具馆，还展示成长相关事物，并说明位置与开放时间。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "The Museum of Childhood in Edinburgh is full of variety.",
+      "type": "简单句",
+      "analysis": "主语The Museum of Childhood in Edinburgh，系动词is，表语full of variety；介词短语in Edinburgh作后置定语。",
+      "cn": "爱丁堡的童年博物馆丰富多彩。"
+     },
+     {
+      "en": "Visitors can matches dolls houses, toy cars and much more.",
+      "type": "简单句（含情态动词）",
+      "analysis": "主语Visitors，情态动词can后接动词（原文matches为题目干扰形式），宾语为并列名词短语dolls houses, toy cars and much more。",
+      "cn": "参观者可以看到娃娃屋、玩具车以及更多东西。"
+     },
+     {
+      "en": "The museum was started by a man called Patrick Murray, who just many toys during his life and wanted to show them to the public.",
+      "type": "长难句（被动语态+定语从句）",
+      "analysis": "主句The museum was started by a man called Patrick Murray为被动语态，called Patrick Murray为过去分词短语作后置定语；who引导非限制性定语从句修饰a man，从句谓语为just（原文缺动词）many toys and wanted to show...，them指代toys。",
+      "cn": "博物馆由一位叫Patrick Murray的人创办，他一生收集了许多玩具，并想向公众展示它们。"
+     },
+     {
+      "en": "It explores all parts of growing snack and its exhibitions include lots of different things, from storybooks to baby B",
+      "type": "并列句（含介词短语）",
+      "analysis": "It为主语，explores为谓语，all parts of growing snack为宾语；and连接第二个分句its exhibitions include lots of different things；from...to...作举例补充。",
+      "cn": "它探索成长的各个方面，展览包括许多不同物品，从故事书到婴儿用品。"
+     },
+     {
+      "en": "The museum is easy to find in the centre of Edinburgh and is open all year.",
+      "type": "并列句（形容词+不定式结构）",
+      "analysis": "主语The museum，系动词is，表语easy，不定式to find作状语；and连接第二个谓语is open all year；in the centre of Edinburgh为地点状语。",
+      "cn": "博物馆位于爱丁堡市中心，很容易找到，且全年开放。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时",
+      "example": "The Museum of Childhood in Edinburgh is full of variety.",
+      "explain": "介绍事实、常态信息时用一般现在时，主语第三人称单数时动词加-s。"
+     },
+     {
+      "point": "被动语态",
+      "example": "The museum was started by a man called Patrick Murray",
+      "explain": "was started是过去被动语态，强调博物馆“被创办”，by引出动作执行者。"
+     },
+     {
+      "point": "非限制性定语从句",
+      "example": "who just many toys during his life and wanted to show them to the public",
+      "explain": "who引导定语从句修饰人，从句补充说明此人的行为；逗号后从句不影响主句完整。"
+     },
+     {
+      "point": "过去分词作后置定语",
+      "example": "a man called Patrick Murray",
+      "explain": "called Patrick Murray相当于who was called...，放在名词后修饰a man。"
+     },
+     {
+      "point": "情态动词can",
+      "example": "Visitors can matches dolls houses",
+      "explain": "can后接动词原形，表示“能够、可以”；此处原文matches为题目干扰，正确应为动词原形。"
+     },
+     {
+      "point": "并列结构",
+      "example": "dolls houses, toy cars and much more",
+      "explain": "用逗号和and连接并列名词，阅读时注意并列项数量与类别。"
+     },
+     {
+      "point": "形容词+不定式",
+      "example": "The museum is easy to find",
+      "explain": "easy to find表示“容易找到”，不定式说明在哪方面easy。"
+     },
+     {
+      "point": "介词短语作地点状语",
+      "example": "in the centre of Edinburgh",
+      "explain": "in the centre of...表示“在……中心”，常放在句末说明位置。"
+     }
+    ],
+    "tips": [
+     "完形填空先通读全文抓主旨，再根据语法和搭配选词。",
+     "注意情态动词后要用动词原形，如can后不能接matches。",
+     "看到who、called等标志词，先判断是定语从句还是后置定语。",
+     "并列句注意and前后结构一致，避免漏看第二个谓语。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "full of variety",
+     "cn": "丰富多彩",
+     "pos": "phr."
+    },
+    {
+     "en": "dolls houses",
+     "cn": "娃娃屋",
+     "pos": "n."
+    },
+    {
+     "en": "toy cars",
+     "cn": "玩具车",
+     "pos": "n."
+    },
+    {
+     "en": "much more",
+     "cn": "更多（东西）",
+     "pos": "phr."
+    },
+    {
+     "en": "toy soldiers",
+     "cn": "玩具士兵",
+     "pos": "n."
+    },
+    {
+     "en": "board",
+     "cn": "棋盘（玩具）",
+     "pos": "n."
+    },
+    {
+     "en": "was started by",
+     "cn": "由……创办",
+     "pos": "phr."
+    },
+    {
+     "en": "during his life",
+     "cn": "在他一生中",
+     "pos": "phr."
+    },
+    {
+     "en": "show them to the public",
+     "cn": "把它们展示给公众",
+     "pos": "phr."
+    },
+    {
+     "en": "more than",
+     "cn": "不只是；超过",
+     "pos": "phr."
+    },
+    {
+     "en": "all parts of",
+     "cn": "……的所有方面",
+     "pos": "phr."
+    },
+    {
+     "en": "growing snack",
+     "cn": "成长（原文如此）",
+     "pos": "phr."
+    },
+    {
+     "en": "lots of",
+     "cn": "许多",
+     "pos": "phr."
+    },
+    {
+     "en": "different things",
+     "cn": "不同的东西",
+     "pos": "phr."
+    },
+    {
+     "en": "from storybooks to",
+     "cn": "从故事书到……",
+     "pos": "phr."
+    },
+    {
+     "en": "in the centre of",
+     "cn": "在……中心",
+     "pos": "phr."
+    },
+    {
+     "en": "all year",
+     "cn": "全年",
+     "pos": "phr."
+    },
+    {
+     "en": "easy to find",
+     "cn": "容易找到",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "7c2b495ca0713b43",
+   "kind": "开放式完形",
+   "analysis": {
+    "overview": "这是一封Gemma写给Anne的电子邮件，询问钢琴老师的教学情况和收费，属于KET开放式完形中的日常书信类文本，语言简单、口语化，难度为A2。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Gemma问候Anne并说明自己也想学钢琴，询问老师的情况。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Gemma具体询问老师是否擅长讲解，并请Anne尽快回复。"
+     },
+     {
+      "label": "第3段",
+      "cn": "邮件结尾署名。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "I know you have piano lessons.",
+      "type": "简单句（宾语从句）",
+      "analysis": "主句I know + 省略that的宾语从句you have piano lessons；have lessons是固定搭配，表示“上课”。",
+      "cn": "我知道你在上钢琴课。"
+     },
+     {
+      "en": "I want (0) start too, and I remember you said your teacher doesn't charge too much.",
+      "type": "并列句+宾语从句",
+      "analysis": "and连接两个并列分句；第一分句I want to start too（want后接不定式）；第二分句I remember + 宾语从句you said + 宾语从句your teacher doesn't charge too much，从句中嵌套从句。",
+      "cn": "我也想开始学，而且我记得你说过你的老师收费不太高。"
+     },
+     {
+      "en": "What's he like?",
+      "type": "特殊疑问句",
+      "analysis": "What's = What is；What is sb like? 用于询问人的性格或整体情况，注意与What does he like?（他喜欢什么）区分。",
+      "cn": "他这个人怎么样？"
+     },
+     {
+      "en": "Is he good at explaining things?",
+      "type": "一般疑问句",
+      "analysis": "be good at + 动名词（explaining）表示“擅长做某事”；things作explaining的宾语。",
+      "cn": "他擅长讲解吗？"
+     },
+     {
+      "en": "Can you let me know soon?",
+      "type": "一般疑问句（请求）",
+      "analysis": "Can you + 动词原形构成请求；let me know是固定表达“让我知道/告诉我”，let后接宾语+动词原形。",
+      "cn": "你能尽快告诉我吗？"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "want to do sth",
+      "example": "I want (0) start too",
+      "explain": "want后接动词不定式，即want to + 动词原形，不能直接接动词原形；此处空格应填to。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "I know you have piano lessons.",
+      "explain": "know、remember、think等动词后可接that引导的宾语从句，口语中that常省略，从句用陈述语序。"
+     },
+     {
+      "point": "be good at + 动名词",
+      "example": "Is he good at explaining things?",
+      "explain": "表示“擅长做某事”，at是介词，后面动词要用-ing形式。"
+     },
+     {
+      "point": "let sb do sth",
+      "example": "Can you let me know soon?",
+      "explain": "let后接宾语和动词原形，不加to；let me know意为“告诉我”。"
+     },
+     {
+      "point": "一般现在时第三人称单数否定",
+      "example": "your teacher doesn't charge too much",
+      "explain": "主语your teacher是第三人称单数，否定用doesn't + 动词原形charge。"
+     },
+     {
+      "point": "What is sb like?",
+      "example": "What's he like?",
+      "explain": "用于询问某人的性格或整体情况；注意与What does he like?（他喜欢什么）区别。"
+     },
+     {
+      "point": "too much 与 much too",
+      "example": "doesn't charge too much",
+      "explain": "too much表示“太多”，可修饰不可数名词或单独使用；much too表示“太”，后接形容词。"
+     }
+    ],
+    "tips": [
+     "注意want后要加to，这是开放式完形的高频考点。",
+     "What's he like? 问的是“人怎么样”，不要理解成“他喜欢什么”。",
+     "be good at后动词要加-ing，at是介词。",
+     "let me know是固定搭配，let后不加to。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "piano lessons",
+     "cn": "钢琴课",
+     "pos": "phr."
+    },
+    {
+     "en": "remember you said",
+     "cn": "记得你说过",
+     "pos": "phr."
+    },
+    {
+     "en": "charge too much",
+     "cn": "收费太高",
+     "pos": "phr."
+    },
+    {
+     "en": "What's he like?",
+     "cn": "他这个人怎么样？",
+     "pos": "phr."
+    },
+    {
+     "en": "explaining things",
+     "cn": "讲解事情",
+     "pos": "phr."
+    },
+    {
+     "en": "let me know",
+     "cn": "告诉我；让我知道",
+     "pos": "phr."
+    },
+    {
+     "en": "have piano lessons",
+     "cn": "上钢琴课",
+     "pos": "phr."
+    },
+    {
+     "en": "too much",
+     "cn": "太多",
+     "pos": "phr."
+    },
+    {
+     "en": "From: Gemma",
+     "cn": "发件人：Gemma",
+     "pos": "phr."
+    },
+    {
+     "en": "To: Anne",
+     "cn": "收件人：Anne",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

@@ -76,10 +76,10 @@
                 <span class="lbl">测试题型</span>
                 <div class="checks">
                   <n-checkbox
-                    v-for="d in ALL_DIMS"
+                    v-for="d in bankDimOptions(k)"
                     :key="d"
                     :checked="(formBankDims[k] ?? []).includes(d)"
-                    :disabled="!formBanks.includes(k) || !bankSupportsDim(k, d)"
+                    :disabled="!formBanks.includes(k)"
                     :label="DIM_LABEL[d]"
                     @update:checked="(v) => toggleBankDim(k, d, v)"
                   />
@@ -135,7 +135,7 @@ import { availableBankKeys, loadBanks, EMPTY_BANKS, type BankMeta } from "../cor
 import { useAuthStore } from "../stores/auth";
 import { isPlanComplete, splitPlan, validatePlan, type PlanDay, type WordBanks } from "../core/plan";
 import {
-  ALL_DIMS, DIM_LABEL, bankDimLabel, isSynonymBank, normalizeDims, planDimsForBank,
+  DIM_LABEL, bankDimLabel, isSynonymBank, normalizeDims, planDimsForBank,
   testDimsForBank, type QuizDim,
 } from "../core/quiz";
 
@@ -185,9 +185,11 @@ function dayBreakdown(d: PlanDay): string {
     .filter((n) => n > 0)
     .join("+");
 }
-/** 该词库支持的题型 */
-function bankSupportsDim(k: string, d: QuizDim): boolean {
-  return testDimsForBank(k, bankMeta.value[k]?.dims).includes(d);
+/** 该词库支持的题型（按界面固定顺序展示） */
+const DIM_DISPLAY_ORDER: QuizDim[] = ["w2m", "m2w", "spell", "choice", "write"];
+function bankDimOptions(k: string): QuizDim[] {
+  const allowed = testDimsForBank(k, bankMeta.value[k]?.dims);
+  return DIM_DISPLAY_ORDER.filter((d) => allowed.includes(d));
 }
 /** 纳入 / 移出本次计划 */
 function toggleFormBank(k: string, on: boolean): void {
@@ -204,14 +206,14 @@ function toggleFormBank(k: string, on: boolean): void {
   }
   resetPreview();
 }
-/** 单个词库的题型开关；按 ALL_DIMS 顺序保存 */
+/** 单个词库的题型开关；按展示顺序保存 */
 function toggleBankDim(k: string, d: QuizDim, on: boolean): void {
   const keep = new Set(formBankDims.value[k] ?? []);
   if (on) keep.add(d);
   else keep.delete(d);
   formBankDims.value = {
     ...formBankDims.value,
-    [k]: ALL_DIMS.filter((x) => keep.has(x)),
+    [k]: bankDimOptions(k).filter((x) => keep.has(x)),
   };
   resetPreview();
 }

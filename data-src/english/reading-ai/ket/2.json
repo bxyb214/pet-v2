@@ -1,0 +1,1004 @@
+{
+ "schema": 1,
+ "exam": "ket",
+ "test_no": 2,
+ "parts": {
+  "1": {
+   "hash": "ea89dd9fd66ac0cc",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文由五则生活类短通知/告示组成，涉及泳池规则、向祖母求助、设备内存提醒、旅行集合时间和影院优惠，整体为 KET A2 难度，句子短、信息直接。",
+    "structure": [
+     {
+      "label": "第1则",
+      "cn": "泳池告示：10月10日起，先淋浴再入池。"
+     },
+     {
+      "label": "第2则",
+      "cn": "Amanda 给祖母的邮件：想要一张祖母穿校服的旧照片用于学校项目。"
+     },
+     {
+      "label": "第3则",
+      "cn": "设备提示：内存已满，请删除文件或点击购买更多内存。"
+     },
+     {
+      "label": "第4则",
+      "cn": "明日旅行通知：8:50 发车，8:40 前到校，8:30 左右开校门。"
+     },
+     {
+      "label": "第5则",
+      "cn": "电梯使用提示：需要可用电梯，但能走楼梯就走楼梯，有益健康。"
+     },
+     {
+      "label": "第6则",
+      "cn": "影院优惠：买四场电影票，下一场免费，每天至下午5:30。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "please do not enter the pool before you have used the shower.",
+      "type": "时间状语从句 + 否定祈使句",
+      "analysis": "祈使句 please do not enter the pool 为主句；before 引导时间状语从句 you have used the shower，用现在完成时强调“先淋浴”这一动作完成后再入池。",
+      "cn": "请先淋浴再进入泳池。"
+     },
+     {
+      "en": "Do you have any old photos showing you in your uniform when you were at school?",
+      "type": "一般疑问句 + 现在分词短语 + 时间状语从句",
+      "analysis": "Do you have 为主干；any old photos 为宾语；showing you in your uniform 为现在分词短语作后置定语修饰 photos；when you were at school 为时间状语从句。",
+      "cn": "你有没有你上学时穿校服的旧照片？"
+     },
+     {
+      "en": "If you do, can you send me one for school?",
+      "type": "条件状语从句 + 一般疑问句",
+      "analysis": "If you do 为条件状语从句，do 替代前句的 have old photos；主句 can you send me one for school 为情态动词引导的疑问句，send 后接双宾语 me 和 one。",
+      "cn": "如果有的话，你能寄一张给我用于学校吗？"
+     },
+     {
+      "en": "Please delete files or click here to buy more memory.",
+      "type": "祈使句 + 并列谓语 + 动词不定式",
+      "analysis": "Please delete files or click here 为并列祈使句；to buy more memory 为动词不定式作目的状语。",
+      "cn": "请删除文件，或点击这里购买更多内存。"
+     },
+     {
+      "en": "Time coach leaves school at 8:50.",
+      "type": "一般现在时表将来",
+      "analysis": "主语 the coach（原文写作 Time coach，Time 为标题词）＋谓语 leaves＋宾语 school＋时间状语 at 8:50；用一般现在时表示按计划将要发生的动作。",
+      "cn": "大巴8:50从学校出发。"
+     },
+     {
+      "en": "There's a lift if you need it, BUT Use the stairs if you can.",
+      "type": "There be 句型 + 条件状语从句 + 祈使句",
+      "analysis": "There's a lift 为 there be 句型；if you need it 为条件状语从句；BUT 后 Use the stairs 为祈使句，if you can 为条件状语从句，can 后省略 use the stairs。",
+      "cn": "如果你需要，有电梯，但能走楼梯就走楼梯。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "否定祈使句",
+      "example": "please do not enter the pool",
+      "explain": "表示“请不要做某事”，结构为 do not / don't + 动词原形，语气礼貌时可加 please。"
+     },
+     {
+      "point": "before 引导的时间状语从句",
+      "example": "before you have used the shower",
+      "explain": "before 表示“在……之前”，从句常用现在完成时强调动作先完成，主句动作随后发生。"
+     },
+     {
+      "point": "现在分词作后置定语",
+      "example": "photos showing you in your uniform",
+      "explain": "showing... 修饰前面的 photos，说明照片的内容，相当于 photos which show..."
+     },
+     {
+      "point": "if 引导的条件状语从句",
+      "example": "If you do, can you send me one for school?",
+      "explain": "if 表示“如果”，从句用一般现在时，主句可用情态动词；do 可替代前面的动词短语避免重复。"
+     },
+     {
+      "point": "动词不定式作目的状语",
+      "example": "to buy more memory",
+      "explain": "to + 动词原形可表示目的，意为“为了……”。"
+     },
+     {
+      "point": "一般现在时表将来",
+      "example": "coach leaves school at 8:50",
+      "explain": "按时刻表、计划安排的动作可用一般现在时表示将来，常见于交通、课程等通知。"
+     },
+     {
+      "point": "There be 句型",
+      "example": "There's a lift",
+      "explain": "表示“某处有某物”，be 动词与后面最近的名词单复数一致。"
+     },
+     {
+      "point": "祈使句 + but 并列",
+      "example": "Use the stairs if you can.",
+      "explain": "祈使句以动词原形开头，表示建议或命令；but 连接前后对比信息。"
+     }
+    ],
+    "tips": [
+     "通知类文本先看标题和首句，快速抓住“谁、做什么、什么时候”。",
+     "注意 before、if、when 等连接词，它们常决定动作先后或条件。",
+     "时间信息（8:50、8:40、8:30、5:30 pm）是 KET 阅读常考点，要区分“出发”和“到达/开门”。",
+     "do 可替代前面提到的动词短语，如 If you do 中的 do = have old photos，避免重复。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "do not enter",
+     "cn": "不要进入",
+     "pos": "phr."
+    },
+    {
+     "en": "used the shower",
+     "cn": "用过淋浴",
+     "pos": "phr."
+    },
+    {
+     "en": "old photos",
+     "cn": "旧照片",
+     "pos": "phr."
+    },
+    {
+     "en": "in your uniform",
+     "cn": "穿着校服",
+     "pos": "phr."
+    },
+    {
+     "en": "at school",
+     "cn": "在学校；上学时",
+     "pos": "phr."
+    },
+    {
+     "en": "send me one",
+     "cn": "寄给我一张",
+     "pos": "phr."
+    },
+    {
+     "en": "for school",
+     "cn": "用于学校",
+     "pos": "phr."
+    },
+    {
+     "en": "Memory full",
+     "cn": "内存已满",
+     "pos": "phr."
+    },
+    {
+     "en": "delete files",
+     "cn": "删除文件",
+     "pos": "phr."
+    },
+    {
+     "en": "click here",
+     "cn": "点击这里",
+     "pos": "phr."
+    },
+    {
+     "en": "buy more memory",
+     "cn": "购买更多内存",
+     "pos": "phr."
+    },
+    {
+     "en": "coach leaves school",
+     "cn": "大巴从学校出发",
+     "pos": "phr."
+    },
+    {
+     "en": "no later than",
+     "cn": "不晚于",
+     "pos": "phr."
+    },
+    {
+     "en": "school gates",
+     "cn": "校门",
+     "pos": "phr."
+    },
+    {
+     "en": "open at about",
+     "cn": "大约在……开门",
+     "pos": "phr."
+    },
+    {
+     "en": "PLEASE NOTE",
+     "cn": "请注意",
+     "pos": "phr."
+    },
+    {
+     "en": "use the stairs",
+     "cn": "走楼梯",
+     "pos": "phr."
+    },
+    {
+     "en": "stay fit",
+     "cn": "保持健康",
+     "pos": "phr."
+    },
+    {
+     "en": "Special Offer",
+     "cn": "特别优惠",
+     "pos": "phr."
+    },
+    {
+     "en": "pay for",
+     "cn": "为……付款",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "fe739b63bb8a94c7",
+   "kind": "匹配",
+   "analysis": {
+    "overview": "本文是三位学生（Damian、Louis、Jackson）介绍自己做作业的习惯与环境，属KET阅读匹配题文本，语言以一般现在时为主，含少量时间状语从句和条件句，难度为A2。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Damian介绍自己做作业时听爵士乐、做数学题以及让家人不要打扰的习惯。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Louis讲述自己从早上做作业失败到晚上固定流程做作业的转变，并说明音乐和手机会干扰自己。"
+     },
+     {
+      "label": "第3段",
+      "cn": "Jackson介绍自己睡前和起床后做作业的习惯，并建议朋友保持房间明亮。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "I don't mind doing homework, especially when I play some jazz (and not pop) on my phone.",
+      "type": "时间状语从句",
+      "analysis": "主句 I don't mind doing homework（mind后接动名词）；especially when引导时间状语从句，从句主语I，谓语play，宾语some jazz。",
+      "cn": "我不介意做作业，尤其是当我在手机上放一些爵士乐（而不是流行乐）的时候。"
+     },
+     {
+      "en": "When I do, I'm able to think more carefully about what I'm doing.",
+      "type": "时间状语从句+宾语从句",
+      "analysis": "When I do为时间状语从句（do替代前句动作）；主句I'm able to think...；about后接what引导的宾语从句what I'm doing。",
+      "cn": "当我这样做时，我能够更仔细地思考我正在做的事情。"
+     },
+     {
+      "en": "But these days, I don't have the same problem.",
+      "type": "简单句",
+      "analysis": "主语I，谓语don't have，宾语the same problem；these days为时间状语。",
+      "cn": "但如今，我没有同样的问题了。"
+     },
+     {
+      "en": "I do love music, but if I put my MP3 player on, I start to think about the song and not the homework!",
+      "type": "并列句+条件状语从句",
+      "analysis": "but连接两个分句；第二分句中if引导条件状语从句，主句I start to think about...；do love中do表强调。",
+      "cn": "我确实喜欢音乐，但如果我打开MP3播放器，我就会开始想那首歌而不是作业！"
+     },
+     {
+      "en": "I turn my mobile off or put it away before I start.",
+      "type": "时间状语从句",
+      "analysis": "主句有两个并列谓语turn...off和put...away；before I start为时间状语从句。",
+      "cn": "我开始前会把手机关掉或收起来。"
+     },
+     {
+      "en": "I usually do most of my homework before I go to bed.",
+      "type": "时间状语从句",
+      "analysis": "主句I usually do most of my homework；before引导时间状语从句I go to bed。",
+      "cn": "我通常在睡觉前做完大部分作业。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时表习惯",
+      "example": "I usually do most of my homework before I go to bed.",
+      "explain": "用一般现在时描述经常性、习惯性的动作，常与usually、always等频率副词连用。"
+     },
+     {
+      "point": "when引导的时间状语从句",
+      "example": "When I do, I'm able to think more carefully about what I'm doing.",
+      "explain": "when表示“当……时”，从句用一般现在时，主句可表结果或状态。"
+     },
+     {
+      "point": "if引导的条件状语从句",
+      "example": "if I put my MP3 player on, I start to think about the song",
+      "explain": "if表示“如果”，条件从句用一般现在时，主句常用一般现在时（真实条件）。"
+     },
+     {
+      "point": "动名词作宾语",
+      "example": "I don't mind doing homework",
+      "explain": "mind、enjoy等动词后接动名词（-ing形式）作宾语，不接不定式。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "think more carefully about what I'm doing",
+      "explain": "what引导的从句作介词about的宾语，从句用陈述语序。"
+     },
+     {
+      "point": "be able to",
+      "example": "I'm able to think more carefully",
+      "explain": "be able to表示“能够”，相当于can，但可用于更多时态。"
+     },
+     {
+      "point": "before引导的时间状语从句",
+      "example": "before I start",
+      "explain": "before表示“在……之前”，引导时间状语从句，从句用一般现在时表将来。"
+     },
+     {
+      "point": "祈使句",
+      "example": "make sure your room is nice and bright",
+      "explain": "祈使句以动词原形开头，表示建议或命令；make sure后接宾语从句。"
+     }
+    ],
+    "tips": [
+     "注意区分when和if：when表“当……时”，if表“如果”，条件句主将从现。",
+     "mind后接动名词，不要误用to do。",
+     "阅读匹配题要抓人物习惯关键词，如music、mobile、morning、evening等。",
+     "注意do love中do表强调，不是助动词疑问。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "don't mind doing",
+     "cn": "不介意做",
+     "pos": "phr."
+    },
+    {
+     "en": "think more carefully about",
+     "cn": "更仔细地思考",
+     "pos": "phr."
+    },
+    {
+     "en": "spend all evening talking to me",
+     "cn": "花一整晚和我说话",
+     "pos": "phr."
+    },
+    {
+     "en": "a great success",
+     "cn": "巨大的成功",
+     "pos": "phr."
+    },
+    {
+     "en": "these days",
+     "cn": "如今",
+     "pos": "phr."
+    },
+    {
+     "en": "switch on the light",
+     "cn": "开灯",
+     "pos": "phr."
+    },
+    {
+     "en": "sit down at my desk",
+     "cn": "坐在我的书桌前",
+     "pos": "phr."
+    },
+    {
+     "en": "think about the song",
+     "cn": "想那首歌",
+     "pos": "phr."
+    },
+    {
+     "en": "turn my mobile off",
+     "cn": "把手机关掉",
+     "pos": "phr."
+    },
+    {
+     "en": "put it away",
+     "cn": "把它收起来",
+     "pos": "phr."
+    },
+    {
+     "en": "before I start",
+     "cn": "在我开始之前",
+     "pos": "phr."
+    },
+    {
+     "en": "go to bed",
+     "cn": "上床睡觉",
+     "pos": "phr."
+    },
+    {
+     "en": "as soon as I wake up",
+     "cn": "我一醒来就",
+     "pos": "phr."
+    },
+    {
+     "en": "look at my German vocabulary",
+     "cn": "看我的德语词汇",
+     "pos": "phr."
+    },
+    {
+     "en": "make sure",
+     "cn": "确保",
+     "pos": "phr."
+    },
+    {
+     "en": "nice and bright",
+     "cn": "明亮舒适",
+     "pos": "phr."
+    },
+    {
+     "en": "fall asleep",
+     "cn": "睡着",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "ebb5dd960042c4db",
+   "kind": "长篇阅读",
+   "analysis": {
+    "overview": "这是一篇学校摄影社团/课程的招募通知，由3D班老师Mrs Howells介绍课程内容与理念。语言为A2日常说明文，句子以简单句和常见从句为主，含少量较长句，整体难度适中。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍课程主题与授课人，说明摄影是有趣的爱好，并鼓励学生提升拍照水平。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说明课堂会教学生找到自己的风格，并强调要早起在最佳光线下拍照，第一周讲光线。"
+     },
+     {
+      "label": "第3段",
+      "cn": "老师分享自己通过看自己的照片、反思问题来学习摄影，并布置第二周任务。"
+     },
+     {
+      "label": "第4段",
+      "cn": "老师表达人人都能拍出好照片的观点，并给出上课时间与地点。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Have you ever wanted to take better pictures of your family, of your photography such a fantastic hobby.",
+      "type": "现在完成时疑问句（含并列成分）",
+      "analysis": "Have you ever wanted 为现在完成时疑问句；to take better pictures 为不定式作宾语；of your family 为介词短语修饰 pictures；后半句 photography such a fantastic hobby 为省略系动词的口语化表达（应为 photography is such a fantastic hobby）。",
+      "cn": "你有没有想过给家人拍更好的照片？摄影真是如此美妙的爱好。"
+     },
+     {
+      "en": "It doesn't matter if you have a nice camera or not.",
+      "type": "主语从句（it作形式主语）",
+      "analysis": "It 为形式主语；doesn't matter 为谓语；if you have a nice camera or not 为主语从句，真正主语；or not 与 if 呼应。",
+      "cn": "你有没有一台好相机并不重要。"
+     },
+     {
+      "en": "In my photography classes, I'll show you how to find your own style, not just take the same photos as all your friends.",
+      "type": "宾语从句（疑问词+不定式）",
+      "analysis": "In my photography classes 为介词短语作状语；I'll show you 为主谓双宾；how to find your own style 为疑问词+不定式作宾语；not just take... 为并列不定式，与 find 并列；the same...as 为固定搭配。",
+      "cn": "在我的摄影课上，我会教你如何找到自己的风格，而不只是拍和你所有朋友一样的照片。"
+     },
+     {
+      "en": "But you'll need to be out of bed early and take pictures in the best light, before it gets too bright.",
+      "type": "时间状语从句（before）",
+      "analysis": "you 为主语；will need 为谓语；to be out of bed early and take pictures 为并列不定式作宾语；in the best light 为介词短语作方式状语；before it gets too bright 为时间状语从句。",
+      "cn": "但你需要早起，在光线最好的时候拍照，趁天还没太亮。"
+     },
+     {
+      "en": "I started to understand more about photography by looking at my own photos.",
+      "type": "介词短语作方式状语（by doing）",
+      "analysis": "I 为主语；started 为谓语；to understand more about photography 为不定式作宾语；by looking at my own photos 为介词短语作方式状语，by+动名词表示方式。",
+      "cn": "我开始通过看自己的照片来更多地理解摄影。"
+     },
+     {
+      "en": "I don't think there's anyone who can't take amazing photos.",
+      "type": "宾语从句+定语从句（否定前移）",
+      "analysis": "I don't think 为否定前移结构；there's anyone 为宾语从句；who can't take amazing photos 为定语从句修饰 anyone，含双重否定意味。",
+      "cn": "我认为没有人拍不出令人惊叹的照片。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "现在完成时",
+      "example": "Have you ever wanted to take better pictures",
+      "explain": "have/has+过去分词，表示过去到现在的经历，常与ever连用，问“你有没有曾经……”。"
+     },
+     {
+      "point": "形式主语it",
+      "example": "It doesn't matter if you have a nice camera or not.",
+      "explain": "it放在句首作形式主语，真正的主语是后面的if从句，避免头重脚轻。"
+     },
+     {
+      "point": "疑问词+不定式",
+      "example": "how to find your own style",
+      "explain": "how/what/where等+to do可作宾语，相当于一个名词性从句，A2阅读中常见。"
+     },
+     {
+      "point": "before引导时间状语从句",
+      "example": "before it gets too bright",
+      "explain": "before表示“在……之前”，后面接完整句子，注意从句用一般现在时表将来。"
+     },
+     {
+      "point": "by+动名词表方式",
+      "example": "by looking at my own photos",
+      "explain": "by doing sth表示“通过做某事”，用来回答how，动名词作介词宾语。"
+     },
+     {
+      "point": "the same...as结构",
+      "example": "the same photos as all your friends",
+      "explain": "the same+名词+as表示“和……一样的”，as后接比较对象。"
+     },
+     {
+      "point": "否定前移",
+      "example": "I don't think there's anyone who can't take amazing photos.",
+      "explain": "英语中常把否定放在think前，I don't think=我认为不……，翻译时否定后移。"
+     },
+     {
+      "point": "定语从句who",
+      "example": "anyone who can't take amazing photos",
+      "explain": "who引导定语从句修饰人，先行词anyone，从句说明“拍不出好照片的人”。"
+     }
+    ],
+    "tips": [
+     "注意文中口语化省略句，如 photography such a fantastic hobby，理解时补出is。",
+     "I don't think...是否定前移，不要直译为“我不认为”，要按中文习惯译为“我认为不……”。",
+     "the same...as 和 by doing 是KET阅读常见搭配，注意识别。",
+     "时间地点信息（Room 4 D, Wednesdays, 1:30 to 2:00）常是细节题考点，阅读时圈出。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "take better pictures",
+     "cn": "拍更好的照片",
+     "pos": "phr."
+    },
+    {
+     "en": "such a fantastic hobby",
+     "cn": "如此美妙的爱好",
+     "pos": "phr."
+    },
+    {
+     "en": "It doesn't matter",
+     "cn": "没关系；不重要",
+     "pos": "phr."
+    },
+    {
+     "en": "find your own style",
+     "cn": "找到自己的风格",
+     "pos": "phr."
+    },
+    {
+     "en": "the same photos as",
+     "cn": "和……一样的照片",
+     "pos": "phr."
+    },
+    {
+     "en": "out of bed",
+     "cn": "起床",
+     "pos": "phr."
+    },
+    {
+     "en": "in the best light",
+     "cn": "在最好的光线下",
+     "pos": "phr."
+    },
+    {
+     "en": "get bored",
+     "cn": "感到无聊",
+     "pos": "phr."
+    },
+    {
+     "en": "on the net",
+     "cn": "在网上",
+     "pos": "phr."
+    },
+    {
+     "en": "started to understand",
+     "cn": "开始理解",
+     "pos": "phr."
+    },
+    {
+     "en": "looking at my own photos",
+     "cn": "看自己的照片",
+     "pos": "phr."
+    },
+    {
+     "en": "what was wrong with them",
+     "cn": "它们哪里有问题",
+     "pos": "phr."
+    },
+    {
+     "en": "do better next time",
+     "cn": "下次做得更好",
+     "pos": "phr."
+    },
+    {
+     "en": "take amazing photos",
+     "cn": "拍出令人惊叹的照片",
+     "pos": "phr."
+    },
+    {
+     "en": "come along to",
+     "cn": "来到；参加",
+     "pos": "phr."
+    },
+    {
+     "en": "after lunch",
+     "cn": "午饭后",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "e7fb05aa9d006dee",
+   "kind": "完形填空",
+   "analysis": {
+    "overview": "本文介绍摩洛哥卡鲁因大学——世界最古老大学的历史、女性教育传统及学生去向，语言为A2级说明文，含现在完成时、被动语态等基础语法。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍卡鲁因大学因859年起同一地点就有学校而被称为世界最古老大学。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说明该校历史悠久、有著名国际学生，并由女性创办、长期支持女性教育。"
+     },
+     {
+      "label": "第3段",
+      "cn": "讲师Mahmoud认为这有助于女生专注学习，并讲述自己从科学家转行教育的经历。"
+     },
+     {
+      "label": "第4段",
+      "cn": "该校学生表现优秀，毕业后多赴美欧继续深造。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Some people say University of Al Qu ara oui yin e in Morocco is the world's oldest university because there has been a school in the same place since the year 859 AD.",
+      "type": "原因状语从句+现在完成时",
+      "analysis": "主句Some people say后接宾语从句；宾语从句中University...is the world's oldest university为主系表；because引导原因状语从句，用there has been（现在完成时）表示从859年持续至今。",
+      "cn": "有人说摩洛哥的卡鲁因大学是世界上最古老的大学，因为自公元859年起同一地点就一直有学校。"
+     },
+     {
+      "en": "In other words, there has been one there for almost 1,100 years.",
+      "type": "现在完成时+插入语",
+      "analysis": "In other words为插入语；主句为there has been one there，one指代a school，for almost 1,100 years为时间状语。",
+      "cn": "换句话说，那里几乎1100年来一直有一所学校。"
+     },
+     {
+      "en": "The University has had many famous international students over the years including the great traveller, Ibn Khadun.",
+      "type": "现在完成时+介词短语",
+      "analysis": "主语The University，谓语has had（现在完成时），宾语many famous international students；over the years为时间状语；including...为介词短语举例。",
+      "cn": "多年来这所大学有许多著名的国际学生，包括伟大的旅行家伊本·赫勒敦。"
+     },
+     {
+      "en": "The University was started by a woman, Fatima al-Fihri and has a long history of teaching women and activities for women's education.",
+      "type": "被动语态+并列谓语",
+      "analysis": "前半句为一般过去时被动语态was started by...；and连接并列谓语has a long history；of teaching...为介词短语修饰history。",
+      "cn": "这所大学由一位女性法蒂玛·菲赫里创办，并有教授女性和开展女性教育活动的悠久历史。"
+     },
+     {
+      "en": "Lecturer Hisham Mahmoud believes this helps female students concentrate during their studies.",
+      "type": "宾语从句+省略to的不定式",
+      "analysis": "主句Lecturer Hisham Mahmoud believes后接宾语从句；从句中this为主语，helps为谓语，female students为宾语，concentrate为省略to的动词不定式作宾补。",
+      "cn": "讲师希沙姆·马哈茂德认为这有助于女学生在学习期间集中注意力。"
+     },
+     {
+      "en": "Before joining Al Qu ara oui yin e, Dr Mahmoud was a scientist, but he decided to change his career and work in education.",
+      "type": "时间状语+并列句",
+      "analysis": "Before joining...为介词+动名词作时间状语；主句为Dr Mahmoud was a scientist；but连接并列分句，decided后接不定式to change...and work...。",
+      "cn": "在加入卡鲁因大学之前，马哈茂德博士是一名科学家，但他决定转行从事教育工作。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "现在完成时",
+      "example": "there has been a school in the same place since the year 859 AD",
+      "explain": "表示从过去某时开始并持续到现在的状态，常与since/for连用。"
+     },
+     {
+      "point": "被动语态",
+      "example": "The University was started by a woman",
+      "explain": "be+过去分词，强调动作的承受者；by引出动作执行者。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "Some people say (that) University... is the world's oldest university",
+      "explain": "动词say/believe后接that引导的从句作宾语，that常可省略。"
+     },
+     {
+      "point": "原因状语从句",
+      "example": "because there has been a school in the same place",
+      "explain": "because引导从句说明原因，回答why的问题。"
+     },
+     {
+      "point": "介词+动名词",
+      "example": "Before joining Al Qu ara oui yin e",
+      "explain": "介词before后接动词时用-ing形式，构成时间状语。"
+     },
+     {
+      "point": "省略to的不定式作宾补",
+      "example": "helps female students concentrate",
+      "explain": "help sb (to) do sth，to可省略，表示帮助某人做某事。"
+     },
+     {
+      "point": "并列谓语",
+      "example": "was started by a woman... and has a long history",
+      "explain": "and连接两个谓语，共享同一主语，时态可不同。"
+     },
+     {
+      "point": "介词短语举例",
+      "example": "including the great traveller, Ibn Khadun",
+      "explain": "including为介词，后接名词，用于举例说明前面内容。"
+     }
+    ],
+    "tips": [
+     "注意since+时间点与for+时间段的区别，二者常与现在完成时连用。",
+     "被动语态was started by...要能识别by后为动作执行者。",
+     "help sb do sth中concentrate前省略了to，不要误加to。",
+     "阅读时注意one指代前文的a school，避免指代理解错误。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "the oldest university",
+     "cn": "最古老的大学",
+     "pos": "phr."
+    },
+    {
+     "en": "in the world",
+     "cn": "在世界上",
+     "pos": "phr."
+    },
+    {
+     "en": "in the same place",
+     "cn": "在同一个地方",
+     "pos": "phr."
+    },
+    {
+     "en": "since the year 859 AD",
+     "cn": "自公元859年起",
+     "pos": "phr."
+    },
+    {
+     "en": "In other words",
+     "cn": "换句话说",
+     "pos": "phr."
+    },
+    {
+     "en": "over the years",
+     "cn": "多年来",
+     "pos": "phr."
+    },
+    {
+     "en": "international students",
+     "cn": "国际学生",
+     "pos": "phr."
+    },
+    {
+     "en": "the great traveller",
+     "cn": "伟大的旅行家",
+     "pos": "phr."
+    },
+    {
+     "en": "a long history of",
+     "cn": "……的悠久历史",
+     "pos": "phr."
+    },
+    {
+     "en": "women's education",
+     "cn": "女性教育",
+     "pos": "phr."
+    },
+    {
+     "en": "female students",
+     "cn": "女学生",
+     "pos": "phr."
+    },
+    {
+     "en": "during their studies",
+     "cn": "在学习期间",
+     "pos": "phr."
+    },
+    {
+     "en": "work in education",
+     "cn": "从事教育工作",
+     "pos": "phr."
+    },
+    {
+     "en": "do well",
+     "cn": "表现好；成绩好",
+     "pos": "phr."
+    },
+    {
+     "en": "continue their studies",
+     "cn": "继续学业",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "4a5fd06f29c8e183",
+   "kind": "开放式完形",
+   "analysis": {
+    "overview": "本文是一篇学生日记式短文，讲述全班乘大巴去剧院看莎士比亚《罗密欧与朱丽叶》的经历，语言为A2水平，以一般过去时为主，穿插现在完成时和比较级、最高级。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "交代上周全班去剧院看戏。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说明交通方式及剧院距离远、不能步行。"
+     },
+     {
+      "label": "第3段",
+      "cn": "介绍剧目是莎士比亚的《罗密欧与朱丽叶》，并说明它很有名、课上学过。"
+     },
+     {
+      "label": "第4段",
+      "cn": "评价该剧是最悲伤的戏，同学哭了，但自己很喜欢。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "The theatre is about 10 kilometres away from school, so it was much too far to walk.",
+      "type": "并列复合句（so连接）+ too...to结构",
+      "analysis": "前半句主系表：The theatre（主语）+ is（系动词）+ about 10 kilometres away from school（表语）；so连接结果分句，it为主语，was为系动词，much too far为表语，to walk为不定式表示结果（太远而不能走）。",
+      "cn": "剧院离学校大约10公里，所以太远了，走不了。"
+     },
+     {
+      "en": "In fact, it's probably the most famous of all the plays that Shakespeare wrote.",
+      "type": "最高级+定语从句",
+      "analysis": "主句：it（主语）+ is（系动词）+ probably the most famous（表语，最高级）；of all the plays为范围状语；that Shakespeare wrote为定语从句修饰plays，that作wrote的宾语。",
+      "cn": "事实上，它可能是莎士比亚所写的所有戏剧中最著名的一部。"
+     },
+     {
+      "en": "We've studied it at school, so I knew what it's about.",
+      "type": "现在完成时+并列句+宾语从句",
+      "analysis": "前分句用现在完成时have studied；so连接后分句，I knew为主谓，what it's about为宾语从句作knew的宾语。",
+      "cn": "我们在学校学过它，所以我知道它讲的是什么。"
+     },
+     {
+      "en": "It's a love story, but it's also the saddest play I have ever seen.",
+      "type": "并列句+最高级+定语从句（省略that）",
+      "analysis": "but连接两个分句；第二分句中the saddest play为表语，I have ever seen为定语从句修饰play，关系代词that被省略。",
+      "cn": "这是一个爱情故事，但也是我看过的最悲伤的戏剧。"
+     },
+     {
+      "en": "At the end, several of the people in my class were crying.",
+      "type": "过去进行时+介词短语作状语",
+      "analysis": "At the end为时间状语；several of the people in my class为主语；were crying为过去进行时谓语。",
+      "cn": "结尾时，我们班有好几个人在哭。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "We travelled there by coach.",
+      "explain": "表示过去发生的动作，动词用过去式，常与last week等过去时间连用。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "We've studied it at school.",
+      "explain": "have/has+过去分词，表示过去做的事对现在有影响，这里说明“学过所以现在懂”。"
+     },
+     {
+      "point": "最高级",
+      "example": "the most famous of all the plays",
+      "explain": "三者及以上比较用最高级，多音节形容词前加the most，后常接of/in短语说明范围。"
+     },
+     {
+      "point": "too...to结构",
+      "example": "much too far to walk",
+      "explain": "too+形容词+to do表示“太……而不能做”，much修饰too加强语气。"
+     },
+     {
+      "point": "定语从句",
+      "example": "the plays that Shakespeare wrote",
+      "explain": "that引导定语从句修饰前面的名词，that在从句中作宾语。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "I knew what it's about.",
+      "explain": "what引导的从句作动词knew的宾语，注意从句用陈述语序。"
+     },
+     {
+      "point": "过去进行时",
+      "example": "were crying",
+      "explain": "was/were+动词-ing，表示过去某一时刻正在进行的动作。"
+     },
+     {
+      "point": "并列连词so/but",
+      "example": "so it was much too far to walk / but it's also the saddest play",
+      "explain": "so表示结果，but表示转折，连接两个分句时前面常加逗号。"
+     }
+    ],
+    "tips": [
+     "注意too...to与enough to的区别：too...to表示否定结果。",
+     "最高级前一般要加the，注意of all the plays这样的范围表达。",
+     "定语从句中that作宾语时可以省略，如the saddest play (that) I have ever seen。",
+     "阅读时抓住时间状语（Last week, At the end）判断时态。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "Last week",
+     "cn": "上周",
+     "pos": "phr."
+    },
+    {
+     "en": "on a trip to",
+     "cn": "去……的旅行",
+     "pos": "phr."
+    },
+    {
+     "en": "by coach",
+     "cn": "乘长途汽车",
+     "pos": "phr."
+    },
+    {
+     "en": "about 10 kilometres away from",
+     "cn": "离……大约10公里",
+     "pos": "phr."
+    },
+    {
+     "en": "much too far",
+     "cn": "太远了",
+     "pos": "phr."
+    },
+    {
+     "en": "In fact",
+     "cn": "事实上",
+     "pos": "phr."
+    },
+    {
+     "en": "the most famous",
+     "cn": "最著名的",
+     "pos": "phr."
+    },
+    {
+     "en": "at school",
+     "cn": "在学校",
+     "pos": "phr."
+    },
+    {
+     "en": "a love story",
+     "cn": "一个爱情故事",
+     "pos": "phr."
+    },
+    {
+     "en": "the saddest play",
+     "cn": "最悲伤的戏剧",
+     "pos": "phr."
+    },
+    {
+     "en": "At the end",
+     "cn": "在结尾时",
+     "pos": "phr."
+    },
+    {
+     "en": "several of the people",
+     "cn": "好几个人",
+     "pos": "phr."
+    },
+    {
+     "en": "in my class",
+     "cn": "在我班上",
+     "pos": "phr."
+    },
+    {
+     "en": "were crying",
+     "cn": "正在哭",
+     "pos": "phr."
+    },
+    {
+     "en": "I loved it",
+     "cn": "我很喜欢它",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

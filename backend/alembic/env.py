@@ -11,6 +11,8 @@ import app.models.user  # noqa: F401 注册模型
 import app.models.learning  # noqa: F401
 import app.models.speak  # noqa: F401
 import app.models.extra  # noqa: F401
+import app.models.reading  # noqa: F401
+import app.models.content  # noqa: F401
 import app.models.usage  # noqa: F401
 
 config = context.config

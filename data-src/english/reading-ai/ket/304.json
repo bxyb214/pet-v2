@@ -1,0 +1,950 @@
+{
+ "schema": 1,
+ "exam": "ket",
+ "test_no": 304,
+ "parts": {
+  "1": {
+   "hash": "796891837bd22b87",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文由四则校园/生活短通知组成：俱乐部半价优惠、向朋友借数学书、妈妈留便条提醒作业和衣服、学校咖啡厅下周一二只供应冷食，以及给Hannah的网球俱乐部通知。整体为KET A2 短文本理解，句子短、信息密集，难点在时间表达、祈使句和复合句。",
+    "structure": [
+     {
+      "label": "第1则",
+      "cn": "Greenfields体育俱乐部：一月带朋友入会半价。"
+     },
+     {
+      "label": "第2则",
+      "cn": "Jack留言给Holly：数学书丢了，想借她的书做作业，问下午5点是否在家。"
+     },
+     {
+      "label": "第3则",
+      "cn": "妈妈给Tom的便条：把作业放进书包，并捡起卧室地板上的衣服。"
+     },
+     {
+      "label": "第4则",
+      "cn": "学校咖啡厅通知：下周一二不供应热食，只有饮料和三明治。"
+     },
+     {
+      "label": "第5则",
+      "cn": "Kate给Hannah的留言：她错过网球俱乐部，比赛改到周一，问新球拍是否到货；下学期时间表下周可领或明天起网站打印。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Can I borrow yours so I can do the homework?",
+      "type": "目的状语从句",
+      "analysis": "主句为Can I borrow yours（情态动词can+主语I+动词borrow+宾语yours）；so引导目的状语从句so I can do the homework，从句主语I，情态动词can，动词do，宾语the homework。",
+      "cn": "我能借你的（数学书）来做作业吗？"
+     },
+     {
+      "en": "Make sure you've put your homework in your school bag-and pick up those clothes from your bedroom floor before I get home.",
+      "type": "祈使句+宾语从句+时间状语从句",
+      "analysis": "Make sure后接宾语从句you've put your homework in your school bag（现在完成时）；and连接第二个祈使句pick up those clothes from your bedroom floor；before I get home为时间状语从句。",
+      "cn": "确保你把作业放进书包了——还有，在我回家之前把卧室地板上的那些衣服捡起来。"
+     },
+     {
+      "en": "You missed tennis club today, and the day of the competition has changed to Monday.",
+      "type": "并列句",
+      "analysis": "and连接两个并列分句：第一句主语You，动词missed，宾语tennis club，时间状语today；第二句主语the day of the competition，动词has changed，介词短语to Monday作结果/方向。",
+      "cn": "你今天错过了网球俱乐部，而且比赛日期已经改到周一了。"
+     },
+     {
+      "en": "Will you have your new racket by then?",
+      "type": "一般将来时疑问句",
+      "analysis": "Will+主语you+动词have+宾语your new racket；by then为时间状语，表示“到那时”。",
+      "cn": "到那时你会拿到新球拍吗？"
+     },
+     {
+      "en": "Timetables for next term will be ready to collect from the school office next week, or you can print them from the website from tomorrow.",
+      "type": "并列句+被动语态",
+      "analysis": "or连接两个分句：第一句主语Timetables for next term，谓语will be ready，不定式to collect作状语，from the school office和next week为地点、时间状语；第二句主语you，情态动词can，动词print，宾语them，两个from短语分别表示来源和时间起点。",
+      "cn": "下学期的时间表下周可以在学校办公室领取，或者从明天起可以从网站打印。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "祈使句",
+      "example": "Make sure you've put your homework in your school bag-and pick up those clothes...",
+      "explain": "表示命令、提醒或建议，动词原形开头；否定用Don't+动词原形。KET阅读中常出现在便条、通知里。"
+     },
+     {
+      "point": "情态动词can表请求/许可",
+      "example": "Can I borrow yours...",
+      "explain": "can I...? 用于礼貌请求；can you...? 用于请求对方做某事；can表示能力或许可。"
+     },
+     {
+      "point": "目的状语从句 so (that)",
+      "example": "...so I can do the homework",
+      "explain": "so引导目的状语从句，常与can/could连用，表示“以便、为了”。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "you've put your homework in your school bag",
+      "explain": "have/has+过去分词，表示动作已完成，结果与现在有关；常与already、yet、just连用。"
+     },
+     {
+      "point": "一般将来时 will",
+      "example": "Will you have your new racket by then?",
+      "explain": "will+动词原形表示将来；by then表示“到那时”，常与将来完成或将来时间搭配。"
+     },
+     {
+      "point": "被动语态 will be ready",
+      "example": "Timetables ... will be ready to collect",
+      "explain": "be+过去分词构成被动；will be ready表示“将会准备好”，to collect说明用途。"
+     },
+     {
+      "point": "时间介词 by / from",
+      "example": "by then; from tomorrow",
+      "explain": "by表示“到……为止”，from表示“从……起”；KET常考时间介词辨析。"
+     },
+     {
+      "point": "并列连词 and / or",
+      "example": "...and pick up...; ...or you can print them...",
+      "explain": "and连接并列或递进信息；or表示选择或另一种方式。阅读时注意and/or前后信息的对应。"
+     }
+    ],
+    "tips": [
+     "先看每则通知的标题/称呼和落款，快速判断是谁写给谁、目的什么。",
+     "注意时间词：January only、5:00 p.m.、Monday/Tuesday next week、by then、next week、from tomorrow，这些常是题目考点。",
+     "便条类文本多祈使句和省略句，注意补全省略的主语（如(I) Can I borrow...）。",
+     "区分“领取时间表”的两种方式：school office next week 或 website from tomorrow，不要混淆时间和地点。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "Half-price",
+     "cn": "半价",
+     "pos": "phr."
+    },
+    {
+     "en": "join with a friend",
+     "cn": "和朋友一起加入",
+     "pos": "phr."
+    },
+    {
+     "en": "Offer available January only",
+     "cn": "优惠仅一月有效",
+     "pos": "phr."
+    },
+    {
+     "en": "maths textbook",
+     "cn": "数学课本",
+     "pos": "phr."
+    },
+    {
+     "en": "do the homework",
+     "cn": "做作业",
+     "pos": "phr."
+    },
+    {
+     "en": "at home",
+     "cn": "在家",
+     "pos": "phr."
+    },
+    {
+     "en": "Make sure",
+     "cn": "确保",
+     "pos": "phr."
+    },
+    {
+     "en": "school bag",
+     "cn": "书包",
+     "pos": "phr."
+    },
+    {
+     "en": "pick up",
+     "cn": "捡起；拿起",
+     "pos": "phr."
+    },
+    {
+     "en": "bedroom floor",
+     "cn": "卧室地板",
+     "pos": "phr."
+    },
+    {
+     "en": "get home",
+     "cn": "到家",
+     "pos": "phr."
+    },
+    {
+     "en": "hot food",
+     "cn": "热食",
+     "pos": "phr."
+    },
+    {
+     "en": "Drinks and sandwiches",
+     "cn": "饮料和三明治",
+     "pos": "phr."
+    },
+    {
+     "en": "tennis club",
+     "cn": "网球俱乐部",
+     "pos": "phr."
+    },
+    {
+     "en": "the day of the competition",
+     "cn": "比赛日",
+     "pos": "phr."
+    },
+    {
+     "en": "by then",
+     "cn": "到那时",
+     "pos": "phr."
+    },
+    {
+     "en": "next term",
+     "cn": "下学期",
+     "pos": "phr."
+    },
+    {
+     "en": "be ready to collect",
+     "cn": "准备好领取",
+     "pos": "phr."
+    },
+    {
+     "en": "school office",
+     "cn": "学校办公室",
+     "pos": "phr."
+    },
+    {
+     "en": "from the website",
+     "cn": "从网站",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "a29075b04a1bad94",
+   "kind": "匹配",
+   "analysis": {
+    "overview": "本文是三则关于冒险假期的个人经历分享，属于KET阅读匹配题材料，语言以一般过去时为主，整体难度为A2。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "David讲述父母预订冒险假期，自己从害怕到喜欢，第一周骑山地车，第二周在海边酒店学水上运动并交到朋友。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Hari讲述第二次参加该公司假期，这次去法国而非克罗地亚，酒店拥挤但运动活动很棒，第一周攀岩徒步，第二周划皮划艇，向导和客人都不错。"
+     },
+     {
+      "label": "第3段",
+      "cn": "Nick讲述自己想过更刺激的假期，找到公司网站给父母看，父母起初担心安全，和员工交谈后同意预订，全家玩得开心并打算明年再订。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "My parents booked this adventure holiday, and to begin with I thought it sounded a bit scary.",
+      "type": "并列句+宾语从句",
+      "analysis": "主句My parents booked this adventure holiday为一般过去时；and连接并列分句to begin with I thought (that) it sounded a bit scary，其中it sounded a bit scary为省略that的宾语从句，sounded为系动词，a bit scary作表语。",
+      "cn": "我父母预订了这个冒险假期，一开始我觉得它听起来有点吓人。"
+     },
+     {
+      "en": "Then we moved to a different hotel near a beach for the second week, where we learned to do lots of water sports.",
+      "type": "定语从句+不定式",
+      "analysis": "主句we moved to a different hotel near a beach for the second week；where引导非限制性定语从句修饰hotel，learned to do为动词+不定式结构，lots of water sports作do的宾语。",
+      "cn": "然后第二周我们搬到海边另一家酒店，在那里我们学着做了很多水上运动。"
+     },
+     {
+      "en": "We've been on holiday with this company once before, but this time my parents chose France instead of Croatia.",
+      "type": "现在完成时+并列句",
+      "analysis": "前半句用现在完成时We've been on holiday with this company once before表示过去经历；but连接并列分句my parents chose France instead of Croatia，instead of为介词短语。",
+      "cn": "我们以前跟这家公司度过一次假，但这次我父母选择了法国而不是克罗地亚。"
+     },
+     {
+      "en": "It was really crowded and it was hard to get a seat in the dining room.",
+      "type": "并列句+形式主语",
+      "analysis": "and连接两个并列分句；第二分句中it为形式主语，真正主语为不定式to get a seat in the dining room，hard作表语。",
+      "cn": "那里真的很拥挤，在餐厅很难找到座位。"
+     },
+     {
+      "en": "At first, they were worried it might not be safe, but after they spoke to the staff they started to like the idea.",
+      "type": "宾语从句+时间状语从句+并列句",
+      "analysis": "At first为时间状语；they were worried (that) it might not be safe中it might not be safe为省略that的宾语从句；but连接并列分句，after they spoke to the staff为时间状语从句，主句they started to like the idea中started to like为动词+不定式。",
+      "cn": "起初他们担心可能不安全，但和工作人员谈过之后他们开始喜欢这个主意。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "My parents booked this adventure holiday.",
+      "explain": "描述过去发生的动作或经历，KET阅读中常见于个人经历类文章。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "We've been on holiday with this company once before.",
+      "explain": "表示过去到现在的经历，常与once before、before等连用。"
+     },
+     {
+      "point": "宾语从句（省略that）",
+      "example": "I thought it sounded a bit scary.",
+      "explain": "think、know等动词后接从句，口语中常省略that，注意从句用陈述语序。"
+     },
+     {
+      "point": "非限制性定语从句where",
+      "example": "a different hotel near a beach for the second week, where we learned to do lots of water sports",
+      "explain": "where指代地点，引导定语从句修饰前面的hotel，说明在该地做了什么。"
+     },
+     {
+      "point": "形式主语it",
+      "example": "it was hard to get a seat in the dining room",
+      "explain": "it作形式主语，真正主语是不定式短语，常见结构It is/was + adj. + to do sth."
+     },
+     {
+      "point": "动词+不定式",
+      "example": "we learned to do lots of water sports",
+      "explain": "learn、start、want等动词后常接to do不定式作宾语。"
+     },
+     {
+      "point": "介词短语instead of",
+      "example": "France instead of Croatia",
+      "explain": "instead of表示“而不是”，后接名词或动名词，注意与instead区分。"
+     },
+     {
+      "point": "系动词+表语",
+      "example": "it sounded a bit scary",
+      "explain": "sound、look、feel等感官系动词后接形容词作表语，a bit修饰形容词表示程度。"
+     }
+    ],
+    "tips": [
+     "注意三则文本中人物对假期的态度变化，如David从scary到enjoyed，Nick父母从worried到like the idea。",
+     "区分一般过去时与现在完成时：once before、this year等时间标志词帮助判断。",
+     "匹配题中注意同义替换，如fantastic与great、really friendly等正面评价词。",
+     "注意instead of、a bit、lots of等常见短语在语境中的意思，避免逐词直译。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "to begin with",
+     "cn": "起初；一开始",
+     "pos": "phr."
+    },
+    {
+     "en": "a bit scary",
+     "cn": "有点吓人",
+     "pos": "phr."
+    },
+    {
+     "en": "in fact",
+     "cn": "事实上",
+     "pos": "phr."
+    },
+    {
+     "en": "mountain biking",
+     "cn": "山地自行车运动",
+     "pos": "phr."
+    },
+    {
+     "en": "water sports",
+     "cn": "水上运动",
+     "pos": "phr."
+    },
+    {
+     "en": "made friends with",
+     "cn": "与……交朋友",
+     "pos": "phr."
+    },
+    {
+     "en": "once before",
+     "cn": "以前有一次",
+     "pos": "phr."
+    },
+    {
+     "en": "instead of",
+     "cn": "而不是",
+     "pos": "phr."
+    },
+    {
+     "en": "dining room",
+     "cn": "餐厅",
+     "pos": "phr."
+    },
+    {
+     "en": "get a seat",
+     "cn": "找到座位",
+     "pos": "phr."
+    },
+    {
+     "en": "went kayaking",
+     "cn": "去划皮划艇",
+     "pos": "phr."
+    },
+    {
+     "en": "down rivers",
+     "cn": "沿河而下",
+     "pos": "phr."
+    },
+    {
+     "en": "quiet holidays",
+     "cn": "安静的假期",
+     "pos": "phr."
+    },
+    {
+     "en": "something more exciting",
+     "cn": "更刺激的事情",
+     "pos": "phr."
+    },
+    {
+     "en": "At first",
+     "cn": "起初",
+     "pos": "phr."
+    },
+    {
+     "en": "spoke to the staff",
+     "cn": "和工作人员交谈",
+     "pos": "phr."
+    },
+    {
+     "en": "started to like the idea",
+     "cn": "开始喜欢这个主意",
+     "pos": "phr."
+    },
+    {
+     "en": "had a great time",
+     "cn": "玩得很开心",
+     "pos": "phr."
+    },
+    {
+     "en": "planning to book",
+     "cn": "打算预订",
+     "pos": "phr."
+    },
+    {
+     "en": "next year",
+     "cn": "明年",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "209686bc575aca72",
+   "kind": "长篇阅读",
+   "analysis": {
+    "overview": "本文是17岁男孩Ben介绍自己在爱尔兰附近小岛上的生活，属于A2长篇阅读，语言以一般现在时、一般过去时和现在完成时为主，句子较短但含少量从句和非谓语结构。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍小岛位置、大小、人口，以及童年生活的快乐。"
+     },
+     {
+      "label": "第2段",
+      "cn": "介绍岛上学校生活、老师不住岛上、天气不好时上网课，以及网络带来的好处。"
+     },
+     {
+      "label": "第3段",
+      "cn": "讲述刚成为青少年时的困惑、想离岛的原因，以及最终决定留下并计划未来住在岛上。"
+     },
+     {
+      "label": "第4段",
+      "cn": "说明岛上年轻人工作机会少，渔业衰落，自己晕船所以可能更愿意务农。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "On small islands, everybody knows everybody, so I always had someone to be with.",
+      "type": "并列复合句（so连接）",
+      "analysis": "前半句主语everybody，谓语knows，宾语everybody；后半句主语I，谓语had，宾语someone，不定式to be with作后置定语修饰someone。",
+      "cn": "在小岛上，每个人都认识每个人，所以我总有人可以陪伴。"
+     },
+     {
+      "en": "Sometimes, if the weather is bad, she can't get here, but we still have lessons online.",
+      "type": "含条件状语从句的并列句",
+      "analysis": "if引导条件状语从句，主句she can't get here；but连接并列分句we still have lessons online。",
+      "cn": "有时候如果天气不好，她来不了这里，但我们仍然在网上上课。"
+     },
+     {
+      "en": "I even thought about leaving the island because I wanted to have interesting experiences and meet new people.",
+      "type": "含原因状语从句",
+      "analysis": "主句I thought about leaving the island，动名词leaving作about的宾语；because引导原因状语从句，wanted后接不定式to have和meet。",
+      "cn": "我甚至想过离开这个岛，因为我想有有趣的经历并认识新朋友。"
+     },
+     {
+      "en": "I had some difficult times when I first became a teenager.",
+      "type": "含时间状语从句",
+      "analysis": "主句I had some difficult times；when引导时间状语从句，first作状语。",
+      "cn": "我刚成为青少年时有过一些困难时期。"
+     },
+     {
+      "en": "When I was little, most men were fishermen, like Dad, or farmers, like my uncle.",
+      "type": "含时间状语从句",
+      "analysis": "When引导时间状语从句；主句most men were fishermen or farmers，like Dad和like my uncle作补充说明。",
+      "cn": "我小的时候，大多数男人是渔民，像我爸爸，或者是农民，像我叔叔。"
+     },
+     {
+      "en": "I've been fishing with Dad sometimes, but I always feel sick on a boat, so I might prefer farming.",
+      "type": "并列复合句（but, so连接）",
+      "analysis": "第一分句用现在完成进行时have been fishing；but连接第二分句I always feel sick on a boat；so连接第三分句I might prefer farming，动名词farming作prefer的宾语。",
+      "cn": "我有时和爸爸一起捕鱼，但我在船上总是晕船，所以我可能更喜欢务农。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时",
+      "example": "everybody knows everybody",
+      "explain": "表示普遍事实或习惯，主语everybody视为单数，动词加-s。"
+     },
+     {
+      "point": "一般过去时",
+      "example": "I played in the fields and on the beach.",
+      "explain": "描述童年过去发生的动作，规则动词加-ed。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "I've always enjoyed going to school here.",
+      "explain": "have/has+过去分词，表示从过去持续到现在的经历或状态，常与always连用。"
+     },
+     {
+      "point": "现在完成进行时",
+      "example": "I've been fishing with Dad sometimes.",
+      "explain": "have/has been+动词-ing，强调动作持续或反复发生，这里表示有时和爸爸捕鱼。"
+     },
+     {
+      "point": "条件状语从句",
+      "example": "if the weather is bad, she can't get here",
+      "explain": "if引导条件，主句用情态动词can't表示能力；遵循“主将从现”类规则，这里主句是现在能力。"
+     },
+     {
+      "point": "原因状语从句",
+      "example": "because I wanted to have interesting experiences",
+      "explain": "because引导原因，后面接完整句子说明原因。"
+     },
+     {
+      "point": "不定式作定语/宾语",
+      "example": "someone to be with；wanted to have",
+      "explain": "to be with修饰someone；want后接不定式作宾语。"
+     },
+     {
+      "point": "动名词作宾语",
+      "example": "thought about leaving；prefer farming",
+      "explain": "介词about后接动名词leaving；prefer后接动名词farming表示更喜欢某事。"
+     }
+    ],
+    "tips": [
+     "注意区分一般过去时（童年经历）和现在完成时（一直喜欢、有时捕鱼）的时间含义。",
+     "阅读时关注so、but、because、if等连接词，它们帮助判断句子之间是因果、转折还是条件关系。",
+     "短语like Dad, like my uncle中的like是“像”，不是动词“喜欢”。",
+     "遇到someone to be with等结构，先找中心词someone，再理解不定式作后置定语。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "live on a small island",
+     "cn": "住在一个小岛上",
+     "pos": "phr."
+    },
+    {
+     "en": "when I was a child",
+     "cn": "当我还是个孩子的时候",
+     "pos": "phr."
+    },
+    {
+     "en": "on the beach",
+     "cn": "在海滩上",
+     "pos": "phr."
+    },
+    {
+     "en": "lots of time",
+     "cn": "大量时间",
+     "pos": "phr."
+    },
+    {
+     "en": "have lessons online",
+     "cn": "上网课",
+     "pos": "phr."
+    },
+    {
+     "en": "all over the world",
+     "cn": "全世界",
+     "pos": "phr."
+    },
+    {
+     "en": "play computer games",
+     "cn": "玩电脑游戏",
+     "pos": "phr."
+    },
+    {
+     "en": "meet new people",
+     "cn": "认识新朋友",
+     "pos": "phr."
+    },
+    {
+     "en": "when I grow up",
+     "cn": "当我长大",
+     "pos": "phr."
+    },
+    {
+     "en": "a few fishermen",
+     "cn": "几个渔民",
+     "pos": "phr."
+    },
+    {
+     "en": "feel sick on a boat",
+     "cn": "在船上感到晕船",
+     "pos": "phr."
+    },
+    {
+     "en": "prefer farming",
+     "cn": "更喜欢务农",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "6d3552b7b3cf7e4c",
+   "kind": "完形填空",
+   "analysis": {
+    "overview": "这是一篇关于意大利教师Antonio La Cava退休后把旧三轮摩托改造成流动图书馆、每周为乡村儿童送书的短文。语言为A2水平，以一般过去时和一般现在时为主，句子结构清晰，适合KET完形填空练习。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍Antonio的身份背景，以及他退休后买旧三轮摩托、改装成流动图书馆并装满儿童书籍的经过。"
+     },
+     {
+      "label": "第2段",
+      "cn": "描述他每周走访八个村庄、行程超过500公里，用音乐提醒孩子，并借书、传递对书的热爱。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "When his career finished, he decided he didn't want to stop working with children.",
+      "type": "时间状语从句+宾语从句",
+      "analysis": "When引导时间状语从句；主句主语he，谓语decided，后接宾语从句he didn't want to stop working with children；stop doing表示停止做某事。",
+      "cn": "当他的职业生涯结束时，他决定不想停止和孩子们一起工作。"
+     },
+     {
+      "en": "So, in 2003, he bought an old three-wheeled motorbike and made it into a library on wheels.",
+      "type": "并列谓语+make复合结构",
+      "analysis": "主语he，两个并列谓语bought和made；make sth into sth表示把某物改造成某物；in 2003为时间状语。",
+      "cn": "于是，在2003年，他买了一辆旧三轮摩托，把它改造成了一个流动图书馆。"
+     },
+     {
+      "en": "He built a large box, and put it onto the back of the motorbike.",
+      "type": "并列句",
+      "analysis": "两个并列谓语built和put，主语都是he；it指代a large box；onto表示到……上面。",
+      "cn": "他做了一个大箱子，把它放到摩托车的后座上。"
+     },
+     {
+      "en": "Then he filled it with more than 700 books written for children of all ages.",
+      "type": "过去分词作定语",
+      "analysis": "主句he filled it with...；written for children of all ages为过去分词短语作后置定语，修饰books；more than表示超过。",
+      "cn": "然后他在里面装满了700多本为各年龄段儿童写的书。"
+     },
+     {
+      "en": "Every week, Antonio visits eight villages around Basilicata in southern Italy.",
+      "type": "一般现在时+地点定语",
+      "analysis": "主语Antonio，谓语visits，宾语eight villages；around Basilicata和in southern Italy为地点修饰语；Every week表示频率。",
+      "cn": "每周，Antonio都会走访意大利南部巴西利卡塔周边的八个村庄。"
+     },
+     {
+      "en": "Antonio lends children hundreds of books every week, and passes his love of books on to them.",
+      "type": "并列谓语+动词短语",
+      "analysis": "主语Antonio，两个并列谓语lends和passes；lend sb sth表示借给某人某物；pass sth on to sb表示把某物传递给某人。",
+      "cn": "Antonio每周借给孩子们数百本书，并把对书的热爱传递给他们。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "he bought an old three-wheeled motorbike",
+      "explain": "描述过去发生的动作，动词用过去式，如bought、built、filled。"
+     },
+     {
+      "point": "一般现在时",
+      "example": "Antonio visits eight villages",
+      "explain": "描述经常性、习惯性的动作，主语第三人称单数时动词加-s。"
+     },
+     {
+      "point": "when引导的时间状语从句",
+      "example": "When his career finished",
+      "explain": "when表示“当……时”，从句用一般过去时，主句也用过去时。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "he decided he didn't want to stop working with children",
+      "explain": "decide后接that宾语从句，that常省略；从句用陈述语序。"
+     },
+     {
+      "point": "make sth into sth",
+      "example": "made it into a library on wheels",
+      "explain": "表示“把某物改造成某物”，into后接改造结果。"
+     },
+     {
+      "point": "过去分词作定语",
+      "example": "books written for children",
+      "explain": "written是过去分词，放在名词后作定语，表示被动，相当于which were written。"
+     },
+     {
+      "point": "lend sb sth双宾语",
+      "example": "Antonio lends children hundreds of books",
+      "explain": "lend后接人（间接宾语）和物（直接宾语），也可说lend sth to sb。"
+     },
+     {
+      "point": "pass sth on to sb",
+      "example": "passes his love of books on to them",
+      "explain": "代词作宾语时放在pass和on之间；on to表示传递给某人。"
+     }
+    ],
+    "tips": [
+     "注意时态切换：第一段讲过去经历用一般过去时，第二段讲现在的习惯用一般现在时。",
+     "完形填空常考动词搭配，如make...into、fill...with、lend...to、pass...on to。",
+     "注意代词it指代前文的a large box或the motorbike，要根据上下文判断。",
+     "数字信息（42 years、2003、700 books、eight villages、500 kilometres）是细节题常见考点。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "for 42 years",
+     "cn": "长达42年",
+     "pos": "phr."
+    },
+    {
+     "en": "stop working",
+     "cn": "停止工作",
+     "pos": "phr."
+    },
+    {
+     "en": "an old three-wheeled motorbike",
+     "cn": "一辆旧三轮摩托",
+     "pos": "phr."
+    },
+    {
+     "en": "a library on wheels",
+     "cn": "流动图书馆",
+     "pos": "phr."
+    },
+    {
+     "en": "a large box",
+     "cn": "一个大箱子",
+     "pos": "phr."
+    },
+    {
+     "en": "more than 700 books",
+     "cn": "700多本书",
+     "pos": "phr."
+    },
+    {
+     "en": "children of all ages",
+     "cn": "各年龄段的儿童",
+     "pos": "phr."
+    },
+    {
+     "en": "every week",
+     "cn": "每周",
+     "pos": "phr."
+    },
+    {
+     "en": "eight villages",
+     "cn": "八个村庄",
+     "pos": "phr."
+    },
+    {
+     "en": "in southern Italy",
+     "cn": "在意大利南部",
+     "pos": "phr."
+    },
+    {
+     "en": "more than 500 kilometres",
+     "cn": "超过500公里",
+     "pos": "phr."
+    },
+    {
+     "en": "his love of books",
+     "cn": "他对书的热爱",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "c30ef4b01d302388",
+   "kind": "开放式完形",
+   "analysis": {
+    "overview": "这是一封 Amy 写给 Jake 的度假邮件，介绍住宿、天气、活动和返程安排，语言为日常 A2 水平，含比较级、现在进行时和条件句。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "开头问候并说明全家度假很开心，介绍酒店和附近海滩。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说明当地天气比家里暖和。"
+     },
+     {
+      "label": "第3段",
+      "cn": "昨天下雨去滑冰，玩得开心，若明天天气不好可能再去。"
+     },
+     {
+      "label": "第4段",
+      "cn": "计划周末去市中心购物买礼物，周一动身回家。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Our hotel is really nice and there is a beautiful beach not far away, where we go swimming.",
+      "type": "并列句+定语从句",
+      "analysis": "主句1：Our hotel is really nice（主系表）；主句2：there is a beautiful beach not far away（there be 句型，not far away 作后置定语）；where 引导非限制性定语从句修饰 beach，we go swimming 为主谓结构。",
+      "cn": "我们的酒店非常好，不远处有一片美丽的海滩，我们去那里游泳。"
+     },
+     {
+      "en": "The weather here is much warmer than it is at home.",
+      "type": "比较级句型",
+      "analysis": "主语 The weather here；系动词 is；表语 warmer（much 修饰比较级）；than 引导比较状语从句 it is at home，it 指代 the weather。",
+      "cn": "这里的天气比家里暖和得多。"
+     },
+     {
+      "en": "It rained yesterday so we decided to go ice-skating.",
+      "type": "并列复合句",
+      "analysis": "前半句 It rained yesterday（主谓+时间状语）；so 连接结果；we decided to go ice-skating（主谓+不定式作宾语）。",
+      "cn": "昨天下雨了，所以我们决定去滑冰。"
+     },
+     {
+      "en": "The day was a lot of fun, and we might go again if the weather is bad tomorrow!",
+      "type": "并列句+条件状语从句",
+      "analysis": "前半句 The day was a lot of fun（主系表）；and 连接后半句 we might go again（主谓+情态动词）；if 引导条件状语从句 the weather is bad tomorrow。",
+      "cn": "那天玩得很开心，如果明天天气不好我们可能还会再去！"
+     },
+     {
+      "en": "We're planning to do some shopping in the town centre at the weekend to get some presents, and then we're coming home on Monday.",
+      "type": "并列句+非谓语",
+      "analysis": "前半句 We're planning to do some shopping（现在进行时+不定式作宾语），in the town centre at the weekend 为地点和时间状语，to get some presents 为目的不定式；and then 连接 we're coming home on Monday（现在进行时表将来）。",
+      "cn": "我们计划周末去市中心购物买些礼物，然后周一动身回家。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "现在进行时",
+      "example": "I'm on holiday with my family and we're having a great time!",
+      "explain": "表示此刻正在进行的动作或当前阶段的状况，结构为 be + 动词-ing。"
+     },
+     {
+      "point": "there be 句型",
+      "example": "there is a beautiful beach not far away",
+      "explain": "表示“某地有某物”，be 动词与后面名词单复数一致。"
+     },
+     {
+      "point": "比较级",
+      "example": "much warmer than it is at home",
+      "explain": "比较级前可用 much、a lot 等修饰，than 后接比较对象。"
+     },
+     {
+      "point": "so 表结果",
+      "example": "It rained yesterday so we decided to go ice-skating.",
+      "explain": "so 连接两个句子，表示前面的原因导致后面的结果。"
+     },
+     {
+      "point": "if 条件状语从句",
+      "example": "we might go again if the weather is bad tomorrow",
+      "explain": "if 引导条件从句，主句常用情态动词；从句用一般现在时表将来。"
+     },
+     {
+      "point": "不定式作目的状语",
+      "example": "to get some presents",
+      "explain": "to + 动词原形可表示目的，意为“为了……”。"
+     },
+     {
+      "point": "现在进行时表将来",
+      "example": "we're coming home on Monday",
+      "explain": "表示已安排好的近期计划，常与将来时间状语连用。"
+     },
+     {
+      "point": "非限制性定语从句",
+      "example": "a beautiful beach not far away, where we go swimming",
+      "explain": "where 指代地点，引导定语从句补充说明前面的名词。"
+     }
+    ],
+    "tips": [
+     "注意比较级前 much 的修饰作用，不要漏掉 than 后的比较对象。",
+     "if 条件句中从句用一般现在时，主句用情态动词，不要用 will。",
+     "现在进行时可表示已安排好的将来计划，如 we're coming home on Monday。",
+     "阅读邮件类文本时先抓时间、地点、活动等关键信息。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "on holiday",
+     "cn": "在度假",
+     "pos": "phr."
+    },
+    {
+     "en": "not far away",
+     "cn": "不远",
+     "pos": "phr."
+    },
+    {
+     "en": "go swimming",
+     "cn": "去游泳",
+     "pos": "phr."
+    },
+    {
+     "en": "much warmer",
+     "cn": "暖和得多",
+     "pos": "phr."
+    },
+    {
+     "en": "at home",
+     "cn": "在家",
+     "pos": "phr."
+    },
+    {
+     "en": "go ice-skating",
+     "cn": "去滑冰",
+     "pos": "phr."
+    },
+    {
+     "en": "a lot of fun",
+     "cn": "很有趣",
+     "pos": "phr."
+    },
+    {
+     "en": "go again",
+     "cn": "再去",
+     "pos": "phr."
+    },
+    {
+     "en": "do some shopping",
+     "cn": "购物",
+     "pos": "phr."
+    },
+    {
+     "en": "in the town centre",
+     "cn": "在市中心",
+     "pos": "phr."
+    },
+    {
+     "en": "at the weekend",
+     "cn": "在周末",
+     "pos": "phr."
+    },
+    {
+     "en": "some presents",
+     "cn": "一些礼物",
+     "pos": "phr."
+    },
+    {
+     "en": "on Monday",
+     "cn": "在周一",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

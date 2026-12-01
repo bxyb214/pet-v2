@@ -1,0 +1,1004 @@
+{
+ "schema": 1,
+ "exam": "ket",
+ "test_no": 204,
+ "parts": {
+  "1": {
+   "hash": "b0bc7ba92ff42fbb",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文由五则校园生活短消息/通知组成，涉及借球拍、交通安排、作业询问、图书馆开放时间和运动会通知，属于KET阅读Part短文本理解，整体为A2基础难度。",
+    "structure": [
+     {
+      "label": "第1则",
+      "cn": "Lisa告诉Sebastian今天下午羽毛球比赛找不到球拍，问他有没有备用的。"
+     },
+     {
+      "label": "第2则",
+      "cn": "Dave告诉Mike周六早上没有去海滩的公交，问Mike的爸爸是否有空开车。"
+     },
+     {
+      "label": "第3则",
+      "cn": "Nancy发邮件给Fred，说自己没记下明天数学作业，请他查作业记录本后回邮件。"
+     },
+     {
+      "label": "第4则",
+      "cn": "学校图书馆通知：下周起开放时间调整，并提到可向工作人员咨询借笔记本电脑。"
+     },
+     {
+      "label": "第5则",
+      "cn": "学校运动会通知：9月28日周五举行，下雨改在礼堂，欢迎家长朋友。"
+     },
+     {
+      "label": "第6则",
+      "cn": "妈妈给Joe留言，问他是否和老师讨论过作业、现在是否更清楚要求，并说可以打电话。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "About our badminton match at the sports club this afternoon-I can't find my racket anywhere.",
+      "type": "简单句+介词短语",
+      "analysis": "About...this afternoon为话题状语；主句I can't find my racket anywhere，主语I，谓语can't find，宾语my racket，anywhere作地点状语。",
+      "cn": "关于今天下午在体育俱乐部的羽毛球比赛——我到处都找不到我的球拍。"
+     },
+     {
+      "en": "I looked online and there's no bus to the beach on Saturday morning!",
+      "type": "并列句+there be结构",
+      "analysis": "I looked online为第一分句（主谓+状语）；and连接第二分句there's no bus to the beach on Saturday morning，there be结构表存在，to the beach作后置定语。",
+      "cn": "我在网上查了，周六早上没有去海滩的公交车！"
+     },
+     {
+      "en": "I didn't copy down what our maths homework is for tomorrow.",
+      "type": "宾语从句",
+      "analysis": "主句主语I，谓语didn't copy down，宾语为what引导的从句what our maths homework is for tomorrow，从句中our maths homework作主语，is作系动词。",
+      "cn": "我没有记下我们明天数学作业是什么。"
+     },
+     {
+      "en": "Can you have a look in your homework diary and email me?",
+      "type": "祈使疑问句+并列谓语",
+      "analysis": "Can you...为请求句型；have a look in your homework diary与email me由and并列，均为动词短语作谓语。",
+      "cn": "你能看一下你的作业记录本然后给我发邮件吗？"
+     },
+     {
+      "en": "This will take place in hall instead of field if it rains - check website.",
+      "type": "条件状语从句",
+      "analysis": "主句This will take place in hall instead of field；if it rains为条件状语从句，主语it指天气；破折号后check website为祈使句补充说明。",
+      "cn": "如果下雨，活动将在礼堂而不是操场举行——请查看网站。"
+     },
+     {
+      "en": "Did you discuss that homework with your teacher?",
+      "type": "一般疑问句",
+      "analysis": "助动词Did提前构成疑问句；主语you，谓语discuss，宾语that homework，with your teacher作伴随状语。",
+      "cn": "你和老师讨论过那份作业吗？"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "情态动词can't表能力",
+      "example": "I can't find my racket anywhere.",
+      "explain": "can't表示“不能、无法”，后接动词原形，常用于说明做不到某事。"
+     },
+     {
+      "point": "there be结构",
+      "example": "there's no bus to the beach",
+      "explain": "there be表示“某地有某物”，否定用no+名词，注意be动词与后面名词一致。"
+     },
+     {
+      "point": "what引导宾语从句",
+      "example": "what our maths homework is for tomorrow",
+      "explain": "what在从句中作表语成分，从句用陈述语序，不用疑问语序。"
+     },
+     {
+      "point": "and连接并列谓语",
+      "example": "have a look ... and email me",
+      "explain": "and可连接两个动作，前后形式要一致，这里都是动词原形。"
+     },
+     {
+      "point": "if条件状语从句",
+      "example": "if it rains",
+      "explain": "if表示“如果”，条件从句用一般现在时，主句常用将来时。"
+     },
+     {
+      "point": "instead of短语",
+      "example": "in hall instead of field",
+      "explain": "instead of表示“代替、而不是”，后接名词或动名词。"
+     },
+     {
+      "point": "一般过去时疑问句",
+      "example": "Did you discuss that homework",
+      "explain": "一般过去时疑问句用Did+主语+动词原形，did后动词还原。"
+     },
+     {
+      "point": "形容词比较级",
+      "example": "Is it clearer now",
+      "explain": "clearer是clear的比较级，表示“更清楚”，用于询问理解是否更好。"
+     }
+    ],
+    "tips": [
+     "短文本阅读先看谁写给谁，明确人物关系和信息目的。",
+     "注意时间、地点、否定词（no, can't）等关键细节，这些常是题目考点。",
+     "通知类文本要区分主句信息和括号/破折号中的补充条件。",
+     "遇到what/if等从句时，先找主句主谓，再理解从句意思。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "badminton match",
+     "cn": "羽毛球比赛",
+     "pos": "phr."
+    },
+    {
+     "en": "at the sports club",
+     "cn": "在体育俱乐部",
+     "pos": "phr."
+    },
+    {
+     "en": "this afternoon",
+     "cn": "今天下午",
+     "pos": "phr."
+    },
+    {
+     "en": "a spare one",
+     "cn": "一个备用的",
+     "pos": "phr."
+    },
+    {
+     "en": "looked online",
+     "cn": "在网上查了",
+     "pos": "phr."
+    },
+    {
+     "en": "on Saturday morning",
+     "cn": "在周六早上",
+     "pos": "phr."
+    },
+    {
+     "en": "copy down",
+     "cn": "记下",
+     "pos": "phr."
+    },
+    {
+     "en": "maths homework",
+     "cn": "数学作业",
+     "pos": "phr."
+    },
+    {
+     "en": "have a look",
+     "cn": "看一看",
+     "pos": "phr."
+    },
+    {
+     "en": "homework diary",
+     "cn": "作业记录本",
+     "pos": "phr."
+    },
+    {
+     "en": "from next week",
+     "cn": "从下周起",
+     "pos": "phr."
+    },
+    {
+     "en": "speak to staff",
+     "cn": "和工作人员说",
+     "pos": "phr."
+    },
+    {
+     "en": "school laptop",
+     "cn": "学校笔记本电脑",
+     "pos": "phr."
+    },
+    {
+     "en": "take place",
+     "cn": "举行",
+     "pos": "phr."
+    },
+    {
+     "en": "instead of",
+     "cn": "而不是；代替",
+     "pos": "phr."
+    },
+    {
+     "en": "check website",
+     "cn": "查看网站",
+     "pos": "phr."
+    },
+    {
+     "en": "Parents and friends",
+     "cn": "家长和朋友",
+     "pos": "phr."
+    },
+    {
+     "en": "discuss that homework",
+     "cn": "讨论那份作业",
+     "pos": "phr."
+    },
+    {
+     "en": "if you need to call",
+     "cn": "如果你需要打电话",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "aac87940677740b2",
+   "kind": "长篇阅读",
+   "analysis": {
+    "overview": "本文是 Ben Jones 讲述自己在大学前一年旅行经历的记叙文，语言为 A2 水平，以一般过去时为主，穿插现在完成时和定语从句，整体难度适中。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Ben 说明旅行目的：看世界、提高滑雪、交朋友、尝试新事物。"
+     },
+     {
+      "label": "第2段",
+      "cn": "第一站法国：学法语、对法国食物感兴趣、在农舍学烹饪。"
+     },
+     {
+      "label": "第3段",
+      "cn": "第二站澳大利亚：住表亲家、先航海后到酒店工作。"
+     },
+     {
+      "label": "第4段",
+      "cn": "最后一站日本：想学做滑雪教练，发现水平不够而换公司。"
+     },
+     {
+      "label": "第5段",
+      "cn": "在日本与同事相处、休息日玩单板滑雪、冬季露营。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "I always knew I wanted to spend a year travelling before university.",
+      "type": "宾语从句+非谓语",
+      "analysis": "主句主语 I，谓语 knew，后接省略 that 的宾语从句 I wanted to spend...；travelling 为现在分词作状语修饰 spend a year。",
+      "cn": "我一直知道我想在上大学前花一年时间旅行。"
+     },
+     {
+      "en": "I wanted to see the world, improve my sking, make new friends from other countries and, more than anything, try lots of things I've never done before.",
+      "type": "并列谓语+定语从句",
+      "analysis": "主语 I，谓语 wanted，后接四个并列不定式 to see/improve/make/try；things 后接省略 that 的定语从句 I've never done before。",
+      "cn": "我想看世界、提高滑雪技术、结交来自其他国家的新朋友，最重要的是尝试很多我以前从未做过的事。"
+     },
+     {
+      "en": "Then, while I was there, I became interested in French food.",
+      "type": "时间状语从句",
+      "analysis": "while 引导时间状语从句 I was there；主句主语 I，系动词 became，表语 interested，in French food 为介词短语。",
+      "cn": "然后，当我在那里时，我对法国食物产生了兴趣。"
+     },
+     {
+      "en": "My cousins live near the river in Sydney, so I had somewhere to stay.",
+      "type": "并列句+不定式",
+      "analysis": "so 连接两个并列分句；前句主语 My cousins，谓语 live；后句主语 I，谓语 had，宾语 somewhere，to stay 为不定式作定语。",
+      "cn": "我的表亲住在悉尼河边，所以我有地方住。"
+     },
+     {
+      "en": "My last country was Japan, where I learned to become a skiing teacher.",
+      "type": "非限制性定语从句",
+      "analysis": "主句 My last country was Japan；where 引导非限制性定语从句，修饰 Japan，从句主语 I，谓语 learned，to become a skiing teacher 为不定式作宾语。",
+      "cn": "我去的最后一个国家是日本，在那里我学习成为一名滑雪教练。"
+     },
+     {
+      "en": "But when I got there, I saw that I wasn't actually that good, so I changed company.",
+      "type": "时间状语从句+宾语从句+并列句",
+      "analysis": "when 引导时间状语从句；主句 I saw 后接 that 引导的宾语从句 I wasn't that good；so 连接结果分句 I changed company。",
+      "cn": "但当我到那里时，我发现我其实没那么好，所以我换了公司。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "I visited / I took / I got",
+      "explain": "叙述过去发生的旅行经历，动词用过去式。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "I've never done / I've always loved",
+      "explain": "表示到目前为止的经历或持续的状态，结构为 have/has+过去分词。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "I saw that I wasn't actually that good",
+      "explain": "that 引导从句作动词的宾语，that 常可省略。"
+     },
+     {
+      "point": "定语从句",
+      "example": "things I've never done before / Japan, where I learned...",
+      "explain": "用从句修饰前面的名词；where 修饰地点。"
+     },
+     {
+      "point": "不定式作宾语/定语",
+      "example": "wanted to spend / somewhere to stay",
+      "explain": "to do 可作动词宾语，也可放在名词后作定语。"
+     },
+     {
+      "point": "时间状语从句",
+      "example": "while I was there / when I got there",
+      "explain": "while/when 引导从句表示时间，注意主从句时态一致。"
+     },
+     {
+      "point": "并列句",
+      "example": "so I had somewhere to stay / so I changed company",
+      "explain": "用 so 连接原因和结果，前后都是完整分句。"
+     },
+     {
+      "point": "系表结构",
+      "example": "I became interested in French food",
+      "explain": "become 是系动词，后接形容词 interested 作表语。"
+     }
+    ],
+    "tips": [
+     "注意时间线：France→Australia→Japan，按顺序定位细节。",
+     "区分一般过去时和现在完成时：经历用现在完成时，具体过去动作用过去时。",
+     "where 引导的定语从句常修饰地点名词，如 Japan。",
+     "so 表示结果，阅读题常考原因与结果的对应关系。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "spend a year travelling",
+     "cn": "花一年时间旅行",
+     "pos": "phr."
+    },
+    {
+     "en": "before university",
+     "cn": "上大学前",
+     "pos": "phr."
+    },
+    {
+     "en": "see the world",
+     "cn": "看世界",
+     "pos": "phr."
+    },
+    {
+     "en": "make new friends",
+     "cn": "交新朋友",
+     "pos": "phr."
+    },
+    {
+     "en": "from other countries",
+     "cn": "来自其他国家",
+     "pos": "phr."
+    },
+    {
+     "en": "more than anything",
+     "cn": "最重要的是",
+     "pos": "phr."
+    },
+    {
+     "en": "the first place",
+     "cn": "第一个地方",
+     "pos": "phr."
+    },
+    {
+     "en": "cooking lessons",
+     "cn": "烹饪课",
+     "pos": "phr."
+    },
+    {
+     "en": "in the French countryside",
+     "cn": "在法国乡村",
+     "pos": "phr."
+    },
+    {
+     "en": "near the river",
+     "cn": "在河边",
+     "pos": "phr."
+    },
+    {
+     "en": "somewhere to stay",
+     "cn": "住的地方",
+     "pos": "phr."
+    },
+    {
+     "en": "to begin with",
+     "cn": "起初",
+     "pos": "phr."
+    },
+    {
+     "en": "skiing teacher",
+     "cn": "滑雪教练",
+     "pos": "phr."
+    },
+    {
+     "en": "three-week course",
+     "cn": "三周课程",
+     "pos": "phr."
+    },
+    {
+     "en": "days off",
+     "cn": "休息日",
+     "pos": "phr."
+    },
+    {
+     "en": "winter camping",
+     "cn": "冬季露营",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "d0165e167cc05d8b",
+   "kind": "完形填空",
+   "analysis": {
+    "overview": "本文是一篇关于著名滑板运动员Eric Koston的简短传记，按时间顺序介绍他的出生、家庭搬迁、爱上滑板、刻苦练习、获得赞助及后来的成就。语言为A2水平，含少量被动语态、定语从句和时间状语从句，整体难度适中。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍Eric Koston是最著名的滑板运动员之一，以及他出生在泰国、婴儿时期随家人搬到美国。"
+     },
+     {
+      "label": "第2段",
+      "cn": "讲述他11岁时因哥哥送他一块旧滑板而爱上滑板，并通过看别人和每天自己练习学会滑板。"
+     },
+     {
+      "label": "第3段",
+      "cn": "说明三年后他表现出色，一家滑板公司给他提供暑期工作，他决定把滑板作为一生的事业。"
+     },
+     {
+      "label": "第4段",
+      "cn": "概述他此后的成就：参加国际比赛、拍摄滑板视频、出演滑板电子游戏，如今拥有自己的运动鞋服公司。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Eric Koston is one of the world's best-known skateboarders.",
+      "type": "简单句（主系表）",
+      "analysis": "主语Eric Koston + 系动词is + 表语one of the world's best-known skateboarders；one of + 复数名词表示“最……之一”，best-known为复合形容词最高级。",
+      "cn": "Eric Koston是世界上最著名的滑板运动员之一。"
+     },
+     {
+      "en": "He was born in Thailand, but his family moved to the US when he was a baby.",
+      "type": "并列句+时间状语从句",
+      "analysis": "前半句为被动语态was born；but连接后半句，后半句中when引导时间状语从句，主语his family，谓语moved，to the US为地点状语。",
+      "cn": "他出生在泰国，但在他还是婴儿时，全家搬到了美国。"
+     },
+     {
+      "en": "His love of skateboarding began at the age of 11, when his older brother gave him a skateboard.",
+      "type": "主句+非限制性定语从句",
+      "analysis": "主句主语His love of skateboarding，谓语began，at the age of 11为时间状语；when引导非限制性定语从句修饰11岁这个时间，从句中gave him a skateboard为双宾语结构。",
+      "cn": "他对滑板的热爱始于11岁，那时他哥哥给了他一块滑板。"
+     },
+     {
+      "en": "It was an old, broken board, but he learned how to skateboard by watching other kids and then practiced by himself every day.",
+      "type": "并列句+宾语从句+方式状语",
+      "analysis": "前半句主系表结构；but连接后半句，learned后接how to skateboard作宾语，by watching other kids为方式状语；practiced by himself中by himself表示“独自”。",
+      "cn": "那是一块又旧又破的滑板，但他通过看别的孩子学会了滑板，然后每天自己练习。"
+     },
+     {
+      "en": "Three years later, he was so good that a company that made skateboards offered him a summer job.",
+      "type": "so...that结果状语从句+定语从句",
+      "analysis": "主句he was so good that...，that引导结果状语从句；从句中a company后接that made skateboards定语从句，offered him a summer job为双宾语。",
+      "cn": "三年后，他非常出色，以至于一家制造滑板的公司给了他一份暑期工作。"
+     },
+     {
+      "en": "Now he owns a successful company making sports shoes and clothes.",
+      "type": "简单句+现在分词短语作定语",
+      "analysis": "主语he，谓语owns，宾语a successful company；making sports shoes and clothes为现在分词短语作后置定语，修饰company。",
+      "cn": "现在他拥有一家成功的公司，生产运动鞋和服装。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "one of + 形容词最高级 + 复数名词",
+      "example": "one of the world's best-known skateboarders",
+      "explain": "表示“最……的……之一”，后面名词必须用复数，是KET常考表达。"
+     },
+     {
+      "point": "一般过去时的被动语态",
+      "example": "He was born in Thailand",
+      "explain": "was/were + 过去分词构成被动，be born表示“出生”，固定用过去时。"
+     },
+     {
+      "point": "when引导时间状语从句",
+      "example": "when he was a baby",
+      "explain": "when表示“当……时”，从句用一般过去时，主句也用过去时，注意时态一致。"
+     },
+     {
+      "point": "when引导非限制性定语从句",
+      "example": "at the age of 11, when his older brother gave him a skateboard",
+      "explain": "when指代前面的时间，用逗号隔开，补充说明那个时间发生的事。"
+     },
+     {
+      "point": "how to + 动词原形",
+      "example": "he learned how to skateboard",
+      "explain": "“疑问词+不定式”作宾语，表示“如何做某事”，是常见搭配。"
+     },
+     {
+      "point": "by + 动词-ing 表示方式",
+      "example": "by watching other kids",
+      "explain": "by doing表示“通过做某事”，用来回答how，注意后接动名词。"
+     },
+     {
+      "point": "so...that...结果状语从句",
+      "example": "he was so good that a company...offered him a summer job",
+      "explain": "so + 形容词/副词 + that从句，表示“如此……以至于……”。"
+     },
+     {
+      "point": "现在分词短语作后置定语",
+      "example": "a successful company making sports shoes and clothes",
+      "explain": "making...修饰company，相当于which makes...，使句子更简洁。"
+     }
+    ],
+    "tips": [
+     "注意one of后接复数名词，不要误用单数。",
+     "be born是固定被动表达，不能写成borned。",
+     "by doing结构中by后必须用动名词，不能接动词原形。",
+     "so...that...与such...that...要区分：so后接形容词/副词，such后接名词短语。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "one of the world's best-known skateboarders",
+     "cn": "世界上最著名的滑板运动员之一",
+     "pos": "phr."
+    },
+    {
+     "en": "was born in",
+     "cn": "出生在",
+     "pos": "phr."
+    },
+    {
+     "en": "when he was a baby",
+     "cn": "当他还是个婴儿时",
+     "pos": "phr."
+    },
+    {
+     "en": "love of skateboarding",
+     "cn": "对滑板的热爱",
+     "pos": "phr."
+    },
+    {
+     "en": "gave him a skateboard",
+     "cn": "给了他一块滑板",
+     "pos": "phr."
+    },
+    {
+     "en": "learned how to skateboard",
+     "cn": "学会了如何滑板",
+     "pos": "phr."
+    },
+    {
+     "en": "by watching other kids",
+     "cn": "通过看其他孩子",
+     "pos": "phr."
+    },
+    {
+     "en": "by himself",
+     "cn": "独自；靠自己",
+     "pos": "phr."
+    },
+    {
+     "en": "every day",
+     "cn": "每天",
+     "pos": "phr."
+    },
+    {
+     "en": "Three years later",
+     "cn": "三年后",
+     "pos": "phr."
+    },
+    {
+     "en": "so good that",
+     "cn": "如此好以至于",
+     "pos": "phr."
+    },
+    {
+     "en": "make skateboarding his life",
+     "cn": "把滑板作为他的一生",
+     "pos": "phr."
+    },
+    {
+     "en": "Since then",
+     "cn": "从那时起",
+     "pos": "phr."
+    },
+    {
+     "en": "international competitions",
+     "cn": "国际比赛",
+     "pos": "phr."
+    },
+    {
+     "en": "starred in",
+     "cn": "主演；出演",
+     "pos": "phr."
+    },
+    {
+     "en": "a successful company",
+     "cn": "一家成功的公司",
+     "pos": "phr."
+    },
+    {
+     "en": "sports shoes and clothes",
+     "cn": "运动鞋和衣服",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "5b957c3e4740f715",
+   "kind": "开放式完形",
+   "analysis": {
+    "overview": "这是一篇KET开放式完形中的个人介绍短文，Juan介绍自己来自墨西哥Playa del Carmen，想找笔友，并描述当地天气、食物和海滩生活。语言为A2基础水平，以一般现在时为主，含少量比较结构和条件句。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Juan自我介绍，说明来网站目的是找笔友，并介绍自己来自墨西哥的Playa del Carmen。"
+     },
+     {
+      "label": "第2段",
+      "cn": "介绍游客来此的原因：天气温暖、食物很棒，并说自己和朋友几乎每天去海滩。"
+     },
+     {
+      "label": "第3段",
+      "cn": "询问对方是否想了解更多，并邀请对方写信。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "My name is Juan and I've joined this website because I'm looking for a pen friend.",
+      "type": "并列句+原因状语从句",
+      "analysis": "主句1为My name is Juan（主系表）；and连接主句2 I've joined this website（现在完成时，主谓宾）；because引导原因状语从句I'm looking for a pen friend（现在进行时，主谓宾）。",
+      "cn": "我叫Juan，我加入这个网站是因为我在找一位笔友。"
+     },
+     {
+      "en": "I come from Mexico and I live in a town called Playa del Carmen on the Caribbean Sea, near the city of Cancun.",
+      "type": "并列句+过去分词短语作定语",
+      "analysis": "and连接两个主谓宾分句：I come from Mexico / I live in a town。called Playa del Carmen为过去分词短语作后置定语修饰town；on the Caribbean Sea和near the city of Cancun为介词短语作地点状语。",
+      "cn": "我来自墨西哥，住在加勒比海沿岸一个叫Playa del Carmen的小镇，靠近坎昆市。"
+     },
+     {
+      "en": "It's not as famous as Cancun but I think it is one of the most beautiful places in Mexico.",
+      "type": "并列句+比较结构+宾语从句",
+      "analysis": "but连接两个分句。前句It's not as famous as Cancun为as...as同级比较的否定形式（主系表）；后句I think后接宾语从句it is one of the most beautiful places in Mexico，其中one of the most beautiful places为最高级结构。",
+      "cn": "它不像坎昆那么有名，但我认为它是墨西哥最美的地方之一。"
+     },
+     {
+      "en": "Tourists come to Playa del Carmen from all over the world because the weather's always warm and the food's great.",
+      "type": "原因状语从句+并列结构",
+      "analysis": "主句Tourists come to Playa del Carmen（主谓+地点状语）；from all over the world为来源状语；because引导原因状语从句，从句内the weather's always warm和the food's great由and并列，均为主系表。",
+      "cn": "游客从世界各地来到Playa del Carmen，因为天气总是很暖和，食物也很棒。"
+     },
+     {
+      "en": "In fact, my friends and I go to the beach almost every day.",
+      "type": "简单句",
+      "analysis": "In fact为插入语；主语my friends and I（并列主语）；谓语go to the beach；almost every day为频率状语。",
+      "cn": "事实上，我和朋友们几乎每天都去海滩。"
+     },
+     {
+      "en": "If you do, write to me soon.",
+      "type": "条件状语从句+祈使句",
+      "analysis": "If you do为条件状语从句（do替代前文write to me soon所指行为）；主句write to me soon为祈使句，省略主语you。",
+      "cn": "如果你想了解更多，就尽快给我写信。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时",
+      "example": "I live in a town called Playa del Carmen.",
+      "explain": "表示现在的居住地、习惯和客观事实，是KET介绍类短文最常用的时态。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "I've joined this website.",
+      "explain": "have/has+过去分词，表示过去动作对现在的影响（现在已经加入网站）。"
+     },
+     {
+      "point": "现在进行时",
+      "example": "I'm looking for a pen friend.",
+      "explain": "be+动词-ing，表示此刻正在进行的动作或当前阶段的状态。"
+     },
+     {
+      "point": "because引导原因状语从句",
+      "example": "because I'm looking for a pen friend",
+      "explain": "because后面接完整句子说明原因，注意不能与so连用。"
+     },
+     {
+      "point": "as...as同级比较的否定",
+      "example": "It's not as famous as Cancun.",
+      "explain": "not as + 形容词原级 + as，表示“不如……那么……”。"
+     },
+     {
+      "point": "one of the + 最高级 + 复数名词",
+      "example": "one of the most beautiful places",
+      "explain": "表示“最……的……之一”，名词必须用复数。"
+     },
+     {
+      "point": "过去分词作后置定语",
+      "example": "a town called Playa del Carmen",
+      "explain": "called...意为“被叫作……的”，放在名词后修饰该名词。"
+     },
+     {
+      "point": "if引导的条件状语从句",
+      "example": "If you do, write to me soon.",
+      "explain": "if从句用一般现在时，主句可用祈使句；do替代前面提到的动作，避免重复。"
+     }
+    ],
+    "tips": [
+     "注意because与so不能同时出现在一个句子里，KET完形常考。",
+     "one of the most beautiful places中places必须用复数，是常见易错点。",
+     "called Playa del Carmen是后置定语，理解时先看中心词a town。",
+     "If you do中的do是替代词，指代前一句“想了解更多”这件事，不要误当成实义动词。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "pen friend",
+     "cn": "笔友",
+     "pos": "phr."
+    },
+    {
+     "en": "on the Caribbean Sea",
+     "cn": "在加勒比海沿岸",
+     "pos": "phr."
+    },
+    {
+     "en": "near the city of Cancun",
+     "cn": "靠近坎昆市",
+     "pos": "phr."
+    },
+    {
+     "en": "one of the most beautiful places",
+     "cn": "最美的地方之一",
+     "pos": "phr."
+    },
+    {
+     "en": "from all over the world",
+     "cn": "来自世界各地",
+     "pos": "phr."
+    },
+    {
+     "en": "in fact",
+     "cn": "事实上",
+     "pos": "phr."
+    },
+    {
+     "en": "go to the beach",
+     "cn": "去海滩",
+     "pos": "phr."
+    },
+    {
+     "en": "almost every day",
+     "cn": "几乎每天",
+     "pos": "phr."
+    },
+    {
+     "en": "know more about",
+     "cn": "了解更多关于……",
+     "pos": "phr."
+    },
+    {
+     "en": "write to me",
+     "cn": "给我写信",
+     "pos": "phr."
+    },
+    {
+     "en": "the weather's always warm",
+     "cn": "天气总是很暖和",
+     "pos": "phr."
+    },
+    {
+     "en": "the food's great",
+     "cn": "食物很棒",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "4707bc145827ecb7",
+   "kind": "匹配",
+   "analysis": {
+    "overview": "本文是三篇关于罗马旅行的个人经历短文，语言为A2水平，以一般过去时为主，含少量定语从句、原因状语从句和比较结构，整体难度适合KET阅读Part匹配题。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Rhodri讲述与家人首次出国去罗马度假，行前通过图书馆和网络了解罗马历史，认为这让参观古建筑更有趣，并提到当地交通便宜快捷，方便观光。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Patrick讲述去年夏天与父母到罗马，天气很热，喜欢在特雷维喷泉等著名景点散步，但车多有时影响步行；他最爱当地食物，尤其是冰淇淋和本地市场的披萨，还给朋友带了礼物。"
+     },
+     {
+      "label": "第3段",
+      "cn": "Josh讲述去年和爸爸去罗马，天气太热，通常等太阳落山后步行游览城市，白天去博物馆、商店和餐馆；他最喜欢意大利冰淇淋，几天后还坐火车去乡下看小村庄和农场。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Knowing about the history made seeing all the old buildings, like the Colosseum, much more interesting.",
+      "type": "动名词作主语+宾语补足语",
+      "analysis": "Knowing about the history为动名词短语作主语；made为谓语；seeing all the old buildings为动名词短语作宾语；much more interesting为宾语补足语，形容词比较级作补语。",
+      "cn": "了解历史让参观所有古老建筑（比如斗兽场）变得有趣得多。"
+     },
+     {
+      "en": "We were able to do lots of sightseeing because the taxis and buses and the metro were cheap and fast.",
+      "type": "原因状语从句",
+      "analysis": "主句We were able to do lots of sightseeing为主谓宾结构，be able to do表示能力；because引导原因状语从句，从句主语为the taxis and buses and the metro，系动词were后接并列形容词cheap and fast作表语。",
+      "cn": "我们能够进行大量观光，因为出租车、公交车和地铁又便宜又快。"
+     },
+     {
+      "en": "I loved walking around famous places like the Trevi Fountain, but all the cars and buses in the city sometimes made walking difficult.",
+      "type": "并列句+make复合宾语",
+      "analysis": "由but连接两个并列分句；第一分句love doing结构；第二分句中all the cars and buses in the city作主语，made作谓语，walking作宾语，difficult作宾语补足语。",
+      "cn": "我喜欢在特雷维喷泉等著名景点周围散步，但城市里所有的汽车和公交车有时让步行变得困难。"
+     },
+     {
+      "en": "The Italians have a special kind of ice cream called 'gelato' which is wonderful, but the best thing I had was a pizza at a local market.",
+      "type": "定语从句+并列句",
+      "analysis": "由but连接两个并列分句；第一分句中called 'gelato'为过去分词短语作后置定语，which引导非限制性定语从句修饰ice cream；第二分句中I had为省略关系代词that的定语从句修饰the best thing，was为系动词，a pizza作表语。",
+      "cn": "意大利人有一种特别的冰淇淋叫“gelato”，非常美味，但我吃过的最好的东西是当地市场的一个披萨。"
+     },
+     {
+      "en": "It was so hot when my dad and I went to Rome last year that we usually waited until after the sun went down to explore the city on foot.",
+      "type": "so...that结果状语从句+时间状语从句",
+      "analysis": "主句为It was so hot，so...that引导结果状语从句；when引导时间状语从句；结果状语从句中we为主语，waited为谓语，until after the sun went down为时间状语，to explore the city on foot为不定式作目的状语。",
+      "cn": "去年我和爸爸去罗马时天气太热了，所以我们通常等到太阳落山后才步行游览城市。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "I had a great time in Rome with my family.",
+      "explain": "描述过去发生的旅行经历，动词用过去式，如had、was、found、loved、went等。"
+     },
+     {
+      "point": "动名词作主语/宾语",
+      "example": "Knowing about the history made seeing all the old buildings much more interesting.",
+      "explain": "动词-ing形式可作主语或宾语，表示一件事或活动，如Knowing about the history作主语，seeing...作宾语。"
+     },
+     {
+      "point": "be able to do",
+      "example": "We were able to do lots of sightseeing.",
+      "explain": "表示“能够做某事”，可用于过去时were able to，强调能力或成功做到。"
+     },
+     {
+      "point": "make+宾语+形容词",
+      "example": "all the cars and buses in the city sometimes made walking difficult",
+      "explain": "make后接宾语和形容词作宾补，表示“使……变得……”，如made walking difficult。"
+     },
+     {
+      "point": "定语从句（which/省略关系代词）",
+      "example": "ice cream called 'gelato' which is wonderful / the best thing I had",
+      "explain": "which引导定语从句修饰物；关系代词在从句中作宾语时可省略，如the best thing (that) I had。"
+     },
+     {
+      "point": "so...that结构",
+      "example": "It was so hot ... that we usually waited until after the sun went down.",
+      "explain": "so+形容词+that从句表示“如此……以至于……”，说明结果。"
+     },
+     {
+      "point": "until引导时间状语",
+      "example": "we usually waited until after the sun went down",
+      "explain": "until表示“直到……”，后接时间点或从句，说明动作持续到某时。"
+     },
+     {
+      "point": "不定式作目的状语",
+      "example": "to explore the city on foot",
+      "explain": "to do结构可表示目的，说明做某事的目的，如“为了步行探索城市”。"
+     }
+    ],
+    "tips": [
+     "注意三篇短文分别对应不同人物，匹配题要抓人物经历中的独特信息，如Rhodri行前查资料、Patrick爱美食和购物、Josh等日落才步行游览。",
+     "关注时间状语和地点状语，如last summer、last year、after the sun went down，帮助判断事件发生的时间和顺序。",
+     "注意同义替换，如do lots of sightseeing与walk around famous places、on foot与walking之间的对应。",
+     "遇到which、that等从句时先找主句主谓，再理解修饰成分，避免被长句干扰。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "had a great time",
+     "cn": "玩得很开心",
+     "pos": "phr."
+    },
+    {
+     "en": "outside my own country",
+     "cn": "在我自己的国家之外",
+     "pos": "phr."
+    },
+    {
+     "en": "couldn't wait to go",
+     "cn": "迫不及待想去",
+     "pos": "phr."
+    },
+    {
+     "en": "found out",
+     "cn": "查明；了解",
+     "pos": "phr."
+    },
+    {
+     "en": "on the internet",
+     "cn": "在网上",
+     "pos": "phr."
+    },
+    {
+     "en": "old buildings",
+     "cn": "古老建筑",
+     "pos": "phr."
+    },
+    {
+     "en": "were able to",
+     "cn": "能够",
+     "pos": "phr."
+    },
+    {
+     "en": "lots of sightseeing",
+     "cn": "大量观光",
+     "pos": "phr."
+    },
+    {
+     "en": "arrived at Rome airport",
+     "cn": "到达罗马机场",
+     "pos": "phr."
+    },
+    {
+     "en": "walking around",
+     "cn": "四处走动",
+     "pos": "phr."
+    },
+    {
+     "en": "made walking difficult",
+     "cn": "使步行变得困难",
+     "pos": "phr."
+    },
+    {
+     "en": "a special kind of ice cream",
+     "cn": "一种特别的冰淇淋",
+     "pos": "phr."
+    },
+    {
+     "en": "at a local market",
+     "cn": "在当地市场",
+     "pos": "phr."
+    },
+    {
+     "en": "take back for my friends",
+     "cn": "带回去给我的朋友",
+     "pos": "phr."
+    },
+    {
+     "en": "went down",
+     "cn": "落下；下山",
+     "pos": "phr."
+    },
+    {
+     "en": "on foot",
+     "cn": "步行",
+     "pos": "phr."
+    },
+    {
+     "en": "during the day",
+     "cn": "在白天",
+     "pos": "phr."
+    },
+    {
+     "en": "for the first time",
+     "cn": "第一次",
+     "pos": "phr."
+    },
+    {
+     "en": "take a train",
+     "cn": "乘火车",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

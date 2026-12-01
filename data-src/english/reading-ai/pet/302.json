@@ -1,0 +1,1153 @@
+{
+ "schema": 1,
+ "exam": "pet",
+ "test_no": 302,
+ "parts": {
+  "1": {
+   "hash": "5316187628923098",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文由五则短通知/留言组成，涉及电影院优惠与规定、公交付费提示、借物留言、校园垃圾分类和家庭留言，整体为B1基础难度，句子短但含被动语态、宾语从句、动名词等常见考点。",
+    "structure": [
+     {
+      "label": "第1则",
+      "cn": "电影院今晚饮品半价，且只允许在影院内购买小食。"
+     },
+     {
+      "label": "第2则",
+      "cn": "乘公交前先用机器付费，司机不收车费也不售票。"
+     },
+     {
+      "label": "第3则",
+      "cn": "Sally告诉Megan不用借计算器了，因为姐姐抽屉里有备用。"
+     },
+     {
+      "label": "第4则",
+      "cn": "学校提醒不要指望别人捡垃圾，要使用分类回收箱。"
+     },
+     {
+      "label": "第5则",
+      "cn": "Pierre留言请妈妈把运动装备放进洗衣机，明天比赛要用。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Only refreshments bought at the cinema are permitted inside.",
+      "type": "被动语态+过去分词作定语",
+      "analysis": "主干为 refreshments are permitted；bought at the cinema 是过去分词短语作后置定语修饰 refreshments；inside 为副词作地点状语。",
+      "cn": "只允许把在电影院购买的小食带入内。"
+     },
+     {
+      "en": "use the machines to pay for your journeys before boarding the bus -drivers are unable to accept fares or provide tickets.",
+      "type": "祈使句+动名词+并列谓语",
+      "analysis": "use 引导祈使句；to pay for 为目的不定式；before boarding 中 boarding 为动名词作介词宾语；破折号后 drivers 为主语，are unable to accept or provide 为并列不定式结构。",
+      "cn": "上车前用机器支付车费——司机无法收车费或提供车票。"
+     },
+     {
+      "en": "I know you said you'd bring your calculator to school for me to borrow, but I won't need it.",
+      "type": "宾语从句+省略宾语从句+并列句",
+      "analysis": "I know 后接宾语从句 you said...；said 后又省略 that 接 you'd bring...；for me to borrow 为不定式复合结构表目的；but 连接并列分句。",
+      "cn": "我知道你说过会带计算器到学校借给我，但我不需要了。"
+     },
+     {
+      "en": "My sister had forgotten she had a spare one in her drawer!",
+      "type": "宾语从句+过去完成时",
+      "analysis": "主句用过去完成时 had forgotten；后接省略 that 的宾语从句 she had a spare one；in her drawer 为地点状语。",
+      "cn": "我姐姐忘了她抽屉里还有一个备用的！"
+     },
+     {
+      "en": "Don't expect someone else to pick up your rubbish at school!",
+      "type": "否定祈使句+不定式作宾补",
+      "analysis": "Don't expect 为否定祈使句；someone else 为宾语；to pick up your rubbish 为不定式作宾语补足语；at school 为地点状语。",
+      "cn": "不要指望别人在学校帮你捡垃圾！"
+     },
+     {
+      "en": "I know you're doing some washing - would you mind putting my sports kit in?",
+      "type": "宾语从句+委婉请求+动名词",
+      "analysis": "I know 后接宾语从句 you're doing some washing；would you mind 后接动名词 putting...in，构成委婉请求。",
+      "cn": "我知道你在洗衣服——你介意把我的运动装备放进去吗？"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "被动语态",
+      "example": "are permitted inside",
+      "explain": "be+过去分词表示“被允许”，考生要注意主语是动作的承受者。"
+     },
+     {
+      "point": "过去分词作后置定语",
+      "example": "refreshments bought at the cinema",
+      "explain": "单个分词短语放在名词后说明“在影院买的”，可还原为 which were bought..."
+     },
+     {
+      "point": "动名词作介词宾语",
+      "example": "before boarding the bus",
+      "explain": "介词后动词要用 -ing 形式，boarding 意为“上车”。"
+     },
+     {
+      "point": "宾语从句及省略 that",
+      "example": "I know you said you'd bring...",
+      "explain": "know、said 后接陈述句作宾语，口语中常省略 that，注意从句用陈述语序。"
+     },
+     {
+      "point": "不定式作目的状语/宾补",
+      "example": "to pay for your journeys；expect someone else to pick up",
+      "explain": "to do 可表目的，也可放在 expect、ask 等动词后作宾语补足语。"
+     },
+     {
+      "point": "过去完成时",
+      "example": "had forgotten",
+      "explain": "表示“过去的过去”，此处指在说话前就已经忘了。"
+     },
+     {
+      "point": "would you mind doing",
+      "example": "would you mind putting my sports kit in",
+      "explain": "固定委婉请求句型，mind 后接动名词，回答用 Of course not 等。"
+     },
+     {
+      "point": "否定祈使句",
+      "example": "Don't expect someone else...",
+      "explain": "Don't+动词原形表示“不要……”，常用于告示提醒。"
+     }
+    ],
+    "tips": [
+     "通知类文本先看标题/首句判断场景（影院、公交、学校、家庭），再抓关键规定词 only、before、Don't 等。",
+     "注意 only 的位置：Only refreshments bought at the cinema 限定范围，选项常在此设陷阱。",
+     "before boarding 中 boarding 是动名词，不要误判为现在进行时。",
+     "would you mind doing 是高频请求句型，mind 后不能接 to do。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "half-price drink",
+     "cn": "半价饮品",
+     "pos": "phr."
+    },
+    {
+     "en": "with every cinema ticket",
+     "cn": "每张电影票（随票）",
+     "pos": "phr."
+    },
+    {
+     "en": "bought at the cinema",
+     "cn": "在电影院购买的",
+     "pos": "phr."
+    },
+    {
+     "en": "pay for your journeys",
+     "cn": "支付车费",
+     "pos": "phr."
+    },
+    {
+     "en": "before boarding the bus",
+     "cn": "上车前",
+     "pos": "phr."
+    },
+    {
+     "en": "accept fares",
+     "cn": "收车费",
+     "pos": "phr."
+    },
+    {
+     "en": "provide tickets",
+     "cn": "提供车票",
+     "pos": "phr."
+    },
+    {
+     "en": "bring your calculator to school",
+     "cn": "把计算器带到学校",
+     "pos": "phr."
+    },
+    {
+     "en": "for me to borrow",
+     "cn": "供我借用",
+     "pos": "phr."
+    },
+    {
+     "en": "a spare one",
+     "cn": "一个备用的",
+     "pos": "phr."
+    },
+    {
+     "en": "in her drawer",
+     "cn": "在她的抽屉里",
+     "pos": "phr."
+    },
+    {
+     "en": "Thanks anyway",
+     "cn": "还是谢谢你",
+     "pos": "phr."
+    },
+    {
+     "en": "pick up your rubbish",
+     "cn": "捡起你的垃圾",
+     "pos": "phr."
+    },
+    {
+     "en": "separate bins",
+     "cn": "分类垃圾桶",
+     "pos": "phr."
+    },
+    {
+     "en": "provided for recycling",
+     "cn": "为回收提供的",
+     "pos": "phr."
+    },
+    {
+     "en": "a basketball training session",
+     "cn": "一次篮球训练课",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "d587aaa49902beec",
+   "kind": "信息匹配",
+   "analysis": {
+    "overview": "本文介绍八个滑冰场所的位置、设施、活动与适合人群，属于PET信息匹配类说明文。语言以一般现在时为主，含较多定语从句、状语从句和非谓语结构，难度中等（B1）。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Hamley Hall：距城30分钟火车，有花园、冰场、艺术体育课和晚间冰上舞蹈表演。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Hill Road：视野好，适合家庭，有儿童专场，需注意速度，有热饮机，公交直达。"
+     },
+     {
+      "label": "第3段",
+      "cn": "Langley滑冰中心：可玩数小时，有一对一课程（贵但进步快），餐厅可看冰场，全天开放，下午较安静。"
+     },
+     {
+      "label": "第4段",
+      "cn": "Ice World：一小时课程限10人需早订，有助参加每日游戏，全场有顶棚。"
+     },
+     {
+      "label": "第5段",
+      "cn": "City Skate：周末有DJ很忙，可订30或60分钟课程，露天滑冰需看天气，附近有餐厅。"
+     },
+     {
+      "label": "第6段",
+      "cn": "Ice Park：市中心位置好，适合家庭逛周边，大冰场4点关但晚上有剧院和餐厅。"
+     },
+     {
+      "label": "第7段",
+      "cn": "Chorley Lane：金融区中心较安静，有儿童小场地和熟练者比赛，适合独自滑冰。"
+     },
+     {
+      "label": "第8段",
+      "cn": "Devon Park：滑冰好且可租装备，也可买装备，晚上有乐队和灯光树，很有魔力。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "With its wonderful gardens by the river and fantastic ice rink, it's a perfect place for a day out.",
+      "type": "介词短语作状语+主系表",
+      "analysis": "With its wonderful gardens... and fantastic ice rink为with复合介词短语作伴随状语；主句it's a perfect place for a day out为主系表结构，for a day out作后置定语。",
+      "cn": "它有着河畔美丽的花园和极棒的冰场，是外出游玩一天的完美去处。"
+     },
+     {
+      "en": "Special sessions are available for younger skaters, but everyone must keep to a sensible speed in the general sessions, too.",
+      "type": "并列句（but连接）",
+      "analysis": "前半句主系表：Special sessions are available for younger skaters；后半句主语everyone，情态动词must+动词原形keep to，in the general sessions为地点状语，too表“也”。",
+      "cn": "有适合年幼滑冰者的特别场次，但在普通场次中每个人也必须保持合理速度。"
+     },
+     {
+      "en": "It's worth doing, as it'll give you confidence to join in the games organised there every day - really enjoyable!",
+      "type": "主句+as原因状语从句+非谓语",
+      "analysis": "主句It's worth doing（be worth doing结构）；as引导原因状语从句，give you confidence to join in...中to join in为不定式作定语；organised there every day为过去分词短语作后置定语修饰games。",
+      "cn": "这值得一做，因为它会给你信心去参加那里每天组织的游戏——真的很有趣！"
+     },
+     {
+      "en": "Although the large skating area closes at 4 p.m., there's plenty going on in the evenings, too, including the theatre with its great shows, and many fantastic restaurants.",
+      "type": "Although让步状语从句+there be句型+非谓语",
+      "analysis": "Although引导让步状语从句；主句为there be句型there's plenty going on，going on为现在分词作后置定语；including...为介词短语举例说明。",
+      "cn": "虽然大滑冰区下午4点关闭，但晚上也有很多活动，包括有精彩演出的剧院和许多很棒的餐厅。"
+     },
+     {
+      "en": "This year, you'll be entertained by bands until late into the evening, when the trees are lit up.",
+      "type": "时间状语从句（when引导非限制性定语从句）",
+      "analysis": "主句you'll be entertained by bands为一般将来时被动语态；until late into the evening作时间状语；when引导非限制性定语从句修饰evening，are lit up为被动语态。",
+      "cn": "今年，你将被乐队娱乐到深夜，那时树木会被点亮。"
+     },
+     {
+      "en": "It's so magical that you'll forget you're in the heart of the capital!",
+      "type": "so...that结果状语从句+宾语从句",
+      "analysis": "so magical that...为so+形容词+that引导结果状语从句；forget后接宾语从句you're in the heart of the capital，省略that。",
+      "cn": "它如此神奇，以至于你会忘记自己身处首都中心！"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时表介绍与事实",
+      "example": "Hamley Hall's a 30-minute train ride from the city.",
+      "explain": "介绍场所信息、日常安排时常用一般现在时，考生要注意主语单复数与be动词搭配。"
+     },
+     {
+      "point": "be worth doing结构",
+      "example": "It's worth doing, as it'll give you confidence...",
+      "explain": "be worth + 动词-ing表示“值得做”，后接动名词，不接不定式。"
+     },
+     {
+      "point": "情态动词must表必须",
+      "example": "everyone must keep to a sensible speed",
+      "explain": "must+动词原形表示“必须”，语气较强；注意everyone作主语视为单数。"
+     },
+     {
+      "point": "让步状语从句although",
+      "example": "Although the large skating area closes at 4 p.m., there's plenty going on...",
+      "explain": "although引导让步状语从句，意为“虽然”，主句前不再加but。"
+     },
+     {
+      "point": "原因状语从句as",
+      "example": "It's worth doing, as it'll give you confidence...",
+      "explain": "as可引导原因状语从句，表示“因为”，语气比because弱，常放主句后。"
+     },
+     {
+      "point": "so...that结果状语从句",
+      "example": "It's so magical that you'll forget...",
+      "explain": "so+形容词/副词+that从句表示“如此……以至于”，注意与such...that区分。"
+     },
+     {
+      "point": "被动语态",
+      "example": "you'll be entertained by bands / the trees are lit up",
+      "explain": "be+过去分词表示被动；一般将来时被动为will be done，一般现在时被动为am/is/are done。"
+     },
+     {
+      "point": "非谓语作后置定语",
+      "example": "the games organised there every day",
+      "explain": "过去分词短语作后置定语修饰名词，表示被动或完成的动作；现在分词短语则表示主动进行。"
+     }
+    ],
+    "tips": [
+     "信息匹配题先圈出每个场所的独特信息（如价格、时间、适合人群、设施），再与题目关键词对应。",
+     "注意同义替换：如a good place to spend a few hours对应“可玩数小时”，quite expensive对应“贵”。",
+     "留意否定与限制信息：places are limited to ten、closes at 4 p.m.、must keep to a sensible speed等常是考点。",
+     "时间、地点介词短语多，阅读时快速定位数字、时间、地点词可提高匹配速度。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "a day out",
+     "cn": "外出游玩的一天",
+     "pos": "phr."
+    },
+    {
+     "en": "of all ages",
+     "cn": "各个年龄段的",
+     "pos": "phr."
+    },
+    {
+     "en": "Dance on Ice",
+     "cn": "冰上舞蹈（表演名）",
+     "pos": "phr."
+    },
+    {
+     "en": "hot drinks machine",
+     "cn": "热饮机",
+     "pos": "phr."
+    },
+    {
+     "en": "right outside",
+     "cn": "就在外面",
+     "pos": "phr."
+    },
+    {
+     "en": "one-to-one session",
+     "cn": "一对一课程/时段",
+     "pos": "phr."
+    },
+    {
+     "en": "right next to",
+     "cn": "紧挨着",
+     "pos": "phr."
+    },
+    {
+     "en": "get a good view of",
+     "cn": "很好地观看……",
+     "pos": "phr."
+    },
+    {
+     "en": "all day",
+     "cn": "全天",
+     "pos": "phr."
+    },
+    {
+     "en": "in the afternoon",
+     "cn": "在下午",
+     "pos": "phr."
+    },
+    {
+     "en": "in the centre of",
+     "cn": "在……的中心",
+     "pos": "phr."
+    },
+    {
+     "en": "a popular tourist destination",
+     "cn": "热门旅游目的地",
+     "pos": "phr."
+    },
+    {
+     "en": "by yourself",
+     "cn": "独自",
+     "pos": "phr."
+    },
+    {
+     "en": "on site",
+     "cn": "在现场",
+     "pos": "phr."
+    },
+    {
+     "en": "late into the evening",
+     "cn": "直到深夜",
+     "pos": "phr."
+    },
+    {
+     "en": "in the heart of the capital",
+     "cn": "在首都中心",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "b5c428e900abea2a",
+   "kind": "长文理解",
+   "analysis": {
+    "overview": "本文是一篇青少年创业自述：18岁的Jasmine讲述自己从15岁想买手机开始，在父母建议下做兼职、尝试手工首饰、摆摊到开网店的经历。文章以一般过去时和现在完成时为主，含较多宾语从句、状语从句和非谓语结构，整体难度为PET B1 中等。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "引出主人公Jasmine Holloway，她18岁，讲述自己如何开始成功的首饰制作生意。"
+     },
+     {
+      "label": "第2段",
+      "cn": "15岁时她想要朋友拥有的东西、没有计划；朋友生日得到新手机，父母要求她自己付钱，于是她决定做兼职存钱，并感谢父母让她学到宝贵的一课。"
+     },
+     {
+      "label": "第3段",
+      "cn": "她每周六在咖啡馆打工但并不喜欢，父母建议她自己做小生意；她看到妈妈做项链后尝试，发现比想象中容易，朋友觉得无聊但她很喜欢，妈妈让她明白用基本工具和材料在家也能做出吸引人的东西。"
+     },
+     {
+      "label": "第4段",
+      "cn": "她做好第一批首饰后卖给亲友，亲友说很喜欢，但她认为那只是客气；虽然感激他们购买，她仍需要说服自己这些首饰足够好、能受公众欢迎。"
+     },
+     {
+      "label": "第5段",
+      "cn": "她和妈妈租了市场摊位去验证；当地游客买了很多首饰带回家送人，随后全国各地有人打电话来买更多，甚至以为她们是雇了很多人的大企业，其实只是摊位上的两个人；这让她知道可行，于是决定建网站。"
+     },
+     {
+      "label": "第6段",
+      "cn": "此后她通过生意赚了数千英镑，主要是线上销售，但仍保留摊位；到目前为止非常有趣。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "My parents said I could only have it if I paid for it with my own money, so I decided to work part-time and save as much as I could.",
+      "type": "宾语从句+条件状语从句+比较状语从句",
+      "analysis": "主句为 My parents said...，said 后接省略 that 的宾语从句 I could only have it；if I paid for it with my own money 是条件状语从句；so 连接并列分句 I decided to work part-time and save...；as much as I could 是比较状语从句，省略了 save。",
+      "cn": "我父母说，只有我用自己挣的钱买，才能拥有它，所以我决定做兼职，尽可能多存钱。"
+     },
+     {
+      "en": "I'd never imagined I'd find it so easy, as it had seemed so complicated when I'd watched Mum doing it.",
+      "type": "宾语从句+原因状语从句+时间状语从句+形式宾语",
+      "analysis": "主句 I'd never imagined 后接省略 that 的宾语从句 I'd find it so easy，其中 it 是形式宾语，真正宾语为不定式 to find...（此处 find it easy 结构）；as 引导原因状语从句 it had seemed so complicated；when I'd watched Mum doing it 是时间状语从句，watch sb doing 表示看到某人正在做。",
+      "cn": "我从没想过我会觉得它这么容易，因为我看妈妈做的时候，它显得那么复杂。"
+     },
+     {
+      "en": "So although I was grateful they'd bought them, I still needed convincing that they looked good enough to be popular with the public.",
+      "type": "让步状语从句+宾语从句+被动/非谓语",
+      "analysis": "although 引导让步状语从句 I was grateful (that) they'd bought them；主句 I still needed convincing，need doing 表被动含义；that they looked good enough to be popular with the public 是 convincing 的同位语/宾语从句，good enough to be... 为 enough to 结构。",
+      "cn": "所以，虽然我很感激他们买了这些首饰，但我仍然需要说服自己：它们看起来足够好，能受到公众欢迎。"
+     },
+     {
+      "en": "They thought we were a big business, employing loads of people to produce my designs, when in fact we were just two people on a market stall!",
+      "type": "宾语从句+现在分词短语+时间/对比状语从句",
+      "analysis": "主句 They thought 后接省略 that 的宾语从句 we were a big business；employing loads of people to produce my designs 是现在分词短语作伴随/补充说明；when in fact... 表示对比，in fact 为插入语。",
+      "cn": "他们以为我们是一家大企业，雇了很多人在生产我的设计，而事实上我们只是市场摊位上的两个人！"
+     },
+     {
+      "en": "Since then, I've made thousands of pounds through my business, mostly online, although we still have our stall, too.",
+      "type": "现在完成时+让步状语从句",
+      "analysis": "Since then 与现在完成时 I've made 搭配；through my business 是方式状语；mostly online 补充说明销售渠道；although we still have our stall, too 是让步状语从句。",
+      "cn": "从那以后，我通过我的生意赚了数千英镑，主要是线上销售，不过我们仍然保留着摊位。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时叙述经历",
+      "example": "When I was 15, I just wanted everything my friends had.",
+      "explain": "讲述过去发生的经历和状态，动词用过去式；my friends had 是定语从句，省略了 that。"
+     },
+     {
+      "point": "could 表过去能力/许可",
+      "example": "My parents said I could only have it if I paid for it with my own money.",
+      "explain": "could 在这里表示过去被允许做某事；if 引导条件状语从句，主句用 could，从句用一般过去时。"
+     },
+     {
+      "point": "as...as one could 比较结构",
+      "example": "save as much as I could",
+      "explain": "表示“尽可能多地……”，as...as 中间用形容词/副词原级，could 后省略了相同动词。"
+     },
+     {
+      "point": "宾语从句（省略 that）",
+      "example": "I'd never imagined I'd find it so easy.",
+      "explain": "imagine、think、say 等动词后常接宾语从句，口语中 that 常省略；注意从句用陈述语序。"
+     },
+     {
+      "point": "find + it + 形容词",
+      "example": "I'd find it so easy",
+      "explain": "find it + adj. 表示“觉得某事……”，it 是形式宾语，真正宾语常为不定式或从句。"
+     },
+     {
+      "point": "watch sb doing sth",
+      "example": "when I'd watched Mum doing it",
+      "explain": "watch 后接宾语+现在分词，强调看到动作正在进行；接动词原形则强调看到全过程。"
+     },
+     {
+      "point": "although 引导让步状语从句",
+      "example": "although I was grateful they'd bought them",
+      "explain": "although 表示“虽然”，引导让步状语从句，不能与 but 连用；主句前可有 still。"
+     },
+     {
+      "point": "need doing 表被动",
+      "example": "I still needed convincing",
+      "explain": "need doing 是主动形式表被动含义，相当于 need to be done，意为“需要被……”。"
+     },
+     {
+      "point": "现在完成时与 since then",
+      "example": "Since then, I've made thousands of pounds through my business.",
+      "explain": "since then 表示“从那时起”，常与现在完成时连用，强调过去动作对现在的影响。"
+     }
+    ],
+    "tips": [
+     "注意时间线：15岁、每周六打工、第一批首饰、租摊位、建网站、如今18岁，按时间顺序梳理事件。",
+     "区分人物态度：朋友觉得 dull，Jasmine 却 be into the idea；亲友说 delighted，她仍 need convincing，注意情感变化。",
+     "关注转折与让步：but、although、when in fact 等词常是理解作者真实想法的关键。",
+     "短语题要逐字回原文定位，如 have a go at、be into、set up 等，不要凭印象改写。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "planned ahead",
+     "cn": "提前计划",
+     "pos": "phr."
+    },
+    {
+     "en": "work part-time",
+     "cn": "做兼职",
+     "pos": "phr."
+    },
+    {
+     "en": "save as much as I could",
+     "cn": "尽可能多存钱",
+     "pos": "phr."
+    },
+    {
+     "en": "owe my parents a lot",
+     "cn": "非常感激父母",
+     "pos": "phr."
+    },
+    {
+     "en": "starting my own little business",
+     "cn": "开始自己的小生意",
+     "pos": "phr."
+    },
+    {
+     "en": "have a go at that",
+     "cn": "尝试一下那个",
+     "pos": "phr."
+    },
+    {
+     "en": "so complicated",
+     "cn": "如此复杂",
+     "pos": "phr."
+    },
+    {
+     "en": "basic tools and materials",
+     "cn": "基本工具和材料",
+     "pos": "phr."
+    },
+    {
+     "en": "delighted with them",
+     "cn": "对它们很满意",
+     "pos": "phr."
+    },
+    {
+     "en": "to please me",
+     "cn": "为了让我高兴",
+     "pos": "phr."
+    },
+    {
+     "en": "good enough to be popular with the public",
+     "cn": "足够好、能受公众欢迎",
+     "pos": "phr."
+    },
+    {
+     "en": "rented a market stall",
+     "cn": "租了一个市场摊位",
+     "pos": "phr."
+    },
+    {
+     "en": "all over the country",
+     "cn": "全国各地",
+     "pos": "phr."
+    },
+    {
+     "en": "loads of people",
+     "cn": "许多人",
+     "pos": "phr."
+    },
+    {
+     "en": "take the next step",
+     "cn": "采取下一步",
+     "pos": "phr."
+    },
+    {
+     "en": "set up a website",
+     "cn": "建立网站",
+     "pos": "phr."
+    },
+    {
+     "en": "made thousands of pounds",
+     "cn": "赚了数千英镑",
+     "pos": "phr."
+    },
+    {
+     "en": "so far",
+     "cn": "到目前为止",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "82a92a9f719a5957",
+   "kind": "七选五（句子还原）",
+   "analysis": {
+    "overview": "本文讲述一个英国男孩在海滩丢失相机，相机被海水冲到德国附近岛屿后被人发现，最终通过视频和电脑程序找到失主的故事。文章为记叙文，语言难度适合PET B1，含较多定语从句、被动语态和状语从句。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "引出话题：去海边玩可能丢失贵重物品。"
+     },
+     {
+      "label": "第2段",
+      "cn": "讲述William把相机放在岩石上拍视频后忘记带走，相机被海水冲走。"
+     },
+     {
+      "label": "第3段",
+      "cn": "相机在德国海岸附近受保护的岛屿上被一对夫妇发现。"
+     },
+     {
+      "label": "第4段",
+      "cn": "相机防水未损坏，夫妇看到视频并上传社交媒体寻找失主。"
+     },
+     {
+      "label": "第5段",
+      "cn": "电脑程序通过视频认出拍摄地点，William的朋友看到报纸后告知家人，最终父子受邀去岛上。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Have you ever gone to the coast for a lovely family day out - only to discover when you return home that you've lost something valuable and it's probably still on the beach?",
+      "type": "疑问句+不定式结果状语+宾语从句",
+      "analysis": "主句为Have you ever gone...；only to discover...作结果状语；discover后接when引导的时间状语从句和that引导的宾语从句；宾语从句中and连接两个并列分句。",
+      "cn": "你有没有去过海边享受美好的家庭一日游，结果回家时却发现丢了贵重物品，而且它可能还在海滩上？"
+     },
+     {
+      "en": "He put his camera on top of a rock so that he could make a video of himself and his sister playing.",
+      "type": "目的状语从句+非谓语",
+      "analysis": "主句He put his camera on top of a rock；so that引导目的状语从句；himself and his sister playing为动名词复合结构作of的宾语。",
+      "cn": "他把相机放在一块岩石上，以便能给自己和妹妹玩耍拍视频。"
+     },
+     {
+      "en": "Later, the sea flowed onto the beach and carried it away -about 8 oo kilometres away, in fact, to an island off the coast of Germany.",
+      "type": "并列句+同位语/插入语",
+      "analysis": "the sea作主语，flowed和carried为并列谓语；about 8 oo kilometres away为插入说明；to an island off the coast of Germany为方向状语。",
+      "cn": "后来，海水涌上海滩把它冲走了——事实上大约冲到了800公里外，德国海岸附近的一座岛上。"
+     },
+     {
+      "en": "It's a protected area for birds, and no one else is allowed on the island without permission.",
+      "type": "并列句+被动语态",
+      "analysis": "It指代岛屿；is allowed为被动语态；without permission作条件状语。",
+      "cn": "这是一个鸟类保护区，未经许可其他人不得上岛。"
+     },
+     {
+      "en": "When the couple uploaded its contents onto their computer, they were amazed to see a video of William's beach trip.",
+      "type": "时间状语从句+形容词+不定式",
+      "analysis": "When引导时间状语从句；主句they were amazed to see...；be amazed to do表示“惊讶地做某事”。",
+      "cn": "当这对夫妇把相机里的内容上传到电脑时，他们惊讶地看到了William海滩之旅的视频。"
+     },
+     {
+      "en": "Then, amazingly, a special computer programme used for finding boats at sea recognised the exact place in the north of England where William had recorded the video!",
+      "type": "过去分词短语作定语+定语从句",
+      "analysis": "主句a special computer programme recognised the exact place；used for finding boats at sea为过去分词短语作后置定语；where引导定语从句修饰place。",
+      "cn": "然后，令人惊讶的是，一个用于在海上寻找船只的特殊电脑程序认出了William拍摄视频的英格兰北部的确切地点！"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "现在完成时",
+      "example": "Have you ever gone to the coast...",
+      "explain": "have/has+过去分词，表示过去发生的动作对现在有影响，常与ever、already、yet连用。"
+     },
+     {
+      "point": "so that引导目的状语从句",
+      "example": "so that he could make a video",
+      "explain": "so that表示“以便”，从句常含can/could/may/might等情态动词。"
+     },
+     {
+      "point": "被动语态",
+      "example": "no one else is allowed on the island",
+      "explain": "be+过去分词，强调动作承受者；by短语说明动作执行者。"
+     },
+     {
+      "point": "过去分词作后置定语",
+      "example": "a special computer programme used for finding boats",
+      "explain": "过去分词短语放在名词后作定语，相当于定语从句which is used for..."
+     },
+     {
+      "point": "where引导定语从句",
+      "example": "the exact place ... where William had recorded the video",
+      "explain": "where在定语从句中作地点状语，先行词为表示地点的名词。"
+     },
+     {
+      "point": "be amazed to do",
+      "example": "they were amazed to see a video",
+      "explain": "表示“做某事感到惊讶”，to do说明惊讶的原因。"
+     },
+     {
+      "point": "不定式作结果状语",
+      "example": "only to discover...",
+      "explain": "only to do常表示出乎意料的、令人失望的结果。"
+     },
+     {
+      "point": "动名词复合结构",
+      "example": "a video of himself and his sister playing",
+      "explain": "名词/代词+doing作of的宾语，表示某人正在做某事。"
+     }
+    ],
+    "tips": [
+     "注意only to do表示出乎意料的结果，阅读时不要误解为目的。",
+     "被动语态在文中多次出现，注意找出动作的执行者。",
+     "where引导的定语从句要找准先行词，避免与when混淆。",
+     "七选五题要关注代词it、they和连接词however、then等，帮助判断句子位置。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "family day out",
+     "cn": "家庭一日游",
+     "pos": "phr."
+    },
+    {
+     "en": "on top of",
+     "cn": "在……上面",
+     "pos": "phr."
+    },
+    {
+     "en": "make a video",
+     "cn": "拍视频",
+     "pos": "phr."
+    },
+    {
+     "en": "off the coast of",
+     "cn": "在……海岸附近",
+     "pos": "phr."
+    },
+    {
+     "en": "protected area",
+     "cn": "保护区",
+     "pos": "phr."
+    },
+    {
+     "en": "without permission",
+     "cn": "未经许可",
+     "pos": "phr."
+    },
+    {
+     "en": "fishing equipment",
+     "cn": "钓鱼设备",
+     "pos": "phr."
+    },
+    {
+     "en": "the last few seconds",
+     "cn": "最后几秒",
+     "pos": "phr."
+    },
+    {
+     "en": "social media",
+     "cn": "社交媒体",
+     "pos": "phr."
+    },
+    {
+     "en": "used for",
+     "cn": "用于",
+     "pos": "phr."
+    },
+    {
+     "en": "at sea",
+     "cn": "在海上",
+     "pos": "phr."
+    },
+    {
+     "en": "read about",
+     "cn": "读到关于……",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "6": {
+   "hash": "61039e586fc7d04b",
+   "kind": "开放式完形（每空一词）",
+   "analysis": {
+    "overview": "本文是一篇关于Sara Tyler新书《Gold River》的推荐书评，语言难度适合PET B1水平，包含人物描写、作者背景和阅读建议。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "推荐这本书是值得一读的好选择，并说明主要人物描写细致、令人关心。"
+     },
+     {
+      "label": "第2段",
+      "cn": "介绍作者Sara Tyler的其他作品曾被改编成电影，并预测《Gold River》也可能如此。"
+     },
+     {
+      "label": "第3段",
+      "cn": "说明新书虽人物全新，但背景与作者其他故事相同，读者可能认出一些地点，最后鼓励阅读。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "If you're looking for an interesting book to read, then this is the perfect choice.",
+      "type": "条件状语从句",
+      "analysis": "If引导条件状语从句，主句为this is the perfect choice；不定式to read作book的后置定语。",
+      "cn": "如果你在找一本有趣的书来读，那么这是完美的选择。"
+     },
+     {
+      "en": "The main characters are described in a lot of detail, and I really cared about what happened to them.",
+      "type": "并列句+宾语从句",
+      "analysis": "and连接两个并列分句；第二个分句中what happened to them作cared about的宾语从句。",
+      "cn": "主要人物被描写得非常细致，我真的很关心他们发生了什么。"
+     },
+     {
+      "en": "If you're one of the thousands of people who have enjoyed other books by Sara Tyler, you'll already know that some of her novels were made into films a few years ago.",
+      "type": "条件状语从句+定语从句+宾语从句",
+      "analysis": "If引导条件状语从句，其中who have enjoyed...是定语从句修饰people；主句you'll already know后接that引导的宾语从句，从句中were made into为被动语态。",
+      "cn": "如果你是成千上万读过Sara Tyler其他书并喜欢它们的人之一，你肯定已经知道她的一些小说几年前被改编成了电影。"
+     },
+     {
+      "en": "I wouldn't be surprised if this happens to Gold River, too.",
+      "type": "条件状语从句",
+      "analysis": "主句I wouldn't be surprised为虚拟/委婉表达，if引导条件状语从句；happens to意为“发生在……身上”。",
+      "cn": "如果《Gold River》也发生这种情况，我不会感到惊讶。"
+     },
+     {
+      "en": "Although this book has new characters, it is set in the same place as her other stories, so you might recognise some of the locations.",
+      "type": "让步状语从句+结果状语从句",
+      "analysis": "Although引导让步状语从句；主句it is set in...为被动语态；so引导结果状语从句；the same...as为固定搭配。",
+      "cn": "虽然这本书有全新的人物，但它和她其他故事设定在同一个地方，所以你可能会认出一些地点。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "条件状语从句（if）",
+      "example": "If you're looking for an interesting book to read, then this is the perfect choice.",
+      "explain": "if表示“如果”，从句用一般现在时，主句常用一般将来时或情态动词；PET阅读中常见条件句。"
+     },
+     {
+      "point": "定语从句（who）",
+      "example": "the thousands of people who have enjoyed other books by Sara Tyler",
+      "explain": "who引导定语从句修饰人，在从句中作主语；先行词是people。"
+     },
+     {
+      "point": "宾语从句（that/what）",
+      "example": "you'll already know that some of her novels were made into films",
+      "explain": "that引导宾语从句，that可省略；what引导宾语从句时what在从句中充当成分。"
+     },
+     {
+      "point": "被动语态",
+      "example": "some of her novels were made into films",
+      "explain": "be made into意为“被改编成”，结构为be+过去分词；阅读中注意被动语态的主语和动作执行者。"
+     },
+     {
+      "point": "让步状语从句（Although）",
+      "example": "Although this book has new characters, it is set in the same place",
+      "explain": "Although表示“虽然”，引导让步状语从句，不能与but同时使用。"
+     },
+     {
+      "point": "固定搭配 the same...as",
+      "example": "the same place as her other stories",
+      "explain": "the same+名词+as表示“和……一样的”，as后接比较对象。"
+     },
+     {
+      "point": "不定式作后置定语",
+      "example": "an interesting book to read",
+      "explain": "to read修饰book，表示“用来读的书”；不定式常放在名词后作定语。"
+     }
+    ],
+    "tips": [
+     "注意if条件句的主将从现：从句用一般现在时，主句用will/can等。",
+     "识别被动语态be made into，理解“被改编成电影”的含义。",
+     "Although不能与but连用，阅读中注意逻辑关系。",
+     "the same...as是固定搭配，不要与the same...that混淆。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "the perfect choice",
+     "cn": "完美的选择",
+     "pos": "phr."
+    },
+    {
+     "en": "main characters",
+     "cn": "主要人物",
+     "pos": "phr."
+    },
+    {
+     "en": "in a lot of detail",
+     "cn": "非常详细地",
+     "pos": "phr."
+    },
+    {
+     "en": "one of the thousands of people",
+     "cn": "成千上万的人之一",
+     "pos": "phr."
+    },
+    {
+     "en": "a few years ago",
+     "cn": "几年前",
+     "pos": "phr."
+    },
+    {
+     "en": "be surprised",
+     "cn": "感到惊讶",
+     "pos": "phr."
+    },
+    {
+     "en": "the same place as",
+     "cn": "和……一样的地方",
+     "pos": "phr."
+    },
+    {
+     "en": "some of the locations",
+     "cn": "一些地点",
+     "pos": "phr."
+    },
+    {
+     "en": "go and read",
+     "cn": "去读一读",
+     "pos": "phr."
+    },
+    {
+     "en": "regret it",
+     "cn": "后悔",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "cdd1627a47dbaf61",
+   "kind": "完形填空（三选一）",
+   "analysis": {
+    "overview": "本文介绍科学家对海豚是否用声音进行交流的研究：海豚能发出各种声音传递信息，科学家通过一个需要两只海豚合作拉绳开箱取鱼的任务，发现合作时海豚发声更频繁，但这是否等于“说话”仍需更多研究。文章为PET完形填空说明文，句子以宾语从句、状语从句和非谓语结构为主，难度中等。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "指出海豚是聪明动物，科学家想弄清海豚发出的声音是否是一种语言。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说明海豚用各种声音交流位置等信息，科学家想弄清它们合作时如何交流。"
+     },
+     {
+      "label": "第3段",
+      "cn": "介绍实验设计：一个两侧系绳、内有鱼的箱子，两只海豚朝相反方向拉绳才能更容易打开。"
+     },
+     {
+      "label": "第4段",
+      "cn": "说明实验结果：合作解决问题时海豚发声更频繁，但这是否代表它们在交谈还需更多研究。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "But now they are wondering whether the noises that dolphins make are actually a form of language.",
+      "type": "宾语从句+定语从句",
+      "analysis": "主句为 they are wondering；whether 引导宾语从句作 wondering 的宾语；从句中 the noises 后接 that dolphins make 定语从句，are 是从句谓语，a form of language 作表语。",
+      "cn": "但现在他们想知道海豚发出的声音是否真的是一种语言。"
+     },
+     {
+      "en": "Dolphins make various noises to communicate information to each other, about things like their location in the ocean.",
+      "type": "不定式作目的状语",
+      "analysis": "主句为 Dolphins make various noises；to communicate information to each other 为不定式短语作目的状语；about things like their location in the ocean 补充说明 information 的内容。",
+      "cn": "海豚发出各种声音来互相传递信息，比如它们在海洋中的位置。"
+     },
+     {
+      "en": "So they recorded the noises that dolphins made while completing a difficult exercise.",
+      "type": "定语从句+时间状语从句（省略结构）",
+      "analysis": "主句为 they recorded the noises；that dolphins made 是修饰 noises 的定语从句；while completing a difficult exercise 是 while they were completing... 的省略形式，作时间状语。",
+      "cn": "于是他们录下了海豚在完成一项困难任务时发出的声音。"
+     },
+     {
+      "en": "The box could be opened more easily if two dolphins worked together -using the ropes to pull the box in opposite directions to open it.",
+      "type": "条件状语从句+被动语态+非谓语",
+      "analysis": "主句 The box could be opened more easily 为被动结构；if 引导条件状语从句；破折号后 using the ropes... 为现在分词短语作方式状语，to pull 和 to open 为不定式表目的。",
+      "cn": "如果两只海豚合作——用绳子朝相反方向拉箱子把它打开——箱子就能更容易被打开。"
+     },
+     {
+      "en": "The dolphins made noises much more frequently while they were working together to solve the problem.",
+      "type": "时间状语从句",
+      "analysis": "主句为 The dolphins made noises；much more frequently 修饰 made noises 表频率；while 引导时间状语从句，to solve the problem 为不定式作目的状语。",
+      "cn": "海豚在合作解决问题时发出声音的频率高得多。"
+     },
+     {
+      "en": "More research is needed before scientists can be sure.",
+      "type": "时间状语从句+被动语态",
+      "analysis": "主句 More research is needed 为被动语态；before 引导时间状语从句，can be sure 后省略了 of it/that 等内容。",
+      "cn": "在科学家能够确定之前，还需要更多研究。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "whether 引导宾语从句",
+      "example": "they are wondering whether the noises ... are actually a form of language",
+      "explain": "whether 表示“是否”，引导宾语从句时从句用陈述语序，不用 if 更正式；PET中常见于 wonder/know/ask 等动词后。"
+     },
+     {
+      "point": "that 引导定语从句",
+      "example": "the noises that dolphins make",
+      "explain": "that 在定语从句中作 make 的宾语，指代先行词 the noises；从句紧跟所修饰的名词之后。"
+     },
+     {
+      "point": "被动语态",
+      "example": "The box could be opened more easily",
+      "explain": "could be + 过去分词构成情态动词的被动语态，强调箱子“被打开”；注意主语是动作承受者。"
+     },
+     {
+      "point": "if 引导条件状语从句",
+      "example": "if two dolphins worked together",
+      "explain": "if 表示“如果”，引导条件状语从句；主句用 could be opened，从句用一般过去时，构成虚拟/委婉的条件表达。"
+     },
+     {
+      "point": "while 引导时间状语从句",
+      "example": "while completing a difficult exercise / while they were working together",
+      "explain": "while 表示“当……时”，强调两个动作同时进行；可接完整从句，也可接现在分词短语（省略主语和 be 动词）。"
+     },
+     {
+      "point": "不定式作目的状语",
+      "example": "to communicate information / to solve the problem",
+      "explain": "to + 动词原形可表示目的“为了……”，常放在句末，说明做前面动作的目的。"
+     },
+     {
+      "point": "现在分词短语作方式状语",
+      "example": "using the ropes to pull the box",
+      "explain": "using... 的逻辑主语是 two dolphins，表示“通过使用绳子……”的方式；分词短语前常有破折号或逗号与主句隔开。"
+     },
+     {
+      "point": "比较级修饰与频率表达",
+      "example": "much more frequently",
+      "explain": "much 修饰比较级 more frequently，表示程度“得多”；frequently 是频率副词，说明动作发生的频繁程度。"
+     }
+    ],
+    "tips": [
+     "完形填空先通读全文抓主线：海豚发声—实验设计—实验结果—结论未定，再逐空选择。",
+     "注意从句连接词：whether 表“是否”，that 引导定语从句，while/if 引导状语从句，根据逻辑关系判断。",
+     "被动语态题先找主语与动词的关系：箱子是“被打开”，所以用 be opened 而不是主动形式。",
+     "最后一句 More research is needed before scientists can be sure 是作者态度句，说明结论不确定，选项常考逻辑衔接。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "intelligent creatures",
+     "cn": "聪明的生物",
+     "pos": "phr."
+    },
+    {
+     "en": "a form of language",
+     "cn": "一种语言形式",
+     "pos": "phr."
+    },
+    {
+     "en": "make various noises",
+     "cn": "发出各种声音",
+     "pos": "phr."
+    },
+    {
+     "en": "communicate information to each other",
+     "cn": "互相传递信息",
+     "pos": "phr."
+    },
+    {
+     "en": "in the ocean",
+     "cn": "在海洋中",
+     "pos": "phr."
+    },
+    {
+     "en": "working together",
+     "cn": "合作；一起工作",
+     "pos": "phr."
+    },
+    {
+     "en": "a difficult exercise",
+     "cn": "一项困难的任务/练习",
+     "pos": "phr."
+    },
+    {
+     "en": "with ropes attached to either side",
+     "cn": "两侧系着绳子",
+     "pos": "phr."
+    },
+    {
+     "en": "more easily",
+     "cn": "更容易地",
+     "pos": "phr."
+    },
+    {
+     "en": "pull the box in opposite directions",
+     "cn": "朝相反方向拉箱子",
+     "pos": "phr."
+    },
+    {
+     "en": "much more frequently",
+     "cn": "频繁得多",
+     "pos": "phr."
+    },
+    {
+     "en": "solve the problem",
+     "cn": "解决问题",
+     "pos": "phr."
+    },
+    {
+     "en": "More research is needed",
+     "cn": "需要更多研究",
+     "pos": "phr."
+    },
+    {
+     "en": "be sure",
+     "cn": "确定；确信",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

@@ -1,0 +1,1119 @@
+{
+ "schema": 1,
+ "exam": "pet",
+ "test_no": 401,
+ "parts": {
+  "1": {
+   "hash": "e722266233790689",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文由五则独立的短通知/告示组成，属于PET阅读Part 1常见的实用文本，考查考生快速获取关键信息的能力。语言难度为A2-B1，句子较短，但包含祈使句、条件句、定语从句、被动语态和非谓语结构。",
+    "structure": [
+     {
+      "label": "第1则",
+      "cn": "徒步者告示：要求走在小路上并随手关门，防止羊跑出田地。"
+     },
+     {
+      "label": "第2则",
+      "cn": "学校图书馆规则：使用手机时要注意他人在学习，并把噪音降到最低。"
+     },
+     {
+      "label": "第3则",
+      "cn": "Mel给爸爸的留言：曲棍球比赛延时，错过公交，请爸爸下班后接她，否则妈妈来接。"
+     },
+     {
+      "label": "第4则",
+      "cn": "寻猫启事：黑猫今年第三次走失，喜欢车库，请人们检查自家车库，并附有走失时间和电话。"
+     },
+     {
+      "label": "第5则",
+      "cn": "学生旅行卡办理说明：需出示两种身份证明，一种显示地址，一种显示出生日期。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Stay on the path and close all gates behind you to prevent sheep escaping from the fields.",
+      "type": "祈使句+不定式目的状语+动名词复合结构",
+      "analysis": "Stay 和 close 是并列的祈使句谓语动词；to prevent... 作目的状语；prevent sb. doing sth. 结构中，sheep 是动名词 escaping 的逻辑主语。",
+      "cn": "请走在小路上，并随手关上身后的所有门，以防羊从田里跑出来。"
+     },
+     {
+      "en": "When using your phone, please remember other people are studying here, and keep noise to a minimum.",
+      "type": "时间状语从句的省略+宾语从句+祈使句",
+      "analysis": "When using your phone 是 When you are using your phone 的省略；remember 后接省略 that 的宾语从句 other people are studying here；keep noise to a minimum 与 remember 并列，同为祈使句谓语。",
+      "cn": "使用手机时，请记住其他人在学习，并尽量把噪音降到最低。"
+     },
+     {
+      "en": "The school hockey match didn't finish on time -- my bus drove past as I was leaving school!",
+      "type": "原因说明+时间状语从句",
+      "analysis": "破折号后说明前句造成的结果；as 引导时间状语从句，表示“当……时”；was leaving 是过去进行时。",
+      "cn": "学校曲棍球比赛没有按时结束——我离开学校时，公交车正好开过去了！"
+     },
+     {
+      "en": "If you're still at work, could you come and fetch me?",
+      "type": "条件状语从句+委婉请求",
+      "analysis": "If 引导真实条件从句；主句 could you... 是委婉请求；come and fetch 是两个动词用 and 连接，表示先后动作。",
+      "cn": "如果你还在上班，能来接我一下吗？"
+     },
+     {
+      "en": "To get student travel cards, two types of identification must be shown, one showing address and one date of birth.",
+      "type": "不定式目的状语+被动语态+独立主格",
+      "analysis": "To get... 作目的状语；must be shown 是情态动词的被动语态；one showing... and one... 是独立主格结构，补充说明两种证明分别显示什么。",
+      "cn": "要办理学生旅行卡，必须出示两种身份证明：一种显示地址，一种显示出生日期。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "祈使句",
+      "example": "Stay on the path and close all gates behind you.",
+      "explain": "表示命令、要求或建议，动词用原形，主语 you 通常省略；多个动作可用 and 连接。"
+     },
+     {
+      "point": "不定式作目的状语",
+      "example": "to prevent sheep escaping from the fields",
+      "explain": "to + 动词原形可表示“为了……”，说明做前面动作的目的。"
+     },
+     {
+      "point": "prevent sb. doing sth.",
+      "example": "prevent sheep escaping from the fields",
+      "explain": "表示“阻止某人/某物做某事”，后面用动名词；sheep 是 escaping 的逻辑主语。"
+     },
+     {
+      "point": "时间状语从句的省略",
+      "example": "When using your phone",
+      "explain": "当从句主语与主句主语一致且含 be 动词时，可省略主语和 be：When you are using your phone。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "remember other people are studying here",
+      "explain": "remember 后接陈述句作宾语，连词 that 常省略；从句用陈述语序。"
+     },
+     {
+      "point": "as 引导时间状语从句",
+      "example": "as I was leaving school",
+      "explain": "as 表示“当……的时候”，常与进行时连用，强调两个动作同时发生。"
+     },
+     {
+      "point": "条件状语从句+委婉请求",
+      "example": "If you're still at work, could you come and fetch me?",
+      "explain": "if 引导真实条件；could you... 比 can you... 更礼貌，用于请求。"
+     },
+     {
+      "point": "情态动词的被动语态",
+      "example": "two types of identification must be shown",
+      "explain": "结构为 must be + 过去分词，表示“必须被……”，强调动作承受者。"
+     }
+    ],
+    "tips": [
+     "Part 1短文本要先看问题关键词，再回文定位，不要逐词翻译。",
+     "注意祈使句和情态动词表达的要求、建议或请求，这些往往是答案依据。",
+     "寻物/留言类文本要抓时间、地点、联系方式等细节，避免混淆。",
+     "遇到省略结构（如 When using your phone）要能补全主语和 be 动词，理解句意。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "stay on the path",
+     "cn": "走在小路上",
+     "pos": "phr."
+    },
+    {
+     "en": "close all gates",
+     "cn": "关上所有门",
+     "pos": "phr."
+    },
+    {
+     "en": "prevent sheep escaping",
+     "cn": "防止羊跑掉",
+     "pos": "phr."
+    },
+    {
+     "en": "from the fields",
+     "cn": "从田里",
+     "pos": "phr."
+    },
+    {
+     "en": "school library rules",
+     "cn": "学校图书馆规则",
+     "pos": "phr."
+    },
+    {
+     "en": "when using your phone",
+     "cn": "使用手机时",
+     "pos": "phr."
+    },
+    {
+     "en": "keep noise to a minimum",
+     "cn": "把噪音降到最低",
+     "pos": "phr."
+    },
+    {
+     "en": "on time",
+     "cn": "按时",
+     "pos": "phr."
+    },
+    {
+     "en": "drove past",
+     "cn": "开过去",
+     "pos": "phr."
+    },
+    {
+     "en": "come and fetch me",
+     "cn": "来接我",
+     "pos": "phr."
+    },
+    {
+     "en": "black cat missing",
+     "cn": "黑猫走失",
+     "pos": "phr."
+    },
+    {
+     "en": "third time this year",
+     "cn": "今年第三次",
+     "pos": "phr."
+    },
+    {
+     "en": "last seen",
+     "cn": "最后一次被看到",
+     "pos": "phr."
+    },
+    {
+     "en": "student travel cards",
+     "cn": "学生旅行卡",
+     "pos": "phr."
+    },
+    {
+     "en": "two types of identification",
+     "cn": "两种身份证明",
+     "pos": "phr."
+    },
+    {
+     "en": "date of birth",
+     "cn": "出生日期",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "1a588bc493f37731",
+   "kind": "长文理解",
+   "analysis": {
+    "overview": "本文是一篇校园生活记叙文，讲述学生和老师一起开辟学校菜园的经历，从提议、报名、种植到收获。语言难度为 B1，含较多从句、非谓语和时态变化，适合训练细节理解与句子结构分析。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "老师提议在运动场旁建菜园，起初只有“我”报名，后来其他同学也感兴趣。"
+     },
+     {
+      "label": "第2段",
+      "cn": "大家讨论种什么，最终决定种食物；老师订购所需物品，大家开始准备土地。"
+     },
+     {
+      "label": "第3段",
+      "cn": "种植后浇水、除草，起初很枯燥，但小苗出现后变化令人惊喜。"
+     },
+     {
+      "label": "第4段",
+      "cn": "第一批彩色蔬菜成熟，不同蔬菜成熟时间不同，不能同时做一道菜，但老师教大家用每种蔬菜做美食并带回家。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "She suggested using some land next to the sports field.",
+      "type": "非谓语动词作宾语",
+      "analysis": "主句主语 She，谓语 suggested，宾语为动名词短语 using some land；next to the sports field 是介词短语作后置定语修饰 land。",
+      "cn": "她建议使用运动场旁边的一块地。"
+     },
+     {
+      "en": "Nobody apart from me seemed especially excited when our teacher first mentioned the garden in class.",
+      "type": "时间状语从句 + 介词短语作定语",
+      "analysis": "主句主语 Nobody，后置定语 apart from me，系动词 seemed，表语 excited；when 引导时间状语从句，从句主语 our teacher，谓语 mentioned，宾语 the garden。",
+      "cn": "当老师第一次在课堂上提到菜园时，除了我之外似乎没有人特别兴奋。"
+     },
+     {
+      "en": "We talked about growing flowers, which we'd be able to give people as gifts, but then we decided it would be better to grow food to eat.",
+      "type": "非限制性定语从句 + 宾语从句",
+      "analysis": "前半句 talk about 后接动名词 growing flowers；which 引导非限制性定语从句修饰 flowers，从句中 we'd be able to give people as gifts；but 连接后半句，decided 后接宾语从句 it would be better to grow food to eat，其中 it 为形式主语，真正主语是 to grow food。",
+      "cn": "我们讨论过种花，这样就能把花作为礼物送人，但后来我们决定种食物来吃会更好。"
+     },
+     {
+      "en": "Different fruits and vegetables grow at different times of the year, so there would often be something exciting happening in the garden.",
+      "type": "结果状语从句 + there be 结构 + 现在分词作定语",
+      "analysis": "前半句主语 Different fruits and vegetables，谓语 grow；so 引导结果状语从句，there would be 为 there be 结构，something exciting 中 exciting 作后置定语，happening in the garden 为现在分词短语作后置定语修饰 something。",
+      "cn": "不同的水果和蔬菜在一年中不同的时间生长，所以菜园里经常会有令人兴奋的事情发生。"
+     },
+     {
+      "en": "I'm not a particularly patient person, but even I was impressed by the changes that took place from one week to the next.",
+      "type": "定语从句 + 被动语态",
+      "analysis": "but 连接两个分句；后一分句主语 I，谓语 was impressed by，宾语 the changes；that 引导定语从句修饰 changes，从句谓语 took place。",
+      "cn": "我不是一个特别有耐心的人，但就连我也对每周发生的变化印象深刻。"
+     },
+     {
+      "en": "So we couldn't use them together in the same dish, as I'd originally imagined, which was a shame.",
+      "type": "原因/方式状语从句 + 非限制性定语从句",
+      "analysis": "主句 we couldn't use them together in the same dish；as I'd originally imagined 为方式状语从句；which 引导非限制性定语从句，指代前面整件事，which was a shame。",
+      "cn": "所以我们不能像最初想象的那样把它们放在同一道菜里一起用，这很遗憾。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "动名词作宾语",
+      "example": "She suggested using some land next to the sports field.",
+      "explain": "suggest 后接动名词，不接不定式；类似动词还有 enjoy、finish、mind 等。"
+     },
+     {
+      "point": "非限制性定语从句",
+      "example": "We talked about growing flowers, which we'd be able to give people as gifts.",
+      "explain": "which 指代前面提到的 flowers，补充说明信息，前面用逗号隔开。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "we decided it would be better to grow food to eat",
+      "explain": "decide 后接 that 引导的宾语从句（that 可省略），从句中用 it 作形式主语，真正主语是 to grow food。"
+     },
+     {
+      "point": "there be 结构",
+      "example": "there would often be something exciting happening in the garden",
+      "explain": "there be 表示“有”，something exciting 中形容词 exciting 后置修饰不定代词 something。"
+     },
+     {
+      "point": "被动语态",
+      "example": "I was impressed by the changes",
+      "explain": "be impressed by 表示“被……打动/留下深刻印象”，是固定被动搭配。"
+     },
+     {
+      "point": "定语从句",
+      "example": "the changes that took place from one week to the next",
+      "explain": "that 引导定语从句修饰 changes，在从句中作主语；take place 意为“发生”，无被动形式。"
+     },
+     {
+      "point": "方式状语从句",
+      "example": "as I'd originally imagined",
+      "explain": "as 引导方式状语从句，意为“正如……”，常与 imagine、say、expect 等连用。"
+     },
+     {
+      "point": "非限制性定语从句指代整句",
+      "example": "which was a shame",
+      "explain": "which 指代前面整句话的内容，在从句中作主语，表示“这（件事）很遗憾”。"
+     }
+    ],
+    "tips": [
+     "注意区分 suggest doing（建议做）和 suggest that 从句的用法，PET 常考动名词作宾语。",
+     "阅读时关注时间顺序词：Last spring、then、eventually、over the next few months，帮助理清文章脉络。",
+     "which 引导的定语从句可能指代前面的名词，也可能指代整句话，要根据语境判断。",
+     "take place 意为“发生”，不能用于被动语态，是常见易错点。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "had the idea of",
+     "cn": "有……的想法",
+     "pos": "phr."
+    },
+    {
+     "en": "next to",
+     "cn": "在……旁边",
+     "pos": "phr."
+    },
+    {
+     "en": "apart from",
+     "cn": "除了……之外",
+     "pos": "phr."
+    },
+    {
+     "en": "sign up",
+     "cn": "报名参加",
+     "pos": "phr."
+    },
+    {
+     "en": "later on",
+     "cn": "后来",
+     "pos": "phr."
+    },
+    {
+     "en": "a choice of",
+     "cn": "……的选择",
+     "pos": "phr."
+    },
+    {
+     "en": "at different times of the year",
+     "cn": "在一年中不同的时间",
+     "pos": "phr."
+    },
+    {
+     "en": "from one week to the next",
+     "cn": "从一周到下一周；每周",
+     "pos": "phr."
+    },
+    {
+     "en": "loads of",
+     "cn": "大量的",
+     "pos": "phr."
+    },
+    {
+     "en": "a few weeks later",
+     "cn": "几周后",
+     "pos": "phr."
+    },
+    {
+     "en": "in the same dish",
+     "cn": "在同一道菜里",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "07d6737cd42fec83",
+   "kind": "信息匹配",
+   "analysis": {
+    "overview": "本文是科学节活动介绍，包含8个活动展区的通知，属于PET阅读Part信息匹配类文本。语言难度B1，以一般现在时和祈使句为主，含定语从句、宾语从句、非谓语等结构。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "A展区Imagine-it：介绍青少年科学家自己设计的实验、即将上市的新产品以及受植物启发的发光材料。"
+     },
+     {
+      "label": "第2段",
+      "cn": "B展区Global Science：说明科学是有趣且有挑战性的职业，展示科学在日常生活中的各种作用。"
+     },
+     {
+      "label": "第3段",
+      "cn": "C展区Discovery Zone：与Max教授共度一小时，听改变世界的实验，有音乐、笑话、服装和上台做实验的机会。"
+     },
+     {
+      "label": "第4段",
+      "cn": "D展区Science World：了解科学家在极端环境下的日常生活，观看有有趣故事的科学家演讲。"
+     },
+     {
+      "label": "第5段",
+      "cn": "E展区Research Lab：学习使用设备测量温度和强度，用日常物品测试科学想法，了解超市食品背后的研究。"
+     },
+     {
+      "label": "第6段",
+      "cn": "F展区Research Centre：了解研究古老布料和骨头的技术，团队竞赛识别物品，观看顶级研究者的视频。"
+     },
+     {
+      "label": "第7段",
+      "cn": "G展区Explore!：了解南极探险、测量冰层及替代技术，与真正使用过这些技术的研究者交流。"
+     },
+     {
+      "label": "第8段",
+      "cn": "H展区Green Zone：挑战对动物理解力和智力的看法，参与项目收集数据并上传网站。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Visit Imagine-it to see experiments that teenage scientists have planned themselves for this year's Science Festival.",
+      "type": "定语从句+不定式目的状语",
+      "analysis": "祈使句。主句谓语为Visit，to see experiments作目的状语；that引导定语从句修饰experiments，从句用现在完成时have planned，themselves为反身代词作同位语强调。",
+      "cn": "参观Imagine-it，观看青少年科学家为今年科学节亲自设计的实验。"
+     },
+     {
+      "en": "You'll also find out about exciting new things arriving in shops soon, like clothes that can charge your phone, and discover how scientists were inspired by plants to produce light material that copes with the coldest conditions.",
+      "type": "并列句+现在分词+定语从句+宾语从句",
+      "analysis": "主句由and连接两个并列谓语find out和discover。arriving in shops soon为现在分词短语作后置定语修饰things；that can charge your phone为定语从句修饰clothes；how引导宾语从句作discover的宾语；that copes with the coldest conditions为定语从句修饰material。",
+      "cn": "你还会了解到即将上市的新奇产品，比如能给手机充电的衣服，并发现科学家如何受植物启发，生产出能应对最寒冷条件的轻质材料。"
+     },
+     {
+      "en": "Expect music, jokes and silly costumes -- and the chance to get on stage and do an experiment yourself!",
+      "type": "祈使句+不定式后置定语",
+      "analysis": "祈使句，谓语Expect后接并列宾语music, jokes and silly costumes以及the chance；to get on stage and do an experiment yourself为不定式短语作后置定语修饰chance。",
+      "cn": "期待音乐、笑话和滑稽服装——还有亲自上台做实验的机会！"
+     },
+     {
+      "en": "Watch a presentation from a leading scientist who has funny stories to share about the challenges she's faced.",
+      "type": "定语从句+省略关系词的定语从句",
+      "analysis": "祈使句。who has funny stories to share about...为定语从句修饰scientist；to share为不定式作后置定语修饰stories；she's faced为省略关系代词that的定语从句修饰challenges。",
+      "cn": "观看一位顶尖科学家的演讲，她有一些关于自己面对挑战的有趣故事要分享。"
+     },
+     {
+      "en": "Discover the techniques used to study pieces of cloth and bone that are thousands of years old, to give us an idea of life in the past.",
+      "type": "过去分词+定语从句+不定式目的状语",
+      "analysis": "祈使句。used to study...为过去分词短语作后置定语修饰techniques；that are thousands of years old为定语从句修饰cloth and bone；to give us an idea...为不定式作目的状语。",
+      "cn": "了解用于研究有数千年历史的布料和骨头的技术，从而让我们了解过去的生活。"
+     },
+     {
+      "en": "You can get involved in certain projects yourself, by collecting data and uploading it to our website.",
+      "type": "情态动词+介词短语作方式状语+动名词",
+      "analysis": "主句为You can get involved in certain projects；by collecting data and uploading it to our website为介词短语作方式状语，by后接动名词并列结构。",
+      "cn": "你可以亲自参与某些项目，通过收集数据并上传到我们的网站。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "祈使句",
+      "example": "Visit Imagine-it to see experiments...",
+      "explain": "通知、广告类文本常用祈使句发出邀请或指令，主语you省略，动词用原形。"
+     },
+     {
+      "point": "定语从句（that/who引导）",
+      "example": "clothes that can charge your phone",
+      "explain": "that/who引导定语从句修饰前面的名词，从句紧跟先行词之后，考生需找准先行词。"
+     },
+     {
+      "point": "宾语从句（how引导）",
+      "example": "discover how scientists were inspired by plants",
+      "explain": "how引导的从句作动词的宾语，从句用陈述语序，不用疑问语序。"
+     },
+     {
+      "point": "现在分词作后置定语",
+      "example": "exciting new things arriving in shops soon",
+      "explain": "现在分词短语放在名词后表示主动、正在进行的动作，相当于which are arriving。"
+     },
+     {
+      "point": "过去分词作后置定语",
+      "example": "the techniques used to study pieces of cloth",
+      "explain": "过去分词短语作后置定语表示被动，相当于which are used。"
+     },
+     {
+      "point": "不定式作目的状语",
+      "example": "to give us an idea of life in the past",
+      "explain": "to do结构可表示目的，意为“为了……”，常置于句末。"
+     },
+     {
+      "point": "不定式作后置定语",
+      "example": "the chance to get on stage",
+      "explain": "名词后接to do说明该名词的内容或用途，如chance/time/way to do。"
+     },
+     {
+      "point": "介词by+动名词表示方式",
+      "example": "by collecting data and uploading it",
+      "explain": "by doing表示“通过做某事”，后接动名词，多个动作可用and并列。"
+     }
+    ],
+    "tips": [
+     "信息匹配题先读题干抓关键词（活动名、人物、动作），再回原文定位同义表达，不要逐字翻译。",
+     "注意原文中的同义替换，如find out about≈learn about，take part in≈get involved in。",
+     "留意定语从句和分词后置定语，它们常紧跟名词后，找准修饰对象才能准确理解。",
+     "注意祈使句的邀请语气和各展区的独特信息（如yourself、teams、website），这些常是匹配依据。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "find out about",
+     "cn": "了解；查明",
+     "pos": "phr."
+    },
+    {
+     "en": "get on stage",
+     "cn": "上台",
+     "pos": "phr."
+    },
+    {
+     "en": "aimed at",
+     "cn": "针对；面向",
+     "pos": "phr."
+    },
+    {
+     "en": "a range of",
+     "cn": "一系列；各种",
+     "pos": "phr."
+    },
+    {
+     "en": "everyday items",
+     "cn": "日常用品",
+     "pos": "phr."
+    },
+    {
+     "en": "on supermarket shelves",
+     "cn": "在超市货架上",
+     "pos": "phr."
+    },
+    {
+     "en": "the best way into",
+     "cn": "进入……的最佳途径",
+     "pos": "phr."
+    },
+    {
+     "en": "day-to-day life",
+     "cn": "日常生活",
+     "pos": "phr."
+    },
+    {
+     "en": "in difficult conditions",
+     "cn": "在艰苦条件下",
+     "pos": "phr."
+    },
+    {
+     "en": "get involved in",
+     "cn": "参与；参加",
+     "pos": "phr."
+    },
+    {
+     "en": "the natural world",
+     "cn": "自然界",
+     "pos": "phr."
+    },
+    {
+     "en": "thousands of years old",
+     "cn": "有数千年历史的",
+     "pos": "phr."
+    },
+    {
+     "en": "in the past",
+     "cn": "在过去",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "d76cc2316c5c95ca",
+   "kind": "七选五（句子还原）",
+   "analysis": {
+    "overview": "本文介绍罗马尼亚体操运动员纳迪亚·科马内奇的成长经历、奥运成就、退役后的贡献以及她保持的世界纪录，属于人物介绍类说明文，整体难度为 PET B1。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍纳迪亚的出生、开始练体操的时间以及少年时期的天赋和努力。"
+     },
+     {
+      "label": "第2段",
+      "cn": "讲述她在1976年蒙特利尔奥运会上获得满分10分、赢得三枚金牌并成为最年轻全能冠军的辉煌成就。"
+     },
+     {
+      "label": "第3段",
+      "cn": "说明她在1980年奥运会再获金牌，但全能比赛获得第二，并提到她年纪轻轻就退役。"
+     },
+     {
+      "label": "第4段",
+      "cn": "介绍她退役后获得奥林匹克勋章，并创办体操学校、鼓励年轻人参与体操。"
+     },
+     {
+      "label": "第5段",
+      "cn": "指出她仍保持世界纪录，并说明现代体操规则变化使满分更难，总结她难以被超越。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "By the age of 13, these things had helped her to win gold medals in almost every gymnastics event at the 1975 European Championships.",
+      "type": "过去完成时+介词短语作时间状语",
+      "analysis": "主句主语 these things，谓语 had helped，宾语 her，宾补 to win gold medals；By the age of 13 为时间状语，in almost every gymnastics event 为范围状语，at the 1975 European Championships 为地点/赛事状语。",
+      "cn": "到13岁时，这些因素已经帮助她在1975年欧洲锦标赛上几乎每个体操项目中都赢得了金牌。"
+     },
+     {
+      "en": "A year later, at the Montreal Olympic Games, Nadia got the perfect score of 10.0 for one of the events in which she competed.",
+      "type": "定语从句",
+      "analysis": "主句 Nadia got the perfect score of 10.0；for one of the events 为原因/对象状语；in which she competed 是介词+关系代词引导的定语从句，修饰 events。",
+      "cn": "一年后，在蒙特利尔奥运会上，纳迪亚在她参加的一个项目中获得了10.0的满分。"
+     },
+     {
+      "en": "This made her the youngest ever 'all-around' champion.",
+      "type": "make+宾语+宾补",
+      "analysis": "主语 This，谓语 made，宾语 her，宾补 the youngest ever 'all-around' champion；ever 用于强调“有史以来”。",
+      "cn": "这使她成为有史以来最年轻的“全能”冠军。"
+     },
+     {
+      "en": "Although Nadia retired so young, she didn't stop winning awards: in 1984 and 2004 she received the 'Olympic Order'.",
+      "type": "让步状语从句",
+      "analysis": "Although 引导让步状语从句 Nadia retired so young；主句 she didn't stop winning awards；冒号后 in 1984 and 2004 为时间状语，she received the 'Olympic Order' 为解释说明。",
+      "cn": "尽管纳迪亚退役时很年轻，但她并没有停止获奖：1984年和2004年她获得了“奥林匹克勋章”。"
+     },
+     {
+      "en": "Setting up a gymnastics school in her home town in Romania made this possible.",
+      "type": "动名词短语作主语",
+      "analysis": "Setting up a gymnastics school in her home town in Romania 为动名词短语作主语，谓语 made，宾语 this，宾补 possible。",
+      "cn": "在家乡罗马尼亚创办一所体操学校使这成为可能。"
+     },
+     {
+      "en": "It is also, according to Nadia, more difficult to get a perfect ten in modern events, because of the way in which scores are given.",
+      "type": "形式主语+原因状语+定语从句",
+      "analysis": "It 为形式主语，真正主语是 to get a perfect ten in modern events；is more difficult 为系表结构；according to Nadia 为插入语；because of the way 为原因状语；in which scores are given 为定语从句修饰 way。",
+      "cn": "根据纳迪亚的说法，在现代项目中获得满分十分也更难，因为评分方式不同。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "Nadia Comaneci was born in Romania in 1961.",
+      "explain": "描述过去发生的动作或状态，常与具体过去时间连用。"
+     },
+     {
+      "point": "过去完成时",
+      "example": "these things had helped her to win gold medals",
+      "explain": "表示在过去某个时间点之前已经完成的动作，强调“过去的过去”。"
+     },
+     {
+      "point": "介词+关系代词引导定语从句",
+      "example": "one of the events in which she competed",
+      "explain": "in which 指代 in the events，在从句中作状语，PET阅读中常见。"
+     },
+     {
+      "point": "make+宾语+宾补",
+      "example": "This made her the youngest ever 'all-around' champion.",
+      "explain": "make 后接宾语和形容词/名词作宾补，表示“使……成为/变得……”。"
+     },
+     {
+      "point": "让步状语从句",
+      "example": "Although Nadia retired so young, she didn't stop winning awards",
+      "explain": "although 引导让步从句，表示“虽然”，主句前不能再加 but。"
+     },
+     {
+      "point": "动名词作主语",
+      "example": "Setting up a gymnastics school in her home town in Romania made this possible.",
+      "explain": "动名词短语可作主语，谓语动词用单数。"
+     },
+     {
+      "point": "形式主语 it",
+      "example": "It is also more difficult to get a perfect ten in modern events.",
+      "explain": "it 作形式主语，真正主语是不定式短语，避免头重脚轻。"
+     },
+     {
+      "point": "被动语态",
+      "example": "14-year-olds are no longer allowed to compete in gymnastics.",
+      "explain": "be allowed to do 表示“被允许做某事”，被动结构在通知说明文中常见。"
+     }
+    ],
+    "tips": [
+     "注意时间线：1961年出生、6岁开始、13岁获奖、14岁奥运满分、1980年再获金牌，理清顺序有助于七选五还原句子。",
+     "关注代词指代：如 these things、this、it 等，它们常是七选五中衔接上下文的关键线索。",
+     "注意转折和让步信号词：but、although、moreover 等，帮助判断句子之间的逻辑关系。",
+     "警惕原文中的拼写或排版噪声（如 Oiympics），阅读时以整体句意为准，不要被干扰。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "was born",
+     "cn": "出生",
+     "pos": "phr."
+    },
+    {
+     "en": "at the age of",
+     "cn": "在……岁时",
+     "pos": "phr."
+    },
+    {
+     "en": "work hard",
+     "cn": "努力工作/学习",
+     "pos": "phr."
+    },
+    {
+     "en": "natural talent",
+     "cn": "天赋",
+     "pos": "phr."
+    },
+    {
+     "en": "win gold medals",
+     "cn": "赢得金牌",
+     "pos": "phr."
+    },
+    {
+     "en": "perfect score",
+     "cn": "满分",
+     "pos": "phr."
+    },
+    {
+     "en": "stop winning awards",
+     "cn": "停止获奖",
+     "pos": "phr."
+    },
+    {
+     "en": "carry on",
+     "cn": "继续",
+     "pos": "phr."
+    },
+    {
+     "en": "take up",
+     "cn": "开始从事；培养（爱好）",
+     "pos": "phr."
+    },
+    {
+     "en": "according to",
+     "cn": "根据……",
+     "pos": "phr."
+    },
+    {
+     "en": "because of",
+     "cn": "因为；由于",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "2e11330151c97b17",
+   "kind": "完形填空（三选一）",
+   "analysis": {
+    "overview": "本文介绍大蒜的种植特点、味道用途及健康益处，属于说明文，语言难度适合PET B1水平，含少量定语从句和被动语态。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍大蒜种植历史悠久、种类多、易种植且全年可种。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说明大蒜味道强烈，人们对它爱憎分明，并广泛用于世界各地的菜肴。"
+     },
+     {
+      "label": "第3段",
+      "cn": "介绍大蒜不仅用于烹饪，还作为传统药物，具有多种健康益处。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "There are several different types, such as green garlic and wild garlic.",
+      "type": "there be句型+举例",
+      "analysis": "There are + 主语 several different types；such as 引出举例，后接并列名词短语 green garlic and wild garlic。",
+      "cn": "有好几种不同的类型，比如青蒜和野蒜。"
+     },
+     {
+      "en": "It isn't much of a challenge to grow, and this can be done all year round in mild climates.",
+      "type": "并列句+形式主语",
+      "analysis": "It 为形式主语，真正主语是 to grow；isn't much of a challenge 表否定程度；and 连接并列分句，this 指代种植这件事，can be done 为被动语态。",
+      "cn": "种植它并不算什么难事，而且在气候温和的地方全年都可以种。"
+     },
+     {
+      "en": "Garlic has a strong flavour which people either love or hate, and it is used in a lot of dishes around the world, including many pasta dishes and soups.",
+      "type": "定语从句+并列句+被动",
+      "analysis": "主句 Garlic has a strong flavour；which 引导定语从句修饰 flavour，从句中 either...or... 表选择；and 连接并列分句，it is used 为被动语态；including 为介词短语作补充说明。",
+      "cn": "大蒜味道强烈，人们要么喜欢要么讨厌，它被用于世界各地许多菜肴中，包括许多意面和汤。"
+     },
+     {
+      "en": "Garlic isn't just used in cooking, but as a traditional medicine, too, because it has a lot of health benefits.",
+      "type": "not just...but...too+原因状语从句",
+      "analysis": "isn't just used 为被动语态否定；not just...but...too 表递进；because 引导原因状语从句，说明原因。",
+      "cn": "大蒜不仅用于烹饪，也作为传统药物使用，因为它有很多健康益处。"
+     },
+     {
+      "en": "Many people believe it can help to cure earaches, coughs and colds.",
+      "type": "宾语从句",
+      "analysis": "主句 Many people believe；后接省略 that 的宾语从句 it can help to cure...；help to do 表示帮助做某事，cure 后接并列宾语。",
+      "cn": "许多人相信它能帮助治疗耳痛、咳嗽和感冒。"
+     },
+     {
+      "en": "Eating garlic can also improve heart health, and it contains vitamins A and C, too.",
+      "type": "动名词作主语+并列句",
+      "analysis": "Eating garlic 为动名词短语作主语；can improve 为谓语；and 连接并列分句，it contains 为主谓宾结构，too 表补充。",
+      "cn": "吃大蒜还能改善心脏健康，而且它也含有维生素A和C。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "there be 句型",
+      "example": "There are several different types",
+      "explain": "表示“有”，be动词后面接名词，注意就近原则和单复数。"
+     },
+     {
+      "point": "形式主语 it",
+      "example": "It isn't much of a challenge to grow",
+      "explain": "it作形式主语，真正的主语是不定式to grow，避免头重脚轻。"
+     },
+     {
+      "point": "被动语态",
+      "example": "this can be done all year round",
+      "explain": "can be done 表示“可以被做”，结构为情态动词+be+过去分词。"
+     },
+     {
+      "point": "定语从句 which",
+      "example": "a strong flavour which people either love or hate",
+      "explain": "which引导定语从句修饰前面的名词flavour，在从句中作宾语。"
+     },
+     {
+      "point": "either...or...",
+      "example": "people either love or hate",
+      "explain": "表示“要么……要么……”，连接两个并列成分。"
+     },
+     {
+      "point": "not just...but...too",
+      "example": "isn't just used in cooking, but as a traditional medicine, too",
+      "explain": "表示“不仅……而且……”，强调递进关系。"
+     },
+     {
+      "point": "原因状语从句 because",
+      "example": "because it has a lot of health benefits",
+      "explain": "because引导原因状语从句，说明主句的原因。"
+     },
+     {
+      "point": "动名词作主语",
+      "example": "Eating garlic can also improve heart health",
+      "explain": "动名词短语Eating garlic作主语，谓语动词用单数形式。"
+     }
+    ],
+    "tips": [
+     "注意区分such as（举例）与for example的用法。",
+     "被动语态在说明文中常见，注意be+过去分词的结构。",
+     "either...or...连接并列成分，注意前后形式一致。",
+     "阅读时关注代词this/it指代前文内容，有助于理解句意。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "thousands of years",
+     "cn": "数千年",
+     "pos": "phr."
+    },
+    {
+     "en": "several different types",
+     "cn": "几种不同的类型",
+     "pos": "phr."
+    },
+    {
+     "en": "such as",
+     "cn": "例如",
+     "pos": "phr."
+    },
+    {
+     "en": "all year round",
+     "cn": "全年",
+     "pos": "phr."
+    },
+    {
+     "en": "mild climates",
+     "cn": "温和的气候",
+     "pos": "phr."
+    },
+    {
+     "en": "a strong flavour",
+     "cn": "强烈的味道",
+     "pos": "phr."
+    },
+    {
+     "en": "either love or hate",
+     "cn": "要么喜欢要么讨厌",
+     "pos": "phr."
+    },
+    {
+     "en": "a lot of dishes",
+     "cn": "许多菜肴",
+     "pos": "phr."
+    },
+    {
+     "en": "around the world",
+     "cn": "世界各地",
+     "pos": "phr."
+    },
+    {
+     "en": "pasta dishes",
+     "cn": "意面菜肴",
+     "pos": "phr."
+    },
+    {
+     "en": "traditional medicine",
+     "cn": "传统药物",
+     "pos": "phr."
+    },
+    {
+     "en": "health benefits",
+     "cn": "健康益处",
+     "pos": "phr."
+    },
+    {
+     "en": "help to cure",
+     "cn": "帮助治疗",
+     "pos": "phr."
+    },
+    {
+     "en": "heart health",
+     "cn": "心脏健康",
+     "pos": "phr."
+    },
+    {
+     "en": "vitamins A and C",
+     "cn": "维生素A和C",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "6": {
+   "hash": "c91e4de75b6548b2",
+   "kind": "开放式完形（每空一词）",
+   "analysis": {
+    "overview": "本文是一篇青少年自行车店助理的自述，介绍自己的工作时间、喜欢这份工作的原因、与顾客的交流以及学习修车技术的经历。语言难度为 B1，句子以一般现在时和现在完成时为主，含定语从句、原因状语从句和时间状语从句。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "说明目前店里需要另一名同龄的青少年助理，希望有人感兴趣加入。"
+     },
+     {
+      "label": "第2段",
+      "cn": "介绍自己只在周六上班，其余时间上学，并表达对店里工作的喜爱。"
+     },
+     {
+      "label": "第3段",
+      "cn": "说明喜欢这份工作的原因：自行车很棒，来店里的顾客也很有趣。"
+     },
+     {
+      "label": "第4段",
+      "cn": "讲述顾客等修车时分享骑行经历，并给自己推荐骑行好去处。"
+     },
+     {
+      "label": "第5段",
+      "cn": "介绍自己参加骑行活动，帮车手解决自行车问题。"
+     },
+     {
+      "label": "第6段",
+      "cn": "说明目前只会基本维修，但学得快，老板夸自己将来会成为优秀的自行车技师。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "I only work in the shop on Saturdays because the rest of the week I'm at school.",
+      "type": "原因状语从句",
+      "analysis": "主句为 I only work in the shop on Saturdays；because 引导原因状语从句 the rest of the week I'm at school，从句中 the rest of the week 作时间状语前置。",
+      "cn": "我只在周六在店里工作，因为一周的其他时间我在上学。"
+     },
+     {
+      "en": "Obviously, the bikes are great, but the people who come into the shop are just as interesting.",
+      "type": "并列句+定语从句",
+      "analysis": "but 连接两个并列分句；第二个分句中 who come into the shop 是定语从句，修饰 the people；just as interesting 表示“同样有趣”。",
+      "cn": "显然，自行车很棒，但来店里的人也同样有趣。"
+     },
+     {
+      "en": "They tell me all about their cycling adventures while they're waiting for their bikes to be fixed.",
+      "type": "时间状语从句+非谓语",
+      "analysis": "主句 They tell me all about their cycling adventures；while 引导时间状语从句 they're waiting for their bikes to be fixed，其中 to be fixed 是不定式被动式作宾语补足语。",
+      "cn": "他们在等自行车修好时，会跟我讲他们的骑行冒险经历。"
+     },
+     {
+      "en": "They've given me lots of tips about great places to go cycling, too.",
+      "type": "现在完成时+不定式",
+      "analysis": "主句为现在完成时 They've given me lots of tips；about great places to go cycling 是介词短语作后置定语，to go cycling 是不定式修饰 places。",
+      "cn": "他们还给了我很多关于骑行好去处的建议。"
+     },
+     {
+      "en": "I also attend cycling events, where I help fix problems the cyclists have with their bikes.",
+      "type": "非限制性定语从句",
+      "analysis": "主句 I also attend cycling events；where 引导非限制性定语从句，修饰 events；从句中 problems 后接省略关系代词 that/which 的定语从句 the cyclists have with their bikes。",
+      "cn": "我还参加骑行活动，在活动中帮车手解决他们自行车的问题。"
+     },
+     {
+      "en": "So far, I've only managed to carry out basic bike repairs, but I'm learning fast and my boss says I'll be a great bike mechanic one day!",
+      "type": "并列句+宾语从句",
+      "analysis": "but 连接并列分句；前一分句用现在完成时 have managed to carry out；后一分句含 and 连接的并列谓语，my boss says 后接省略 that 的宾语从句 I'll be a great bike mechanic one day。",
+      "cn": "到目前为止，我只学会了做基本的自行车维修，但我学得很快，老板说我总有一天会成为很棒的自行车技师！"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般现在时表习惯与事实",
+      "example": "I only work in the shop on Saturdays because the rest of the week I'm at school.",
+      "explain": "用一般现在时描述经常性动作和客观安排，注意主语是 I 时动词用原形。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "They've given me lots of tips about great places to go cycling, too.",
+      "explain": "have/has + 过去分词，表示过去发生、对现在有影响的事；常与 already、just、so far 等连用。"
+     },
+     {
+      "point": "who 引导的定语从句",
+      "example": "the people who come into the shop are just as interesting",
+      "explain": "who 指人，在定语从句中作主语，后面直接跟谓语动词；先行词是 the people。"
+     },
+     {
+      "point": "where 引导的定语从句",
+      "example": "I also attend cycling events, where I help fix problems",
+      "explain": "where 指地点，在定语从句中作地点状语，先行词是 events；非限制性定语从句前常有逗号。"
+     },
+     {
+      "point": "while 引导的时间状语从句",
+      "example": "while they're waiting for their bikes to be fixed",
+      "explain": "while 表示“当……的时候”，从句常用进行时，强调主从句动作同时进行。"
+     },
+     {
+      "point": "because 引导的原因状语从句",
+      "example": "because the rest of the week I'm at school",
+      "explain": "because 说明原因，后面接完整句子；注意与 so 不同时使用。"
+     },
+     {
+      "point": "不定式的被动式",
+      "example": "their bikes to be fixed",
+      "explain": "to be + 过去分词表示被动，此处作宾语补足语，意为“自行车被修好”。"
+     },
+     {
+      "point": "省略 that 的宾语从句",
+      "example": "my boss says I'll be a great bike mechanic one day",
+      "explain": "say、think 等动词后的宾语从句常省略 that；从句用陈述语序，不用疑问语序。"
+     }
+    ],
+    "tips": [
+     "注意时间状语：on Saturdays 表示每周六，the rest of the week 表示一周的其他时间。",
+     "so far 常与现在完成时连用，看到它要想到 have/has + 过去分词。",
+     "定语从句先找先行词：who 指人，where 指地点，再判断关系词在从句中作什么成分。",
+     "just as interesting 中 as 表示“同样”，不要理解成“和……一样”的比较结构而漏掉 just。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "at the moment",
+     "cn": "目前；此刻",
+     "pos": "phr."
+    },
+    {
+     "en": "be interested in",
+     "cn": "对……感兴趣",
+     "pos": "phr."
+    },
+    {
+     "en": "the rest of",
+     "cn": "其余的；剩下的",
+     "pos": "phr."
+    },
+    {
+     "en": "at school",
+     "cn": "在学校；在上学",
+     "pos": "phr."
+    },
+    {
+     "en": "come into",
+     "cn": "进入",
+     "pos": "phr."
+    },
+    {
+     "en": "just as",
+     "cn": "同样；正如",
+     "pos": "phr."
+    },
+    {
+     "en": "lots of",
+     "cn": "许多",
+     "pos": "phr."
+    },
+    {
+     "en": "go cycling",
+     "cn": "去骑自行车",
+     "pos": "phr."
+    },
+    {
+     "en": "so far",
+     "cn": "到目前为止",
+     "pos": "phr."
+    },
+    {
+     "en": "carry out",
+     "cn": "进行；执行",
+     "pos": "phr."
+    },
+    {
+     "en": "basic bike repairs",
+     "cn": "基本的自行车维修",
+     "pos": "phr."
+    },
+    {
+     "en": "one day",
+     "cn": "总有一天；某一天",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

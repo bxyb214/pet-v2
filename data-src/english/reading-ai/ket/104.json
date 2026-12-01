@@ -1,0 +1,949 @@
+{
+ "schema": 1,
+ "exam": "ket",
+ "test_no": 104,
+ "parts": {
+  "1": {
+   "hash": "afe7ab3a630751f7",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文是KET阅读Part 1的短文本理解练习，包含五则不同场景的告示/通知/留言（骑马广告、给Leo的留言、书评、学校通知、蛋糕店促销、数学老师通知），语言简单，以一般现在时和祈使句为主，难度为A2。",
+    "structure": [
+     {
+      "label": "第1则",
+      "cn": "骑马活动广告：儿童和成人60，先在线付20预订，当天现金付40。"
+     },
+     {
+      "label": "第2则",
+      "cn": "Jack给Leo的留言：原约中午来公寓，但妈妈说你也可以早点来。"
+     },
+     {
+      "label": "第3则",
+      "cn": "书评/推荐语：读者爱不释手，想知道这群朋友发生了什么，并警告天黑后别打开书。"
+     },
+     {
+      "label": "第4则",
+      "cn": "Ms Hansworth给家长的通知：滑雪旅行前告知孩子不能吃的东西。"
+     },
+     {
+      "label": "第5则",
+      "cn": "蛋糕店促销：今天下单一块蛋糕可免费获赠一杯饮料。"
+     },
+     {
+      "label": "第6则",
+      "cn": "Mr Rosebush给数学学生的通知：答案卷上第7题写125 cm，应为125 km，注意到的人做得好。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Pay 20 now to book your ride online",
+      "type": "祈使句+不定式目的状语",
+      "analysis": "祈使句以动词原形Pay开头，20为宾语；now为时间状语；to book your ride online为不定式短语作目的状语，book为动词，your ride为宾语。",
+      "cn": "现在在线支付20英镑预订你的骑马活动。"
+     },
+     {
+      "en": "I know I told you to come to my flat at noon, but mum says you're welcome to come before.",
+      "type": "并列复合句+宾语从句",
+      "analysis": "I know后接省略that的宾语从句I told you to come...；but连接并列分句mum says...；says后接省略that的宾语从句you're welcome to come before，其中be welcome to do表示“欢迎做某事”。",
+      "cn": "我知道我告诉过你中午来我的公寓，但妈妈说你可以早点来。"
+     },
+     {
+      "en": "I couldn't stop reading this.",
+      "type": "情态动词否定+动名词",
+      "analysis": "主语I，情态动词couldn't+动词原形stop，stop doing表示“停止做某事”，此处couldn't stop reading意为“忍不住一直读”。",
+      "cn": "我读这个读得停不下来。"
+     },
+     {
+      "en": "Like I explained at the meeting, let us know if there's anything your child can't eat before the school skiing trip.",
+      "type": "状语从句+祈使句+条件从句+定语从句",
+      "analysis": "Like I explained at the meeting为方式状语从句；主句为祈使句let us know；if引导条件状语从句there's anything...；anything后接省略that的定语从句your child can't eat。",
+      "cn": "正如我在会上解释的，如果您的孩子在滑雪旅行前有什么不能吃的东西，请告诉我们。"
+     },
+     {
+      "en": "Order a slice of cake to receive a drink at no extra cost.",
+      "type": "祈使句+不定式目的状语",
+      "analysis": "祈使句Order+宾语a slice of cake；to receive a drink为不定式作目的状语；at no extra cost为介词短语作方式状语。",
+      "cn": "点一块蛋糕即可免费获赠一杯饮料。"
+     },
+     {
+      "en": "It says on the answer sheet that question 7 is 125 cm.",
+      "type": "主语从句形式主语+宾语从句",
+      "analysis": "It为形式主语，真正主语为that引导的从句question 7 is 125 cm；says on the answer sheet意为“答案卷上写着”。",
+      "cn": "答案卷上写着第7题是125厘米。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "祈使句",
+      "example": "Pay 20 now to book your ride online. / Don't open this book!",
+      "explain": "用动词原形开头表示命令、建议或指示；否定用Don't+动词原形。KET阅读中告示常用祈使句。"
+     },
+     {
+      "point": "不定式作目的状语",
+      "example": "to book your ride online / to receive a drink",
+      "explain": "to+动词原形可表示“为了做某事”，说明目的。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "I know I told you to come... / mum says you're welcome...",
+      "explain": "动词know/say后接句子作宾语，连词that常省略；注意从句用陈述语序。"
+     },
+     {
+      "point": "条件状语从句",
+      "example": "if there's anything your child can't eat",
+      "explain": "if引导条件从句，表示“如果”；主句常为祈使句。"
+     },
+     {
+      "point": "定语从句（省略关系代词）",
+      "example": "anything your child can't eat",
+      "explain": "anything后省略that，your child can't eat修饰anything，意为“你孩子不能吃的东西”。"
+     },
+     {
+      "point": "情态动词+动词原形",
+      "example": "I couldn't stop reading this. / your child can't eat",
+      "explain": "can/could后接动词原形；couldn't stop doing表示“忍不住一直做”。"
+     },
+     {
+      "point": "形式主语It",
+      "example": "It says on the answer sheet that...",
+      "explain": "It作形式主语，真正内容由that从句表达；says在此意为“写着、显示”。"
+     },
+     {
+      "point": "介词短语作状语",
+      "example": "at noon / at no extra cost / after dark",
+      "explain": "介词+名词构成短语，表示时间、方式、条件等；注意固定搭配at noon, at no extra cost。"
+     }
+    ],
+    "tips": [
+     "Part 1短文本要快速抓取关键信息：时间、价格、地点、条件，不要逐词翻译。",
+     "注意祈使句和否定祈使句（Don't...），告示中常考“能做什么/不能做什么”。",
+     "留意同义表达，如at no extra cost=free，before=earlier than noon。",
+     "数字和单位要看清：125 cm与125 km差别很大，是常见易错点。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "Horse rides",
+     "cn": "骑马活动",
+     "pos": "phr."
+    },
+    {
+     "en": "children and adults",
+     "cn": "儿童和成人",
+     "pos": "phr."
+    },
+    {
+     "en": "book your ride online",
+     "cn": "在线预订你的骑马活动",
+     "pos": "phr."
+    },
+    {
+     "en": "in cash",
+     "cn": "用现金",
+     "pos": "phr."
+    },
+    {
+     "en": "on the day",
+     "cn": "当天",
+     "pos": "phr."
+    },
+    {
+     "en": "at noon",
+     "cn": "在中午",
+     "pos": "phr."
+    },
+    {
+     "en": "come before",
+     "cn": "早点来",
+     "pos": "phr."
+    },
+    {
+     "en": "couldn't stop reading",
+     "cn": "读得停不下来",
+     "pos": "phr."
+    },
+    {
+     "en": "after dark",
+     "cn": "天黑以后",
+     "pos": "phr."
+    },
+    {
+     "en": "at the meeting",
+     "cn": "在会上",
+     "pos": "phr."
+    },
+    {
+     "en": "let us know",
+     "cn": "告诉我们",
+     "pos": "phr."
+    },
+    {
+     "en": "Today only",
+     "cn": "仅限今天",
+     "pos": "phr."
+    },
+    {
+     "en": "a slice of cake",
+     "cn": "一块蛋糕",
+     "pos": "phr."
+    },
+    {
+     "en": "at no extra cost",
+     "cn": "无需额外费用",
+     "pos": "phr."
+    },
+    {
+     "en": "on the answer sheet",
+     "cn": "在答案卷上",
+     "pos": "phr."
+    },
+    {
+     "en": "Well done",
+     "cn": "做得好",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "9ab8b2b44584421f",
+   "kind": "匹配",
+   "analysis": {
+    "overview": "本文是三位运动爱好者（Tomoko、A list air、Samira）介绍自己参与运动的原因和感受的短文，属于KET阅读Part匹配题的文章部分。语言以一般现在时和现在完成时为主，含少量条件句和宾语从句，整体难度为A2。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Tomoko介绍自己打曲棍球的经历，以及尝试板球和面对比赛输赢的态度。"
+     },
+     {
+      "label": "第2段",
+      "cn": "A list air介绍自己打高尔夫和羽毛球的经历，强调健身和比赛获奖的感受。"
+     },
+     {
+      "label": "第3段",
+      "cn": "Samira介绍家人支持她踢足球，以及足球在情绪、身体和交友方面带来的好处。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "One day, a friend in my team told me that if I can hit a hockey ball, I can also hit a cricket ball.",
+      "type": "宾语从句+条件状语从句",
+      "analysis": "主句主语a friend，谓语told，间接宾语me；that引导宾语从句，从句中if引导条件状语从句，主句为I can also hit a cricket ball。",
+      "cn": "有一天，我队里的一个朋友告诉我，如果我能打曲棍球，我也能打板球。"
+     },
+     {
+      "en": "Our team are really good, but sometimes in a match the other team wins because they're better than us on the day.",
+      "type": "并列句+原因状语从句",
+      "analysis": "but连接两个并列分句；第二个分句中because引导原因状语从句，they指the other team，better than us为比较级结构。",
+      "cn": "我们队真的很棒，但有时在比赛中另一支队伍会赢，因为那天他们比我们打得好。"
+     },
+     {
+      "en": "The thing I love about it is that it's fast.",
+      "type": "定语从句+表语从句",
+      "analysis": "主句主语The thing，I love about it为省略关系代词that的定语从句；is后接that引导的表语从句it's fast。",
+      "cn": "我喜欢它的地方在于它很快。"
+     },
+     {
+      "en": "When the other player hits, you've only got less than quarter of a second to decide what to do.",
+      "type": "时间状语从句+不定式+宾语从句",
+      "analysis": "When引导时间状语从句；主句you've got...to decide，不定式to decide作目的状语，what to do为疑问词+不定式作decide的宾语。",
+      "cn": "当对方球员击球时，你只有不到四分之一秒的时间来决定怎么做。"
+     },
+     {
+      "en": "Before, I sometimes felt a bit sad and worried, but that never happens now.",
+      "type": "并列句",
+      "analysis": "but连接两个分句；前一分句用一般过去时felt，后一分句用一般现在时happens，形成过去与现在的对比。",
+      "cn": "以前，我有时会感到有点难过和担心，但现在这再也不会发生了。"
+     },
+     {
+      "en": "Some of them play tennis, so maybe I'll try that with them one day, too.",
+      "type": "并列句+一般将来时",
+      "analysis": "so连接两个并列分句，表示结果；后一分句用will表将来，that指代tennis。",
+      "cn": "他们中有些人打网球，所以也许有一天我也会和他们一起试试。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "现在完成时",
+      "example": "I've played hockey now for a few years.",
+      "explain": "have/has+过去分词，表示过去开始并持续到现在的动作，常与for+时间段连用。"
+     },
+     {
+      "point": "条件状语从句",
+      "example": "if I can hit a hockey ball, I can also hit a cricket ball",
+      "explain": "if引导条件从句，从句用一般现在时（情态动词can），主句用情态动词can表示结果。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "a friend told me that if I can hit...",
+      "explain": "that引导宾语从句，从句要用陈述语序；本句中that从句里还套了一个if条件句。"
+     },
+     {
+      "point": "原因状语从句",
+      "example": "because they're better than us on the day",
+      "explain": "because引导原因状语从句，说明主句动作发生的原因。"
+     },
+     {
+      "point": "定语从句（省略关系代词）",
+      "example": "The thing I love about it",
+      "explain": "先行词The thing后接定语从句，关系代词that/which在从句中作宾语时可省略。"
+     },
+     {
+      "point": "表语从句",
+      "example": "The thing I love about it is that it's fast.",
+      "explain": "is后接that引导的表语从句，说明主语的内容。"
+     },
+     {
+      "point": "比较级",
+      "example": "they're better than us",
+      "explain": "better是good的比较级，than引出比较对象，表示“比……更好”。"
+     },
+     {
+      "point": "疑问词+不定式",
+      "example": "decide what to do",
+      "explain": "what to do相当于what you should do，在句中作decide的宾语。"
+     }
+    ],
+    "tips": [
+     "注意区分三个人名与各自运动项目的对应关系，匹配题常考细节对应。",
+     "文中含多个从句（that/if/because/when），阅读时先找主句主干，再理解从句意思。",
+     "注意时态对比：Before...felt...but...never happens now，体现过去与现在的变化。",
+     "短语如be pleased、feel bad about、get first prize要整体记忆，不要逐词翻译。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "for a few years",
+     "cn": "几年以来",
+     "pos": "phr."
+    },
+    {
+     "en": "one day",
+     "cn": "有一天",
+     "pos": "phr."
+    },
+    {
+     "en": "on the day",
+     "cn": "在那一天（比赛当天）",
+     "pos": "phr."
+    },
+    {
+     "en": "feel bad about",
+     "cn": "对……感到难过/不舒服",
+     "pos": "phr."
+    },
+    {
+     "en": "practise golf",
+     "cn": "练习高尔夫",
+     "pos": "phr."
+    },
+    {
+     "en": "get first prize",
+     "cn": "获得一等奖",
+     "pos": "phr."
+    },
+    {
+     "en": "such an amazing feeling",
+     "cn": "如此美妙的感觉",
+     "pos": "phr."
+    },
+    {
+     "en": "less than",
+     "cn": "少于",
+     "pos": "phr."
+    },
+    {
+     "en": "quarter of a second",
+     "cn": "四分之一秒",
+     "pos": "phr."
+    },
+    {
+     "en": "decide what to do",
+     "cn": "决定做什么",
+     "pos": "phr."
+    },
+    {
+     "en": "in lots of ways",
+     "cn": "在很多方面",
+     "pos": "phr."
+    },
+    {
+     "en": "a bit sad",
+     "cn": "有点难过",
+     "pos": "phr."
+    },
+    {
+     "en": "run faster",
+     "cn": "跑得更快",
+     "pos": "phr."
+    },
+    {
+     "en": "for longer",
+     "cn": "更长时间",
+     "pos": "phr."
+    },
+    {
+     "en": "great friends with",
+     "cn": "与……是好朋友",
+     "pos": "phr."
+    },
+    {
+     "en": "one day, too",
+     "cn": "有一天也（会）",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "743352b44c83939d",
+   "kind": "长篇阅读",
+   "analysis": {
+    "overview": "本文介绍英国火车站公共钢琴的由来、受欢迎程度及车站钢琴比赛，属于A2说明类长篇阅读，句子以一般现在时和现在完成时为主，含少量定语从句和状语从句，整体难度适中。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "说明英国很多火车站站台上有钢琴，等车时能免费听或弹音乐很有趣。"
+     },
+     {
+      "label": "第2段",
+      "cn": "介绍最早的公用电钢琴出现在谢菲尔德和伯明翰，伦敦圣潘克拉斯车站有一架埃尔顿·约翰赠送的钢琴。"
+     },
+     {
+      "label": "第3段",
+      "cn": "说明这些钢琴很受欢迎，音乐家丹尼·坎特尔会专程去各车站弹琴并延长旅程。"
+     },
+     {
+      "label": "第4段",
+      "cn": "讲述丹尼和其他车站音乐家参加英国电视钢琴比赛，选手杰伊·戈麦斯认为节目受欢迎很棒。"
+     },
+     {
+      "label": "第5段",
+      "cn": "介绍今年比赛由13岁盲人女孩露西赢得，对她来说音乐重在表达情感而非卖专辑或涨粉。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "If you travel by train around the UK, you'll notice that a lot of the stations have pianos on the platforms.",
+      "type": "条件状语从句+宾语从句",
+      "analysis": "主句为 you'll notice，that 引导宾语从句；句首 If 引导条件状语从句，用一般现在时表将来。",
+      "cn": "如果你在英国坐火车旅行，你会注意到很多车站的站台上都有钢琴。"
+     },
+     {
+      "en": "It's much more fun if you can hear or play music for free while you wait.",
+      "type": "条件状语从句+时间状语从句",
+      "analysis": "主句 It's much more fun；if 引导条件状语从句，while 引导时间状语从句，for free 作方式状语。",
+      "cn": "如果你在等车时能免费听音乐或弹音乐，那会有趣得多。"
+     },
+     {
+      "en": "One, at London's St Pancras Station is from the famous musician Elton John, with a sign that says, ‘Enjoy this piano.",
+      "type": "定语从句+介词短语",
+      "analysis": "主句 One is from the famous musician Elton John；at London's St Pancras Station 作后置定语；with a sign 作伴随状语，that 引导定语从句修饰 sign。",
+      "cn": "其中一架在伦敦圣潘克拉斯车站，来自著名音乐家埃尔顿·约翰，上面有个牌子写着：‘享受这架钢琴。"
+     },
+     {
+      "en": "Musician Danny Kantell says 'I have been to every station where there's a piano to play, he says.",
+      "type": "直接引语+定语从句",
+      "analysis": "主句 Musician Danny Kantell says；引语中 I have been to every station 为现在完成时，where 引导定语从句修饰 station。",
+      "cn": "音乐家丹尼·坎特尔说：‘我去过每一个有钢琴可弹的车站。’他说。"
+     },
+     {
+      "en": "Although he didn't win (or expect to), he said that life has never been the same since the competition.",
+      "type": "让步状语从句+宾语从句",
+      "analysis": "Although 引导让步状语从句；主句 he said 后接 that 宾语从句，从句用现在完成时，since the competition 作时间状语。",
+      "cn": "尽管他没有赢（也没指望赢），但他说自比赛以来生活就再也不一样了。"
+     },
+     {
+      "en": "For her, music is not about selling lots of albums, or having fans online.",
+      "type": "介词短语+动名词",
+      "analysis": "主句 music is not about...；about 后接动名词 selling 和 having 作宾语，or 连接两个动名词短语。",
+      "cn": "对她来说，音乐不是关于卖很多专辑，也不是关于在网上有粉丝。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "条件状语从句",
+      "example": "If you travel by train around the UK, you'll notice that...",
+      "explain": "if 引导条件句，从句用一般现在时，主句用一般将来时，表示“如果……就会……”。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "you'll notice that a lot of the stations have pianos...",
+      "explain": "that 引导宾语从句，放在动词 notice 后，that 在口语中可省略。"
+     },
+     {
+      "point": "定语从句",
+      "example": "a sign that says, ‘Enjoy this piano.’",
+      "explain": "that 引导定语从句修饰前面的名词 sign，that 在从句中作主语。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "I have been to every station...",
+      "explain": "have/has + 过去分词，表示过去发生的动作对现在造成的影响或经历。"
+     },
+     {
+      "point": "让步状语从句",
+      "example": "Although he didn't win (or expect to), he said...",
+      "explain": "although 意为“虽然”，引导让步状语从句，不能与 but 同时使用。"
+     },
+     {
+      "point": "动名词作介词宾语",
+      "example": "music is not about selling lots of albums, or having fans online",
+      "explain": "介词 about 后接动词时要用 -ing 形式，or 连接两个并列的动名词短语。"
+     },
+     {
+      "point": "被动语态",
+      "example": "the competition was won by a 13-year-old girl",
+      "explain": "was/were + 过去分词表示被动，by 引出动作的执行者。"
+     }
+    ],
+    "tips": [
+     "注意 if 条件句的“主将从现”：从句用一般现在时，主句用 will。",
+     "although 和 but 不能同时出现在一个句子里，阅读时注意区分。",
+     "现在完成时常与 every、never、since 等词连用，注意体会“经历”含义。",
+     "阅读通知类文章时，先抓每段首句，快速了解主旨，再定位细节。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "travel by train",
+     "cn": "乘火车旅行",
+     "pos": "phr."
+    },
+    {
+     "en": "on the platforms",
+     "cn": "在站台上",
+     "pos": "phr."
+    },
+    {
+     "en": "for free",
+     "cn": "免费",
+     "pos": "phr."
+    },
+    {
+     "en": "the first public pianos",
+     "cn": "第一批公共钢琴",
+     "pos": "phr."
+    },
+    {
+     "en": "with a sign",
+     "cn": "带着一个牌子",
+     "pos": "phr."
+    },
+    {
+     "en": "have been to",
+     "cn": "去过",
+     "pos": "phr."
+    },
+    {
+     "en": "add on extra hours",
+     "cn": "增加额外的时间",
+     "pos": "phr."
+    },
+    {
+     "en": "a piano competition",
+     "cn": "钢琴比赛",
+     "pos": "phr."
+    },
+    {
+     "en": "one of them",
+     "cn": "他们中的一个",
+     "pos": "phr."
+    },
+    {
+     "en": "life has never been the same",
+     "cn": "生活再也不一样了",
+     "pos": "phr."
+    },
+    {
+     "en": "since the competition",
+     "cn": "自比赛以来",
+     "pos": "phr."
+    },
+    {
+     "en": "this year",
+     "cn": "今年",
+     "pos": "phr."
+    },
+    {
+     "en": "a 13-year-old girl",
+     "cn": "一个13岁的女孩",
+     "pos": "phr."
+    },
+    {
+     "en": "lots of albums",
+     "cn": "很多专辑",
+     "pos": "phr."
+    },
+    {
+     "en": "fans online",
+     "cn": "网上的粉丝",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "10fb960f75536311",
+   "kind": "开放式完形",
+   "analysis": {
+    "overview": "这是一封Jake向Alex求助的邮件，询问科学课作业内容，属于KET开放式完形文本，语言简单、口语化，难度为A2。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Jake问候Alex并说明有问题要问。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Jake解释科学课上Billet老师讲了作业，但他忘记记在笔记本上，现在不记得作业内容，请求帮助。"
+     },
+     {
+      "label": "第3段",
+      "cn": "Jake表示感谢并署名。"
+     },
+     {
+      "label": "第4段",
+      "cn": "Alex回信开头，问候Jake。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "I've got a question for you.",
+      "type": "简单句（现在完成时）",
+      "analysis": "主语I + 谓语have got（=have） + 宾语a question + 介词短语for you作定语/状语；'ve got表示“有”。",
+      "cn": "我有个问题要问你。"
+     },
+     {
+      "en": "Mr Billet was telling us about our homework.",
+      "type": "简单句（过去进行时）",
+      "analysis": "主语Mr Billet + 谓语was telling + 间接宾语us + 介词短语about our homework作状语；过去进行时表示过去某时正在进行的动作。",
+      "cn": "Billet老师正在给我们讲我们的作业。"
+     },
+     {
+      "en": "Well, I forgot to write it in my notebook.",
+      "type": "简单句（不定式作宾语）",
+      "analysis": "主语I + 谓语forgot + 不定式to write作宾语 + 宾语it + 地点状语in my notebook；forget to do表示“忘记去做”。",
+      "cn": "嗯，我忘记把它记在笔记本上了。"
+     },
+     {
+      "en": "And now I can't remember what to do for homework!",
+      "type": "复合句（宾语从句/疑问词+不定式）",
+      "analysis": "主语I + 情态动词can't + 谓语remember + 宾语what to do（疑问词+不定式作宾语） + 目的状语for homework；can't remember表示“记不起来”。",
+      "cn": "现在我不记得作业要做什么了！"
+     },
+     {
+      "en": "Can you help?",
+      "type": "简单句（情态动词一般疑问句）",
+      "analysis": "情态动词Can + 主语you + 谓语help（省略宾语me）；口语中常省略宾语。",
+      "cn": "你能帮帮我吗？"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "现在完成时 have got",
+      "example": "I've got a question for you.",
+      "explain": "have got在口语中表示“有”，相当于have；KET中常见，注意've的缩写。"
+     },
+     {
+      "point": "过去进行时",
+      "example": "Mr Billet was telling us about our homework.",
+      "explain": "was/were + 动词-ing，表示过去某一时刻正在进行的动作；此处描述上课时的情景。"
+     },
+     {
+      "point": "forget to do sth.",
+      "example": "I forgot to write it in my notebook.",
+      "explain": "forget to do表示“忘记去做某事”（事情还没做）；区别于forget doing“忘记做过某事”。"
+     },
+     {
+      "point": "疑问词 + 不定式",
+      "example": "what to do for homework",
+      "explain": "what/how/where等疑问词后接不定式，可在句中作宾语，意为“做什么/怎么做/去哪里”。"
+     },
+     {
+      "point": "情态动词 can 的否定与疑问",
+      "example": "I can't remember ... / Can you help?",
+      "explain": "can't表示“不能/记不得”，Can you...?用于请求帮助，后接动词原形。"
+     },
+     {
+      "point": "介词 about 表示“关于”",
+      "example": "telling us about our homework",
+      "explain": "tell sb. about sth.表示“告诉某人关于某事”，about后接名词或代词。"
+     },
+     {
+      "point": "人称代词宾格",
+      "example": "telling us / for you",
+      "explain": "动词或介词后用宾格us/you/me等；注意us是we的宾格。"
+     }
+    ],
+    "tips": [
+     "注意forget to do与forget doing的区别，KET常考。",
+     "疑问词+不定式（what to do）是常见搭配，不要写成what do。",
+     "邮件类文本注意称呼Hi和署名Thanks/名字的格式。",
+     "can't remember后接宾语，可用名词、从句或疑问词+不定式。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "I've got",
+     "cn": "我有",
+     "pos": "phr."
+    },
+    {
+     "en": "a question for you",
+     "cn": "一个要问你的问题",
+     "pos": "phr."
+    },
+    {
+     "en": "In science class",
+     "cn": "在科学课上",
+     "pos": "phr."
+    },
+    {
+     "en": "our homework",
+     "cn": "我们的作业",
+     "pos": "phr."
+    },
+    {
+     "en": "forgot to write",
+     "cn": "忘记去写",
+     "pos": "phr."
+    },
+    {
+     "en": "in my notebook",
+     "cn": "在我的笔记本里",
+     "pos": "phr."
+    },
+    {
+     "en": "can't remember",
+     "cn": "记不得",
+     "pos": "phr."
+    },
+    {
+     "en": "what to do",
+     "cn": "做什么",
+     "pos": "phr."
+    },
+    {
+     "en": "for homework",
+     "cn": "作为作业",
+     "pos": "phr."
+    },
+    {
+     "en": "Can you help",
+     "cn": "你能帮忙吗",
+     "pos": "phr."
+    },
+    {
+     "en": "From: Jake",
+     "cn": "发件人：Jake",
+     "pos": "phr."
+    },
+    {
+     "en": "To: Alex",
+     "cn": "收件人：Alex",
+     "pos": "phr."
+    },
+    {
+     "en": "Hi Alex",
+     "cn": "你好，Alex",
+     "pos": "phr."
+    },
+    {
+     "en": "Hi Jake",
+     "cn": "你好，Jake",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "929768472c6ad555",
+   "kind": "完形填空",
+   "analysis": {
+    "overview": "这是一篇KET完形填空文章，15岁足球少年Lesein讲述自己如何用“每进一球种一棵树”的方式保护环境，并带动队友参与。语言为A2日常叙事，含少量从句和非谓语结构，整体难度适中。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "自我介绍并表达环保信念：无论多年轻都能帮助环境。"
+     },
+     {
+      "label": "第2段",
+      "cn": "讲述得知肯尼亚每天大量树木被砍伐后感到难过，决定采取行动。"
+     },
+     {
+      "label": "第3段",
+      "cn": "说明具体做法：每进一球种一棵树，这让他更努力、进球更多，队友也加入，两年种树超千棵。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "I always say that it doesn't matter how young you are - all of us can all help the environment if we want to.",
+      "type": "宾语从句+主语从句+条件状语从句",
+      "analysis": "主句I always say后接that宾语从句；从句中it为形式主语，真正主语是how young you are；破折号后all of us can help the environment为主谓宾结构，if we want to为条件状语从句，to后省略help the environment。",
+      "cn": "我总是说，你多年轻并不重要——只要我们愿意，我们所有人都能帮助环境。"
+     },
+     {
+      "en": "When I learned how many trees are cut down every day in my country, Kenya, I felt sad.",
+      "type": "时间状语从句+宾语从句+被动语态",
+      "analysis": "When引导时间状语从句；从句中learned后接how many trees are cut down宾语从句，are cut down为一般现在时被动语态；Kenya为同位语；主句I felt sad为主系表结构。",
+      "cn": "当我得知我的国家肯尼亚每天有多少树被砍伐时，我感到很难过。"
+     },
+     {
+      "en": "I knew that I had to do something about it.",
+      "type": "宾语从句",
+      "analysis": "主句I knew后接that宾语从句；从句主语I，谓语had to do，宾语something，about it为介词短语作后置定语。",
+      "cn": "我知道我必须为此做点什么。"
+     },
+     {
+      "en": "Every time I get a goal at football, I will plant a tree.",
+      "type": "时间状语从句",
+      "analysis": "Every time引导时间状语从句，相当于whenever；主句I will plant a tree为主谓宾结构，at football为介词短语作状语。",
+      "cn": "每次我在足球比赛中进一个球，我就种一棵树。"
+     },
+     {
+      "en": "Now, the other players in my team have joined me, and they're planting trees too.",
+      "type": "并列句+现在完成时+现在进行时",
+      "analysis": "由and连接两个并列分句；第一分句用现在完成时have joined，in my team为介词短语作后置定语；第二分句用现在进行时are planting，too表示“也”。",
+      "cn": "现在，我队里的其他球员也加入了我，他们也在种树。"
+     },
+     {
+      "en": "We've planted more than one thousand trees over the last two years.",
+      "type": "现在完成时+介词短语",
+      "analysis": "主语We，谓语have planted（现在完成时），宾语more than one thousand trees，over the last two years为时间状语，与现在完成时连用。",
+      "cn": "在过去的两年里，我们已经种了一千多棵树。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "宾语从句",
+      "example": "I always say that it doesn't matter...",
+      "explain": "that引导宾语从句，放在say、know等动词后，that常可省略；从句要用陈述语序。"
+     },
+     {
+      "point": "形式主语it",
+      "example": "it doesn't matter how young you are",
+      "explain": "it作形式主语，真正的主语是后面的how young you are；考生要能识别it并非指具体事物。"
+     },
+     {
+      "point": "被动语态",
+      "example": "how many trees are cut down",
+      "explain": "are cut down为一般现在时被动语态，结构为be+过去分词，表示“树被砍伐”。"
+     },
+     {
+      "point": "时间状语从句",
+      "example": "When I learned... / Every time I get a goal...",
+      "explain": "when、every time等引导时间状语从句；注意从句用一般现在时、主句用将来时的“主将从现”。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "We've planted more than one thousand trees",
+      "explain": "have/has+过去分词，表示过去发生并持续到现在或对现在有影响的动作；常与over the last two years连用。"
+     },
+     {
+      "point": "现在进行时",
+      "example": "they're planting trees too",
+      "explain": "am/is/are+动词-ing，表示现在正在进行的动作；此处说明队友当前也在参与种树。"
+     },
+     {
+      "point": "情态动词have to",
+      "example": "I had to do something about it",
+      "explain": "have to表示“不得不、必须”，过去式为had to，后接动词原形。"
+     },
+     {
+      "point": "比较级叠用",
+      "example": "get more and more goals",
+      "explain": "“比较级+and+比较级”表示“越来越……”，如more and more goals“越来越多的进球”。"
+     }
+    ],
+    "tips": [
+     "完形填空先通读全文抓主线：Lesein因树木被砍而难过→决定每进一球种一棵树→队友加入、种树上千棵。",
+     "注意时态线索：over the last two years常与现在完成时连用；Every time...I will...体现“主将从现”。",
+     "遇到it doesn't matter how...要识别it是形式主语，不要误以为it指代前文某物。",
+     "phrases题注意逐字匹配原文，如join me、cut down、do something about it等固定搭配。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "15 years old",
+     "cn": "15岁",
+     "pos": "phr."
+    },
+    {
+     "en": "it doesn't matter",
+     "cn": "没关系；不重要",
+     "pos": "phr."
+    },
+    {
+     "en": "help the environment",
+     "cn": "帮助环境；保护环境",
+     "pos": "phr."
+    },
+    {
+     "en": "cut down",
+     "cn": "砍倒（树木）",
+     "pos": "phr."
+    },
+    {
+     "en": "every day",
+     "cn": "每天",
+     "pos": "phr."
+    },
+    {
+     "en": "do something about it",
+     "cn": "为此做点什么",
+     "pos": "phr."
+    },
+    {
+     "en": "get a goal",
+     "cn": "进一个球",
+     "pos": "phr."
+    },
+    {
+     "en": "plant a tree",
+     "cn": "种一棵树",
+     "pos": "phr."
+    },
+    {
+     "en": "try harder",
+     "cn": "更努力地尝试",
+     "pos": "phr."
+    },
+    {
+     "en": "more and more",
+     "cn": "越来越多的",
+     "pos": "phr."
+    },
+    {
+     "en": "more than",
+     "cn": "超过；多于",
+     "pos": "phr."
+    },
+    {
+     "en": "one thousand",
+     "cn": "一千",
+     "pos": "phr."
+    },
+    {
+     "en": "over the last two years",
+     "cn": "在过去的两年里",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

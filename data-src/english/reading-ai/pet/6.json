@@ -1,0 +1,1165 @@
+{
+ "schema": 1,
+ "exam": "pet",
+ "test_no": 6,
+ "parts": {
+  "1": {
+   "hash": "2830982992bbb75d",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文是 PET 阅读 Part 的短文本理解材料，包含展览告示、两条手机留言、一张便条和一条群通知，考查考生抓取具体信息（规则、请求、时间变更等）的能力。整体为 B1 日常语篇，句子不长，但含被动语态、条件状语从句和较多口语化表达。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "展览告示：提醒参观者不要触摸展品，背包要特别注意，因为展品贵重易损。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Shelly 给 Brianna 的留言：想借书度假时看，但怕弄丢，实际是想再确认书名。"
+     },
+     {
+      "label": "第3段",
+      "cn": "爸爸给 Liy 的便条：足球装备还在桌上，可能比赛取消了，爸爸会把它放到前台。"
+     },
+     {
+      "label": "第4段",
+      "cn": "Mr Turner 给小提琴组的通知：明天练习改到 1:30 开始，结束时间不变，并提到期末音乐会曲目建议。"
+     },
+     {
+      "label": "第5段",
+      "cn": "妈妈给 Sally 的留言：会晚下班，带晚饭回家，让 Sally 选鸡肉还是三文鱼，饿了先吃水果。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Pay particular attention if carrying backpacks.",
+      "type": "省略句 + 条件状语",
+      "analysis": "祈使句 Pay particular attention 为主句；if carrying backpacks 是 if you are carrying backpacks 的省略形式，省略了主语和 be 动词。",
+      "cn": "如果背着背包，要特别注意。"
+     },
+     {
+      "en": "Exhibition items are valuable and easily damaged.",
+      "type": "被动语态（形容词化）",
+      "analysis": "主语 Exhibition items；系动词 are；表语 valuable and easily damaged，其中 damaged 是过去分词作形容词，easily 修饰 damaged。",
+      "cn": "展品很贵重，而且容易损坏。"
+     },
+     {
+      "en": "I know you'd lend me your copy, but I'm planning to take it on holiday - I'd hate to lose it!",
+      "type": "并列句 + 宾语从句 + 不定式",
+      "analysis": "I know 后接宾语从句 you'd lend me your copy；but 连接并列分句 I'm planning to take it on holiday；破折号后 I'd hate to lose it 中 to lose 作 hate 的宾语。",
+      "cn": "我知道你会把你的那本借给我，但我打算带它去度假——我可不想把它弄丢！"
+     },
+     {
+      "en": "Perhaps it was cancelled, but in case it wasn't, I'll leave it at reception on my way to the office later.",
+      "type": "并列句 + 条件状语从句",
+      "analysis": "Perhaps it was cancelled 为被动语态；but 连接后一分句；in case it wasn't 是条件状语从句，wasn't 后省略 cancelled；主句 I'll leave it at reception，on my way to the office later 为地点和时间状语。",
+      "cn": "也许比赛取消了，但万一没有取消，我晚点去办公室的路上会把它放在前台。"
+     },
+     {
+      "en": "We're starting at 1.30 not 1.15, but finishing at the normal time - you won't be late for classes.",
+      "type": "并列句 + 现在进行时表将来",
+      "analysis": "We're starting 和 (we're) finishing 用现在进行时表示将来安排；but 连接两个分句；破折号后 you won't be late for classes 补充说明结果。",
+      "cn": "我们 1:30 开始，不是 1:15，但结束时间不变——你们不会上课迟到。"
+     },
+     {
+      "en": "I'm happy either way - it's up to you, just let me know.",
+      "type": "并列句 + 固定表达",
+      "analysis": "I'm happy either way 为主系表结构；破折号后 it's up to you 和 just let me know 为两个并列祈使/陈述分句，let me know 是祈使句。",
+      "cn": "我两种都行——由你决定，告诉我一声就好。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "祈使句",
+      "example": "Pay particular attention if carrying backpacks.",
+      "explain": "祈使句以动词原形开头，表示命令、提醒或建议，主语 you 通常省略。"
+     },
+     {
+      "point": "被动语态",
+      "example": "Exhibition items are valuable and easily damaged. / Perhaps it was cancelled.",
+      "explain": "be + 过去分词构成被动，强调动作承受者；damaged 在此作形容词用。"
+     },
+     {
+      "point": "条件状语从句与省略",
+      "example": "if carrying backpacks / in case it wasn't",
+      "explain": "if/in case 引导条件从句；当从句主语与主句一致且含 be 动词时，可省略主语和 be。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "I know you'd lend me your copy.",
+      "explain": "know 后接 that 引导的宾语从句（that 可省略），从句用陈述语序。"
+     },
+     {
+      "point": "现在进行时表将来",
+      "example": "We're starting at 1.30 not 1.15.",
+      "explain": "表示已安排好的将来计划，常与时间状语连用，PET 通知类文本中很常见。"
+     },
+     {
+      "point": "不定式作宾语",
+      "example": "I'd hate to lose it!",
+      "explain": "hate/want/hope 等动词后常接 to do 作宾语，表达意愿或情感。"
+     },
+     {
+      "point": "并列句与转折",
+      "example": "but I'm planning to take it on holiday",
+      "explain": "but 连接两个并列分句，表示转折；阅读时要注意 but 前后信息的对比。"
+     },
+     {
+      "point": "固定句型 it's up to you",
+      "example": "it's up to you",
+      "explain": "表示“由你决定”，是口语中常用的固定表达，考生需整体记忆。"
+     }
+    ],
+    "tips": [
+     "通知/留言类文本先看标题和称呼（To/About），快速判断写信人和收信人关系。",
+     "注意 but、in case、not 等词，它们常是题目答案的关键转折或条件信息。",
+     "时间、地点、物品等细节要逐字核对，如 1.30 not 1.15、at reception。",
+     "遇到省略句（if carrying...）要能补全主语和 be 动词，避免理解偏差。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "pay particular attention",
+     "cn": "特别注意",
+     "pos": "phr."
+    },
+    {
+     "en": "exhibition items",
+     "cn": "展品",
+     "pos": "phr."
+    },
+    {
+     "en": "easily damaged",
+     "cn": "容易损坏",
+     "pos": "phr."
+    },
+    {
+     "en": "on holiday",
+     "cn": "在度假",
+     "pos": "phr."
+    },
+    {
+     "en": "in case",
+     "cn": "万一；以防",
+     "pos": "phr."
+    },
+    {
+     "en": "on my way to",
+     "cn": "在去……的路上",
+     "pos": "phr."
+    },
+    {
+     "en": "at reception",
+     "cn": "在前台",
+     "pos": "phr."
+    },
+    {
+     "en": "the normal time",
+     "cn": "正常时间",
+     "pos": "phr."
+    },
+    {
+     "en": "be late for",
+     "cn": "迟到",
+     "pos": "phr."
+    },
+    {
+     "en": "end-of-term concert",
+     "cn": "期末音乐会",
+     "pos": "phr."
+    },
+    {
+     "en": "bring something home",
+     "cn": "带点东西回家",
+     "pos": "phr."
+    },
+    {
+     "en": "either way",
+     "cn": "两种方式都行",
+     "pos": "phr."
+    },
+    {
+     "en": "let me know",
+     "cn": "告诉我一声",
+     "pos": "phr."
+    },
+    {
+     "en": "football kits",
+     "cn": "足球装备",
+     "pos": "phr."
+    },
+    {
+     "en": "violin group",
+     "cn": "小提琴组",
+     "pos": "phr."
+    },
+    {
+     "en": "music to perform",
+     "cn": "要演奏的音乐",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "cb4ff0739726d637",
+   "kind": "长文理解",
+   "analysis": {
+    "overview": "本文是一篇 PET 长文阅读，卡丁车手 Monika 介绍自己从 10 岁开始接触卡丁车、参加比赛的经历，以及训练、家庭支持和赛前准备。语言以一般过去时和一般现在时为主，含较多从句和非谓语结构，整体难度中等。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍自己开卡丁车，10 岁开始，之前已在自行车俱乐部两年，因朋友介绍而尝试卡丁车。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说服弟弟一起去，弟弟很快失去兴趣，而自己非常喜欢，还花很多时间看卡丁车视频。"
+     },
+     {
+      "label": "第3段",
+      "cn": "被邀请参加大型比赛，作为最年轻的选手只为积累经验，却意外获得第四名，还接受了采访。"
+     },
+     {
+      "label": "第4段",
+      "cn": "卡丁车对我和家人很重要，父母轮流来看比赛；自己平衡学业与训练，有时不得不拒绝同学聚会。"
+     },
+     {
+      "label": "第5段",
+      "cn": "为即将到来的大赛做准备：坚持健身并加强力量训练，因赛道远无法实地练习，但教练熟悉该赛道。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "I started aged 10, and although that's young, I'd already been in a bike-racing club for two years!",
+      "type": "让步状语从句 + 过去完成时",
+      "analysis": "主句 I started aged 10（aged 10 为过去分词短语作状语）；and 连接并列句；although 引导让步状语从句 that's young；主句用过去完成时 had been 表示在开始卡丁车之前已持续两年的状态。",
+      "cn": "我 10 岁开始（开卡丁车），虽然那算小，但那时我已经在一个自行车赛车俱乐部待了两年了！"
+     },
+     {
+      "en": "Another member was into kart racing, and a conversation with her convinced me to have a go.",
+      "type": "并列句 + 动词不定式作宾补",
+      "analysis": "and 连接两个并列分句；be into 表示“对……感兴趣”；convince sb to do sth 中 to have a go 作宾语补足语。",
+      "cn": "另一个成员对卡丁车很感兴趣，和她的一次谈话说服我去试一试。"
+     },
+     {
+      "en": "Because I was the youngest competitor there, I was entering for the experience - when I came fourth, I couldn't believe it!",
+      "type": "原因状语从句 + 时间状语从句",
+      "analysis": "Because 引导原因状语从句；主句 I was entering for the experience；破折号后 when 引导时间状语从句，主句 I couldn't believe it。",
+      "cn": "因为我是那里最年轻的参赛者，我参赛是为了积累经验——当我获得第四名时，我简直不敢相信！"
+     },
+     {
+      "en": "Because I'm still at school, I'm very busy I can cycle to my race training sessions straight after school and still be home to get my homework done because I live close to the kart training track.",
+      "type": "原因状语从句 + 并列谓语 + 原因状语从句",
+      "analysis": "句首 Because 引导原因状语从句；主句 I'm very busy；后面 I can cycle... and still be home... 为并列谓语结构；句末 because 再次引导原因状语从句。",
+      "cn": "因为我还上学，我很忙；放学后我可以直接骑车去赛车训练课，还能及时回家写完作业，因为我住得离卡丁车训练场很近。"
+     },
+     {
+      "en": "I'm preparing by continuing the gym sessions I've always done, but with extra strength-building classes.",
+      "type": "介词短语作方式状语 + 定语从句",
+      "analysis": "by continuing... 作方式状语；the gym sessions 后接省略关系代词 that 的定语从句 I've always done；but with extra strength-building classes 为补充说明。",
+      "cn": "我正在通过继续我一直做的健身课程来准备，另外还加上额外的力量训练课。"
+     },
+     {
+      "en": "All tracks are different, and as the one where the race takes place is six hours' drive away, practising there isn't an option.",
+      "type": "原因状语从句 + 定语从句 + 动名词作主语",
+      "analysis": "and 连接并列句；as 引导原因状语从句；the one 后接 where 引导的定语从句；practising there 为动名词短语作主语。",
+      "cn": "所有赛道都不同，而由于比赛所在的那条赛道有六小时车程，去那里练习不是一个选择。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时与过去完成时",
+      "example": "I started aged 10 ... I'd already been in a bike-racing club for two years!",
+      "explain": "一般过去时讲过去发生的动作；过去完成时（had done）表示在另一个过去动作之前已经发生或持续的状态，常与 already、for two years 连用。"
+     },
+     {
+      "point": "although 引导让步状语从句",
+      "example": "although that's young",
+      "explain": "although 表示“虽然、尽管”，引导让步状语从句，不能与 but 同时使用。"
+     },
+     {
+      "point": "be into 表示兴趣",
+      "example": "Another member was into kart racing",
+      "explain": "be into sth 是口语表达，意为“对某事很感兴趣”，相当于 be interested in。"
+     },
+     {
+      "point": "convince sb to do sth",
+      "example": "a conversation with her convinced me to have a go",
+      "explain": "convince sb to do sth 表示“说服某人做某事”，to do 作宾语补足语。"
+     },
+     {
+      "point": "because 引导原因状语从句",
+      "example": "Because I was the youngest competitor there",
+      "explain": "because 表示直接原因，引导原因状语从句，可放在句首或句中。"
+     },
+     {
+      "point": "when 引导时间状语从句",
+      "example": "when I came fourth, I couldn't believe it",
+      "explain": "when 表示“当……时”，引导时间状语从句；come fourth 表示“获得第四名”。"
+     },
+     {
+      "point": "动名词作主语",
+      "example": "practising there isn't an option",
+      "explain": "动名词短语 practising there 作句子主语，谓语动词用单数 isn't。"
+     },
+     {
+      "point": "定语从句（where / 省略关系代词）",
+      "example": "the one where the race takes place / the gym sessions I've always done",
+      "explain": "where 引导定语从句修饰地点；定语从句中作宾语的关系代词 that/which 常可省略。"
+     }
+    ],
+    "tips": [
+     "注意时间线：先自行车俱乐部两年，再 10 岁开始卡丁车，过去完成时是易错点。",
+     "区分弟弟“got bored”和作者“really loved it”，人物态度对比是常考点。",
+     "第四名、奖牌、银杯等细节容易混淆，阅读时圈出奖项对应的人。",
+     "as 在文中表示“因为”，不是“作为”，要结合上下文判断词义。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "kart racing",
+     "cn": "卡丁车赛车",
+     "pos": "phr."
+    },
+    {
+     "en": "aged 10",
+     "cn": "10 岁时",
+     "pos": "phr."
+    },
+    {
+     "en": "bike-racing club",
+     "cn": "自行车赛车俱乐部",
+     "pos": "phr."
+    },
+    {
+     "en": "have a go",
+     "cn": "试一试",
+     "pos": "phr."
+    },
+    {
+     "en": "come along",
+     "cn": "一起来",
+     "pos": "phr."
+    },
+    {
+     "en": "enter a competition",
+     "cn": "参加比赛",
+     "pos": "phr."
+    },
+    {
+     "en": "a big event",
+     "cn": "大型活动/赛事",
+     "pos": "phr."
+    },
+    {
+     "en": "be worth it",
+     "cn": "值得",
+     "pos": "phr."
+    },
+    {
+     "en": "gym sessions",
+     "cn": "健身课程",
+     "pos": "phr."
+    },
+    {
+     "en": "six hours' drive away",
+     "cn": "六小时车程远",
+     "pos": "phr."
+    },
+    {
+     "en": "as a new driver",
+     "cn": "作为新司机/新手车手",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "b278676e4925c66a",
+   "kind": "信息匹配",
+   "analysis": {
+    "overview": "本文是一篇介绍五个滑板公园的信息匹配材料，属于PET阅读Part题型。文章语言难度为B1，以一般现在时为主，包含定语从句、状语从句、非谓语动词和被动语态等结构，重点考查考生提取各公园特色信息的能力。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Board Central：可预约课程、租借装备，员工友好且能提供建议。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Station Skate：有专业教练、奖品和乐队表演，气氛热闹。"
+     },
+     {
+      "label": "第3段",
+      "cn": "Skate 56：因音乐视频出名，适合观看高手滑板，有茶点且营业到很晚。"
+     },
+     {
+      "label": "第4段",
+      "cn": "Barton Hill：本地区最新，装备价格合理，可预约私人课程，灯光系统支持夜间滑板。"
+     },
+     {
+      "label": "第5段",
+      "cn": "Stanford Park：适合各种水平，有一对一课程和国家比赛路线，建议早去避开人群。"
+     },
+     {
+      "label": "第6段",
+      "cn": "Jones Road：曾是大停车场，现有很多分区和挑战性区域，有咖啡馆，需入场费。"
+     },
+     {
+      "label": "第7段",
+      "cn": "Liv Park：最友好，其他滑板者乐意教新技巧，可按时租借装备，有设计师服装出售。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Whether you're new to skateboarding or want expert tips on technique, you can book a lesson with one of the friendly Board Central staff members.",
+      "type": "让步状语从句+主句",
+      "analysis": "Whether...or...引导让步状语从句，意为“无论……还是……”；主句为you can book a lesson，with one of...作方式状语。",
+      "cn": "无论你是滑板新手还是想获得专业技巧建议，你都可以向Board Central友好的员工之一预约课程。"
+     },
+     {
+      "en": "Even if you're not a skateboarder, with no entry charge and the music on the park's loudspeakers, Skate 56's a popular place to come and watch talented skateboarders.",
+      "type": "让步状语从句+介词短语作状语",
+      "analysis": "Even if引导让步状语从句；with no entry charge and the music...为with复合结构作原因/伴随状语；主句Skate 56's a popular place中's=is。",
+      "cn": "即使你不是滑板者，由于免入场费且公园扬声器播放音乐，Skate 56也是一个受欢迎的地方，可以来观看有才华的滑板者。"
+     },
+     {
+      "en": "It can get busy at weekends because that's when all the best skateboarders arrive to practise for competitions, but you'll find that watching them is a really great way of picking up tips!",
+      "type": "原因状语从句+表语从句+宾语从句",
+      "analysis": "because引导原因状语从句，其中when引导表语从句；but连接并列句，you'll find后接that引导的宾语从句，从句主语为watching them（动名词短语）。",
+      "cn": "周末可能会很忙，因为那时所有最好的滑板者都会来为比赛练习，但你会发现观看他们是获得技巧的好方法！"
+     },
+     {
+      "en": "With a range of skateboarding equipment on offer for very reasonable prices, there's everything you need for a great day out.",
+      "type": "with复合结构+定语从句",
+      "analysis": "With...为with复合结构作状语；there's everything为there be句型；you need为省略关系代词that的定语从句修饰everything。",
+      "cn": "这里有各种价格非常合理的滑板装备，你所需的一切都能让你度过美好的一天。"
+     },
+     {
+      "en": "Looking at Jones Road today you would never guess its history - it used to be a large car park!",
+      "type": "非谓语动词作状语+虚拟语气",
+      "analysis": "Looking at...为现在分词短语作状语；would never guess为虚拟/委婉表达；破折号后it used to be...补充说明历史。",
+      "cn": "今天看着Jones Road，你绝对猜不到它的历史——它曾经是一个大停车场！"
+     },
+     {
+      "en": "You can borrow equipment for a small hourly charge, and there's a range of the latest designer sweatshirts and caps from skateboarding companies at good prices.",
+      "type": "并列句+there be句型",
+      "analysis": "and连接两个并列分句；第一个分句为can borrow...for a small hourly charge；第二个分句为there be句型，a range of...作主语。",
+      "cn": "你可以按小时支付少量费用租借装备，还有各种来自滑板公司的最新设计师运动衫和帽子，价格优惠。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "whether...or...引导让步状语从句",
+      "example": "Whether you're new to skateboarding or want expert tips on technique...",
+      "explain": "表示“无论……还是……”，用于引出两种相反情况，考生需注意其后接完整从句。"
+     },
+     {
+      "point": "even if引导让步状语从句",
+      "example": "Even if you're not a skateboarder...",
+      "explain": "表示“即使……”，强调让步，主句内容不受从句影响。"
+     },
+     {
+      "point": "with复合结构",
+      "example": "with no entry charge and the music on the park's loudspeakers",
+      "explain": "with+名词+介词短语/形容词/分词，表示伴随、原因等，是PET常见结构。"
+     },
+     {
+      "point": "there be句型",
+      "example": "there's everything you need for a great day out",
+      "explain": "表示“有”，注意there be后接真正主语，谓语与最近主语一致。"
+     },
+     {
+      "point": "省略关系代词的定语从句",
+      "example": "everything you need",
+      "explain": "先行词为everything时关系代词that常省略，考生需识别you need修饰everything。"
+     },
+     {
+      "point": "动名词作主语",
+      "example": "watching them is a really great way of picking up tips",
+      "explain": "动名词短语watching them作主语，谓语用单数is；of picking up为介词+动名词。"
+     },
+     {
+      "point": "现在分词作状语",
+      "example": "Looking at Jones Road today...",
+      "explain": "现在分词短语作时间/条件状语，逻辑主语与主句主语一致。"
+     },
+     {
+      "point": "被动语态",
+      "example": "the park's lighting system allows skateboarding well after sunset",
+      "explain": "文中多为主动语态，但allow后接动名词；考生需注意allow doing sth结构。"
+     }
+    ],
+    "tips": [
+     "信息匹配题先读题干关键词，再回原文定位各公园名称，注意每个公园的独特信息（如免费入场、夜间滑板、私人课程等）。",
+     "注意同义替换：如expert tips对应“专业建议”，reasonable prices对应“价格合理”，避免只找原词。",
+     "留意否定和让步表达（even if, whether...or...），它们常影响选项判断。",
+     "时间、费用、课程方式等细节是易错点，阅读时可用笔标出各公园的数字和条件词。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "new to skateboarding",
+     "cn": "滑板新手",
+     "pos": "phr."
+    },
+    {
+     "en": "expert tips on technique",
+     "cn": "关于技巧的专业建议",
+     "pos": "phr."
+    },
+    {
+     "en": "book a lesson",
+     "cn": "预约课程",
+     "pos": "phr."
+    },
+    {
+     "en": "as well as",
+     "cn": "除……之外（还）",
+     "pos": "phr."
+    },
+    {
+     "en": "answer questions on",
+     "cn": "回答关于……的问题",
+     "pos": "phr."
+    },
+    {
+     "en": "refreshments available",
+     "cn": "有茶点供应",
+     "pos": "phr."
+    },
+    {
+     "en": "a range of",
+     "cn": "一系列；各种",
+     "pos": "phr."
+    },
+    {
+     "en": "for very reasonable prices",
+     "cn": "以非常合理的价格",
+     "pos": "phr."
+    },
+    {
+     "en": "arrange an individual session",
+     "cn": "安排一次私人课程",
+     "pos": "phr."
+    },
+    {
+     "en": "well after sunset",
+     "cn": "日落很久之后",
+     "pos": "phr."
+    },
+    {
+     "en": "perfect for all abilities",
+     "cn": "适合所有水平",
+     "pos": "phr."
+    },
+    {
+     "en": "learn the basics",
+     "cn": "学习基础",
+     "pos": "phr."
+    },
+    {
+     "en": "borrow equipment for a small hourly charge",
+     "cn": "按小时支付少量费用租借装备",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "ba4ae52eb8c0dc6c",
+   "kind": "七选五（句子还原）",
+   "analysis": {
+    "overview": "本文是一篇游记，讲述作者和妈妈去南非参加野生动物观赏之旅的经历，介绍了向导Mandisa的讲解和途中见闻。文章以一般过去时为主，含较多宾语从句、状语从句和非谓语结构，整体难度适中，符合PET B1阅读水平。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍假期去南非参加safari，第一晚住在湖边木屋，认识向导Mandisa，并描述动物的平静状态。"
+     },
+     {
+      "label": "第2段",
+      "cn": "第二天早上乘敞篷大车出发，说明车辆特点便于观兽和拍照，Mandisa善于指导拍照并讲解动物知识。"
+     },
+     {
+      "label": "第3段",
+      "cn": "途中看到springbok，得知它是南非国兽；之后看到大象，Mandisa解释动物压力行为，让大家安心。"
+     },
+     {
+      "label": "第4段",
+      "cn": "还了解了当地特殊植物，尝试带盐味的叶子，明白动物从植物中获取盐分，最后不舍离开。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "For our last holiday, mum and I went to South Africa on safari -- a tour where you go in a vehicle to see different animals.",
+      "type": "定语从句+同位语",
+      "analysis": "主句为mum and I went to South Africa on safari；破折号后a tour作safari的同位语，where引导定语从句修饰a tour，从句中you go in a vehicle to see different animals，to see为不定式表目的。",
+      "cn": "上个假期，我和妈妈去南非参加野生动物观赏之旅——一种乘车观看不同动物的旅行。"
+     },
+     {
+      "en": "We started the experience by staying the night in a wooden house, where we met our safari guide, Mandisa.",
+      "type": "介词短语+非谓语+定语从句",
+      "analysis": "主句We started the experience；by staying the night为介词+动名词作方式状语；where引导非限制性定语从句修饰a wooden house，从句中met our safari guide, Mandisa，Mandisa为同位语。",
+      "cn": "我们通过在一座木屋里过夜开始这段体验，在那里我们遇到了野生动物向导Mandisa。"
+     },
+     {
+      "en": "Mandisa explained that getting water was usually the most important thing for the animals when they were there.",
+      "type": "宾语从句+动名词主语+时间状语从句",
+      "analysis": "主句Mandisa explained；that引导宾语从句，从句主语为动名词短语getting water，was为谓语；when they were there为时间状语从句。",
+      "cn": "Mandisa解释说，动物在那里时，喝水通常是最重要的事情。"
+     },
+     {
+      "en": "She also explained that although they looked relaxed, each one was always looking out for danger.",
+      "type": "宾语从句+让步状语从句",
+      "analysis": "主句She also explained；that引导宾语从句，从句中although引导让步状语从句they looked relaxed，主句each one was always looking out for danger，look out for为短语动词。",
+      "cn": "她还解释说，虽然它们看起来放松，但每一只都一直在提防危险。"
+     },
+     {
+      "en": "She told us that because the elephant wasn't displaying any of the signs of this, we weren't in danger.",
+      "type": "宾语从句+原因状语从句",
+      "analysis": "主句She told us；that引导宾语从句，从句中because引导原因状语从句the elephant wasn't displaying any of the signs of this，主句we weren't in danger。",
+      "cn": "她告诉我们，因为那头大象没有表现出任何这种迹象，所以我们没有危险。"
+     },
+     {
+      "en": "Mandisa got us to try the leaves of one, to explain how they tasted of salt.",
+      "type": "使役结构+不定式+宾语从句",
+      "analysis": "主句Mandisa got us to try the leaves of one，get sb to do sth为使役结构；to explain为不定式表目的；how they tasted of salt为宾语从句作explain的宾语。",
+      "cn": "Mandisa让我们尝了一种植物的叶子，来解释它们如何有盐味。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "mum and I went to South Africa on safari",
+      "explain": "叙述过去发生的旅行经历，动词用过去式，如went、started、met、explained等。"
+     },
+     {
+      "point": "定语从句where",
+      "example": "a wooden house, where we met our safari guide",
+      "explain": "where引导定语从句，先行词是地点名词，where在从句中作地点状语，相当于in which。"
+     },
+     {
+      "point": "宾语从句that",
+      "example": "Mandisa explained that getting water was usually the most important thing",
+      "explain": "that引导宾语从句，作explain、tell等动词的宾语，that在口语中可省略，从句用陈述语序。"
+     },
+     {
+      "point": "动名词作主语",
+      "example": "getting water was usually the most important thing",
+      "explain": "动名词短语getting water作从句主语，谓语用单数was。"
+     },
+     {
+      "point": "让步状语从句although",
+      "example": "although they looked relaxed, each one was always looking out for danger",
+      "explain": "although引导让步状语从句，意为“虽然”，不能与but连用，主句前可用逗号。"
+     },
+     {
+      "point": "原因状语从句because",
+      "example": "because the elephant wasn't displaying any of the signs of this, we weren't in danger",
+      "explain": "because引导原因状语从句，说明主句动作的原因，回答why的问题。"
+     },
+     {
+      "point": "使役结构get sb to do sth",
+      "example": "Mandisa got us to try the leaves of one",
+      "explain": "get sb to do sth表示“让某人做某事”，to不能省略，类似结构有ask/tell sb to do sth。"
+     },
+     {
+      "point": "不定式表目的",
+      "example": "to explain how they tasted of salt",
+      "explain": "不定式to explain在句中作目的状语，表示“为了解释……”。"
+     }
+    ],
+    "tips": [
+     "注意区分where引导的定语从句和when引导的时间状语从句，看先行词是地点还是时间。",
+     "宾语从句一律用陈述语序，不要受疑问句影响写成was getting water。",
+     "although和because引导的从句不能与but/so同时使用，这是PET常见易错点。",
+     "阅读时关注向导Mandisa的讲解内容，这类解释性句子常是七选五还原句的线索。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "on safari",
+     "cn": "参加野生动物观赏之旅",
+     "pos": "phr."
+    },
+    {
+     "en": "go in a vehicle",
+     "cn": "乘坐车辆",
+     "pos": "phr."
+    },
+    {
+     "en": "by a lake",
+     "cn": "在湖边",
+     "pos": "phr."
+    },
+    {
+     "en": "set off",
+     "cn": "出发",
+     "pos": "phr."
+    },
+    {
+     "en": "in the back",
+     "cn": "在后排",
+     "pos": "phr."
+    },
+    {
+     "en": "feel closer to",
+     "cn": "感觉更接近",
+     "pos": "phr."
+    },
+    {
+     "en": "take incredible pictures",
+     "cn": "拍出极好的照片",
+     "pos": "phr."
+    },
+    {
+     "en": "look like",
+     "cn": "看起来像",
+     "pos": "phr."
+    },
+    {
+     "en": "national animal",
+     "cn": "国兽",
+     "pos": "phr."
+    },
+    {
+     "en": "watch out for",
+     "cn": "当心，留意",
+     "pos": "phr."
+    },
+    {
+     "en": "in danger",
+     "cn": "处于危险中",
+     "pos": "phr."
+    },
+    {
+     "en": "stay healthy",
+     "cn": "保持健康",
+     "pos": "phr."
+    },
+    {
+     "en": "all too soon",
+     "cn": "太快了，时间过得太快",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "e215613112a598a5",
+   "kind": "完形填空（三选一）",
+   "analysis": {
+    "overview": "本文说明科学研究证实户外活动有益健康，重点解释在自然环境中活动能锻炼眼部肌肉、保护视力，并带来创造力和放松。语言为B1说明文，含定语从句、动名词主语、比较结构等，整体难度中等。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "提出户外活动有益健康，即使时间很短也有好处。"
+     },
+     {
+      "label": "第2段",
+      "cn": "指出长期室内看屏幕会伤害眼睛。"
+     },
+     {
+      "label": "第3段",
+      "cn": "说明在森林等自然环境中走动时，眼睛会看近处和远处的物体，从而锻炼眼肌。"
+     },
+     {
+      "label": "第4段",
+      "cn": "补充说明看绿色植物能提升创造力，并提供从忙碌生活中放松的机会。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "There have been a number of scientific studies which have confirmed that being outside is good for us, even if it is just for a short period of time.",
+      "type": "定语从句+宾语从句+让步状语从句",
+      "analysis": "主句为There have been a number of scientific studies；which引导定语从句修饰studies；that引导宾语从句作confirmed的宾语，从句主语是动名词短语being outside；even if引导让步状语从句。",
+      "cn": "已经有许多科学研究证实，待在户外对我们有好处，即使只是很短的一段时间。"
+     },
+     {
+      "en": "One of the issues with being inside a lot is that we often sit watching a screen, like a TV or a laptop.",
+      "type": "表语从句+动名词+现在分词",
+      "analysis": "主语是One of the issues with being inside a lot，其中being inside a lot作介词with的宾语；is后接that引导的表语从句；watching a screen作伴随状语，like a TV or a laptop举例说明screen。",
+      "cn": "经常待在室内的问题之一是，我们常常坐着看屏幕，比如电视或笔记本电脑。"
+     },
+     {
+      "en": "When we walk around in a natural environment like a forest, however, we keep looking at objects which are nearby and others which are some distance away.",
+      "type": "时间状语从句+定语从句",
+      "analysis": "When引导时间状语从句；主句为we keep looking at objects...and others...；两个which分别引导定语从句修饰objects和others；however作插入语。",
+      "cn": "然而，当我们在森林这样的自然环境中走动时，我们会不断看近处的物体和远处的物体。"
+     },
+     {
+      "en": "This exercises our eye muscles, helping them stay healthy.",
+      "type": "现在分词作结果状语",
+      "analysis": "主句为This exercises our eye muscles；helping them stay healthy作现在分词短语，表示自然结果；help sb do sth结构。",
+      "cn": "这会锻炼我们的眼部肌肉，帮助它们保持健康。"
+     },
+     {
+      "en": "What's more, scientists claim that looking at green plants can make us feel more creative, as well as provide us with the perfect chance to switch off from our busy lives.",
+      "type": "宾语从句+动名词主语+并列结构",
+      "analysis": "What's more为连接短语；scientists claim后接that宾语从句；从句主语是动名词短语looking at green plants；can make us feel more creative与(as well as) provide us with...并列；to switch off作chance的后置定语。",
+      "cn": "此外，科学家声称，看绿色植物能让我们更有创造力，同时也为我们提供从忙碌生活中放松下来的绝佳机会。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "There be句型",
+      "example": "There have been a number of scientific studies",
+      "explain": "表示“存在/有”，have been为现在完成时，强调从过去到现在已有许多研究。"
+     },
+     {
+      "point": "定语从句（which）",
+      "example": "studies which have confirmed that...",
+      "explain": "which指代前面的名词studies，在从句中作主语；PET阅读中常见，先找先行词再理解从句。"
+     },
+     {
+      "point": "宾语从句（that）",
+      "example": "scientists claim that looking at green plants can make us feel more creative",
+      "explain": "that引导从句作claim的宾语，that常可省略；注意从句要用陈述语序。"
+     },
+     {
+      "point": "动名词作主语",
+      "example": "being outside is good for us",
+      "explain": "动名词短语作主语时谓语用单数；being outside意为“待在户外”。"
+     },
+     {
+      "point": "让步状语从句（even if）",
+      "example": "even if it is just for a short period of time",
+      "explain": "even if表示“即使”，引导让步状语从句，说明即使条件很弱，主句结论仍成立。"
+     },
+     {
+      "point": "表语从句（that）",
+      "example": "One of the issues ... is that we often sit watching a screen",
+      "explain": "is后接that引导的表语从句，解释主语内容；注意One of the issues作主语时谓语用单数is。"
+     },
+     {
+      "point": "现在分词作结果状语",
+      "example": "helping them stay healthy",
+      "explain": "现在分词短语说明前面动作带来的自然结果，可译为“从而/帮助……”。"
+     },
+     {
+      "point": "make + 宾语 + 形容词",
+      "example": "make us feel more creative",
+      "explain": "make sb do/adj表示“使某人……”，feel为系动词，more creative作表语。"
+     }
+    ],
+    "tips": [
+     "完形填空先通读全文抓主旨：户外活动对健康有益，尤其对眼睛。",
+     "注意which/that引导的从句，先确定先行词或宾语，再判断空格词性。",
+     "being outside、looking at green plants等动名词短语常作主语，谓语用单数。",
+     "even if、as well as、What's more等连接表达有助于理解句间逻辑和上下文。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "a number of",
+     "cn": "许多；若干",
+     "pos": "phr."
+    },
+    {
+     "en": "scientific studies",
+     "cn": "科学研究",
+     "pos": "phr."
+    },
+    {
+     "en": "a short period of time",
+     "cn": "一小段时间",
+     "pos": "phr."
+    },
+    {
+     "en": "one of the issues",
+     "cn": "问题之一",
+     "pos": "phr."
+    },
+    {
+     "en": "over time",
+     "cn": "随着时间的推移",
+     "pos": "phr."
+    },
+    {
+     "en": "walk around",
+     "cn": "四处走动",
+     "pos": "phr."
+    },
+    {
+     "en": "natural environment",
+     "cn": "自然环境",
+     "pos": "phr."
+    },
+    {
+     "en": "eye muscles",
+     "cn": "眼部肌肉",
+     "pos": "phr."
+    },
+    {
+     "en": "stay healthy",
+     "cn": "保持健康",
+     "pos": "phr."
+    },
+    {
+     "en": "what's more",
+     "cn": "此外；而且",
+     "pos": "phr."
+    },
+    {
+     "en": "green plants",
+     "cn": "绿色植物",
+     "pos": "phr."
+    },
+    {
+     "en": "feel more creative",
+     "cn": "感觉更有创造力",
+     "pos": "phr."
+    },
+    {
+     "en": "as well as",
+     "cn": "以及；也",
+     "pos": "phr."
+    },
+    {
+     "en": "provide us with",
+     "cn": "为我们提供",
+     "pos": "phr."
+    },
+    {
+     "en": "the perfect chance",
+     "cn": "绝佳机会",
+     "pos": "phr."
+    },
+    {
+     "en": "switch off",
+     "cn": "放松；不再想工作/烦恼",
+     "pos": "phr."
+    },
+    {
+     "en": "busy lives",
+     "cn": "忙碌的生活",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "6": {
+   "hash": "0b03c6a6a6657bbf",
+   "kind": "开放式完形（每空一词）",
+   "analysis": {
+    "overview": "这是一封朋友间的非正式书信，Mandy 讲述购物经历、买衣服和游戏，并邀请对方周末来玩。语言为 B1 日常交际难度，含宾语从句、原因状语从句、时间状语从句和非谓语结构。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "开头建议对方去并表达喜爱，询问是否记得自己的蓝色花衬衫。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说明买了类似的叶子图案衬衫，觉得很好看。"
+     },
+     {
+      "label": "第3段",
+      "cn": "描述衣服店很多，逛累了，幸好有咖啡馆吃午饭。"
+     },
+     {
+      "label": "第4段",
+      "cn": "妈妈喝咖啡时，自己用生日钱买了新游戏。"
+     },
+     {
+      "label": "第5段",
+      "cn": "邀请对方周末来一起玩游戏、购物，署名 Mandy。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Do you remember my favourite blue shirt, the one with flowers on it?",
+      "type": "同位语+介词短语后置定语",
+      "analysis": "主句为 Do you remember my favourite blue shirt；the one with flowers on it 是同位语，解释 blue shirt；with flowers on it 为介词短语作后置定语修饰 the one。",
+      "cn": "你还记得我最喜欢的那件蓝色衬衫吗，就是上面有花的那件？"
+     },
+     {
+      "en": "Well, I found another similar one with leaves instead of flowers and I decided to get it.",
+      "type": "并列句+介词短语作定语",
+      "analysis": "由 and 连接两个并列分句；第一个分句 I found another similar one，with leaves instead of flowers 作后置定语修饰 one；第二个分句 I decided to get it，decide to do 结构。",
+      "cn": "嗯，我找到了另一件类似的，上面是叶子而不是花，我决定买下它。"
+     },
+     {
+      "en": "There were so many clothes shops that even I needed to have a rest after a bit.",
+      "type": "so...that 结果状语从句",
+      "analysis": "There be 句型；so many clothes shops that... 构成 so...that 结果状语从句；even I 强调“连我都”；need to do 结构。",
+      "cn": "衣服店太多了，连我逛了一会儿都需要休息。"
+     },
+     {
+      "en": "Luckily, there were quite a few really nice cafes for lunch.",
+      "type": "There be 句型",
+      "analysis": "Luckily 为副词作评注性状语；there were 为 There be 句型；quite a few 修饰可数名词复数 cafes；for lunch 介词短语作目的/用途状语。",
+      "cn": "幸运的是，有相当多很不错的咖啡馆可以吃午饭。"
+     },
+     {
+      "en": "Then, while Mum was having a coffee, I went into the video game shop and bought a new game with the money I got for my birthday.",
+      "type": "时间状语从句+定语从句",
+      "analysis": "while 引导时间状语从句，表示“当……时”；主句 I went into...and bought... 为并列谓语；with the money 介词短语作方式状语；I got for my birthday 是省略关系代词 that 的定语从句修饰 money。",
+      "cn": "然后，妈妈喝咖啡时，我进了电子游戏店，用生日得到的钱买了一个新游戏。"
+     },
+     {
+      "en": "Why don't you come over at the weekend so we can play it together?",
+      "type": "疑问句表建议+so 目的状语从句",
+      "analysis": "Why don't you... 为提建议句型；come over 为动词短语；so we can play it together 为目的状语从句。",
+      "cn": "你周末为什么不过来呢，这样我们可以一起玩？"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "宾语从句",
+      "example": "I know you will love it.",
+      "explain": "know 后接 that 引导的宾语从句，that 常省略；从句用陈述语序。"
+     },
+     {
+      "point": "同位语",
+      "example": "my favourite blue shirt, the one with flowers on it",
+      "explain": "the one 用来进一步解释前面的名词，帮助读者明确所指。"
+     },
+     {
+      "point": "介词短语作后置定语",
+      "example": "another similar one with leaves instead of flowers",
+      "explain": "with... 放在名词后说明其特征，翻译时常放在名词前。"
+     },
+     {
+      "point": "so...that 结果状语从句",
+      "example": "so many clothes shops that even I needed to have a rest",
+      "explain": "so + 形容词/副词 + that 从句，表示“如此……以至于……”。"
+     },
+     {
+      "point": "There be 句型",
+      "example": "there were quite a few really nice cafes",
+      "explain": "表示“某地有某物”，be 动词与后面名词的数保持一致。"
+     },
+     {
+      "point": "while 引导时间状语从句",
+      "example": "while Mum was having a coffee",
+      "explain": "while 表示“当……的时候”，常与进行时连用，强调持续动作。"
+     },
+     {
+      "point": "省略关系代词的定语从句",
+      "example": "the money I got for my birthday",
+      "explain": "money 后省略了 that/which；I got 是定语从句，修饰 money。"
+     },
+     {
+      "point": "提建议句型 Why don't you...?",
+      "example": "Why don't you come over at the weekend...?",
+      "explain": "用于友好地提出建议，后接动词原形。"
+     }
+    ],
+    "tips": [
+     "注意 so...that 与 such...that 的区别：so 后接形容词/副词，such 后接名词短语。",
+     "while 引导时间状语从句时，主从句动作常同时发生，注意时态一致。",
+     "the money I got for my birthday 中省略了关系代词，阅读时要能识别定语从句。",
+     "Why don't you...? 是建议句型，不是真的询问原因。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "go if you can",
+     "cn": "如果能去就去",
+     "pos": "phr."
+    },
+    {
+     "en": "love it",
+     "cn": "喜欢它",
+     "pos": "phr."
+    },
+    {
+     "en": "with flowers on it",
+     "cn": "上面有花",
+     "pos": "phr."
+    },
+    {
+     "en": "instead of",
+     "cn": "而不是",
+     "pos": "phr."
+    },
+    {
+     "en": "decided to get it",
+     "cn": "决定买下它",
+     "pos": "phr."
+    },
+    {
+     "en": "so many",
+     "cn": "如此多",
+     "pos": "phr."
+    },
+    {
+     "en": "have a rest",
+     "cn": "休息一下",
+     "pos": "phr."
+    },
+    {
+     "en": "after a bit",
+     "cn": "过了一会儿",
+     "pos": "phr."
+    },
+    {
+     "en": "quite a few",
+     "cn": "相当多",
+     "pos": "phr."
+    },
+    {
+     "en": "for lunch",
+     "cn": "吃午饭",
+     "pos": "phr."
+    },
+    {
+     "en": "went into",
+     "cn": "进入",
+     "pos": "phr."
+    },
+    {
+     "en": "with the money",
+     "cn": "用这笔钱",
+     "pos": "phr."
+    },
+    {
+     "en": "for my birthday",
+     "cn": "为我的生日",
+     "pos": "phr."
+    },
+    {
+     "en": "come over",
+     "cn": "过来；来访",
+     "pos": "phr."
+    },
+    {
+     "en": "at the weekend",
+     "cn": "在周末",
+     "pos": "phr."
+    },
+    {
+     "en": "play it together",
+     "cn": "一起玩它",
+     "pos": "phr."
+    },
+    {
+     "en": "go shopping",
+     "cn": "去购物",
+     "pos": "phr."
+    },
+    {
+     "en": "of course",
+     "cn": "当然",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

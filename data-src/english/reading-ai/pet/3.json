@@ -1,0 +1,1122 @@
+{
+ "schema": 1,
+ "exam": "pet",
+ "test_no": 3,
+ "parts": {
+  "1": {
+   "hash": "e0129c80915cd63a",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文是PET阅读Part 1的短文本理解材料，包含5个日常通知/留言（Jamal、Sports centre、Jenny、Kenny、Jasmine），语言口语化、句子短，难度为B1基础。重点考查考生抓取具体信息（谁、做什么、何时、条件）的能力。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Matt给Jamal的留言：让Jamal玩完游戏后直接把游戏给Rory，因为Matt已答应Rory下一个玩。"
+     },
+     {
+      "label": "第2段",
+      "cn": "体育中心告示：每次付费游泳可免费参加一项活动，活动见清单，名额有限要抓紧。"
+     },
+     {
+      "label": "第3段",
+      "cn": "Jenny给Sue的留言：明天吉他课取消，约在公园见面，提到Sue九点有网球课，之后一起去吃冰淇淋。"
+     },
+     {
+      "label": "第4段",
+      "cn": "Kenny给Jon的留言：感谢推荐历史网站，帮他完成项目，并评价网站内容有点乱但图表很好。"
+     },
+     {
+      "label": "第5段",
+      "cn": "Jasmine给David的留言：想借计算器，让David今晚出门时把计算器放在楼下，因为她在电影院看不到他房间里的东西。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "If you've finished playing, pass the game to Rory, OK?",
+      "type": "条件状语从句+祈使句",
+      "analysis": "If引导条件状语从句，主句为祈使句pass the game to Rory；OK为附加疑问，口语化。pass sth to sb表示把某物递给某人。",
+      "cn": "如果你玩完了，就把游戏给Rory，好吗？"
+     },
+     {
+      "en": "He heard it's good so I promised he could have it next.",
+      "type": "原因/结果并列+宾语从句",
+      "analysis": "so连接两个并列分句；it's good是heard的宾语从句；he could have it next是promised的宾语从句，could为过去式呼应promised。",
+      "cn": "他听说这个游戏很好，所以我答应下一个让他玩。"
+     },
+     {
+      "en": "Free activity with every swimming session paid for.",
+      "type": "介词短语作后置定语",
+      "analysis": "with every swimming session paid for为with复合结构，paid for是过去分词短语作宾语补足语，修饰session。",
+      "cn": "每次付费游泳可免费参加一项活动。"
+     },
+     {
+      "en": "I remember you have tennis at 9, so maybe after that?",
+      "type": "宾语从句+省略句",
+      "analysis": "remember后接宾语从句you have tennis at 9；so连接结果；maybe after that为省略句，省略了we can meet。",
+      "cn": "我记得你九点有网球课，所以也许那之后？"
+     },
+     {
+      "en": "I see what you mean about bits being rather confusing, but as you said, the diagrams were excellent.",
+      "type": "宾语从句+动名词复合结构+插入语",
+      "analysis": "what you mean为see的宾语从句；about bits being rather confusing为动名词复合结构作介词宾语；but连接转折；as you said为插入语。",
+      "cn": "我明白你说的有些地方挺乱的意思，但正如你所说，图表很棒。"
+     },
+     {
+      "en": "If you're going out tonight, put it downstairs for me.",
+      "type": "条件状语从句+祈使句",
+      "analysis": "If引导条件状语从句，主句为祈使句put it downstairs for me；for me表示为我（做某事）。",
+      "cn": "如果你今晚出门，就帮我把它放在楼下。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "条件状语从句",
+      "example": "If you've finished playing, pass the game to Rory.",
+      "explain": "if表示“如果”，从句用一般现在时/现在完成时，主句常用祈使句或将来时。PET常考“条件+指令”的留言。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "I promised he could have it next.",
+      "explain": "promise/say/think等动词后接that从句，that常省略；注意从句用陈述语序，时态与主句呼应。"
+     },
+     {
+      "point": "with复合结构",
+      "example": "with every swimming session paid for",
+      "explain": "with+宾语+过去分词，表示“随着/在……情况下”，过去分词表被动完成。阅读中常作后置修饰。"
+     },
+     {
+      "point": "动名词复合结构",
+      "example": "about bits being rather confusing",
+      "explain": "介词后接动名词；动名词前可加名词/代词所有格表示逻辑主语，如bits being...=有些地方是……。"
+     },
+     {
+      "point": "祈使句",
+      "example": "put it downstairs for me",
+      "explain": "祈使句以动词原形开头，表示请求、命令、建议；否定用Don't+动词原形。留言中很常见。"
+     },
+     {
+      "point": "省略句",
+      "example": "maybe after that?",
+      "explain": "口语中常省略重复的主谓，如maybe after that (we can meet)。阅读时要根据上文补全意思。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "If you've finished playing",
+      "explain": "have/has+过去分词，表示动作已完成，对现在有影响；常与already/just/yet连用。"
+     },
+     {
+      "point": "过去分词作定语/补语",
+      "example": "swimming session paid for",
+      "explain": "paid for为过去分词短语，表被动，修饰session，相当于which is paid for。"
+     }
+    ],
+    "tips": [
+     "Part 1短文本要先看问题关键词（谁、做什么、时间、条件），再回原文定位，不要逐词翻译。",
+     "注意留言中的代词it/that指代什么，如it可能指game、calculator等，指代错误会选错。",
+     "条件句（If...）和祈使句（pass/put...）常是解题关键，注意“条件+要求”的对应关系。",
+     "口语省略句（maybe after that?）要结合上下文补全，不要因句子不完整而困惑。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "hurry up",
+     "cn": "赶快，快点",
+     "pos": "phr."
+    },
+    {
+     "en": "have it next",
+     "cn": "下一个玩它",
+     "pos": "phr."
+    },
+    {
+     "en": "be quicker than",
+     "cn": "比……更快",
+     "pos": "phr."
+    },
+    {
+     "en": "returning it to me",
+     "cn": "把它还给我",
+     "pos": "phr."
+    },
+    {
+     "en": "free activity",
+     "cn": "免费活动",
+     "pos": "phr."
+    },
+    {
+     "en": "included in offer",
+     "cn": "包含在优惠中",
+     "pos": "phr."
+    },
+    {
+     "en": "limited places",
+     "cn": "名额有限",
+     "pos": "phr."
+    },
+    {
+     "en": "guitar lessons",
+     "cn": "吉他课",
+     "pos": "phr."
+    },
+    {
+     "en": "meet in the park",
+     "cn": "在公园见面",
+     "pos": "phr."
+    },
+    {
+     "en": "ice cream place",
+     "cn": "冰淇淋店",
+     "pos": "phr."
+    },
+    {
+     "en": "finish my project",
+     "cn": "完成我的项目",
+     "pos": "phr."
+    },
+    {
+     "en": "rather confusing",
+     "cn": "相当令人困惑",
+     "pos": "phr."
+    },
+    {
+     "en": "borrow your calculator",
+     "cn": "借你的计算器",
+     "pos": "phr."
+    },
+    {
+     "en": "going out tonight",
+     "cn": "今晚出门",
+     "pos": "phr."
+    },
+    {
+     "en": "put it downstairs",
+     "cn": "把它放在楼下",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "ca741060236d1226",
+   "kind": "信息匹配",
+   "analysis": {
+    "overview": "本文是一篇 PET 阅读 Part 的信息匹配材料，介绍六个适合朋友集体一日游的地点，涵盖博物馆、动物体验、运动、创作和户外活动等。文章以介绍性说明为主，词汇和句式难度接近 B1，含较多定语从句、动名词和祈使句。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "总标题：适合一群朋友一日游的地方。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Lomas Centre：有展览和密室逃脱的博物馆，可组队答题找钥匙、拍最佳照片。"
+     },
+     {
+      "label": "第3段",
+      "cn": "Adventure for All：与众不同的出游，需停车换乘班车，帮专家照顾动物并买喂企鹅照片。"
+     },
+     {
+      "label": "第4段",
+      "cn": "Fun Factory：大型室内场馆，可打排球、走自然步道观野生动物，交通方便。"
+     },
+     {
+      "label": "第5段",
+      "cn": "Bewley Hall：适合朋友团体写词作曲录唱片，员工给专业建议，咖啡馆有健康食品。"
+     },
+     {
+      "label": "第6段",
+      "cn": "Jack's Place：适合喜欢野生动物的人，用纸笔创作，湖边桌子可休息观景。"
+     },
+     {
+      "label": "第7段",
+      "cn": "Newton Hollow：森林活动，可骑车、自拍、吃热食和冰淇淋。"
+     },
+     {
+      "label": "第8段",
+      "cn": "Action Hub 与 Carley's Ground：前者适合有创意的青少年，有演出和摄影展；后者有自行车道、租车、烧烤和零食摊。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Groups will love the ‘escape room' - answer questions to find hidden keys and escape!",
+      "type": "祈使句并列",
+      "analysis": "主句 Groups will love the ‘escape room' 是主谓宾结构；破折号后 answer questions to find hidden keys and escape 为祈使句，to find 为目的不定式，and 连接 find 与 escape。",
+      "cn": "团体游客会喜欢“密室逃脱”——回答问题找到隐藏的钥匙并逃出去！"
+     },
+     {
+      "en": "Once you're there, you and your group will help an expert to look after some animals - buy photos of you all feeding penguins!",
+      "type": "时间状语从句+不定式",
+      "analysis": "Once you're there 是时间状语从句；主句 you and your group will help an expert to look after some animals 中 help sb to do sth 为固定结构；破折号后 buy photos... 为祈使句，of you all feeding penguins 中 feeding 为动名词作宾语补足语。",
+      "cn": "一旦到了那里，你和你的团队将帮助专家照顾一些动物——购买你们大家喂企鹅的照片！"
+     },
+     {
+      "en": "This place is great for groups of friends, as you'll write the words and music to make your own record!",
+      "type": "原因状语从句",
+      "analysis": "主句 This place is great for groups of friends 为主系表结构；as 引导原因状语从句 you'll write the words and music to make your own record，to make 为目的不定式。",
+      "cn": "这个地方很适合朋友团体，因为你们可以写词作曲来制作自己的唱片！"
+     },
+     {
+      "en": "If you prefer to explore outside spotting wildlife, there are a lot of nature tracks for walkers, so no bikes rushing past!",
+      "type": "条件状语从句+there be 句型",
+      "analysis": "If 引导条件状语从句，prefer to explore 为不定式作宾语，spotting wildlife 为现在分词作伴随状语；主句 there are a lot of nature tracks for walkers 为 there be 句型；so no bikes rushing past 中 rushing 为现在分词作后置定语。",
+      "cn": "如果你更喜欢在户外探索、观察野生动物，这里有很多供步行者走的自然步道，所以不会有自行车飞驰而过！"
+     },
+     {
+      "en": "Those bringing bikes will find various paths, with places to stop and take perfect selfies!",
+      "type": "现在分词作定语+with 复合结构",
+      "analysis": "主句 Those bringing bikes will find various paths 中 bringing bikes 为现在分词短语作后置定语；with places to stop and take perfect selfies 为 with 复合结构，to stop and take 为不定式作定语。",
+      "cn": "带自行车来的人会发现各种小路，还有可以停下来拍完美自拍的地方！"
+     },
+     {
+      "en": "If you're hungry, choices include barbecuing your burgers in the woods for a picnic or buying snacks from the stall.",
+      "type": "条件状语从句+动名词并列",
+      "analysis": "If you're hungry 为条件状语从句；主句 choices include... 中 include 后接动名词并列宾语 barbecuing... or buying...，for a picnic 表目的。",
+      "cn": "如果你饿了，可以选择在树林里烤汉堡野餐，或者从摊位买零食。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "定语从句与后置定语",
+      "example": "a fascinating museum with displays on different subjects",
+      "explain": "with 短语、现在分词短语常放在名词后作定语，PET 阅读中常见，先找中心名词再理解修饰部分。"
+     },
+     {
+      "point": "动名词作主语/宾语",
+      "example": "Being creative is hungry work",
+      "explain": "动名词短语可作主语，谓语用单数；也可作介词或动词的宾语，如 interested in wildlife。"
+     },
+     {
+      "point": "不定式表目的",
+      "example": "answer questions to find hidden keys",
+      "explain": "to do 常表示“为了做某事”，阅读中看到 to + 动词原形，先判断是否为目的。"
+     },
+     {
+      "point": "祈使句",
+      "example": "Remember it's outdoors - pack suitable clothes in bad weather.",
+      "explain": "祈使句以动词原形开头，常表示建议、提醒或指令；注意与陈述句区分。"
+     },
+     {
+      "point": "条件状语从句",
+      "example": "If you prefer to explore outside spotting wildlife, there are a lot of nature tracks for walkers.",
+      "explain": "if 引导条件从句，主句常用一般现在时或情态动词；先读从句再读主句。"
+     },
+     {
+      "point": "原因状语从句",
+      "example": "This place is great for groups of friends, as you'll write the words and music to make your own record!",
+      "explain": "as 可表示“因为”，引导原因状语从句；注意 as 还有其他意思，需看上下文。"
+     },
+     {
+      "point": "there be 句型",
+      "example": "there are a lot of nature tracks for walkers",
+      "explain": "there be 表示“某地有某物”，be 动词与后面名词单复数一致；for walkers 说明用途。"
+     },
+     {
+      "point": "with 复合结构",
+      "example": "with places to stop and take perfect selfies",
+      "explain": "with + 名词 + 不定式/分词，表示伴随或补充说明；阅读中可先理解核心名词。"
+     }
+    ],
+    "tips": [
+     "信息匹配题先抓每个地点的核心特色词，如 museum、animals、volleyball、record、wildlife、bikes，再与题目关键词对应。",
+     "注意否定和转折：如 this might not be for you、no bikes rushing past，避免只看正面词就选错。",
+     "注意交通与天气条件：by car、shuttle bus、station、bad weather 等细节常是匹配依据。",
+     "长句先找主句主谓，再看从句和 to do/doing 修饰成分，不要逐词翻译。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "a day out",
+     "cn": "一日游；外出游玩一天",
+     "pos": "phr."
+    },
+    {
+     "en": "a group of friends",
+     "cn": "一群朋友",
+     "pos": "phr."
+    },
+    {
+     "en": "escape room",
+     "cn": "密室逃脱",
+     "pos": "phr."
+    },
+    {
+     "en": "answer questions",
+     "cn": "回答问题",
+     "pos": "phr."
+    },
+    {
+     "en": "hidden keys",
+     "cn": "隐藏的钥匙",
+     "pos": "phr."
+    },
+    {
+     "en": "take the best pictures",
+     "cn": "拍出最好的照片",
+     "pos": "phr."
+    },
+    {
+     "en": "by car",
+     "cn": "开车；乘汽车",
+     "pos": "phr."
+    },
+    {
+     "en": "shuttle bus",
+     "cn": "班车；摆渡车",
+     "pos": "phr."
+    },
+    {
+     "en": "look after",
+     "cn": "照顾；照看",
+     "pos": "phr."
+    },
+    {
+     "en": "a huge hall",
+     "cn": "一个巨大的大厅",
+     "pos": "phr."
+    },
+    {
+     "en": "bad weather",
+     "cn": "恶劣天气",
+     "pos": "phr."
+    },
+    {
+     "en": "keep score",
+     "cn": "记分",
+     "pos": "phr."
+    },
+    {
+     "en": "nature tracks",
+     "cn": "自然步道",
+     "pos": "phr."
+    },
+    {
+     "en": "by road",
+     "cn": "经公路；走陆路",
+     "pos": "phr."
+    },
+    {
+     "en": "make your own record",
+     "cn": "制作你自己的唱片",
+     "pos": "phr."
+    },
+    {
+     "en": "offer tips",
+     "cn": "提供建议；给出提示",
+     "pos": "phr."
+    },
+    {
+     "en": "healthy options",
+     "cn": "健康的选择；健康食品选项",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "a534f271e14370cd",
+   "kind": "长文理解",
+   "analysis": {
+    "overview": "本文是一篇关于参加河流清洁活动的个人报告，属于PET阅读Part 3长文理解。文章以第一人称叙述活动起因、经过和感受，语言难度适中，含较多从句和非谓语结构，适合训练细节理解和语法分析。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍作者参加River Clean活动的起因：看到朋友网上帖子后产生兴趣，后来在河边公告栏看到海报并报名。"
+     },
+     {
+      "label": "第2段",
+      "cn": "活动当天的情况：到达河边看到志愿者，虽然面孔陌生但很友好；组织者要求带厚手套，作者忘带但借到了备用手套；阅读说明并开始收集垃圾。"
+     },
+     {
+      "label": "第3段",
+      "cn": "收集过程与成果：作者虽善于社交但工作时专注沉默；尽管人少却装满了四辆大卡车；作者感叹垃圾之多，最常见的是塑料包装袋。"
+     },
+     {
+      "label": "第4段",
+      "cn": "活动结束与建议：中午结束并填写问卷提出解决方案；作者认为需要教育人们使用回收箱，并指出除非人们不买塑料包装产品，否则任何行动都难有效果。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "I'd wanted to do one ever since I saw an online post from a school friend, describing one she'd done.",
+      "type": "含时间状语从句与现在分词短语的复合句",
+      "analysis": "主句为I'd wanted to do one（过去完成时）；ever since引导时间状语从句I saw an online post from a school friend；describing one she'd done为现在分词短语作后置定语，修饰post，其中she'd done为省略关系代词that的定语从句修饰one。",
+      "cn": "自从我看到一位学校朋友发的网上帖子，描述她做过的一次活动后，我就一直想参加一次。"
+     },
+     {
+      "en": "Then one day down near the river, there was a poster on the noticeboard providing details about a River Clean event.",
+      "type": "there be句型+现在分词作定语",
+      "analysis": "主句为there was a poster；down near the river为地点状语；on the noticeboard为后置定语修饰poster；providing details about a River Clean event为现在分词短语作后置定语，修饰poster。",
+      "cn": "后来有一天在河边，公告栏上有一张海报，提供了关于河流清洁活动的详细信息。"
+     },
+     {
+      "en": "Most had brought thick gloves, which the organisers had asked us to do if possible.",
+      "type": "非限制性定语从句",
+      "analysis": "主句为Most had brought thick gloves（过去完成时）；which引导非限制性定语从句，指代前面“带厚手套”这件事；if possible为条件状语从句的省略形式（if it was possible）。",
+      "cn": "大多数人带了厚手套，这是组织者要求我们尽可能做到的。"
+     },
+     {
+      "en": "I was pleased there were spare ones to borrow, as I realised I'd left mine at home.",
+      "type": "宾语从句+原因状语从句",
+      "analysis": "主句为I was pleased；there were spare ones to borrow为宾语从句（省略that），to borrow为不定式作后置定语修饰ones；as引导原因状语从句，其中I'd left mine at home为realised的宾语从句。",
+      "cn": "我很高兴有备用的可以借，因为我意识到我把自己的忘在家里了。"
+     },
+     {
+      "en": "When we'd finished, despite there being only a small number of us, we'd filled four big trucks with rubbish.",
+      "type": "时间状语从句+介词短语+动名词复合结构",
+      "analysis": "When引导时间状语从句we'd finished；despite为介词，后接there being only a small number of us（动名词复合结构作介词宾语）；主句为we'd filled four big trucks with rubbish（过去完成时）。",
+      "cn": "当我们完成时，尽管我们人数很少，我们已经装满了四辆大卡车垃圾。"
+     },
+     {
+      "en": "Actually, though, I think that unless people start buying products that aren't wrapped in plastic, nothing we do will have an effect, even if we did a river clean weekly!",
+      "type": "多重复合句（宾语从句+条件状语从句+定语从句+让步状语从句）",
+      "analysis": "主句为I think；that引导宾语从句，其中unless引导条件状语从句people start buying products that aren't wrapped in plastic（that引导定语从句修饰products）；nothing we do will have an effect为主句（we do为省略关系代词的定语从句修饰nothing）；even if引导让步状语从句we did a river clean weekly。",
+      "cn": "不过实际上，我认为除非人们开始购买没有塑料包装的产品，否则我们所做的任何事情都不会有效果，即使我们每周都做一次河流清洁！"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "过去完成时",
+      "example": "I'd wanted to do one ever since I saw an online post...",
+      "explain": "表示在过去某个时间点之前已经完成的动作或状态。此处强调“在看到帖子之前就一直想参加”，常与ever since连用。"
+     },
+     {
+      "point": "现在分词作后置定语",
+      "example": "...a poster on the noticeboard providing details about a River Clean event.",
+      "explain": "现在分词短语放在名词后，相当于一个定语从句（which provided...），说明该名词的作用或特征。PET阅读中常见，需能还原为从句理解。"
+     },
+     {
+      "point": "非限制性定语从句",
+      "example": "Most had brought thick gloves, which the organisers had asked us to do if possible.",
+      "explain": "which引导非限制性定语从句，补充说明前面整件事或某个名词，用逗号隔开。注意which此处指代“带厚手套”这件事，而非gloves。"
+     },
+     {
+      "point": "动名词复合结构作介词宾语",
+      "example": "...despite there being only a small number of us...",
+      "explain": "despite是介词，后接动名词。there being是there be句型的动名词形式，表示“存在……”。考生需注意介词后不能用there be原形。"
+     },
+     {
+      "point": "unless引导条件状语从句",
+      "example": "...unless people start buying products that aren't wrapped in plastic...",
+      "explain": "unless表示“除非，如果不”，相当于if...not。引导条件状语从句，主句常用将来时，从句用一般现在时表示将来。"
+     },
+     {
+      "point": "even if引导让步状语从句",
+      "example": "...even if we did a river clean weekly!",
+      "explain": "even if表示“即使”，引导让步状语从句。此处用一般过去时did表示假设性让步，与主句will have an effect形成对比。"
+     },
+     {
+      "point": "省略关系代词的定语从句",
+      "example": "...nothing we do will have an effect...",
+      "explain": "nothing后省略了关系代词that，we do为定语从句修饰nothing。PET阅读中常出现省略关系代词的定语从句，考生需根据语境识别。"
+     },
+     {
+      "point": "不定式作后置定语",
+      "example": "...there were spare ones to borrow...",
+      "explain": "不定式to borrow放在名词ones后作定语，表示“用来借的”。类似结构如something to eat、a book to read。"
+     }
+    ],
+    "tips": [
+     "注意区分which引导的非限制性定语从句所指代的内容：有时指代前面整个句子或事件，而非紧挨着的名词。",
+     "遇到despite there being...结构时，不要误以为there being是错误形式；介词后接动名词是固定用法。",
+     "unless和even if是PET阅读高频连词，注意理解其逻辑关系：unless=if not，even if=即使。",
+     "阅读长文时先抓每段主旨句（通常在段首或段尾），再定位细节题答案，避免被生词干扰。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "collect rubbish",
+     "cn": "收集垃圾",
+     "pos": "phr."
+    },
+    {
+     "en": "ever since",
+     "cn": "自从……以来",
+     "pos": "phr."
+    },
+    {
+     "en": "online post",
+     "cn": "网上帖子",
+     "pos": "phr."
+    },
+    {
+     "en": "noticeboard",
+     "cn": "公告栏",
+     "pos": "n."
+    },
+    {
+     "en": "register your name",
+     "cn": "登记你的名字",
+     "pos": "phr."
+    },
+    {
+     "en": "if possible",
+     "cn": "如果可能的话",
+     "pos": "phr."
+    },
+    {
+     "en": "read through",
+     "cn": "通读，浏览",
+     "pos": "phr."
+    },
+    {
+     "en": "in silence",
+     "cn": "沉默地，安静地",
+     "pos": "phr."
+    },
+    {
+     "en": "a small number of",
+     "cn": "少量的",
+     "pos": "phr."
+    },
+    {
+     "en": "by far",
+     "cn": "显然，无疑（强调最高级）",
+     "pos": "phr."
+    },
+    {
+     "en": "plastic packets",
+     "cn": "塑料包装袋",
+     "pos": "phr."
+    },
+    {
+     "en": "at midday",
+     "cn": "在中午",
+     "pos": "phr."
+    },
+    {
+     "en": "recycling bins",
+     "cn": "回收箱",
+     "pos": "phr."
+    },
+    {
+     "en": "end up",
+     "cn": "最终成为，最终落到",
+     "pos": "phr."
+    },
+    {
+     "en": "have an effect",
+     "cn": "有效果，产生影响",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "c0817c8f65f968e1",
+   "kind": "七选五（句子还原）",
+   "analysis": {
+    "overview": "本文介绍年轻厨师 Andrew Edston 参加烹饪比赛的经历与收获，并说明比赛对年轻厨师的训练价值。文章为 PET 阅读 Part 4 七选五题材，句子结构以定语从句、状语从句和非谓语为主，整体难度中等。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍 Andrew 是一位有前途的年轻厨师，最近在本地专业厨师比赛中夺冠，并说明他参赛的心态。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说明餐厅老板常让年轻厨师参赛作为训练，Andrew 在比赛中负责整份菜单，从而获得重要经验。"
+     },
+     {
+      "label": "第3段",
+      "cn": "说明评委是行业专家，Andrew 能得到宝贵意见，并对比餐厅顾客反馈的不同。"
+     },
+     {
+      "label": "第4段",
+      "cn": "Andrew 计划参加全国比赛 Top Chef，向同事请教，并举例说明他为一道菜反复挑选奶酪的认真态度。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "He recently won a competition called The Future Chef, for professional chefs in the part of the UK where he works.",
+      "type": "定语从句+过去分词短语",
+      "analysis": "主句 He recently won a competition；called The Future Chef 为过去分词短语作后置定语；for professional chefs... 说明比赛对象；where he works 为定语从句修饰 the part of the UK。",
+      "cn": "他最近赢得了一场名为“未来厨师”的比赛，参赛者是英国他工作所在地区的专业厨师。"
+     },
+     {
+      "en": "Although competitions can be enjoyable, cooking contests are not always just for fun.",
+      "type": "让步状语从句",
+      "analysis": "Although 引导让步状语从句，主句为 cooking contests are not always just for fun；just for fun 作表语补足说明。",
+      "cn": "虽然比赛可能很有趣，但烹饪比赛并不总是只为了好玩。"
+     },
+     {
+      "en": "In the kitchen at Garden Tastes, the restaurant where he works, he is usually in charge of one course.",
+      "type": "定语从句+同位语",
+      "analysis": "主句 he is usually in charge of one course；the restaurant where he works 为同位语，其中 where he works 是定语从句修饰 the restaurant；In the kitchen at Garden Tastes 为地点状语前置。",
+      "cn": "在他工作的餐厅 Garden Tastes 的厨房里，他通常负责一道菜。"
+     },
+     {
+      "en": "The people judging the food are usually top food industry experts, which is extremely useful.",
+      "type": "非谓语+非限制性定语从句",
+      "analysis": "主句 The people are usually top food industry experts；judging the food 为现在分词短语作后置定语修饰 The people；which 引导非限制性定语从句，指代前面整句内容。",
+      "cn": "评判食物的人通常是食品行业的顶级专家，这非常有用。"
+     },
+     {
+      "en": "For example, one of the dishes Andrew's planning contains cheese.",
+      "type": "定语从句省略关系词",
+      "analysis": "主句 one of the dishes contains cheese；Andrew's planning 为省略了关系代词 that/which 的定语从句，修饰 one of the dishes。",
+      "cn": "例如，Andrew 计划做的一道菜含有奶酪。"
+     },
+     {
+      "en": "Rather than using something he'd cooked with before, he visited many farms and tasted hundreds of different cheeses.",
+      "type": "比较结构+定语从句",
+      "analysis": "Rather than using... 为介词短语作状语，表示“而不是”；he'd cooked with before 为省略关系词的定语从句修饰 something；主句为 he visited many farms and tasted hundreds of different cheeses。",
+      "cn": "他没有使用以前用过的食材，而是走访了许多农场，品尝了数百种不同的奶酪。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "定语从句（where/which/省略关系词）",
+      "example": "the part of the UK where he works",
+      "explain": "where 在定语从句中作地点状语，先行词是地点；which 可指代前面整句话；关系词作宾语时可省略。"
+     },
+     {
+      "point": "让步状语从句 Although",
+      "example": "Although competitions can be enjoyable, cooking contests are not always just for fun.",
+      "explain": "Although 表示“虽然”，引导让步状语从句，后面主句不能再加 but。"
+     },
+     {
+      "point": "非谓语动词作定语",
+      "example": "The people judging the food",
+      "explain": "现在分词短语 judging the food 放在名词后作定语，相当于 who judge the food。"
+     },
+     {
+      "point": "非限制性定语从句 which",
+      "example": "which is extremely useful",
+      "explain": "which 前有逗号，指代前面整句内容，翻译为“这……”，不能换成 that。"
+     },
+     {
+      "point": "Rather than 结构",
+      "example": "Rather than using something he'd cooked with before",
+      "explain": "Rather than 表示“而不是”，后接名词或动名词，常放在句首作状语。"
+     },
+     {
+      "point": "be in charge of",
+      "example": "he is usually in charge of one course",
+      "explain": "固定搭配，表示“负责……”，后接名词或动名词。"
+     },
+     {
+      "point": "allow sb to do sth",
+      "example": "Doing so has allowed him to gain important experience.",
+      "explain": "allow 后接宾语和不定式，表示“允许/使某人做某事”；Doing so 为动名词作主语。"
+     },
+     {
+      "point": "make sb do sth",
+      "example": "which he hopes will impress judges",
+      "explain": "impress 前省略了 make 的宾语补足语结构；hope 后接省略 that 的宾语从句，从句主语 which 指代前面的做法。"
+     }
+    ],
+    "tips": [
+     "七选五先通读全文，抓住每段主题；注意空格前后的人称代词和连接词。",
+     "注意 which 指代前文整句的情况，选项常与上文形成解释关系。",
+     "遇到 Although、Rather than 等逻辑词，先判断前后语义是转折还是替代。",
+     "短语题要逐字回原文核对，避免凭记忆改写。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "a great future",
+     "cn": "光明的前途",
+     "pos": "phr."
+    },
+    {
+     "en": "for fun",
+     "cn": "为了好玩",
+     "pos": "phr."
+    },
+    {
+     "en": "part of",
+     "cn": "……的一部分",
+     "pos": "phr."
+    },
+    {
+     "en": "in charge of",
+     "cn": "负责",
+     "pos": "phr."
+    },
+    {
+     "en": "gain important experience",
+     "cn": "获得重要经验",
+     "pos": "phr."
+    },
+    {
+     "en": "food industry experts",
+     "cn": "食品行业专家",
+     "pos": "phr."
+    },
+    {
+     "en": "hear their comments",
+     "cn": "听取他们的评论",
+     "pos": "phr."
+    },
+    {
+     "en": "take the time to",
+     "cn": "花时间做",
+     "pos": "phr."
+    },
+    {
+     "en": "do well",
+     "cn": "做得好",
+     "pos": "phr."
+    },
+    {
+     "en": "for one thing",
+     "cn": "一方面；首先",
+     "pos": "phr."
+    },
+    {
+     "en": "for example",
+     "cn": "例如",
+     "pos": "phr."
+    },
+    {
+     "en": "rather than",
+     "cn": "而不是",
+     "pos": "phr."
+    },
+    {
+     "en": "attention to details",
+     "cn": "对细节的关注",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "a602a57282dbaaff",
+   "kind": "完形填空（三选一）",
+   "analysis": {
+    "overview": "本文介绍一家餐厅使用机器人服务员的原因和效果：机器人能送餐、吸引顾客，但在点单和处理问题方面仍需人类服务员。文章为PET完形填空文本，整体难度中等，重点考查定语从句、动名词、被动语态和固定搭配。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "引出话题：餐厅里的员工是机器人，并介绍餐厅老板Katie Jones。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说明使用机器人的原因：当地招工难，同时能吸引新顾客。"
+     },
+     {
+      "label": "第3段",
+      "cn": "说明效果：很多人听说机器人后前来预订；并介绍机器人的工作及局限。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "She says it was partly due to how hard it is to get new staff from the local area.",
+      "type": "宾语从句+表语从句",
+      "analysis": "主句She says后接宾语从句；从句中it was partly due to...为主系表结构，due to后接how引导的宾语从句作介词宾语；how hard it is to get...中it为形式主语，真正主语是to get new staff。",
+      "cn": "她说，部分原因是很难从当地招到新员工。"
+     },
+     {
+      "en": "And indeed, she has had bookings from large numbers of people who heard about the robot and wanted to come and see it for themselves!",
+      "type": "定语从句",
+      "analysis": "主句为she has had bookings；from large numbers of people为介词短语作后置定语；who引导定语从句修饰people，从句中heard about与wanted to come and see为并列谓语。",
+      "cn": "确实，她收到了大量人的预订，这些人听说了机器人，想亲自来看看。"
+     },
+     {
+      "en": "The robot's job is to collect food from the kitchen and take it to the tables, which it does well.",
+      "type": "非谓语+非限制性定语从句",
+      "analysis": "主句为主系表结构，to collect...and take...为不定式作表语；which引导非限制性定语从句，指代前面整件事，it为主语，does well为谓语。",
+      "cn": "机器人的工作是从厨房取食物并送到餐桌上，这一点它做得很好。"
+     },
+     {
+      "en": "However, for things like taking orders and dealing with problems, human waiters are still the best choice Katie admits!",
+      "type": "介词短语+插入语",
+      "analysis": "for things like...为介词短语作状语，like后接动名词taking和dealing；主句为human waiters are still the best choice；句末Katie admits为插入语，省略that。",
+      "cn": "然而，对于点单和处理问题之类的事情，人类服务员仍然是最好的选择，Katie承认道！"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "动名词作介词宾语",
+      "example": "for things like taking orders and dealing with problems",
+      "explain": "介词like后要用动名词形式，不能用动词原形；take orders和deal with problems变为taking/dealing。"
+     },
+     {
+      "point": "不定式作表语",
+      "example": "The robot's job is to collect food from the kitchen and take it to the tables",
+      "explain": "主语是job时，常用“be + to do”说明具体工作内容；and连接两个并列不定式，第二个to可省略。"
+     },
+     {
+      "point": "非限制性定语从句which",
+      "example": "..., which it does well",
+      "explain": "which指代前面整句话的内容，从句用逗号隔开，不能换成that。"
+     },
+     {
+      "point": "定语从句who修饰人",
+      "example": "people who heard about the robot and wanted to come",
+      "explain": "先行词是人时用who引导定语从句；从句中两个动词并列，时态保持一致。"
+     },
+     {
+      "point": "形式主语it",
+      "example": "how hard it is to get new staff",
+      "explain": "it作形式主语，真正主语是不定式to get new staff；hard是形容词作表语。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "she has had bookings",
+      "explain": "has/have + 过去分词表示过去发生并对现在有影响；此处说明到现在为止已收到预订。"
+     },
+     {
+      "point": "被动/系表结构理解",
+      "example": "it was partly due to",
+      "explain": "due to意为“由于”，后接名词或从句；partly表示“部分地”，常与due to搭配。"
+     },
+     {
+      "point": "插入语省略that",
+      "example": "...the best choice Katie admits",
+      "explain": "Katie admits可看作插入语，前面省略了that；阅读时先抓主句human waiters are the best choice。"
+     }
+    ],
+    "tips": [
+     "完形填空先通读全文抓主旨：机器人能送餐、吸引顾客，但不能完全替代人类服务员。",
+     "注意固定搭配due to、deal with、take orders、for themselves等，选项常考这些短语。",
+     "遇到which/who引导的从句，先找先行词，判断从句修饰谁，避免断句错误。",
+     "Katie admits在句末是插入语，不要把它误当成主句谓语而影响理解。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "friendly person",
+     "cn": "友好的人",
+     "pos": "phr."
+    },
+    {
+     "en": "working in a restaurant",
+     "cn": "在餐厅工作",
+     "pos": "phr."
+    },
+    {
+     "en": "explains why",
+     "cn": "解释为什么",
+     "pos": "phr."
+    },
+    {
+     "en": "wanted to have",
+     "cn": "想要拥有",
+     "pos": "phr."
+    },
+    {
+     "en": "get new staff",
+     "cn": "招到新员工",
+     "pos": "phr."
+    },
+    {
+     "en": "from the local area",
+     "cn": "从当地",
+     "pos": "phr."
+    },
+    {
+     "en": "attract new customers",
+     "cn": "吸引新顾客",
+     "pos": "phr."
+    },
+    {
+     "en": "large numbers of people",
+     "cn": "大量的人",
+     "pos": "phr."
+    },
+    {
+     "en": "heard about",
+     "cn": "听说",
+     "pos": "phr."
+    },
+    {
+     "en": "come and see it for themselves",
+     "cn": "亲自来看看它",
+     "pos": "phr."
+    },
+    {
+     "en": "collect food from the kitchen",
+     "cn": "从厨房取餐",
+     "pos": "phr."
+    },
+    {
+     "en": "take it to the tables",
+     "cn": "把它送到餐桌",
+     "pos": "phr."
+    },
+    {
+     "en": "taking orders",
+     "cn": "点餐",
+     "pos": "phr."
+    },
+    {
+     "en": "dealing with problems",
+     "cn": "处理问题",
+     "pos": "phr."
+    },
+    {
+     "en": "the best choice",
+     "cn": "最好的选择",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "6": {
+   "hash": "4b09054919bd7cac",
+   "kind": "开放式完形（每空一词）",
+   "analysis": {
+    "overview": "本文是一篇关于摄影课程的短文，作者介绍了课程安排、班级人数、老师辅导情况以及上周的拍摄活动和即将举办的展览。语言难度为B1，句子以简单句和常见复合句为主，含少量定语从句和非谓语结构。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍摄影课程的上课时间、地点和班级人数，说明老师有足够时间帮助每个人。"
+     },
+     {
+      "label": "第2段",
+      "cn": "讲述上周拍摄天气照片的经历，提到拍摄云和落叶，以及老师正安排在图书馆举办照片展览，大家都很期待。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "To begin with, the course is held every weekend in my local college, and there are only six of us who go.",
+      "type": "并列句+定语从句",
+      "analysis": "To begin with为插入语；主句1为the course is held every weekend in my local college（被动语态）；and连接主句2 there are only six of us；who go为定语从句修饰six of us。",
+      "cn": "首先，这门课每个周末在我当地的学院上课，而且只有我们六个人参加。"
+     },
+     {
+      "en": "This means that Mark, our teacher, has quite a bit of time to help everyone.",
+      "type": "宾语从句+同位语",
+      "analysis": "This means that...中that引导宾语从句；our teacher是Mark的同位语；has time to help中to help为不定式作后置定语。",
+      "cn": "这意味着我们的老师马克有相当多的时间来帮助每个人。"
+     },
+     {
+      "en": "Some people took pictures of clouds, and one person took a beautiful one of leaves that had fallen onto the ground.",
+      "type": "并列句+定语从句",
+      "analysis": "and连接两个并列分句；one of leaves中one指代picture；that had fallen onto the ground为定语从句修饰leaves，使用过去完成时表示先于拍照已发生的动作。",
+      "cn": "有些人拍了云的照片，有一个人拍了一张落在地上的落叶的漂亮照片。"
+     },
+     {
+      "en": "Mark is arranging to put on an exhibition of our photos in the library soon, which gives everyone a goal to work towards.",
+      "type": "非谓语+非限制性定语从句",
+      "analysis": "is arranging to put on中to put on为不定式作宾语；which引导非限制性定语从句，指代前面整件事；to work towards为不定式作后置定语修饰goal。",
+      "cn": "马克正安排不久在图书馆举办我们的照片展览，这给了每个人一个努力的目标。"
+     },
+     {
+      "en": "I think it'll be great and we're all really looking forward to it.",
+      "type": "宾语从句+并列句",
+      "analysis": "I think后接省略that的宾语从句it'll be great；and连接并列分句we're all really looking forward to it，使用现在进行时表期待。",
+      "cn": "我觉得它会很棒，我们都很期待。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "被动语态",
+      "example": "the course is held every weekend",
+      "explain": "be+过去分词表示被动，这里说明课程被安排在每个周末进行。"
+     },
+     {
+      "point": "定语从句（who/that/which）",
+      "example": "six of us who go；leaves that had fallen；which gives everyone a goal",
+      "explain": "who指人，that/which指物，从句紧跟先行词，补充说明是哪些人或物。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "This means that...；I think it'll be great",
+      "explain": "that引导从句作动词的宾语，that常可省略；注意从句用陈述语序。"
+     },
+     {
+      "point": "非谓语动词作定语/宾语",
+      "example": "time to help everyone；a goal to work towards；arranging to put on",
+      "explain": "不定式可放在名词后作定语（to help、to work towards），也可放在动词后作宾语（to put on）。"
+     },
+     {
+      "point": "过去完成时",
+      "example": "leaves that had fallen onto the ground",
+      "explain": "had+过去分词表示在过去某动作之前已完成，这里叶子先落下，之后才被拍照。"
+     },
+     {
+      "point": "现在进行时表将来/期待",
+      "example": "we're all really looking forward to it",
+      "explain": "进行时在此表达当前持续的期待心情，look forward to中to是介词，后接名词或动名词。"
+     },
+     {
+      "point": "并列句与连接词",
+      "example": "and there are only six of us；and one person took...",
+      "explain": "and连接两个对等分句，阅读时注意前后信息并列关系。"
+     },
+     {
+      "point": "比较结构",
+      "example": "much harder than it sounds",
+      "explain": "much修饰比较级harder，than引出比较对象，表示“比听起来难得多”。"
+     }
+    ],
+    "tips": [
+     "注意who/that/which引导的定语从句，先找先行词再理解从句意思。",
+     "look forward to中to是介词，后面接名词或动名词，不要误接动词原形。",
+     "被动语态be+过去分词常考，注意主语与动作的关系。",
+     "阅读时关注and连接的并列信息，帮助快速把握段落要点。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "To begin with",
+     "cn": "首先；起初",
+     "pos": "phr."
+    },
+    {
+     "en": "every weekend",
+     "cn": "每个周末",
+     "pos": "phr."
+    },
+    {
+     "en": "local college",
+     "cn": "当地学院",
+     "pos": "phr."
+    },
+    {
+     "en": "quite a bit of",
+     "cn": "相当多的",
+     "pos": "phr."
+    },
+    {
+     "en": "took pictures of",
+     "cn": "拍摄……的照片",
+     "pos": "phr."
+    },
+    {
+     "en": "in the library",
+     "cn": "在图书馆",
+     "pos": "phr."
+    },
+    {
+     "en": "work towards",
+     "cn": "朝着……努力",
+     "pos": "phr."
+    },
+    {
+     "en": "all really looking forward to it",
+     "cn": "都非常期待它",
+     "pos": "phr."
+    },
+    {
+     "en": "help everyone",
+     "cn": "帮助每个人",
+     "pos": "phr."
+    },
+    {
+     "en": "much harder than it sounds",
+     "cn": "比听起来难得多",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

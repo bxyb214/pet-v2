@@ -1,0 +1,995 @@
+{
+ "schema": 1,
+ "exam": "ket",
+ "test_no": 402,
+ "parts": {
+  "1": {
+   "hash": "70eeb3e8f0e51507",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文由五则KET短文本组成：短信约球、书店广告、学习App介绍、城堡导览通知和曲棍球队提醒，整体为A2日常信息类阅读，句子短、时态以一般现在时和一般将来时为主。",
+    "structure": [
+     {
+      "label": "第1则",
+      "cn": "Ben发短信确认网球比赛预订的是5点还是6点。"
+     },
+     {
+      "label": "第2则",
+      "cn": "书店新到青少年冒险故事书，位于二楼'Teenage Books'区。"
+     },
+     {
+      "label": "第3则",
+      "cn": "ABC学习App的功能介绍：集中记录细节、无广告、可与师生分享作业。"
+     },
+     {
+      "label": "第4则",
+      "cn": "Greenhill Castle导览信息：上午10点，不含在票价内，限12人。"
+     },
+     {
+      "label": "第5则",
+      "cn": "Blake先生通知曲棍球队：今天下午6点不到体育场训练就不能参加周六比赛。"
+     },
+     {
+      "label": "第6则",
+      "cn": "Lucy发短信说奶奶送的赛车游戏她已经有了，问Daniel要不要。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "I'll see you at the tennis centre later for our game.",
+      "type": "一般将来时陈述句",
+      "analysis": "主语I + will see（一般将来时）+ 宾语you + 地点状语at the tennis centre + 时间状语later + 目的状语for our game。",
+      "cn": "我稍后在网球中心见你，一起打球。"
+     },
+     {
+      "en": "Did you say you booked for 5 or 6 o'clock?",
+      "type": "一般过去时疑问句+宾语从句",
+      "analysis": "助动词Did提前构成一般疑问句，主语you + 谓语say，后接省略that的宾语从句you booked for 5 or 6 o'clock，or连接两个时间选项。",
+      "cn": "你说你订的是5点还是6点？"
+     },
+     {
+      "en": "Keep details in one place - including date to finish homework.",
+      "type": "祈使句+介词短语",
+      "analysis": "动词原形Keep开头构成祈使句，宾语details + 地点状语in one place；including为介词，后接名词短语date to finish homework（to finish作后置定语）。",
+      "cn": "把细节集中放在一处——包括完成作业的日期。"
+     },
+     {
+      "en": "If you're not at the stadium at 6 p.m. today for practice, you won't be able to play in Saturday's match.",
+      "type": "if引导的条件状语从句+主句",
+      "analysis": "If从句用一般现在时you're not at the stadium（表将来条件），主句用一般将来时you won't be able to play，be able to表示能力，in Saturday's match为地点/范围状语。",
+      "cn": "如果今天下午6点你不在体育场训练，就不能参加周六的比赛。"
+     },
+     {
+      "en": "Grandma gave me the Race video game for my birthday, but I've already got it.",
+      "type": "并列句（一般过去时+现在完成时）",
+      "analysis": "前半句Grandma gave me the Race video game for my birthday为主谓双宾结构（gave sb sth）；but连接后半句I've already got it，用现在完成时表示“已经有了”的结果。",
+      "cn": "奶奶生日送了我Race电子游戏，但我已经有一个了。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般将来时 will",
+      "example": "I'll see you at the tennis centre later.",
+      "explain": "will + 动词原形表示将来的安排或预测，常与later、tomorrow等时间词连用。"
+     },
+     {
+      "point": "一般过去时的一般疑问句",
+      "example": "Did you say you booked for 5 or 6 o'clock?",
+      "explain": "Did + 主语 + 动词原形构成疑问句，动词不再加-ed；后面可接宾语从句说明具体内容。"
+     },
+     {
+      "point": "if条件状语从句",
+      "example": "If you're not at the stadium at 6 p.m. today...",
+      "explain": "条件从句用一般现在时，主句用一般将来时（主将从现），是KET高频考点。"
+     },
+     {
+      "point": "be able to",
+      "example": "you won't be able to play in Saturday's match",
+      "explain": "表示“能够”，可代替can用于将来时等can不能用的时态。"
+     },
+     {
+      "point": "祈使句",
+      "example": "Keep details in one place.",
+      "explain": "以动词原形开头，表示建议或命令，主语you省略。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "I've already got it.",
+      "explain": "have/has + 过去分词，表示过去发生但对现在有影响的事，already常用于肯定句。"
+     },
+     {
+      "point": "介词including",
+      "example": "including date to finish homework",
+      "explain": "including意为“包括”，后接名词或名词短语，用来补充说明范围。"
+     },
+     {
+      "point": "主谓双宾结构",
+      "example": "Grandma gave me the Race video game.",
+      "explain": "give sb sth = give sth to sb，表示“给某人某物”。"
+     }
+    ],
+    "tips": [
+     "注意区分5 or 6 o'clock这类选择信息，KET常考细节定位。",
+     "if从句中不能用will，记住“主将从现”。",
+     "not included in the ticket price表示“票价不含”，是常见告示表达，注意否定含义。",
+     "短信类文本要抓发件人和收件人，避免把Ben、Lucy、Daniel的关系弄混。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "see you at the tennis centre",
+     "cn": "在网球中心见你",
+     "pos": "phr."
+    },
+    {
+     "en": "for our game",
+     "cn": "为了我们的比赛",
+     "pos": "phr."
+    },
+    {
+     "en": "booked for 5 or 6 o'clock",
+     "cn": "订了5点或6点",
+     "pos": "phr."
+    },
+    {
+     "en": "New in store",
+     "cn": "店内新品",
+     "pos": "phr."
+    },
+    {
+     "en": "great adventure stories",
+     "cn": "精彩的冒险故事",
+     "pos": "phr."
+    },
+    {
+     "en": "for young adults",
+     "cn": "面向青少年",
+     "pos": "phr."
+    },
+    {
+     "en": "keep details in one place",
+     "cn": "把细节集中在一处",
+     "pos": "phr."
+    },
+    {
+     "en": "date to finish homework",
+     "cn": "完成作业的日期",
+     "pos": "phr."
+    },
+    {
+     "en": "in-app advertisements",
+     "cn": "应用内广告",
+     "pos": "phr."
+    },
+    {
+     "en": "share work with teachers",
+     "cn": "与老师分享作业",
+     "pos": "phr."
+    },
+    {
+     "en": "guided tour",
+     "cn": "有导游的参观",
+     "pos": "phr."
+    },
+    {
+     "en": "at the stadium",
+     "cn": "在体育场",
+     "pos": "phr."
+    },
+    {
+     "en": "be able to play",
+     "cn": "能够参加比赛",
+     "pos": "phr."
+    },
+    {
+     "en": "in Saturday's match",
+     "cn": "在周六的比赛中",
+     "pos": "phr."
+    },
+    {
+     "en": "for my birthday",
+     "cn": "作为我的生日礼物",
+     "pos": "phr."
+    },
+    {
+     "en": "video game",
+     "cn": "电子游戏",
+     "pos": "phr."
+    },
+    {
+     "en": "Would you like it",
+     "cn": "你想要它吗",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "aba3f6e2d48a0d10",
+   "kind": "匹配",
+   "analysis": {
+    "overview": "本文是三则博物馆参观经历的个人叙述，语言为KET(A2)水平，以一般过去时为主，夹杂现在完成时和少量定语从句、宾语从句，整体难度较低。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Julia讲述和妈妈参观卡通博物馆的经历，重点是一小时绘画课，并表示不打算再去。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Becky讲述独自参观自然历史博物馆，最喜欢恐龙展，虽人多但不介意，已去过几次不打算再去。"
+     },
+     {
+      "label": "第3段",
+      "cn": "Tania讲述妈妈带她去新闻博物馆，内容独特，因没看完决定再去，最喜欢新闻短片剧场和摄影记者展。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "It's a small museum and we had to ask for directions because we got lost on our way there.",
+      "type": "并列句+原因状语从句",
+      "analysis": "主句1为It's a small museum（主系表）；and连接主句2 we had to ask for directions（主谓宾，had to表必须）；because引导原因状语从句we got lost on our way there（主谓+地点状语）。",
+      "cn": "它是个小博物馆，我们不得不问路，因为我们在路上迷路了。"
+     },
+     {
+      "en": "When we finally got there, we walked around the various exhibitions, including one about the history of cartoons.",
+      "type": "时间状语从句+非谓语",
+      "analysis": "When引导时间状语从句we finally got there；主句we walked around the various exhibitions（主谓宾）；including one about...为现在分词短语作补充说明，about the history of cartoons为介词短语作定语。",
+      "cn": "当我们终于到那里时，我们参观了各种展览，包括一个关于卡通历史的展览。"
+     },
+     {
+      "en": "I already knew about some of the stuff at the museum from lessons at school, but I was amazed at how much I enjoyed the exhibitions.",
+      "type": "并列句+宾语从句",
+      "analysis": "前半句主谓宾I knew about some of the stuff，at the museum和from lessons at school为介词短语作状语；but连接后半句I was amazed at...，how much I enjoyed the exhibitions为介词at后的宾语从句。",
+      "cn": "我已经从学校课程中了解过博物馆里的一些东西，但我惊讶于自己竟如此喜欢这些展览。"
+     },
+     {
+      "en": "It was the busiest part of the museum and full of people, but I didn't mind that.",
+      "type": "并列句+最高级",
+      "analysis": "It was the busiest part...and (was) full of people，两个表语并列，busiest为最高级；but连接I didn't mind that，that为指示代词作宾语。",
+      "cn": "那是博物馆里最繁忙的部分，挤满了人，但我不介意。"
+     },
+     {
+      "en": "It has exhibitions about the news and is different from most other museums because it's more about events than things.",
+      "type": "并列句+原因状语从句",
+      "analysis": "主语It，谓语has和is并列；be different from为固定搭配；because引导原因状语从句it's more about events than things，more...than...表比较。",
+      "cn": "它有关于新闻的展览，与大多数其他博物馆不同，因为它更多是关于事件而不是物品。"
+     },
+     {
+      "en": "My favourite part was a special theatre showing short videos of interesting news reports.",
+      "type": "非谓语作定语",
+      "analysis": "主句My favourite part was a special theatre（主系表）；showing short videos...为现在分词短语作后置定语修饰theatre；of interesting news reports为介词短语作定语修饰videos。",
+      "cn": "我最喜欢的部分是一个特别剧场，播放有趣的新闻报道短片。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "Last week, I went to the Cartoon Museum with my mum.",
+      "explain": "描述过去发生的参观经历，动词用过去式went，时间状语Last week提示过去时。"
+     },
+     {
+      "point": "have to 表必须",
+      "example": "we had to ask for directions",
+      "explain": "have to表示“不得不、必须”，过去式为had to，后接动词原形。"
+     },
+     {
+      "point": "because引导原因状语从句",
+      "example": "because we got lost on our way there",
+      "explain": "because后接完整句子说明原因，get lost意为“迷路”。"
+     },
+     {
+      "point": "when引导时间状语从句",
+      "example": "When we finally got there, we walked around...",
+      "explain": "when表示“当……时”，从句用一般过去时，主句也用过去时。"
+     },
+     {
+      "point": "现在分词作定语/补充说明",
+      "example": "including one about the history of cartoons",
+      "explain": "including...表示“包括……”，对前面的内容作补充说明。"
+     },
+     {
+      "point": "be amazed at + 宾语从句",
+      "example": "I was amazed at how much I enjoyed the exhibitions.",
+      "explain": "be amazed at表示“对……感到惊讶”，at后可接名词或从句。"
+     },
+     {
+      "point": "最高级",
+      "example": "It was the busiest part of the museum",
+      "explain": "busiest是busy的最高级，前面加the，表示“最繁忙的”。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "I've been several times already",
+      "explain": "have/has+过去分词表示到现在为止的经历，already常用于肯定句。"
+     }
+    ],
+    "tips": [
+     "注意三人的态度差异：Julia和Becky不打算再去，Tania已决定再去，匹配题常考此类态度信息。",
+     "留意时间与频率词：Last week、when I was younger、several times、already等帮助判断时态和经历。",
+     "be different from、be full of、ask for directions等固定搭配要整体记忆，不要逐词翻译。",
+     "阅读时区分事实（去了哪里、看了什么）和感受（最喜欢、是否再去），匹配题常按这两类设题。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "went to",
+     "cn": "去了",
+     "pos": "phr."
+    },
+    {
+     "en": "ask for directions",
+     "cn": "问路",
+     "pos": "phr."
+    },
+    {
+     "en": "on our way there",
+     "cn": "在我们去那里的路上",
+     "pos": "phr."
+    },
+    {
+     "en": "the history of cartoons",
+     "cn": "卡通的历史",
+     "pos": "phr."
+    },
+    {
+     "en": "the best part",
+     "cn": "最好的部分",
+     "pos": "phr."
+    },
+    {
+     "en": "one-hour drawing class",
+     "cn": "一小时的绘画课",
+     "pos": "phr."
+    },
+    {
+     "en": "of my own",
+     "cn": "我自己的",
+     "pos": "phr."
+    },
+    {
+     "en": "on my own",
+     "cn": "独自",
+     "pos": "phr."
+    },
+    {
+     "en": "full of people",
+     "cn": "挤满了人",
+     "pos": "phr."
+    },
+    {
+     "en": "didn't mind",
+     "cn": "不介意",
+     "pos": "phr."
+    },
+    {
+     "en": "several times",
+     "cn": "几次",
+     "pos": "phr."
+    },
+    {
+     "en": "have time to",
+     "cn": "有时间做……",
+     "pos": "phr."
+    },
+    {
+     "en": "go back",
+     "cn": "回去",
+     "pos": "phr."
+    },
+    {
+     "en": "news reports",
+     "cn": "新闻报道",
+     "pos": "phr."
+    },
+    {
+     "en": "such good pictures",
+     "cn": "这么好的照片",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "e6d2484039b24f16",
+   "kind": "长篇阅读",
+   "analysis": {
+    "overview": "本文是一篇A2级校园旅行记叙文：16岁学生Sophie讲述自己参加学校组织的美国肯尼迪航天中心之旅，以及返校后做分享的经历。语言以一般过去时为主，含少量宾语从句、定语从句和不定式结构，整体难度适合KET长篇阅读。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "交代学校选拔四名学生去美国肯尼迪航天中心，作者报名并意外入选。"
+     },
+     {
+      "label": "第2段",
+      "cn": "描述3月10日与同学和老师飞往佛罗里达，以及航天中心里丰富的参观内容。"
+     },
+     {
+      "label": "第3段",
+      "cn": "讲述与工程师、宇航员交流，学到很多太空旅行知识并了解相关职业要求。"
+     },
+     {
+      "label": "第4段",
+      "cn": "写返校后向其他学生做分享，最喜欢回答提问环节。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Earlier this year, my school in England decided to send a group of four students on a trip to the Kennedy Space Center in Florida, USA.",
+      "type": "简单句（含不定式短语）",
+      "analysis": "主语my school in England；谓语decided；宾语为不定式to send...；send sb on a trip为固定搭配；to the Kennedy Space Center in Florida, USA为地点状语。",
+      "cn": "今年早些时候，我所在的英国学校决定派四名学生去美国佛罗里达州的肯尼迪航天中心旅行。"
+     },
+     {
+      "en": "I couldn't believe it when I heard I was in the group.",
+      "type": "时间状语从句+宾语从句",
+      "analysis": "主句I couldn't believe it；when引导时间状语从句；heard后接省略that的宾语从句I was in the group。",
+      "cn": "当我听说自己被选进这个小组时，我简直不敢相信。"
+     },
+     {
+      "en": "We met engineers and astronauts who explained a lot about space travel.",
+      "type": "定语从句",
+      "analysis": "主句We met engineers and astronauts；who引导定语从句修饰engineers and astronauts，在从句中作主语；explain about为常见搭配。",
+      "cn": "我们见到了工程师和宇航员，他们讲解了很多关于太空旅行的知识。"
+     },
+     {
+      "en": "It was brilliant to be around people who shared my love of space.",
+      "type": "形式主语+定语从句",
+      "analysis": "It为形式主语，真正主语是不定式to be around people；who shared my love of space为定语从句修饰people；share one's love of sth表示“与某人有共同爱好”。",
+      "cn": "能和同样热爱太空的人在一起，真是太棒了。"
+     },
+     {
+      "en": "They were really helpful and told me what I needed to do to get a job with a space project.",
+      "type": "并列句+宾语从句+不定式",
+      "analysis": "were helpful与told me为并列谓语；what I needed to do为told的宾语从句；to get a job with a space project为目的状语。",
+      "cn": "他们非常乐于助人，告诉我需要做什么才能在一项太空项目中获得工作。"
+     },
+     {
+      "en": "I found it quite hard to remember everything I learnt about the planet Mars, however!",
+      "type": "形式宾语+定语从句",
+      "analysis": "found it quite hard中it为形式宾语，真正宾语是to remember everything...；I learnt about the planet Mars为省略关系代词that的定语从句修饰everything；however表示转折。",
+      "cn": "不过，我发现要记住学到的关于火星的一切相当困难！"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "my school in England decided to send a group of four students",
+      "explain": "记叙过去发生的旅行经历，主要用一般过去时：decided, flew, met, told, got, enjoyed等。"
+     },
+     {
+      "point": "不定式作宾语/目的状语",
+      "example": "decided to send a group of four students / to get a job with a space project",
+      "explain": "decide后接不定式作宾语；to get a job表示目的，回答“为什么”。"
+     },
+     {
+      "point": "when引导时间状语从句",
+      "example": "when I heard I was in the group",
+      "explain": "when表示“当……时”，从句可放在主句后；注意从句用陈述语序。"
+     },
+     {
+      "point": "who引导定语从句",
+      "example": "engineers and astronauts who explained a lot about space travel",
+      "explain": "who指人，在定语从句中作主语，紧跟所修饰的名词之后。"
+     },
+     {
+      "point": "宾语从句（省略that）",
+      "example": "I heard I was in the group / told me what I needed to do",
+      "explain": "hear、tell等动词后可接宾语从句；that常可省略，what不能省略且本身作从句成分。"
+     },
+     {
+      "point": "形式主语it",
+      "example": "It was brilliant to be around people",
+      "explain": "It作形式主语，真正主语是不定式短语，常译为“做某事是……的”。"
+     },
+     {
+      "point": "形式宾语it",
+      "example": "I found it quite hard to remember everything",
+      "explain": "find/think/make + it + 形容词 + to do，it为形式宾语，真正宾语是不定式。"
+     },
+     {
+      "point": "并列谓语",
+      "example": "They were really helpful and told me...",
+      "explain": "两个动词用and连接，共享主语They，时态需保持一致。"
+     }
+    ],
+    "tips": [
+     "注意时间线：earlier this year → a few weeks later → On the 10th of March → When I got back，有助于做顺序题。",
+     "人物关系要看清：作者Sophie、同学Toby/Alice/Chris、老师Mr Scott，Toby负责拍短片。",
+     "found it hard to remember... however一句有转折，however后才是作者觉得困难的地方，别误读成喜欢火星内容。",
+     "遇到who/ what引导的从句，先找主句主谓，再判断从句修饰谁，避免长句读乱。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "a group of",
+     "cn": "一群；一组",
+     "pos": "phr."
+    },
+    {
+     "en": "on a trip to",
+     "cn": "去……的旅行",
+     "pos": "phr."
+    },
+    {
+     "en": "put my name on the list",
+     "cn": "把我的名字写在名单上",
+     "pos": "phr."
+    },
+    {
+     "en": "forgot all about it",
+     "cn": "完全忘了这件事",
+     "pos": "phr."
+    },
+    {
+     "en": "A few weeks later",
+     "cn": "几周后",
+     "pos": "phr."
+    },
+    {
+     "en": "couldn't believe it",
+     "cn": "不敢相信",
+     "pos": "phr."
+    },
+    {
+     "en": "flew from England to Florida",
+     "cn": "从英国飞往佛罗里达",
+     "pos": "phr."
+    },
+    {
+     "en": "so much to see and do",
+     "cn": "有很多可看可做的",
+     "pos": "phr."
+    },
+    {
+     "en": "agreed to make a short film",
+     "cn": "同意拍一部短片",
+     "pos": "phr."
+    },
+    {
+     "en": "learnt so much",
+     "cn": "学到很多",
+     "pos": "phr."
+    },
+    {
+     "en": "a lot about space travel",
+     "cn": "很多关于太空旅行的知识",
+     "pos": "phr."
+    },
+    {
+     "en": "be around people",
+     "cn": "和人们在一起",
+     "pos": "phr."
+    },
+    {
+     "en": "shared my love of space",
+     "cn": "与我有共同的太空爱好",
+     "pos": "phr."
+    },
+    {
+     "en": "really helpful",
+     "cn": "非常乐于助人",
+     "pos": "phr."
+    },
+    {
+     "en": "get a job with a space project",
+     "cn": "在太空项目中获得工作",
+     "pos": "phr."
+    },
+    {
+     "en": "got back to school",
+     "cn": "回到学校",
+     "pos": "phr."
+    },
+    {
+     "en": "give a talk about",
+     "cn": "做关于……的演讲/分享",
+     "pos": "phr."
+    },
+    {
+     "en": "was pleased that",
+     "cn": "对……感到高兴",
+     "pos": "phr."
+    },
+    {
+     "en": "found it quite hard to remember",
+     "cn": "发现记住……相当困难",
+     "pos": "phr."
+    },
+    {
+     "en": "at the end",
+     "cn": "在最后",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "121c5b4111e5e510",
+   "kind": "完形填空",
+   "analysis": {
+    "overview": "本文介绍北极白狼的栖息地、体型、群居与觅食习性以及幼崽特征，属于说明文，语言难度为 KET（A2）水平，含少量定语从句和状语从句。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍白狼（北极狼）的栖息地，并说明因北极人少，白狼数量仍较多。"
+     },
+     {
+      "label": "第2段",
+      "cn": "介绍白狼的体型、群居或独居、长途觅食，以及幼崽毛色和眼睛颜色的变化。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "The white wolf, which is also called the Arctic wolf, lives in the Canadian Arctic and northern Greenland.",
+      "type": "非限制性定语从句",
+      "analysis": "主句主语 The white wolf 后接 which 引导的非限制性定语从句（which 作主语，指代 the white wolf），谓语 lives 为第三人称单数，后接 in 引导的地点状语。",
+      "cn": "白狼，也被称为北极狼，生活在加拿大北极地区和格陵兰岛北部。"
+     },
+     {
+      "en": "For hundreds of years, people around the world have hunted and killed grey wolves, but because only a few people live near the Arctic, the area still has quite a large number of white wolves.",
+      "type": "并列句+原因状语从句",
+      "analysis": "由 but 连接两个并列分句。前一分句用现在完成时 have hunted and killed；后一分句含 because 引导的原因状语从句（only a few people live near the Arctic），主句 the area still has... 中 quite a large number of 修饰 white wolves。",
+      "cn": "数百年来，世界各地的人们捕杀灰狼，但由于只有少数人住在北极附近，该地区仍有相当多的白狼。"
+     },
+     {
+      "en": "They live alone or in packs with other wolves and travel many kilometres a day to find food.",
+      "type": "并列谓语+不定式目的状语",
+      "analysis": "主语 They 后接并列谓语 live 和 travel；live alone or in packs with other wolves 中 or 连接两种方式；to find food 为不定式作目的状语。",
+      "cn": "它们独自生活，或与其他狼成群生活，每天行走许多公里寻找食物。"
+     },
+     {
+      "en": "When they are born, wolf pups have dark fur and their eyes are blue, but these change to a yellow-gold colour when the wolves are about 10 weeks old.",
+      "type": "时间状语从句+并列句",
+      "analysis": "句首 When they are born 为时间状语从句；主句含并列谓语 have...and their eyes are blue；but 连接转折分句，其中 these 指代前文的 dark fur 和 blue eyes，句末又有 when 引导的时间状语从句。",
+      "cn": "狼崽出生时毛色深、眼睛是蓝色的，但当狼大约10周大时，这些会变成金黄色。"
+     },
+     {
+      "en": "However, it is possible to find a few adult wolves with blue eyes.",
+      "type": "形式主语+不定式",
+      "analysis": "it 为形式主语，真正主语是 to find a few adult wolves with blue eyes；with blue eyes 为介词短语作后置定语修饰 adult wolves。",
+      "cn": "然而，也有可能找到少数蓝眼睛的成年狼。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "非限制性定语从句",
+      "example": "The white wolf, which is also called the Arctic wolf, lives...",
+      "explain": "which 指代前面的名词，补充说明其另一个名称；从句用逗号与主句隔开，去掉后主句仍完整。"
+     },
+     {
+      "point": "现在完成时",
+      "example": "people around the world have hunted and killed grey wolves",
+      "explain": "have/has + 过去分词，表示从过去持续到现在的动作或经历，常与 for hundreds of years 连用。"
+     },
+     {
+      "point": "原因状语从句",
+      "example": "because only a few people live near the Arctic",
+      "explain": "because 引导原因，说明主句结果的原因；注意 because 后接完整句子。"
+     },
+     {
+      "point": "时间状语从句",
+      "example": "When they are born / when the wolves are about 10 weeks old",
+      "explain": "when 引导时间状语从句，表示“当……时”；从句用一般现在时，主句可用一般现在时。"
+     },
+     {
+      "point": "不定式作目的状语",
+      "example": "travel many kilometres a day to find food",
+      "explain": "to + 动词原形表示目的，回答“为什么做某事”。"
+     },
+     {
+      "point": "形式主语 it",
+      "example": "it is possible to find a few adult wolves",
+      "explain": "it 作形式主语，真正的主语是不定式短语 to find...；常见结构 it is + adj. + to do sth."
+     },
+     {
+      "point": "比较级",
+      "example": "White wolves are smaller than grey ones",
+      "explain": "smaller 是 small 的比较级，than 后接比较对象；ones 代替 grey wolves，避免重复。"
+     },
+     {
+      "point": "介词短语作后置定语",
+      "example": "adult wolves with blue eyes",
+      "explain": "with blue eyes 放在名词后，说明“长着蓝眼睛的”，修饰 adult wolves。"
+     }
+    ],
+    "tips": [
+     "注意 which 引导的定语从句：先找先行词，再看从句缺什么成分。",
+     "have hunted and killed 是现在完成时，不要误读为一般过去时；for + 时间段是常见标志。",
+     "these 是代词，回指前文的 dark fur 和 blue eyes，阅读时要联系上文。",
+     "it is possible to do sth. 中 it 不是“它”，而是形式主语，真正主语在后面。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "the white wolf",
+     "cn": "白狼",
+     "pos": "phr."
+    },
+    {
+     "en": "the Arctic wolf",
+     "cn": "北极狼",
+     "pos": "phr."
+    },
+    {
+     "en": "the Canadian Arctic",
+     "cn": "加拿大北极地区",
+     "pos": "phr."
+    },
+    {
+     "en": "northern Greenland",
+     "cn": "格陵兰岛北部",
+     "pos": "phr."
+    },
+    {
+     "en": "for hundreds of years",
+     "cn": "数百年来",
+     "pos": "phr."
+    },
+    {
+     "en": "around the world",
+     "cn": "世界各地",
+     "pos": "phr."
+    },
+    {
+     "en": "a few people",
+     "cn": "少数人",
+     "pos": "phr."
+    },
+    {
+     "en": "a large number of",
+     "cn": "大量的",
+     "pos": "phr."
+    },
+    {
+     "en": "live alone",
+     "cn": "独居",
+     "pos": "phr."
+    },
+    {
+     "en": "in packs",
+     "cn": "成群地",
+     "pos": "phr."
+    },
+    {
+     "en": "many kilometres a day",
+     "cn": "每天许多公里",
+     "pos": "phr."
+    },
+    {
+     "en": "find food",
+     "cn": "寻找食物",
+     "pos": "phr."
+    },
+    {
+     "en": "wolf pups",
+     "cn": "狼崽",
+     "pos": "phr."
+    },
+    {
+     "en": "dark fur",
+     "cn": "深色毛皮",
+     "pos": "phr."
+    },
+    {
+     "en": "a yellow-gold colour",
+     "cn": "金黄色",
+     "pos": "phr."
+    },
+    {
+     "en": "10 weeks old",
+     "cn": "10周大",
+     "pos": "phr."
+    },
+    {
+     "en": "adult wolves",
+     "cn": "成年狼",
+     "pos": "phr."
+    },
+    {
+     "en": "blue eyes",
+     "cn": "蓝眼睛",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "260a341093288779",
+   "kind": "开放式完形",
+   "analysis": {
+    "overview": "这是一封笔友自我介绍信，语言简单，属于KET A2水平。主要介绍自己的年龄、家庭、爱好（滑雪）并询问对方兴趣。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "感谢对方同意成为笔友，并说明写信有助于提高英语。"
+     },
+     {
+      "label": "第2段",
+      "cn": "自我介绍：12岁，住在布达佩斯的公寓，与父母和妹妹Adela同住，妹妹大一岁，同校。"
+     },
+     {
+      "label": "第3段",
+      "cn": "介绍爱好滑雪，冬天尽量多滑，父母常带他去有滑雪中心的Dobogoko。"
+     },
+     {
+      "label": "第4段",
+      "cn": "询问对方空闲时间喜欢做什么，请对方回信告知。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Thank you for agreeing to be my penpal.",
+      "type": "简单句（介词短语作状语）",
+      "analysis": "主谓宾：Thank you；for agreeing to be my penpal 是介词短语作原因状语；agreeing 是动名词，to be 是动词不定式作 agreeing 的宾语。",
+      "cn": "谢谢你同意做我的笔友。"
+     },
+     {
+      "en": "I would like to improve my English and writing to you will help.",
+      "type": "并列句（含不定式）",
+      "analysis": "由 and 连接两个分句：I would like to improve my English（主谓宾+不定式作宾语）；writing to you will help（动名词短语 writing to you 作主语，will help 作谓语）。",
+      "cn": "我想提高我的英语，而给你写信会有帮助。"
+     },
+     {
+      "en": "I'm 12, and I live in a flat in Budapest with my parents and my sister Adela.",
+      "type": "并列句（含介词短语）",
+      "analysis": "由 and 连接两个分句：I'm 12；I live in a flat in Budapest with my parents and my sister Adela。第二分句中 in a flat 是地点状语，in Budapest 是后置定语修饰 flat，with... 是伴随状语。",
+      "cn": "我12岁，和父母、妹妹Adela住在布达佩斯的一套公寓里。"
+     },
+     {
+      "en": "She is a year older than me, and we go to the same school.",
+      "type": "并列句（含比较级）",
+      "analysis": "由 and 连接两个分句：She is a year older than me（主系表，a year 修饰比较级 older，than me 是比较状语）；we go to the same school（主谓宾，to the same school 是地点状语）。",
+      "cn": "她比我大一岁，我们上同一所学校。"
+     },
+     {
+      "en": "My hobby is skiing and in winter I ski as much as I can.",
+      "type": "并列句（含动名词和比较结构）",
+      "analysis": "由 and 连接两个分句：My hobby is skiing（主系表，skiing 是动名词作表语）；in winter I ski as much as I can（时间状语 in winter 前置，主谓，as much as I can 是比较状语从句）。",
+      "cn": "我的爱好是滑雪，冬天我尽可能多滑。"
+     },
+     {
+      "en": "My parents often take me to Dobogoko, where there is a ski centre.",
+      "type": "复合句（非限制性定语从句）",
+      "analysis": "主句：My parents often take me to Dobogoko（主谓宾+地点状语）；where there is a ski centre 是非限制性定语从句，修饰 Dobogoko，where 在从句中作地点状语。",
+      "cn": "我父母常带我去Dobogoko，那里有一个滑雪中心。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "动名词作介词宾语",
+      "example": "Thank you for agreeing to be my penpal.",
+      "explain": "介词 for 后接动词时要用 -ing 形式，agreeing 是动名词。"
+     },
+     {
+      "point": "would like to do",
+      "example": "I would like to improve my English",
+      "explain": "would like to + 动词原形，表示“想要做某事”，比 want 更礼貌。"
+     },
+     {
+      "point": "动名词作主语",
+      "example": "writing to you will help",
+      "explain": "writing to you 是动名词短语作主语，谓语用单数 will help。"
+     },
+     {
+      "point": "比较级 + than",
+      "example": "She is a year older than me",
+      "explain": "older 是 old 的比较级，than 后接比较对象；a year 表示程度，放在比较级前。"
+     },
+     {
+      "point": "as...as one can",
+      "example": "I ski as much as I can",
+      "explain": "as much as I can 表示“尽可能多”，as...as 中间用形容词/副词原级。"
+     },
+     {
+      "point": "非限制性定语从句 where",
+      "example": "Dobogoko, where there is a ski centre",
+      "explain": "where 引导定语从句修饰地点名词，在从句中作地点状语，从句用陈述语序。"
+     },
+     {
+      "point": "一般现在时表习惯",
+      "example": "I live in a flat / I ski as much as I can",
+      "explain": "一般现在时表示经常性、习惯性的动作或状态，主语是 I 时动词用原形。"
+     },
+     {
+      "point": "介词短语作后置定语",
+      "example": "a flat in Budapest",
+      "explain": "介词短语 in Budapest 放在名词 flat 后，修饰说明地点。"
+     }
+    ],
+    "tips": [
+     "注意 thank you for doing 结构，for 后必须用 -ing 形式，不能接动词原形。",
+     "比较级前可用 a year / much / a lot 等表示程度，如 a year older。",
+     "where 引导的定语从句前通常有逗号（非限制性），翻译时先译主句再译从句。",
+     "写信类文章注意称呼和结尾，回信时要回答对方的问题（free time 活动）。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "agreeing to be my penpal",
+     "cn": "同意做我的笔友",
+     "pos": "phr."
+    },
+    {
+     "en": "improve my English",
+     "cn": "提高我的英语",
+     "pos": "phr."
+    },
+    {
+     "en": "a bit about myself",
+     "cn": "关于我自己的一点情况",
+     "pos": "phr."
+    },
+    {
+     "en": "live in a flat",
+     "cn": "住在公寓里",
+     "pos": "phr."
+    },
+    {
+     "en": "go to the same school",
+     "cn": "上同一所学校",
+     "pos": "phr."
+    },
+    {
+     "en": "in winter",
+     "cn": "在冬天",
+     "pos": "phr."
+    },
+    {
+     "en": "as much as I can",
+     "cn": "尽可能多",
+     "pos": "phr."
+    },
+    {
+     "en": "take me to Dobogoko",
+     "cn": "带我去Dobogoko",
+     "pos": "phr."
+    },
+    {
+     "en": "a ski centre",
+     "cn": "一个滑雪中心",
+     "pos": "phr."
+    },
+    {
+     "en": "enjoy doing",
+     "cn": "喜欢做某事",
+     "pos": "phr."
+    },
+    {
+     "en": "in your free time",
+     "cn": "在你的空闲时间",
+     "pos": "phr."
+    },
+    {
+     "en": "Write back",
+     "cn": "回信",
+     "pos": "phr."
+    },
+    {
+     "en": "let me know",
+     "cn": "让我知道",
+     "pos": "phr."
+    },
+    {
+     "en": "would like to",
+     "cn": "想要",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}

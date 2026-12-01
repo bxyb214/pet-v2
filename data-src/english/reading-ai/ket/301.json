@@ -1,0 +1,1022 @@
+{
+ "schema": 1,
+ "exam": "ket",
+ "test_no": 301,
+ "parts": {
+  "1": {
+   "hash": "b42a48bb63630056",
+   "kind": "短文本理解",
+   "analysis": {
+    "overview": "本文由五则KET短文本（邮件、通知、留言）组成，话题贴近校园与家庭生活，句子以一般现在时、一般将来时和祈使句为主，整体为A2基础难度。",
+    "structure": [
+     {
+      "label": "第1则",
+      "cn": "Emma邀请Lucy周末去帆船，并说明爸爸已租好小船、不介意她是第一次。"
+     },
+     {
+      "label": "第2则",
+      "cn": "唱歌课通知：地点Room 3B，有兴趣者须在周四下午前告诉Mrs Tops。"
+     },
+     {
+      "label": "第3则",
+      "cn": "Max留言告诉Jamie数学书落在自己家，明天带到学校还给他。"
+     },
+     {
+      "label": "第4则",
+      "cn": "Mr Thomas通知：本学期想加入课后体育俱乐部的学生必须先填在线表格。"
+     },
+     {
+      "label": "第5则",
+      "cn": "妈妈给Jack的留言：今晚加班约7点回，冷就开暖气，冰箱里有意大利面。"
+     },
+     {
+      "label": "第6则",
+      "cn": "学校杂志征稿通知：周二前邮件发想法，两周后交完成稿。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "My dad's rented a small boat for two days.",
+      "type": "现在完成时+介词短语",
+      "analysis": "主语My dad；谓语has rented（'s=has，现在完成时）；宾语a small boat；for two days作时间状语，表示持续两天。",
+      "cn": "我爸爸租了一条小船，租两天。"
+     },
+     {
+      "en": "It doesn't matter that it's your first time.",
+      "type": "主语从句",
+      "analysis": "It为形式主语；doesn't matter为谓语；that引导真正主语从句it's your first time（it指代sailing这件事）。",
+      "cn": "这是你第一次也没关系。"
+     },
+     {
+      "en": "Please tell Mrs Tops on by Thursday afternoon if interested.",
+      "type": "祈使句+条件省略",
+      "analysis": "Please tell为祈使句；宾语Mrs Tops on；if interested为条件状语从句的省略形式，完整为if you are interested。",
+      "cn": "如果有兴趣，请在周四下午前告诉Mrs Tops on。"
+     },
+     {
+      "en": "Anyone interested in becoming a member of an after-school sports club this term must complete an online form first.",
+      "type": "后置定语+情态动词",
+      "analysis": "主语Anyone；interested in becoming... this term为形容词短语后置作定语；谓语must complete；宾语an online form；first作状语。",
+      "cn": "本学期任何有兴趣成为课后体育俱乐部成员的人必须先填写一份在线表格。"
+     },
+     {
+      "en": "I'll bring it to school tomorrow and give it to you.",
+      "type": "一般将来时+并列谓语",
+      "analysis": "主语I；谓语will bring和(give)并列；bring it to school、give it to you均为动词+宾语+介词短语结构。",
+      "cn": "我明天会把它带到学校交给你。"
+     },
+     {
+      "en": "Email me with your ideas by Tuesday.",
+      "type": "祈使句",
+      "analysis": "Email为祈使句动词；me为宾语；with your ideas方式状语；by Tuesday为时间状语，表示不迟于周二。",
+      "cn": "在周二前把你的想法用邮件发给我。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "现在完成时（'s rented）",
+      "example": "My dad's rented a small boat for two days.",
+      "explain": "'s在此是has的缩写，不是is；have/has+过去分词表示已经完成的动作，for+时间段表示持续多久。"
+     },
+     {
+      "point": "形式主语It",
+      "example": "It doesn't matter that it's your first time.",
+      "explain": "It放句首作形式主语，真正内容由that从句说明，避免头重脚轻。"
+     },
+     {
+      "point": "条件状语从句的省略",
+      "example": "...if interested.",
+      "explain": "if interested = if you are interested，当从句主语与主句一致且含be动词时可省略主语和be。"
+     },
+     {
+      "point": "形容词短语后置定语",
+      "example": "Anyone interested in becoming a member...",
+      "explain": "interested in...修饰Anyone，放在名词后；interested in后接动名词doing。"
+     },
+     {
+      "point": "must表必须",
+      "example": "...must complete an online form first.",
+      "explain": "must+动词原形表示“必须、一定要”，语气较强，常见于通知规则。"
+     },
+     {
+      "point": "一般将来时will",
+      "example": "I'll bring it to school tomorrow...",
+      "explain": "will+动词原形表示将来要做的事，常与tomorrow、in two weeks等时间状语连用。"
+     },
+     {
+      "point": "祈使句",
+      "example": "Email me with your ideas by Tuesday.",
+      "explain": "以动词原形开头，省略主语you，表示请求、命令或指示，通知中很常见。"
+     },
+     {
+      "point": "介词by表截止时间",
+      "example": "...by Thursday afternoon / by Tuesday.",
+      "explain": "by+时间表示“不迟于某时”，强调最后期限，区别于at（在某时刻）。"
+     }
+    ],
+    "tips": [
+     "注意's的两种含义：My dad's rented中's=has（现在完成时），不是is。",
+     "by Tuesday/Thursday afternoon表示“最晚到……”，不要理解成“在……期间”。",
+     "if interested是省略句，阅读时补全为if you are interested更易理解。",
+     "通知类文本常出现must、need、please等词，抓住“谁要做什么、什么时候前做”即可。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "come sailing",
+     "cn": "去帆船航行",
+     "pos": "phr."
+    },
+    {
+     "en": "a small boat",
+     "cn": "一条小船",
+     "pos": "phr."
+    },
+    {
+     "en": "for two days",
+     "cn": "为期两天",
+     "pos": "phr."
+    },
+    {
+     "en": "It doesn't matter",
+     "cn": "没关系；不要紧",
+     "pos": "phr."
+    },
+    {
+     "en": "your first time",
+     "cn": "你第一次",
+     "pos": "phr."
+    },
+    {
+     "en": "singing lessons",
+     "cn": "唱歌课",
+     "pos": "phr."
+    },
+    {
+     "en": "on by Thursday afternoon",
+     "cn": "在周四下午前",
+     "pos": "phr."
+    },
+    {
+     "en": "if interested",
+     "cn": "如果有兴趣",
+     "pos": "phr."
+    },
+    {
+     "en": "maths book",
+     "cn": "数学书",
+     "pos": "phr."
+    },
+    {
+     "en": "bring it to school",
+     "cn": "把它带到学校",
+     "pos": "phr."
+    },
+    {
+     "en": "give it to you",
+     "cn": "把它给你",
+     "pos": "phr."
+    },
+    {
+     "en": "interested in",
+     "cn": "对……感兴趣",
+     "pos": "phr."
+    },
+    {
+     "en": "becoming a member",
+     "cn": "成为成员",
+     "pos": "phr."
+    },
+    {
+     "en": "this term",
+     "cn": "本学期",
+     "pos": "phr."
+    },
+    {
+     "en": "complete an online form",
+     "cn": "填写一份在线表格",
+     "pos": "phr."
+    },
+    {
+     "en": "working late",
+     "cn": "工作到很晚",
+     "pos": "phr."
+    },
+    {
+     "en": "Turn the heating on",
+     "cn": "打开暖气",
+     "pos": "phr."
+    },
+    {
+     "en": "in the fridge",
+     "cn": "在冰箱里",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "2": {
+   "hash": "3fbb22e50895c2fd",
+   "kind": "匹配",
+   "analysis": {
+    "overview": "本文是三则关于加拿大假期的个人经历短文（KET阅读匹配题），语言为一般过去时为主，整体难度A2，含少量定语从句、原因/时间状语从句和宾语从句。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Gary讲述去年夏天和家人及另一家人乘长途汽车去加拿大，住在森林木屋，最难忘的是骑马。"
+     },
+     {
+      "label": "第2段",
+      "cn": "Marcus讲述八月和家人去加拿大，妈妈网上订票、直飞，住Whistler小镇旅馆，看到山和花田，还游泳、徒步、漂流和购物。"
+     },
+     {
+      "label": "第3段",
+      "cn": "George讲述去年夏天学钓鱼，父母买渔具作生日礼物，一家人开车去美国国家公园露营，雨天钓鱼收获五条并拍照。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "Last summer, my family and another family we're close to went by coach to Canada.",
+      "type": "含定语从句的主从复合句",
+      "analysis": "主句主语my family and another family，谓语went，方式状语by coach，地点状语to Canada；another family后接省略关系代词that/whom的定语从句we're close to。",
+      "cn": "去年夏天，我们家和另一家关系很好的家庭乘长途汽车去了加拿大。"
+     },
+     {
+      "en": "We stayed in a little wooden house in the middle of a forest.",
+      "type": "简单句（介词短语作状语）",
+      "analysis": "主语We，谓语stayed，in a little wooden house作地点状语，in the middle of a forest进一步说明位置。",
+      "cn": "我们住在森林中间的一座小木屋里。"
+     },
+     {
+      "en": "There was an interesting shop in town where I found things to take back home for my friends.",
+      "type": "there be句型+定语从句+不定式作定语",
+      "analysis": "There was an interesting shop in town为主句；where引导定语从句修饰shop；to take back home for my friends为不定式短语作things的后置定语。",
+      "cn": "镇上有一家有趣的商店，我在那里找到了一些带回家给朋友的东西。"
+     },
+     {
+      "en": "I learnt to fish last summer, so my parents bought me fishing equipment as a birthday present.",
+      "type": "并列复合句（so连接）",
+      "analysis": "前一分句主语I，谓语learnt，宾语to fish；后一分句主语my parents，谓语bought，双宾语me和fishing equipment，as a birthday present作方式状语。",
+      "cn": "去年夏天我学会了钓鱼，所以父母给我买了渔具作为生日礼物。"
+     },
+     {
+      "en": "They said Canada is great for fishing so we could go there for our holiday to try it out.",
+      "type": "含宾语从句和目的状语的主从复合句",
+      "analysis": "主句They said后接宾语从句Canada is great for fishing so we could go there...；so引导结果/目的意味的从句；to try it out为不定式作目的状语。",
+      "cn": "他们说加拿大很适合钓鱼，所以我们可以去那里度假试一试。"
+     },
+     {
+      "en": "The next day it was raining so hard you almost couldn't see the lake.",
+      "type": "so...that结构（省略that）",
+      "analysis": "主句it was raining so hard，后接结果状语从句you almost couldn't see the lake，省略了that。",
+      "cn": "第二天雨下得很大，你几乎看不见湖。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "We stayed in a little wooden house...",
+      "explain": "叙述过去发生的旅行经历，动词用过去式（stayed, went, bought, caught等）。"
+     },
+     {
+      "point": "there be句型",
+      "example": "There was an interesting shop in town...",
+      "explain": "表示“某地有某物”，be动词与后面名词单复数一致。"
+     },
+     {
+      "point": "定语从句（where/省略关系代词）",
+      "example": "...a town called Whistler / another family we're close to",
+      "explain": "where修饰地点名词；关系代词作宾语时可省略，考生需能识别被修饰的名词。"
+     },
+     {
+      "point": "宾语从句",
+      "example": "They said Canada is great for fishing...",
+      "explain": "said后接陈述句作宾语，从句用陈述语序。"
+     },
+     {
+      "point": "不定式作目的状语/后置定语",
+      "example": "to try it out / things to take back home",
+      "explain": "to do可表示目的，也可放在名词后说明用途。"
+     },
+     {
+      "point": "so...that结果状语从句",
+      "example": "it was raining so hard you almost couldn't see the lake",
+      "explain": "so+形容词/副词(+that)表示“如此……以至于”，口语中that常省略。"
+     },
+     {
+      "point": "双宾语结构",
+      "example": "bought me fishing equipment",
+      "explain": "buy sb sth = buy sth for sb，注意人称顺序。"
+     },
+     {
+      "point": "介词短语作地点/方式状语",
+      "example": "by coach / in the middle of a forest",
+      "explain": "by+交通工具表示出行方式；in the middle of表示位置。"
+     }
+    ],
+    "tips": [
+     "匹配题先抓每人的核心信息：同行人、交通方式、住宿、活动、感受，再与题干对应。",
+     "注意Gary文中“the holiday I was quite good”表述不完整，理解大意即可，不要纠结语法错误。",
+     "时间表达（Last summer, in August, The next day）是定位关键，注意事件先后顺序。",
+     "phrases需逐字匹配原文，注意原文中Us应为US、coach、non-stop flight等拼写形式。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "last summer",
+     "cn": "去年夏天",
+     "pos": "phr."
+    },
+    {
+     "en": "by coach",
+     "cn": "乘长途汽车",
+     "pos": "phr."
+    },
+    {
+     "en": "a long journey",
+     "cn": "漫长的旅程",
+     "pos": "phr."
+    },
+    {
+     "en": "in the middle of a forest",
+     "cn": "在森林中间",
+     "pos": "phr."
+    },
+    {
+     "en": "the horse riding",
+     "cn": "骑马（活动）",
+     "pos": "phr."
+    },
+    {
+     "en": "in August",
+     "cn": "在八月",
+     "pos": "phr."
+    },
+    {
+     "en": "a non-stop flight",
+     "cn": "直飞航班",
+     "pos": "phr."
+    },
+    {
+     "en": "fields of flowers",
+     "cn": "花田",
+     "pos": "phr."
+    },
+    {
+     "en": "lots of activities",
+     "cn": "许多活动",
+     "pos": "phr."
+    },
+    {
+     "en": "whitewater rafting",
+     "cn": "白水漂流",
+     "pos": "phr."
+    },
+    {
+     "en": "take back home",
+     "cn": "带回家",
+     "pos": "phr."
+    },
+    {
+     "en": "learnt to fish",
+     "cn": "学会钓鱼",
+     "pos": "phr."
+    },
+    {
+     "en": "fishing equipment",
+     "cn": "钓鱼装备",
+     "pos": "phr."
+    },
+    {
+     "en": "as a birthday present",
+     "cn": "作为生日礼物",
+     "pos": "phr."
+    },
+    {
+     "en": "try it out",
+     "cn": "试一试",
+     "pos": "phr."
+    },
+    {
+     "en": "the national park",
+     "cn": "国家公园",
+     "pos": "phr."
+    },
+    {
+     "en": "put up our tent",
+     "cn": "搭起我们的帐篷",
+     "pos": "phr."
+    },
+    {
+     "en": "near a lake",
+     "cn": "在湖边",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "3": {
+   "hash": "e0e80be4c004d280",
+   "kind": "长篇阅读",
+   "analysis": {
+    "overview": "这是一篇关于英国歌手Harry Mack的采访式长篇阅读，语言为A2水平，以一般现在时和一般过去时为主，包含原因、时间、宾语等基础从句，整体难度适中。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍Harry Mack从男团单飞、开始个人专辑，并接受采访。"
+     },
+     {
+      "label": "第2段",
+      "cn": "他喜欢加州的原因：天气好、人好、能从公寓看海听海。"
+     },
+     {
+      "label": "第3段",
+      "cn": "他通过巡演旅途中的思考获得新专辑灵感。"
+     },
+     {
+      "label": "第4段",
+      "cn": "他喜欢写歌，上午写歌、下午练吉他。"
+     },
+     {
+      "label": "第5段",
+      "cn": "离开男团后音乐风格改变，因为自己和粉丝都长大了。"
+     },
+     {
+      "label": "第6段",
+      "cn": "他演出前会紧张，但最喜欢小型演出，因为能和粉丝聊天。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "British singer Harry Mack started his career in a boy band called Big Time, but he left last year to start work on his own album.",
+      "type": "并列句+非谓语",
+      "analysis": "主句1：Harry Mack started his career；in a boy band作地点状语，called Big Time为过去分词短语作后置定语。but连接主句2：he left last year，to start work on his own album为动词不定式作目的状语。",
+      "cn": "英国歌手Harry Mack在一个叫Big Time的男团开始职业生涯，但去年他离开去制作自己的专辑。"
+     },
+     {
+      "en": "The thing I really love is that I can see the sea from my apartment and listen to it while I'm lying in bed at night.",
+      "type": "表语从句+时间状语从句",
+      "analysis": "主句：The thing is that...；I really love为省略关系代词that的定语从句修饰The thing；that引导表语从句，从句中can see和listen并列；while引导时间状语从句。",
+      "cn": "我真正喜欢的是，我能从公寓看到大海，晚上躺在床上时还能听海声。"
+     },
+     {
+      "en": "I did 150 concerts last year with Big Time, so I was on buses and planes a lot.",
+      "type": "并列句",
+      "analysis": "前半句：I did 150 concerts last year with Big Time，主谓宾+时间状语+伴随状语；so连接结果分句：I was on buses and planes a lot，主系表结构。",
+      "cn": "去年我和Big Time做了150场演出，所以我经常坐大巴和飞机。"
+     },
+     {
+      "en": "There wasn't much to do on those journeys, except think about music.",
+      "type": "There be句型+非谓语",
+      "analysis": "There wasn't much为There be句型；to do on those journeys为不定式作后置定语；except think about music中except后接省略to的不定式。",
+      "cn": "那些旅途中没什么可做的，除了想想音乐。"
+     },
+     {
+      "en": "I write every morning at home, because there's less noise then, and I can think.",
+      "type": "原因状语从句",
+      "analysis": "主句：I write every morning at home；because引导原因状语从句，从句为There be句型；and连接并列从句I can think。",
+      "cn": "我每天上午在家写歌，因为那时噪音少，我能思考。"
+     },
+     {
+      "en": "However, my favourite is smaller concerts because I like chatting with fans before I start.",
+      "type": "原因状语从句+时间状语从句",
+      "analysis": "主句：my favourite is smaller concerts，主系表；because引导原因状语从句；before引导时间状语从句；like doing sth.结构。",
+      "cn": "不过，我最喜欢小型演出，因为我喜欢在开始前和粉丝聊天。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时",
+      "example": "he left last year",
+      "explain": "表示过去发生的动作，常与last year等过去时间连用。"
+     },
+     {
+      "point": "一般现在时",
+      "example": "I write every morning at home",
+      "explain": "表示习惯性、经常性的动作，常与every morning等频率词连用。"
+     },
+     {
+      "point": "动词不定式作目的状语",
+      "example": "to start work on his own album",
+      "explain": "to do可表示“为了做某事”，说明动作目的。"
+     },
+     {
+      "point": "过去分词作后置定语",
+      "example": "a boy band called Big Time",
+      "explain": "called Big Time修饰boy band，意为“被叫作Big Time的男团”。"
+     },
+     {
+      "point": "表语从句",
+      "example": "The thing I really love is that I can see the sea",
+      "explain": "that引导从句放在be动词后作表语，说明主语内容。"
+     },
+     {
+      "point": "原因状语从句",
+      "example": "because there's less noise then",
+      "explain": "because引导从句说明原因，回答why的问题。"
+     },
+     {
+      "point": "时间状语从句",
+      "example": "while I'm lying in bed at night",
+      "explain": "while表示“当……时”，从句常用进行时。"
+     },
+     {
+      "point": "There be句型",
+      "example": "There wasn't much to do",
+      "explain": "表示“某地有/没有某物”，be动词随后面名词变化。"
+     }
+    ],
+    "tips": [
+     "注意区分一般现在时（习惯）和一般过去时（过去经历），文中两种时态交替出现。",
+     "because、so、but、however等连接词是理解句间逻辑的关键，阅读时先抓这些词。",
+     "like doing sth.表示“喜欢做某事”，注意like后接动名词。",
+     "采访类文章要关注问句和答句的对应关系，答案通常在答句首句。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "started his career",
+     "cn": "开始他的职业生涯",
+     "pos": "phr."
+    },
+    {
+     "en": "boy band",
+     "cn": "男团；男孩乐队",
+     "pos": "phr."
+    },
+    {
+     "en": "start work on",
+     "cn": "开始着手做",
+     "pos": "phr."
+    },
+    {
+     "en": "his own album",
+     "cn": "他自己的专辑",
+     "pos": "phr."
+    },
+    {
+     "en": "the sea",
+     "cn": "大海",
+     "pos": "phr."
+    },
+    {
+     "en": "listen to",
+     "cn": "听",
+     "pos": "phr."
+    },
+    {
+     "en": "lying in bed",
+     "cn": "躺在床上",
+     "pos": "phr."
+    },
+    {
+     "en": "at night",
+     "cn": "在晚上",
+     "pos": "phr."
+    },
+    {
+     "en": "get ideas",
+     "cn": "获得灵感",
+     "pos": "phr."
+    },
+    {
+     "en": "on buses and planes",
+     "cn": "在大巴和飞机上",
+     "pos": "phr."
+    },
+    {
+     "en": "think about",
+     "cn": "考虑；思考",
+     "pos": "phr."
+    },
+    {
+     "en": "arrived at the hotel",
+     "cn": "到达酒店",
+     "pos": "phr."
+    },
+    {
+     "en": "late at night",
+     "cn": "深夜",
+     "pos": "phr."
+    },
+    {
+     "en": "in my head",
+     "cn": "在我脑海里",
+     "pos": "phr."
+    },
+    {
+     "en": "practise the new songs",
+     "cn": "练习新歌",
+     "pos": "phr."
+    },
+    {
+     "en": "on my guitar",
+     "cn": "用我的吉他",
+     "pos": "phr."
+    },
+    {
+     "en": "dance music",
+     "cn": "舞曲",
+     "pos": "phr."
+    },
+    {
+     "en": "feel a bit scared",
+     "cn": "感到有点害怕",
+     "pos": "phr."
+    },
+    {
+     "en": "chatting with fans",
+     "cn": "和粉丝聊天",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "4": {
+   "hash": "be7bb8590ef6ea57",
+   "kind": "完形填空",
+   "analysis": {
+    "overview": "本文介绍可乐树（cola tree）的起源、生长环境、外形特征以及可乐果在西非的用途，属于说明文，语言难度为 KET（A2）水平。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "介绍最早的无糖软饮料中加入可乐树果实，以及“cola”一词的来源。"
+     },
+     {
+      "label": "第2段",
+      "cn": "介绍可乐树的生长地区、生长环境偏好和外形特征。"
+     },
+     {
+      "label": "第3段",
+      "cn": "介绍可乐果（kola nut）在西非的食用、药用和送礼用途。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "One of the things that was added to them was the fruit of an African tree called the cola tree.",
+      "type": "定语从句+过去分词作定语",
+      "analysis": "主句为 One of the things ... was the fruit；that was added to them 是定语从句修饰 things；called the cola tree 是过去分词短语作后置定语修饰 tree。",
+      "cn": "被加入其中的东西之一，是一种叫作可乐树的非洲树木的果实。"
+     },
+     {
+      "en": "This is where the word for the popular soft drink ‘cola', comes from.",
+      "type": "表语从句",
+      "analysis": "主句为 This is ...；where 引导表语从句，说明“这就是……的来源”；come from 意为“来自”。",
+      "cn": "这就是流行软饮料“cola”这个词的来源。"
+     },
+     {
+      "en": "The first cola trees grew in the rainforests of Africa, but they are now also found in South America.",
+      "type": "并列句（转折）",
+      "analysis": "由 but 连接两个分句；前半句用一般过去时 grew，后半句用一般现在时被动语态 are found。",
+      "cn": "最早的可乐树生长在非洲的雨林中，但现在在南美洲也能找到它们。"
+     },
+     {
+      "en": "They prefer hot places that get a lot of rain.",
+      "type": "定语从句",
+      "analysis": "主句为 They prefer hot places；that get a lot of rain 是定语从句修饰 places，that 作从句主语。",
+      "cn": "它们更喜欢雨水多的炎热地方。"
+     },
+     {
+      "en": "Kola nuts are very important in the countries of West Africa, where they are used in food and medicine.",
+      "type": "非限制性定语从句",
+      "analysis": "主句为 Kola nuts are very important ...；where 引导非限制性定语从句修饰 countries，are used 为被动语态。",
+      "cn": "可乐果在西非国家非常重要，它们被用于食物和药物中。"
+     },
+     {
+      "en": "Kola nuts are given as gifts at weddings, and also when people visit the homes of their friends and family.",
+      "type": "被动语态+时间状语从句",
+      "analysis": "主句为 Kola nuts are given as gifts；and also 后接 when 引导的时间状语从句；are given 为一般现在时被动语态。",
+      "cn": "可乐果在婚礼上被当作礼物赠送，在人们拜访朋友和家人时也是如此。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "一般过去时被动语态",
+      "example": "the first soft drinks were invented",
+      "explain": "表示过去发生的被动动作，结构为 was/were + 过去分词。"
+     },
+     {
+      "point": "定语从句（that/where）",
+      "example": "the things that was added to them / the countries ... where they are used",
+      "explain": "that 在从句中作主语或宾语；where 在从句中作地点状语，前面是地点名词。"
+     },
+     {
+      "point": "一般现在时被动语态",
+      "example": "they are now also found / they are used in food and medicine",
+      "explain": "表示现在的状态或经常发生的被动动作，结构为 am/is/are + 过去分词。"
+     },
+     {
+      "point": "过去分词作后置定语",
+      "example": "an African tree called the cola tree",
+      "explain": "called ... 放在名词后，相当于“被叫作……的”，是常见的后置定语。"
+     },
+     {
+      "point": "表语从句",
+      "example": "This is where the word ... comes from.",
+      "explain": "where 引导的从句放在 be 动词后作表语，说明地点或来源。"
+     },
+     {
+      "point": "并列连词 but",
+      "example": "... grew in the rainforests of Africa, but they are now also found ...",
+      "explain": "but 连接两个意思相反的并列分句，表示转折。"
+     },
+     {
+      "point": "时间状语从句 when",
+      "example": "when people visit the homes of their friends and family",
+      "explain": "when 引导时间状语从句，说明主句动作发生的时间。"
+     }
+    ],
+    "tips": [
+     "注意被动语态结构：be + 过去分词，完形填空常考 was/were/are 的选择。",
+     "that 和 where 引导定语从句时，先看先行词是“物”还是“地点”，再判断从句缺主语还是缺状语。",
+     "called the cola tree 是后置定语，不要误当成谓语动词。",
+     "注意 one of the things 后接定语从句时，从句谓语常与 things 保持一致（此处原文用 was，属考试原文，理解句意即可）。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "soft drinks",
+     "cn": "软饮料（不含酒精的饮料）",
+     "pos": "phr."
+    },
+    {
+     "en": "one of the things",
+     "cn": "……之一",
+     "pos": "phr."
+    },
+    {
+     "en": "was added to",
+     "cn": "被添加到……",
+     "pos": "phr."
+    },
+    {
+     "en": "the fruit of",
+     "cn": "……的果实",
+     "pos": "phr."
+    },
+    {
+     "en": "comes from",
+     "cn": "来自；来源于",
+     "pos": "phr."
+    },
+    {
+     "en": "in the rainforests of Africa",
+     "cn": "在非洲的雨林中",
+     "pos": "phr."
+    },
+    {
+     "en": "South America",
+     "cn": "南美洲",
+     "pos": "phr."
+    },
+    {
+     "en": "prefer hot places",
+     "cn": "更喜欢炎热的地方",
+     "pos": "phr."
+    },
+    {
+     "en": "a lot of rain",
+     "cn": "大量雨水",
+     "pos": "phr."
+    },
+    {
+     "en": "purple and yellow flowers",
+     "cn": "紫色和黄色的花",
+     "pos": "phr."
+    },
+    {
+     "en": "the kola nut",
+     "cn": "可乐果",
+     "pos": "phr."
+    },
+    {
+     "en": "West Africa",
+     "cn": "西非",
+     "pos": "phr."
+    },
+    {
+     "en": "used in food and medicine",
+     "cn": "用于食物和药物中",
+     "pos": "phr."
+    },
+    {
+     "en": "given as gifts",
+     "cn": "被当作礼物赠送",
+     "pos": "phr."
+    },
+    {
+     "en": "at weddings",
+     "cn": "在婚礼上",
+     "pos": "phr."
+    },
+    {
+     "en": "the homes of their friends and family",
+     "cn": "朋友和家人的家",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  },
+  "5": {
+   "hash": "d61f3b43db3dd7de",
+   "kind": "开放式完形",
+   "analysis": {
+    "overview": "这是一封Dave写给Ali的邮件，介绍搬家原因、新房子情况以及即将转学的消息。语言为A2日常书信体，句子较短，以一般现在时和现在完成时为主，难度较低。",
+    "structure": [
+     {
+      "label": "第1段",
+      "cn": "Dave告诉Ali自己有消息要分享，并说明全家刚搬进新家。"
+     },
+     {
+      "label": "第2段",
+      "cn": "说明搬家原因：爸爸三月份换了新工作。"
+     },
+     {
+      "label": "第3段",
+      "cn": "描述新房子：三层、比旧房子大很多，并表达喜爱。"
+     },
+     {
+      "label": "第4段",
+      "cn": "介绍自己的卧室在顶层，从窗户能看得很远。"
+     },
+     {
+      "label": "第5段",
+      "cn": "介绍大花园，以及爸爸承诺假期开始后给他建树屋。"
+     },
+     {
+      "label": "第6段",
+      "cn": "提到下周开始上新学校，希望能交到新朋友。"
+     }
+    ],
+    "sentences": [
+     {
+      "en": "I've got some news you.",
+      "type": "简单句（含省略）",
+      "analysis": "主语I + 谓语have got + 宾语some news；you前省略了介词for，完整应为I've got some news for you。",
+      "cn": "我有一些消息要告诉你。"
+     },
+     {
+      "en": "We've just moved into our new house.",
+      "type": "简单句（现在完成时）",
+      "analysis": "主语We + 助动词have + 副词just + 过去分词moved + 介词短语into our new house。",
+      "cn": "我们刚搬进新家。"
+     },
+     {
+      "en": "We moved because Dad got a new job in March.",
+      "type": "主从复合句（原因状语从句）",
+      "analysis": "主句We moved；because引导原因状语从句Dad got a new job in March，从句为主谓宾结构。",
+      "cn": "我们搬家是因为爸爸三月份得到了一份新工作。"
+     },
+     {
+      "en": "Our new house has three floors and is a lot bigger than our old one.",
+      "type": "并列句（含比较级）",
+      "analysis": "两个分句由and连接：Our new house has three floors；第二个分句省略主语，is a lot bigger than our old one，使用比较级bigger than。",
+      "cn": "我们的新房子有三层，比旧房子大很多。"
+     },
+     {
+      "en": "Dad has said he'll build me a treehouse when my school holiday begins.",
+      "type": "主从复合句（宾语从句+时间状语从句）",
+      "analysis": "主句Dad has said；后接省略that的宾语从句he'll build me a treehouse；从句中when引导时间状语从句my school holiday begins。",
+      "cn": "爸爸说等我学校假期开始时，他会给我建一个树屋。"
+     },
+     {
+      "en": "I hope I'll be able to make new friends.",
+      "type": "主从复合句（宾语从句）",
+      "analysis": "主句I hope；后接省略that的宾语从句I'll be able to make new friends，其中be able to表示能力。",
+      "cn": "我希望我能交到新朋友。"
+     }
+    ],
+    "grammar": [
+     {
+      "point": "现在完成时",
+      "example": "We've just moved into our new house.",
+      "explain": "have/has + 过去分词，表示刚完成的动作；just常放在have和过去分词之间，表示“刚刚”。"
+     },
+     {
+      "point": "because引导原因状语从句",
+      "example": "We moved because Dad got a new job in March.",
+      "explain": "because后面接完整句子说明原因，不能与so同时使用。"
+     },
+     {
+      "point": "比较级",
+      "example": "is a lot bigger than our old one",
+      "explain": "形容词比较级+than表示比较；a lot修饰比较级，表示“大得多”。one代替前面提到的house，避免重复。"
+     },
+     {
+      "point": "省略that的宾语从句",
+      "example": "I hope I'll be able to make new friends.",
+      "explain": "hope、say等动词后的宾语从句常省略that，后面直接接完整句子。"
+     },
+     {
+      "point": "when引导时间状语从句",
+      "example": "when my school holiday begins",
+      "explain": "when表示“当……时”，从句用一般现在时表示将来，主句可用将来时。"
+     },
+     {
+      "point": "be able to",
+      "example": "I'll be able to make new friends.",
+      "explain": "be able to + 动词原形，表示“能够”，可与can互换，但可用于will之后。"
+     },
+     {
+      "point": "介词into表示移动方向",
+      "example": "moved into our new house",
+      "explain": "move into表示“搬进”，into强调进入某个空间内部。"
+     }
+    ],
+    "tips": [
+     "注意have got在口语/书信中相当于have，表示“有”。",
+     "比较级前可用a lot、much等修饰，但不能用very。",
+     "宾语从句和原因状语从句中，注意连接词后要接完整句子。",
+     "阅读邮件类文本时，先抓From/To和每段主题，再定位细节。"
+    ]
+   },
+   "phrases": [
+    {
+     "en": "some news",
+     "cn": "一些消息",
+     "pos": "phr."
+    },
+    {
+     "en": "moved into",
+     "cn": "搬进",
+     "pos": "phr."
+    },
+    {
+     "en": "new house",
+     "cn": "新房子",
+     "pos": "phr."
+    },
+    {
+     "en": "got a new job",
+     "cn": "得到一份新工作",
+     "pos": "phr."
+    },
+    {
+     "en": "three floors",
+     "cn": "三层",
+     "pos": "phr."
+    },
+    {
+     "en": "a lot bigger",
+     "cn": "大得多",
+     "pos": "phr."
+    },
+    {
+     "en": "old one",
+     "cn": "旧的那个",
+     "pos": "phr."
+    },
+    {
+     "en": "at the top",
+     "cn": "在顶层",
+     "pos": "phr."
+    },
+    {
+     "en": "a long way",
+     "cn": "很远",
+     "pos": "phr."
+    },
+    {
+     "en": "school holiday",
+     "cn": "学校假期",
+     "pos": "phr."
+    },
+    {
+     "en": "next week",
+     "cn": "下周",
+     "pos": "phr."
+    },
+    {
+     "en": "be able to",
+     "cn": "能够",
+     "pos": "phr."
+    },
+    {
+     "en": "make new friends",
+     "cn": "交新朋友",
+     "pos": "phr."
+    },
+    {
+     "en": "starting at a new school",
+     "cn": "开始在一所新学校上学",
+     "pos": "phr."
+    }
+   ],
+   "reviewed": false,
+   "model": "anthropic:deepseek/deepseek-flash[1m]",
+   "generated_at": "2026-11-30"
+  }
+ },
+ "meta": {
+  "model": "anthropic:deepseek/deepseek-flash[1m]",
+  "updated_at": "2026-11-30"
+ }
+}
