@@ -17,6 +17,8 @@ type PlanData = {
   banks?: string[];
   /** 每个词库的测试题型 {词库: [spell/w2m/m2w]}；缺省 = 该库默认题型（兼容老数据） */
   bank_dims?: Record<string, string[]>;
+  /** 词汇计划是否把每个词库整体打乱后再分天；缺省 = false（兼容老数据） */
+  word_shuffle?: boolean;
   /** 词汇计划结构变更时间（创建/删除/改天数）；用于让“删除”覆盖服务端旧计划 */
   plan_updated_at?: number;
   /** 阅读计划结构变更时间（创建/删除） */
@@ -61,6 +63,7 @@ export const EMPTY_PLAN: PlanData = {
   reading_books: [],
   banks: [],
   bank_dims: {},
+  word_shuffle: false,
   plan_updated_at: 0,
   reading_updated_at: 0,
 };
@@ -185,6 +188,12 @@ export function mergePlan(server: PlanData | undefined, client: PlanData | undef
     : vFresh === "server"
       ? srvBankDims
       : (hasBankDims(cliBankDims) ? cliBankDims : srvBankDims);
+  // 打乱顺序是同一份词汇计划的属性：新代际整份覆盖；同代际客户端明确带值优先
+  const vShuffle = vFresh === "client"
+    ? !!cli.word_shuffle
+    : vFresh === "server"
+      ? !!srv.word_shuffle
+      : (cli.word_shuffle !== undefined ? !!cli.word_shuffle : !!srv.word_shuffle);
 
   // 阅读计划独立时间戳
   const srvRAt = Number(srv.reading_updated_at) || 0;
@@ -215,6 +224,7 @@ export function mergePlan(server: PlanData | undefined, client: PlanData | undef
     reading_books: [...new Set(rbooks)].sort(),
     banks: [...new Set(vbanks)].sort(),
     bank_dims: vbankDims,
+    word_shuffle: vShuffle,
     plan_updated_at: Math.max(srvAt, cliAt),
     reading_updated_at: Math.max(srvRAt, cliRAt),
   };

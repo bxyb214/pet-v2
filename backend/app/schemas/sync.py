@@ -29,6 +29,7 @@ class PlanData(BaseModel):
     reading_books: list[str] = Field(default_factory=list)  # 阅读计划覆盖的教材 id；空=全部
     banks: list[str] = Field(default_factory=list)  # 词汇计划覆盖的词库 id；空=当前级别全部
     bank_dims: dict[str, list[str]] = Field(default_factory=dict)  # 每个词库的测试题型；缺省=该库默认
+    word_shuffle: bool = False  # 词汇计划是否把每个词库整体打乱后再分天
     plan_updated_at: int = Field(default=0, ge=0)  # 词汇计划结构变更时间（epoch ms）
     reading_updated_at: int = Field(default=0, ge=0)  # 阅读计划结构变更时间（epoch ms）
 

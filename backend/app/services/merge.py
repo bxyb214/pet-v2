@@ -133,17 +133,21 @@ def merge_plan(server: dict | None, client: dict | None) -> dict:
         days = cli_days
         vbanks = _seen_list(cli.get("banks"))
         vbank_dims = _bank_dims(cli.get("bank_dims"))
+        word_shuffle = bool(cli.get("word_shuffle"))
     elif srv_at > cli_at:
         length = srv.get("length") or 0
         days = srv_days
         vbanks = _seen_list(srv.get("banks"))
         vbank_dims = _bank_dims(srv.get("bank_dims"))
+        word_shuffle = bool(srv.get("word_shuffle"))
     else:
         length = cli.get("length") or srv.get("length") or 0
         days = srv_days | cli_days
         # 词库及其题型是「同一份计划的属性」，不做并集：客户端非空即以客户端为准
         vbanks = _seen_list(cli.get("banks")) or _seen_list(srv.get("banks"))
         vbank_dims = _bank_dims(cli.get("bank_dims")) or _bank_dims(srv.get("bank_dims"))
+        # 同代际客户端明确带了这个字段就以客户端为准；老数据没带则保留服务端
+        word_shuffle = bool(cli.get("word_shuffle", srv.get("word_shuffle", False)))
 
     srv_rat = _plan_at(srv, "reading_updated_at")
     cli_rat = _plan_at(cli, "reading_updated_at")
@@ -169,6 +173,7 @@ def merge_plan(server: dict | None, client: dict | None) -> dict:
         "reading_books": sorted(set(rbooks)),
         "banks": sorted(set(vbanks)),
         "bank_dims": vbank_dims,
+        "word_shuffle": word_shuffle,
         "plan_updated_at": max(srv_at, cli_at),
         "reading_updated_at": max(srv_rat, cli_rat),
     }

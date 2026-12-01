@@ -75,7 +75,7 @@ import EditWordDialog from "../components/EditWordDialog.vue";
 import BackButton from "../components/BackButton.vue";
 import { availableBankKeys, loadBanks, EMPTY_BANKS, type BankMeta } from "../core/banks";
 import type { WordEditPayload } from "../core/contentEdits";
-import { splitPlan, type WordBanks } from "../core/plan";
+import { shuffleSeedForPlan, splitPlan, type WordBanks } from "../core/plan";
 import { useLearningStore } from "../stores/learning";
 import { useAuthStore } from "../stores/auth";
 
@@ -105,7 +105,14 @@ const planKeys = computed(() => {
   return stored.length ? stored : activeKeys.value;
 });
 const planDays = computed(() =>
-  planLength.value > 0 ? splitPlan(banks.value, planLength.value, planKeys.value) : [],
+  planLength.value > 0
+    ? splitPlan(
+      banks.value,
+      planLength.value,
+      planKeys.value,
+      shuffleSeedForPlan(learning.data.plan),
+    )
+    : [],
 );
 const dayNo = computed(() => {
   const n = Number(route.query.day ?? 0);

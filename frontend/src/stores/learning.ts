@@ -277,7 +277,12 @@ export const useLearningStore = defineStore("learning", {
       }
     },
     /** 计划生成（P1：新建/改天数重置打卡；时间戳让新计划覆盖服务端旧计划） */
-    setPlan(length: number, banks: string[] = [], bankDims: Record<string, string[]> = {}): void {
+    setPlan(
+      length: number,
+      banks: string[] = [],
+      bankDims: Record<string, string[]> = {},
+      wordShuffle = false,
+    ): void {
       this.data.plan.length = length;
       this.data.plan.days_done = [];
       // 空数组/对象 = 全部词库 / 各库默认题型（兼容老数据）
@@ -288,6 +293,7 @@ export const useLearningStore = defineStore("learning", {
           .filter(([, dims]) => dims.length)
           .sort(([a], [b]) => (a < b ? -1 : 1)),
       );
+      this.data.plan.word_shuffle = !!wordShuffle;
       this.data.plan.plan_updated_at = Date.now();
       this.markDirty();
     },
@@ -297,6 +303,7 @@ export const useLearningStore = defineStore("learning", {
       this.data.plan.days_done = [];
       this.data.plan.banks = [];
       this.data.plan.bank_dims = {};
+      this.data.plan.word_shuffle = false;
       this.data.plan.plan_updated_at = Date.now();
       this.markDirty();
     },

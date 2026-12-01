@@ -56,6 +56,7 @@ def test_plan_union():
         "reading_books": [],
         "banks": [],
         "bank_dims": {},
+        "word_shuffle": False,
         "plan_updated_at": 0,
         "reading_updated_at": 0,
     }
@@ -133,6 +134,23 @@ def test_plan_banks_dims_follow_freshness():
     )
     assert out3["banks"] == ["bimo"]
     assert out3["bank_dims"] == {"bimo": ["spell"]}
+
+
+def test_plan_word_shuffle_follows_freshness():
+    """打乱顺序是计划属性：新代际覆盖旧代际；同代际客户端明确带值时以客户端为准。"""
+    older = {"length": 30, "word_shuffle": False, "plan_updated_at": 100}
+    newer = {"length": 30, "word_shuffle": True, "plan_updated_at": 200}
+    assert merge_plan(older, newer)["word_shuffle"] is True
+    newer_false = {"length": 30, "word_shuffle": False, "plan_updated_at": 300}
+    older_true = {"length": 30, "word_shuffle": True, "plan_updated_at": 200}
+    assert merge_plan(newer_false, older_true)["word_shuffle"] is False
+
+    same = {"length": 30, "word_shuffle": True, "plan_updated_at": 200}
+    assert merge_plan(same, {"length": 30, "word_shuffle": False, "plan_updated_at": 200})[
+        "word_shuffle"
+    ] is False
+    # 老客户端没带字段 → 保留服务端
+    assert merge_plan(same, {"length": 30, "plan_updated_at": 200})["word_shuffle"] is True
 
 
 def test_plan_banks_dims_dedup_sorted():

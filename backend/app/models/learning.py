@@ -1,5 +1,5 @@
 """学习数据模型：mastery / mistakes(SRS) / progress / plan。"""
-from sqlalchemy import BigInteger, Integer, String
+from sqlalchemy import BigInteger, Boolean, Integer, String
 from sqlalchemy.orm import Mapped, mapped_column
 
 from app.db import Base
@@ -49,6 +49,7 @@ class Plan(Base):
     reading_books: Mapped[str] = mapped_column(String(256), default="[]")  # 覆盖的教材 id 数组，空=全部
     banks: Mapped[str] = mapped_column(String(256), default="[]")  # 覆盖的词库 id 数组，空=当前级别全部
     bank_dims: Mapped[str] = mapped_column(String(2048), default="{}")  # {词库: 题型[]}，缺省=各库默认
+    word_shuffle: Mapped[bool] = mapped_column(Boolean, default=False)  # 每天单词是否整体打乱后切分
     # 计划结构变更时间（epoch ms）：创建/删除/改天数时更新，让删除能覆盖服务端旧计划
     plan_updated_at: Mapped[int] = mapped_column(BigInteger, default=0)
     reading_updated_at: Mapped[int] = mapped_column(BigInteger, default=0)

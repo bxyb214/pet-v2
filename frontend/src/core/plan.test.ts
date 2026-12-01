@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
-  isPlanComplete, splitPlan, validatePlan, buildReadingPlan, validateReadingPlan, readingDayOf, readingParts,
+  isPlanComplete, planSourceBanks, shuffleSeedForPlan, splitPlan, validatePlan,
+  buildReadingPlan, validateReadingPlan, readingDayOf, readingParts,
   type WordBanks,
 } from "./plan";
 
@@ -100,6 +101,45 @@ describe("splitPlan（每种词库各自平均分到各天）", () => {
     expect(() => splitPlan(banks, 0)).toThrow();
     expect(() => splitPlan(banks, -3)).toThrow();
     expect(() => splitPlan(banks, 2.5)).toThrow();
+  });
+});
+
+describe("splitPlan · 打乱顺序", () => {
+  const seed = 12345;
+
+  it("同一 seed 多次切分/跨设备一致，不同 seed 顺序不同", () => {
+    const a = splitPlan(petBanks, 30, undefined, seed);
+    const b = splitPlan(petBanks, 30, undefined, seed);
+    const c = splitPlan(petBanks, 30, undefined, 54321);
+    for (const key of Object.keys(petBanks)) {
+      const flat = (p: typeof a) => p.flatMap((d) => d.banks[key]).map((w) => w.id);
+      expect(flat(a)).toEqual(flat(b));
+      expect(flat(a)).not.toEqual(flat(c));
+    }
+  });
+
+  it("每天词集随机而非原顺序切片，但词数/并集/校验不变", () => {
+    const plan = splitPlan(petBanks, 30, undefined, seed);
+    const source = planSourceBanks(petBanks, undefined, seed);
+    for (const key of Object.keys(petBanks)) {
+      const original = petBanks[key].map((w) => w.id);
+      const firstSize = plan[0].banks[key].length;
+      expect(plan[0].banks[key].map((w) => w.id)).not.toEqual(original.slice(0, firstSize));
+      expect(plan.flatMap((d) => d.banks[key]).map((w) => w.id))
+        .toEqual(source[key].map((w) => w.id));
+      const counts = plan.map((d) => d.banks[key].length);
+      expect(Math.max(...counts) - Math.min(...counts)).toBeLessThanOrEqual(1);
+      expect(plan.reduce((s, d) => s + d.banks[key].length, 0)).toBe(original.length);
+    }
+    expect(validatePlan(petBanks, plan, undefined, seed)).toBe(true);
+    // 用原顺序校验会失败：每日词集已不是原切片
+    expect(validatePlan(petBanks, plan)).toBe(false);
+  });
+
+  it("shuffleSeedForPlan：开启时用 plan_updated_at，关闭/缺省为 0", () => {
+    expect(shuffleSeedForPlan({ word_shuffle: true, plan_updated_at: 123 })).toBe(123);
+    expect(shuffleSeedForPlan({ word_shuffle: false, plan_updated_at: 123 })).toBe(0);
+    expect(shuffleSeedForPlan({ word_shuffle: true })).toBe(1);
   });
 });
 

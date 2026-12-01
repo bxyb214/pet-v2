@@ -46,6 +46,16 @@ describe("learning store（无网络，纯本地逻辑）", () => {
     expect(s.data.plan.plan_updated_at).toBeGreaterThan(0);
   });
 
+  it("setPlan 保存「打乱顺序」，deletePlan 复位", () => {
+    const s = useLearningStore();
+    s.setPlan(30, ["bimo"], { bimo: ["spell"] }, true);
+    expect(s.data.plan.word_shuffle).toBe(true);
+    s.deletePlan();
+    expect(s.data.plan.word_shuffle).toBe(false);
+    s.setPlan(30);
+    expect(s.data.plan.word_shuffle).toBe(false);
+  });
+
   it("setPlan 在已完成计划上新建：重置打卡，保留掌握与错题", () => {
     const s = useLearningStore();
     s.setPlan(3, ["bimo"], { bimo: ["spell", "w2m"] });

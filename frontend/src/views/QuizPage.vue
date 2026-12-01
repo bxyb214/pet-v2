@@ -355,7 +355,7 @@ import {
   isIrregularWord, isWriteDim, normalizeDims, planDimsForBank, testDimsForBank,
   type QuizDim, type QuizQuestion,
 } from "../core/quiz";
-import { splitPlan, type WordBanks, type BankKey, type PlanWord } from "../core/plan";
+import { shuffleSeedForPlan, splitPlan, type WordBanks, type BankKey, type PlanWord } from "../core/plan";
 import { englishOnly, audioPending, playWordAudio, say } from "../core/say";
 import {
   clearQuizSession, freeScope, loadQuizSession, planDayAllDone, planScope, pruneQuizSessions,
@@ -397,7 +397,14 @@ const planBankKeys = computed(() => {
   return stored.length ? stored : activeKeys.value;
 });
 const planDays = computed(() =>
-  planLength.value > 0 ? splitPlan(banks.value, planLength.value, planBankKeys.value) : [],
+  planLength.value > 0
+    ? splitPlan(
+      banks.value,
+      planLength.value,
+      planBankKeys.value,
+      shuffleSeedForPlan(learning.data.plan),
+    )
+    : [],
 );
 const planDayNo = computed(() => activePlanDay.value || resolvePlanDay());
 const planDay = computed(() => planDays.value[planDayNo.value - 1] ?? null);

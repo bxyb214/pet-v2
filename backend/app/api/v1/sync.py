@@ -45,6 +45,7 @@ def _read_data(db: Session, user_id: int) -> dict:
                 "reading_books": json.loads(plan.reading_books or "[]"),
                 "banks": json.loads(plan.banks or "[]"),
                 "bank_dims": json.loads(plan.bank_dims or "{}"),
+                "word_shuffle": bool(plan.word_shuffle),
                 "plan_updated_at": plan.plan_updated_at or 0,
                 "reading_updated_at": plan.reading_updated_at or 0,
             }
@@ -52,7 +53,7 @@ def _read_data(db: Session, user_id: int) -> dict:
             else {
                 "length": 0, "days_done": [], "reading_length": 0,
                 "reading_days_done": [], "reading_books": [],
-                "banks": [], "bank_dims": {},
+                "banks": [], "bank_dims": {}, "word_shuffle": False,
                 "plan_updated_at": 0, "reading_updated_at": 0,
             }
         ),
@@ -117,6 +118,7 @@ def _write_data(db: Session, user_id: int, data: SyncData) -> None:
         {k: sorted(set(v)) for k, v in data.plan.bank_dims.items() if v},
         sort_keys=True,
     )
+    plan.word_shuffle = bool(data.plan.word_shuffle)
     plan.plan_updated_at = data.plan.plan_updated_at
     plan.reading_updated_at = data.plan.reading_updated_at
 

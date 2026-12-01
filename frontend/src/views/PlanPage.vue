@@ -21,7 +21,8 @@
 
         <p v-if="totalQuestions" class="muted plan-gen">
           共 {{ totalQuestions }} 个单词 · {{ totalTestQuestions }} 道测试题
-          （<template v-for="(t, i) in bankRules" :key="t.key"><template v-if="i">、</template>{{ t.label }} {{ t.dims }}</template>），
+          （<template v-for="(t, i) in bankRules" :key="t.key"><template v-if="i">、</template>{{ t.label }} {{ t.dims }}</template>）·
+          单词{{ planShuffle ? "随机打乱" : "按词库顺序" }}，
           学习和测试都可以按词库分别进行。
         </p>
 
@@ -45,6 +46,13 @@
         <div class="genrow" :class="{ mt: hasPlan }">
           <span class="lbl">计划天数</span>
           <n-input-number v-model:value="days" :min="1" :max="180" style="width: 132px" />
+        </div>
+        <div class="genrow">
+          <span class="lbl">单词顺序</span>
+          <n-checkbox :checked="formShuffle" @update:checked="setFormShuffle">
+            打乱顺序
+          </n-checkbox>
+          <span class="hint">勾选后先把每个词库整体打散再分天：每天分到的单词随机，刷新/换设备后不变</span>
         </div>
         <div class="genrow">
           <span class="lbl">词库</span>
@@ -103,7 +111,7 @@
         </div>
         <LoadingBlock v-if="!banksReady" plain text="词库加载中…" />
         <p v-if="previewDays.length" class="muted">
-          共 {{ previewDays.length }} 天，每种词库各自平均分到各天，每天约 {{ avgTotal }} 词（{{ previewBankNames }}）。
+          共 {{ previewDays.length }} 天，每种词库各自平均分到各天，每天约 {{ avgTotal }} 词（{{ previewBankNames }}）{{ formShuffle ? "；每天单词已随机打散" : "" }}。
           <n-tag v-if="!validateOk" type="error" size="small">切分校验未通过，请重试</n-tag>
         </p>
         <div v-if="previewDays.length" class="grid">
@@ -133,7 +141,7 @@ import LoadingBlock from "../components/LoadingBlock.vue";
 import DeletePlanModal from "../components/DeletePlanModal.vue";
 import { availableBankKeys, loadBanks, EMPTY_BANKS, type BankMeta } from "../core/banks";
 import { useAuthStore } from "../stores/auth";
-import { isPlanComplete, splitPlan, validatePlan, type PlanDay, type WordBanks } from "../core/plan";
+import { isPlanComplete, shuffleSeedForPlan, splitPlan, validatePlan, type PlanDay, type WordBanks } from "../core/plan";
 import {
   DIM_LABEL, bankDimLabel, isSynonymBank, normalizeDims, planDimsForBank,
   testDimsForBank, type QuizDim,
@@ -156,6 +164,9 @@ const activeKeys = ref<string[]>([]);
 /** 创建计划：词库为一级菜单，每个词库单独选择是否纳入与测试题型 */
 const formBanks = ref<string[]>([]);
 const formBankDims = ref<Record<string, string[]>>({});
+/** 创建计划：是否打乱单词顺序；formSeed 只用于预览（最终种子是计划生成时间） */
+const formShuffle = ref(false);
+const formSeed = ref(0);
 const activeBank = ref("");
 const banksReady = ref(false);
 void loadBanks()
@@ -242,10 +253,18 @@ function planBankDims(key: string): QuizDim[] {
   const stored = normalizeDims(learning.data.plan.bank_dims?.[key]);
   return planDimsForBank(key, stored, bankMeta.value[key]?.dims);
 }
-/** 已生成的天/题：与学习页同一套 splitPlan，保证「生成」和「开练」内容一致 */
+/** 已生成的天/题：与学习页同一套 splitPlan（含打乱种子），保证「生成」和「开练」内容一致 */
 const planDays = computed(() =>
-  hasPlan.value ? splitPlan(banks.value, planLen.value, planKeys.value) : [],
+  hasPlan.value
+    ? splitPlan(
+      banks.value,
+      planLen.value,
+      planKeys.value,
+      shuffleSeedForPlan(learning.data.plan),
+    )
+    : [],
 );
+const planShuffle = computed(() => !!learning.data.plan.word_shuffle);
 const totalQuestions = computed(() => planDays.value.reduce((s, d) => s + d.total, 0));
 /** 测试题量：每库词数 × 该库实际题型数（计划统一题型或各库默认） */
 const totalTestQuestions = computed(() =>
@@ -293,14 +312,28 @@ const avgTotal = computed(() =>
     : 0,
 );
 
+/** 预览用种子：勾选打乱时生成一次并保持，预览与确认的每日词数一致（词集在确认时按新时间戳重洗）。 */
+function previewSeed(): number {
+  if (!formShuffle.value) return 0;
+  if (!formSeed.value) formSeed.value = Date.now() || 1;
+  return formSeed.value;
+}
+
+function setFormShuffle(on: boolean): void {
+  formShuffle.value = on;
+  if (on && !formSeed.value) formSeed.value = Date.now() || 1;
+  resetPreview();
+}
+
 function preview(): void {
   if (!validForm.value) return;
-  // 按词库原始顺序切分，与学习/测试页的标签顺序一致
+  // 按词库顺序或计划种子切分，与学习/测试页保持一致
   const keys = formKeys.value;
-  const plan = splitPlan(banks.value, days.value, keys);
+  const seed = previewSeed();
+  const plan = splitPlan(banks.value, days.value, keys, seed);
   previewDays.value = plan;
   // 只校验当前选中的词库；banks.json 同时含多个级别，不能一起校验
-  validateOk.value = validatePlan(banks.value, plan, keys);
+  validateOk.value = validatePlan(banks.value, plan, keys, seed);
 }
 function resetPreview(): void {
   previewDays.value = [];
@@ -309,11 +342,15 @@ function resetPreview(): void {
 // 改天数后旧预览失效，避免「确认生成」沿用上一次的天数
 watch(days, resetPreview);
 
-/** 完成计划后新建：沿用当前计划的天数、词库与题型，仍可修改 */
+/** 完成计划后新建：沿用当前计划的天数、词库、题型与顺序设置，仍可修改 */
 function fillFormFromPlan(): void {
   days.value = Math.min(Math.max(planLen.value, 1), 180);
   formBanks.value = [...planKeys.value];
   formBankDims.value = Object.fromEntries(planKeys.value.map((k) => [k, planBankDims(k)]));
+  formShuffle.value = !!learning.data.plan.word_shuffle;
+  formSeed.value = formShuffle.value
+    ? (Number(learning.data.plan.plan_updated_at) || Date.now() || 1)
+    : 0;
   activeBank.value = planKeys.value[0] ?? "";
 }
 function startCreate(): void {
@@ -323,7 +360,12 @@ function startCreate(): void {
 }
 function confirmPlan(): void {
   const replacing = hasPlan.value;
-  learning.setPlan(previewDays.value.length, [...formKeys.value], selectedBankDims.value);
+  learning.setPlan(
+    previewDays.value.length,
+    [...formKeys.value],
+    selectedBankDims.value,
+    formShuffle.value,
+  );
   resetPreview();
   creating.value = false;
   message.success(

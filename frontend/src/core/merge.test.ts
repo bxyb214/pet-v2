@@ -75,6 +75,7 @@ describe("mergePlan", () => {
       reading_books: [],
       banks: [],
       bank_dims: {},
+      word_shuffle: false,
       plan_updated_at: 0,
       reading_updated_at: 0,
     });
@@ -94,6 +95,7 @@ describe("mergePlan", () => {
       reading_books: [],
       banks: [],
       bank_dims: {},
+      word_shuffle: false,
       plan_updated_at: 0,
       reading_updated_at: 0,
     });
@@ -130,6 +132,25 @@ describe("mergePlan", () => {
     expect(out.reading_length).toBe(20);
     expect(out.reading_days_done).toEqual(["1"]);
     expect(out.reading_books).toEqual(["t1"]);
+  });
+});
+
+describe("mergePlan · 打乱顺序", () => {
+  const base = { days_done: [], reading_length: 0, reading_days_done: [] };
+
+  it("新代际整份覆盖；同代际客户端明确带值优先，老数据保留服务端", () => {
+    const older = { ...base, length: 30, word_shuffle: false, plan_updated_at: 100 };
+    const newer = { ...base, length: 30, word_shuffle: true, plan_updated_at: 200 };
+    expect(mergePlan(older, newer).word_shuffle).toBe(true);
+
+    const newerFalse = { ...base, length: 30, word_shuffle: false, plan_updated_at: 300 };
+    expect(mergePlan(newerFalse, newer).word_shuffle).toBe(false);
+
+    const same = { ...base, length: 30, word_shuffle: true, plan_updated_at: 200 };
+    expect(mergePlan(same, { ...base, length: 30, word_shuffle: false, plan_updated_at: 200 })
+      .word_shuffle).toBe(false);
+    expect(mergePlan(same, { ...base, length: 30, plan_updated_at: 200 }).word_shuffle)
+      .toBe(true);
   });
 });
 
