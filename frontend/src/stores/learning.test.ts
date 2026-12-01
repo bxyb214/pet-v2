@@ -46,14 +46,17 @@ describe("learning store（无网络，纯本地逻辑）", () => {
     expect(s.data.plan.plan_updated_at).toBeGreaterThan(0);
   });
 
-  it("setPlan 保存「打乱顺序」，deletePlan 复位", () => {
+  it("setPlan 保存「打乱顺序」「无声」，deletePlan 复位", () => {
     const s = useLearningStore();
-    s.setPlan(30, ["bimo"], { bimo: ["spell"] }, true);
+    s.setPlan(30, ["bimo"], { bimo: ["spell"] }, true, true);
     expect(s.data.plan.word_shuffle).toBe(true);
+    expect(s.data.plan.word_silent).toBe(true);
     s.deletePlan();
     expect(s.data.plan.word_shuffle).toBe(false);
+    expect(s.data.plan.word_silent).toBe(false);
     s.setPlan(30);
     expect(s.data.plan.word_shuffle).toBe(false);
+    expect(s.data.plan.word_silent).toBe(false);
   });
 
   it("setPlan 在已完成计划上新建：重置打卡，保留掌握与错题", () => {
@@ -77,6 +80,21 @@ describe("learning store（无网络，纯本地逻辑）", () => {
     expect(s.data.plan.plan_updated_at).toBeGreaterThanOrEqual(before);
     expect(s.data.mastery).toHaveLength(1);
     expect(s.data.mistakes).toHaveLength(1);
+    // 完成摘要保留：新建计划只清每日打卡，不清历史完成
+    expect(s.data.plan.completions).toEqual([
+      { gen: before, at: expect.any(Number), days: 3 },
+    ]);
+  });
+
+  it("计划完成只记一条摘要；重测/重复打卡不重复计数", () => {
+    const s = useLearningStore();
+    s.setPlan(2, ["bimo"], { bimo: ["w2m"] });
+    s.markPlanDayDone(1);
+    s.markPlanDayDone(2);
+    s.markPlanDayDone(2);
+    expect(s.data.plan.completions).toHaveLength(1);
+    expect(s.data.plan.completions?.[0]).toMatchObject({ days: 2 });
+    expect(s.data.plan.completions?.[0].gen).toBe(s.data.plan.plan_updated_at);
   });
 
   it("deletePlan 只删词汇计划，阅读计划保留", () => {

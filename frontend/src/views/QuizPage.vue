@@ -97,6 +97,13 @@
         <div class="qtop">
           <span class="dim">{{ dimLabel }}</span>
           <span v-if="!answered" class="tip">{{ tip }}</span>
+          <n-button
+            v-else
+            size="small"
+            type="primary"
+            class="qnext"
+            @click="next"
+          >{{ isLast ? "看结果" : "下一题" }}</n-button>
         </div>
 
         <div class="stem">
@@ -111,7 +118,7 @@
           <template v-else>
             <p class="word cn" :style="wordStyle">{{ qStem }}</p>
           </template>
-          <button v-if="q.word.en" type="button" class="stem-say" :disabled="audioPending(questionAudioText())" @click="playQuestionWord">
+          <button v-if="q.word.en && !audioOff" type="button" class="stem-say" :disabled="audioPending(questionAudioText())" @click="playQuestionWord">
             <span v-if="audioPending(questionAudioText())" class="audio-spin" aria-hidden="true" />
             <svg v-else viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M11 5 6.5 9H3v6h3.5L11 19V5Z" />
@@ -262,7 +269,7 @@
             </p>
             <p v-if="q.word.example" class="fbex">{{ q.word.example }}</p>
 
-            <div class="fbactions">
+            <div v-if="!audioOff" class="fbactions">
               <n-button secondary type="primary" :loading="audioPending(q.word.en)" @click="playAudio(q.word)">
                 <template #icon>
                   <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -275,7 +282,6 @@
               <n-button v-if="q.word.example" quaternary secondary @click="playExample(q.word)">
                 听整句
               </n-button>
-              <n-button type="primary" @click="next">{{ isLast ? "看结果" : "下一题" }}</n-button>
             </div>
           </div>
         </transition>
@@ -476,6 +482,8 @@ interface BankTestState {
 const round = ref<QuizQuestion[]>([]);
 /** 本轮所属模式：与当前 URL/计划状态解耦，避免同步中途改计划污染已保存轮次 */
 const roundMode = ref<"plan" | "free">("free");
+/** 计划勾选「无声」：测验隐藏所有播放按钮，也不自动朗读 */
+const audioOff = computed(() => roundMode.value === "plan" && !!learning.data.plan.word_silent);
 /** 计划测试：每个词库一份独立题组/进度 */
 const planStates = ref<Record<string, BankTestState>>({});
 const activeBank = ref<BankKey>("");
@@ -1037,7 +1045,8 @@ watch(() => ownerName.value, () => {
 });
 
 function playIfW2M(): void {
-  // 朗读规则红线：仅看词选义（w2m）答题前自动播放发音
+  // 朗读规则红线：仅看词选义（w2m）答题前自动播放发音；计划选「无声」时完全不发声
+  if (audioOff.value) return;
   if (q.value?.dim === "w2m") playAudio(q.value.word);
 }
 
@@ -1237,6 +1246,7 @@ watch(
   padding: 20px 22px 22px;
 }
 .qtop { display: flex; align-items: center; gap: 10px; }
+.qnext { margin-left: auto; flex: none; }
 .dim {
   font-size: 11.5px; font-weight: 700; letter-spacing: 0.04em;
   color: var(--c-primary-strong);

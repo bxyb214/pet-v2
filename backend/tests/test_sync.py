@@ -46,6 +46,8 @@ def test_push_roundtrip():
                 "banks": ["gaopin", "bimo", "gaopin"],
                 "bank_dims": {"bimo": ["spell", "w2m"], "gaopin": ["m2w"]},
                 "word_shuffle": True,
+                "word_silent": True,
+                "completions": [{"gen": 30, "at": 1000, "days": 15}],
             },
         },
     }
@@ -61,6 +63,8 @@ def test_push_roundtrip():
         "bimo": ["spell", "w2m"], "gaopin": ["m2w"],
     }
     assert pull["data"]["plan"]["word_shuffle"] is True
+    assert pull["data"]["plan"]["word_silent"] is True
+    assert pull["data"]["plan"]["completions"] == [{"gen": 30, "at": 1000, "days": 15}]
 
 
 def test_push_conflict_409_and_merge_retry():

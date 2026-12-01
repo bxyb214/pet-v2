@@ -21,6 +21,14 @@ class ProgressItem(BaseModel):
     idx: int = Field(default=0, ge=0)
 
 
+class PlanCompletion(BaseModel):
+    """一条已完成计划摘要：gen=计划代际（plan_updated_at），days=计划天数。"""
+
+    gen: int = Field(default=0, ge=0)
+    at: int = Field(default=0, ge=0)  # 完成时间（epoch ms）
+    days: int = Field(default=0, ge=0, le=1000)
+
+
 class PlanData(BaseModel):
     length: int = Field(default=0)  # 任意天数，0=未生成
     days_done: list[str] = Field(default_factory=list)
@@ -30,6 +38,8 @@ class PlanData(BaseModel):
     banks: list[str] = Field(default_factory=list)  # 词汇计划覆盖的词库 id；空=当前级别全部
     bank_dims: dict[str, list[str]] = Field(default_factory=dict)  # 每个词库的测试题型；缺省=该库默认
     word_shuffle: bool = False  # 词汇计划是否把每个词库整体打乱后再分天
+    word_silent: bool = False  # 词汇计划测验是否隐藏播放声音按钮
+    completions: list[PlanCompletion] = Field(default_factory=list, max_length=100)  # 已完成计划摘要
     plan_updated_at: int = Field(default=0, ge=0)  # 词汇计划结构变更时间（epoch ms）
     reading_updated_at: int = Field(default=0, ge=0)  # 阅读计划结构变更时间（epoch ms）
 

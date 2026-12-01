@@ -7,6 +7,7 @@
  */
 import { defineStore } from "pinia";
 import { api } from "../core/api";
+import { isPlanComplete } from "../core/plan";
 import type { SyncData } from "../core/merge";
 import { createSyncEngine, EMPTY_SYNC_DATA, type SyncEngine } from "../core/sync";
 
@@ -267,12 +268,32 @@ export const useLearningStore = defineStore("learning", {
       this.data.custom_sentences = this.data.custom_sentences.filter((s) => s.sid !== sid);
       this.markDirty();
     },
+    /**
+     * 完成记录（摘要）：同一代际只记一次；新建计划不清除，供计划页展示累计打卡。
+     * gen=plan_updated_at；老计划没有代际时按天数去重。
+     */
+    _recordPlanCompletion(): void {
+      const plan = this.data.plan;
+      const gen = Number(plan.plan_updated_at) || 0;
+      if (!plan.completions) plan.completions = [];
+      const dup = gen > 0
+        ? plan.completions.some((c) => c.gen === gen)
+        : plan.completions.some((c) => c.gen === 0 && c.days === plan.length);
+      if (dup) return;
+      plan.completions.push({ gen, at: Date.now(), days: plan.length });
+    },
     /** 计划完成标记（P3 并集） */
     markPlanDayDone(day: number): void {
       const key = String(day);
-      if (!this.data.plan.days_done.includes(key)) {
-        this.data.plan.days_done.push(key);
-        this.data.plan.days_done.sort((a, b) => Number(a) - Number(b));
+      const plan = this.data.plan;
+      if (!plan.days_done.includes(key)) {
+        const wasComplete = isPlanComplete(plan.length, plan.days_done);
+        plan.days_done.push(key);
+        plan.days_done.sort((a, b) => Number(a) - Number(b));
+        // 刚好补齐最后一天时记一条完成摘要（之后新建计划也不清）
+        if (!wasComplete && isPlanComplete(plan.length, plan.days_done)) {
+          this._recordPlanCompletion();
+        }
         this.markDirty();
       }
     },
@@ -282,6 +303,7 @@ export const useLearningStore = defineStore("learning", {
       banks: string[] = [],
       bankDims: Record<string, string[]> = {},
       wordShuffle = false,
+      wordSilent = false,
     ): void {
       this.data.plan.length = length;
       this.data.plan.days_done = [];
@@ -294,6 +316,7 @@ export const useLearningStore = defineStore("learning", {
           .sort(([a], [b]) => (a < b ? -1 : 1)),
       );
       this.data.plan.word_shuffle = !!wordShuffle;
+      this.data.plan.word_silent = !!wordSilent;
       this.data.plan.plan_updated_at = Date.now();
       this.markDirty();
     },
@@ -304,6 +327,7 @@ export const useLearningStore = defineStore("learning", {
       this.data.plan.banks = [];
       this.data.plan.bank_dims = {};
       this.data.plan.word_shuffle = false;
+      this.data.plan.word_silent = false;
       this.data.plan.plan_updated_at = Date.now();
       this.markDirty();
     },

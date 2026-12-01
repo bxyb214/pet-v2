@@ -4,6 +4,7 @@ import {
   mergeMistakes,
   mergeProgress,
   mergePlan,
+  mergePlanCompletions,
   mergeSyncData,
   mergeCustomWords,
   mergeCustomSentences,
@@ -76,6 +77,8 @@ describe("mergePlan", () => {
       banks: [],
       bank_dims: {},
       word_shuffle: false,
+      word_silent: false,
+      completions: [],
       plan_updated_at: 0,
       reading_updated_at: 0,
     });
@@ -96,6 +99,8 @@ describe("mergePlan", () => {
       banks: [],
       bank_dims: {},
       word_shuffle: false,
+      word_silent: false,
+      completions: [],
       plan_updated_at: 0,
       reading_updated_at: 0,
     });
@@ -257,5 +262,60 @@ describe("mergeSyncData 入口", () => {
     expect(out.mistakes[0].word_id).toBe("w9");
     expect(out.plan.length).toBe(40);
     expect(out.custom_words[0].word).toBe("apple");
+  });
+});
+
+describe("mergePlan · 测验无声", () => {
+  const base = { days_done: [], reading_length: 0, reading_days_done: [] };
+
+  it("新代际覆盖；同代际客户端明确带值优先；老数据保留服务端", () => {
+    const older = { ...base, length: 30, word_silent: false, plan_updated_at: 100 };
+    const newer = { ...base, length: 30, word_silent: true, plan_updated_at: 200 };
+    expect(mergePlan(older, newer).word_silent).toBe(true);
+
+    const newerFalse = { ...base, length: 30, word_silent: false, plan_updated_at: 300 };
+    expect(mergePlan(newerFalse, newer).word_silent).toBe(false);
+
+    const same = { ...base, length: 30, word_silent: true, plan_updated_at: 200 };
+    expect(mergePlan(same, { ...base, length: 30, word_silent: false, plan_updated_at: 200 })
+      .word_silent).toBe(false);
+    expect(mergePlan(same, { ...base, length: 30, plan_updated_at: 200 }).word_silent)
+      .toBe(true);
+  });
+});
+
+describe("mergePlanCompletions 完成记录", () => {
+  it("按计划代际并集，同代际去重，不丢任何一边", () => {
+    const srv = [{ gen: 100, at: 5000, days: 30 }];
+    const cli = [
+      { gen: 100, at: 6000, days: 30 },
+      { gen: 200, at: 7000, days: 15 },
+    ];
+    expect(mergePlanCompletions(srv, cli)).toEqual([
+      { gen: 100, at: 5000, days: 30 },
+      { gen: 200, at: 7000, days: 15 },
+    ]);
+  });
+
+  it("老数据没有代际：按天数去重；非法项丢弃", () => {
+    expect(mergePlanCompletions(
+      [{ gen: 0, at: 100, days: 30 }],
+      [{ gen: 0, at: 200, days: 30 }, { gen: 0, at: 300, days: 0 }],
+    )).toEqual([{ gen: 0, at: 100, days: 30 }]);
+  });
+
+  it("新建计划后旧完成记录仍在合并结果里", () => {
+    const out = mergePlan(
+      {
+        length: 30, days_done: [], reading_length: 0, reading_days_done: [],
+        completions: [{ gen: 100, at: 5000, days: 30 }], plan_updated_at: 100,
+      },
+      {
+        length: 15, days_done: [], reading_length: 0, reading_days_done: [],
+        plan_updated_at: 200,
+      },
+    );
+    expect(out.completions).toEqual([{ gen: 100, at: 5000, days: 30 }]);
+    expect(out.length).toBe(15);
   });
 });

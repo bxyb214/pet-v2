@@ -19,11 +19,16 @@ type PlanData = {
   bank_dims?: Record<string, string[]>;
   /** 词汇计划是否把每个词库整体打乱后再分天；缺省 = false（兼容老数据） */
   word_shuffle?: boolean;
+  /** 词汇计划测验是否隐藏播放声音按钮；缺省 = false（兼容老数据） */
+  word_silent?: boolean;
+  /** 已完成计划摘要（gen=计划代际，days=天数）；新建计划不清，用于展示累计打卡 */
+  completions?: PlanCompletion[];
   /** 词汇计划结构变更时间（创建/删除/改天数）；用于让“删除”覆盖服务端旧计划 */
   plan_updated_at?: number;
   /** 阅读计划结构变更时间（创建/删除） */
   reading_updated_at?: number;
 };
+type PlanCompletion = { gen: number; at: number; days: number };
 type CustomWordItem = {
   id: number;
   word: string;
@@ -53,7 +58,7 @@ export type SyncData = {
   custom_words: CustomWordItem[];
   custom_sentences: CustomSentenceItem[];
 };
-export type { MasteryItem, MistakeItem, ProgressItem, PlanData, CustomWordItem, CustomSentenceItem };
+export type { MasteryItem, MistakeItem, ProgressItem, PlanData, PlanCompletion, CustomWordItem, CustomSentenceItem };
 
 export const EMPTY_PLAN: PlanData = {
   length: 0,
@@ -64,6 +69,8 @@ export const EMPTY_PLAN: PlanData = {
   banks: [],
   bank_dims: {},
   word_shuffle: false,
+  word_silent: false,
+  completions: [],
   plan_updated_at: 0,
   reading_updated_at: 0,
 };
@@ -157,6 +164,32 @@ function hasBankDims(v: Record<string, string[]>): boolean {
   return Object.keys(v).length > 0;
 }
 
+function normalizeCompletions(v: unknown): PlanCompletion[] {
+  if (!Array.isArray(v)) return [];
+  const out: PlanCompletion[] = [];
+  for (const x of v) {
+    if (!x || typeof x !== "object" || Array.isArray(x)) continue;
+    const r = x as Record<string, unknown>;
+    const gen = Math.max(Number(r.gen) || 0, 0);
+    const at = Math.max(Number(r.at) || 0, 0);
+    const days = Number(r.days) || 0;
+    if (!Number.isFinite(days) || days <= 0) continue;
+    out.push({ gen, at, days: Math.floor(days) });
+  }
+  return out;
+}
+
+/** 完成记录按计划代际并集（老数据无代际时按天数去重）；与服务端同语义，绝不丢记录。 */
+export function mergePlanCompletions(server: unknown, client: unknown): PlanCompletion[] {
+  const byKey = new Map<string, PlanCompletion>();
+  for (const c of [...normalizeCompletions(server), ...normalizeCompletions(client)]) {
+    const key = c.gen > 0 ? `g${c.gen}` : `l${c.days}`;
+    const prev = byKey.get(key);
+    if (!prev || c.at < prev.at) byKey.set(key, c);
+  }
+  return [...byKey.values()].sort((a, b) => a.at - b.at || a.gen - b.gen);
+}
+
 export function mergePlan(server: PlanData | undefined, client: PlanData | undefined): PlanData {
   const srv = server ?? EMPTY_PLAN;
   const cli = client ?? EMPTY_PLAN;
@@ -194,6 +227,12 @@ export function mergePlan(server: PlanData | undefined, client: PlanData | undef
     : vFresh === "server"
       ? !!srv.word_shuffle
       : (cli.word_shuffle !== undefined ? !!cli.word_shuffle : !!srv.word_shuffle);
+  // 测验无声同理：属于同一份计划的属性，不做并集
+  const vSilent = vFresh === "client"
+    ? !!cli.word_silent
+    : vFresh === "server"
+      ? !!srv.word_silent
+      : (cli.word_silent !== undefined ? !!cli.word_silent : !!srv.word_silent);
 
   // 阅读计划独立时间戳
   const srvRAt = Number(srv.reading_updated_at) || 0;
@@ -225,6 +264,9 @@ export function mergePlan(server: PlanData | undefined, client: PlanData | undef
     banks: [...new Set(vbanks)].sort(),
     bank_dims: vbankDims,
     word_shuffle: vShuffle,
+    word_silent: vSilent,
+    // 完成记录与计划代际无关：新建计划只重置打卡，不丢历史完成
+    completions: mergePlanCompletions(srv.completions, cli.completions),
     plan_updated_at: Math.max(srvAt, cliAt),
     reading_updated_at: Math.max(srvRAt, cliRAt),
   };

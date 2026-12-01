@@ -102,6 +102,66 @@ export function enPart(s: string): string {
   return (m ? m[1] : s).trim();
 }
 
+function levenshtein(a: string, b: string): number {
+  if (a === b) return 0;
+  if (!a.length) return b.length;
+  if (!b.length) return a.length;
+  let prev = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i += 1) {
+    const cur = new Array<number>(b.length + 1);
+    cur[0] = i;
+    for (let j = 1; j <= b.length; j += 1) {
+      const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+      cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + cost);
+    }
+    prev = cur;
+  }
+  return prev[b.length];
+}
+
+/** 两个选项的「像」程度：编辑距离 + 长度 + 首尾共同部分，0–1。 */
+function likeness(a: string, b: string): number {
+  const x = a.toLowerCase();
+  const y = b.toLowerCase();
+  const len = Math.max(x.length, y.length) || 1;
+  const lev = 1 - levenshtein(x, y) / len;
+  const lenScore = 1 - Math.abs(x.length - y.length) / len;
+  let prefix = 0;
+  while (prefix < Math.min(x.length, y.length) && x[prefix] === y[prefix]) prefix += 1;
+  let suffix = 0;
+  while (
+    suffix < Math.min(x.length, y.length) - prefix &&
+    x[x.length - 1 - suffix] === y[y.length - 1 - suffix]
+  ) {
+    suffix += 1;
+  }
+  return lev * 0.6 + lenScore * 0.2 + ((prefix + suffix) / len) * 0.2;
+}
+
+/**
+ * 干扰项挑选：优先形近/义近（编辑距离、长度、首尾）且同词性的词，避免一眼就能排除。
+ * 取最像的前 count 个；选项顺序仍由调用方随机打乱。
+ */
+function pickAlike(
+  items: Array<{ value: string; samePos?: boolean }>,
+  answer: string,
+  count: number,
+): string[] {
+  const seen = new Set([answer.trim().toLowerCase()]);
+  const pool: Array<{ value: string; score: number }> = [];
+  for (const item of items) {
+    const value = String(item.value ?? "").trim();
+    if (!value) continue;
+    const key = value.toLowerCase();
+    if (seen.has(key)) continue;
+    seen.add(key);
+    pool.push({ value, score: likeness(answer, value) + (item.samePos ? 0.12 : 0) });
+  }
+  pool.sort((a, b) => b.score - a.score);
+  return pool.slice(0, count).map((x) => x.value);
+}
+
+
 /** 题干文本：同义库 w2m 题干=原短语、m2w 题干=同义短语；动变题=原型；普通库沿用 en/cn */
 export function stemOf(word: PlanWord, dim: QuizDim): string {
   if (isVerbDim(dim) && isIrregularWord(word)) return String(word.en ?? "");
@@ -160,19 +220,11 @@ export function makeQuestion(
     if (dim === "write") {
       return { word, dim, options: [], answer, blanks: [past, pp] };
     }
-    // 选择题：选项是「过去式 / 过去分词」配对，干扰项取其他动词
-    const seen = new Set([answer]);
-    const distractors: string[] = [];
-    for (const w of shuffleWith(
-      bank.filter((x) => x.id !== word.id && isIrregularWord(x)),
-      rand,
-    )) {
-      const pair = `${String(w.past ?? "").trim()} / ${String(w.pp ?? "").trim()}`;
-      if (seen.has(pair)) continue;
-      seen.add(pair);
-      distractors.push(pair);
-      if (distractors.length === 3) break;
-    }
+    // 选择题：选项是「过去式 / 过去分词」配对，干扰项优先取形态相近的其他动词
+    const pairs = bank
+      .filter((x) => x.id !== word.id && isIrregularWord(x))
+      .map((w) => ({ value: `${String(w.past ?? "").trim()} / ${String(w.pp ?? "").trim()}` }));
+    const distractors = pickAlike(pairs, answer, 3);
     return { word, dim, options: shuffleWith([answer, ...distractors], rand), answer };
   }
   if (dim === "spell") {
@@ -182,24 +234,32 @@ export function makeQuestion(
   if (isSynonymWord(word)) {
     const fromAlt = dim === "m2w"; // 题干给同义短语，选原短语
     const answer = fromAlt ? enPart(String(word.en ?? "")) : enPart(String(word.alt ?? ""));
-    const distractors = shuffleWith(
-      bank.filter((w) => w.id !== word.id && isSynonymWord(w)),
-      rand,
-    )
-      .slice(0, 3)
-      .map((w) => enPart(String(fromAlt ? w.en : w.alt)));
+    const candidates = bank
+      .filter((w) => w.id !== word.id && isSynonymWord(w))
+      .map((w) => ({ value: enPart(String(fromAlt ? w.en : w.alt)) }));
+    const distractors = pickAlike(candidates, answer, 3);
     const options = shuffleWith([answer, ...distractors], rand);
     return { word, dim, options, answer };
   }
-  const distractors = shuffleWith(
-    bank.filter((w) => w.id !== word.id),
-    rand,
-  )
-    .slice(0, 3)
-    .map((w) => (dim === "w2m" ? w.cn : w.en));
-  const answer = dim === "w2m" ? word.cn : word.en;
-  const options = shuffleWith([answer, ...distractors], rand);
-  return { word, dim, options, answer };
+  const others = bank.filter((w) => w.id !== word.id);
+  if (dim === "w2m") {
+    // 看词选义：释义干扰项优先取词性相同、字数/用字相近的释义
+    const candidates = others.map((w) => ({
+      value: w.cn,
+      samePos: Boolean(w.pos && w.pos === word.pos),
+    }));
+    const distractors = pickAlike(candidates, word.cn, 3);
+    const options = shuffleWith([word.cn, ...distractors], rand);
+    return { word, dim, options, answer: word.cn };
+  }
+  // 看义选词：用形近词（编辑距离/长度/首尾相近）做干扰项，不能靠长相直接排除
+  const answer = word.en;
+  const candidates = others.map((w) => ({
+    value: w.en,
+    samePos: Boolean(w.pos && w.pos === word.pos),
+  }));
+  const distractors = pickAlike(candidates, answer, 3);
+  return { word, dim, options: shuffleWith([answer, ...distractors], rand), answer };
 }
 
 export function makeRound(

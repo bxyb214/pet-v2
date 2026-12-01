@@ -33,6 +33,22 @@ describe("makeQuestion", () => {
     expect(q.options).toEqual([]);
     expect(q.answer).toBe(word.en);
   });
+
+  it("m2w：干扰项优先形近词，不能靠长相直接排除", () => {
+    const near: PlanWord[] = [
+      { id: "a", en: "desert", cn: "沙漠" },
+      { id: "b", en: "dessert", cn: "甜点" },
+      { id: "c", en: "deserts", cn: "沙漠（复数）" },
+      { id: "d", en: "deserve", cn: "值得" },
+      { id: "e", en: "apple", cn: "苹果" },
+      { id: "f", en: "zebra", cn: "斑马" },
+      { id: "g", en: "tiger", cn: "老虎" },
+    ];
+    const q = makeQuestion(near, near[0], "m2w");
+    expect(q.options).toContain("desert");
+    expect(new Set(q.options.filter((o) => o !== "desert")))
+      .toEqual(new Set(["dessert", "deserts", "deserve"]));
+  });
 });
 
 describe("makeQuestion（同义替换库：考短语配对）", () => {
@@ -217,7 +233,8 @@ describe("makeTestRound（计划测试按词出多题）", () => {
     const b = makeTestRound(bank, words, testDimsForBank("gaopin"), seedFrom(100, 1, "gaopin"));
     const c = makeTestRound(bank, words, testDimsForBank("gaopin"), seedFrom(200, 1, "gaopin"));
     expect(a).toEqual(b);
-    expect(a[0].options).not.toEqual(c[0].options);
+    // 选项在「最像的一批」里抽样，单个题可能撞同一顺序；整轮比较更稳
+    expect(a.map((q) => q.options)).not.toEqual(c.map((q) => q.options));
   });
 });
 

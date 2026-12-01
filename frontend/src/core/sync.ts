@@ -38,7 +38,7 @@ const EMPTY: SyncData = {
   progress: [],
   plan: {
     length: 0, days_done: [], reading_length: 0, reading_days_done: [], reading_books: [],
-    banks: [], bank_dims: {}, word_shuffle: false,
+    banks: [], bank_dims: {}, word_shuffle: false, word_silent: false, completions: [],
     plan_updated_at: 0, reading_updated_at: 0,
   },
   custom_words: [],

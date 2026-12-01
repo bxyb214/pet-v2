@@ -57,6 +57,8 @@ def test_plan_union():
         "banks": [],
         "bank_dims": {},
         "word_shuffle": False,
+        "word_silent": False,
+        "completions": [],
         "plan_updated_at": 0,
         "reading_updated_at": 0,
     }
@@ -153,6 +155,22 @@ def test_plan_word_shuffle_follows_freshness():
     assert merge_plan(same, {"length": 30, "plan_updated_at": 200})["word_shuffle"] is True
 
 
+def test_plan_word_silent_follows_freshness():
+    """测验无声是计划属性：新代际覆盖；同代际客户端明确带值优先；老数据保留服务端。"""
+    older = {"length": 30, "word_silent": False, "plan_updated_at": 100}
+    newer = {"length": 30, "word_silent": True, "plan_updated_at": 200}
+    assert merge_plan(older, newer)["word_silent"] is True
+    newer_false = {"length": 30, "word_silent": False, "plan_updated_at": 300}
+    older_true = {"length": 30, "word_silent": True, "plan_updated_at": 200}
+    assert merge_plan(newer_false, older_true)["word_silent"] is False
+
+    same = {"length": 30, "word_silent": True, "plan_updated_at": 200}
+    assert merge_plan(same, {"length": 30, "word_silent": False, "plan_updated_at": 200})[
+        "word_silent"
+    ] is False
+    assert merge_plan(same, {"length": 30, "plan_updated_at": 200})["word_silent"] is True
+
+
 def test_plan_banks_dims_dedup_sorted():
     out = merge_plan(
         {},
@@ -163,6 +181,28 @@ def test_plan_banks_dims_dedup_sorted():
     )
     assert out["banks"] == ["bimo", "tongyi"]
     assert out["bank_dims"] == {"bimo": ["m2w", "spell"]}
+
+
+def test_plan_completions_union():
+    """完成记录按代际并集：新建计划不清历史，多设备不重复计数。"""
+    srv = {"length": 15, "plan_updated_at": 200, "completions": [{"gen": 100, "at": 5000, "days": 30}]}
+    cli = {
+        "length": 15, "plan_updated_at": 200,
+        "completions": [{"gen": 100, "at": 6000, "days": 30}, {"gen": 200, "at": 7000, "days": 15}],
+    }
+    out = merge_plan(srv, cli)
+    assert out["completions"] == [
+        {"gen": 100, "at": 5000, "days": 30},
+        {"gen": 200, "at": 7000, "days": 15},
+    ]
+    # 老数据没有代际：按天数去重；非法项丢弃
+    assert merge_plan(
+        {}, {"completions": [{"gen": 0, "at": 100, "days": 30}]}
+    )["completions"] == [{"gen": 0, "at": 100, "days": 30}]
+    assert merge_plan(
+        {"completions": [{"gen": 0, "at": 100, "days": 30}]},
+        {"completions": [{"gen": 0, "at": 200, "days": 30}, {"gen": 0, "days": 0}]},
+    )["completions"] == [{"gen": 0, "at": 100, "days": 30}]
 
 
 def test_custom_sentences_union():

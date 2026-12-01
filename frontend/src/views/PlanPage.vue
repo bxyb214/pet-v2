@@ -8,6 +8,12 @@
         <n-tag v-if="hasPlan" type="success" size="small" round :bordered="false">{{ planComplete ? "已完成" : "进行中" }}</n-tag>
       </template>
 
+      <!-- 历史完成记录：新建/删除计划都不会清掉 -->
+      <p v-if="completedCount" class="plan-history">
+        <span class="ph-check">✓</span>
+        已完成 {{ completedDays }} 天打卡<span class="ph-sep">·</span>共 {{ completedCount }} 个计划
+      </p>
+
       <!-- 空状态：与创建表单分开，只给一个主动作 -->
       <div v-if="!hasPlan && !creating && !previewDays.length" class="empty">
         <p class="empty-t">还没有词汇计划</p>
@@ -22,7 +28,7 @@
         <p v-if="totalQuestions" class="muted plan-gen">
           共 {{ totalQuestions }} 个单词 · {{ totalTestQuestions }} 道测试题
           （<template v-for="(t, i) in bankRules" :key="t.key"><template v-if="i">、</template>{{ t.label }} {{ t.dims }}</template>）·
-          单词{{ planShuffle ? "随机打乱" : "按词库顺序" }}，
+          单词{{ planShuffle ? "随机打乱" : "按词库顺序" }}{{ planSilent ? "，测验无声" : "" }}，
           学习和测试都可以按词库分别进行。
         </p>
 
@@ -53,6 +59,13 @@
             打乱顺序
           </n-checkbox>
           <span class="hint">勾选后先把每个词库整体打散再分天：每天分到的单词随机，刷新/换设备后不变</span>
+        </div>
+        <div class="genrow">
+          <span class="lbl">测验声音</span>
+          <n-checkbox :checked="formSilent" @update:checked="setFormSilent">
+            无声
+          </n-checkbox>
+          <span class="hint">勾选后测验不显示播放声音按钮，也不自动朗读（学习页不受影响）</span>
         </div>
         <div class="genrow">
           <span class="lbl">词库</span>
@@ -111,7 +124,7 @@
         </div>
         <LoadingBlock v-if="!banksReady" plain text="词库加载中…" />
         <p v-if="previewDays.length" class="muted">
-          共 {{ previewDays.length }} 天，每种词库各自平均分到各天，每天约 {{ avgTotal }} 词（{{ previewBankNames }}）{{ formShuffle ? "；每天单词已随机打散" : "" }}。
+          共 {{ previewDays.length }} 天，每种词库各自平均分到各天，每天约 {{ avgTotal }} 词（{{ previewBankNames }}）{{ formShuffle ? "；每天单词已随机打散" : "" }}{{ formSilent ? "；测验无声" : "" }}。
           <n-tag v-if="!validateOk" type="error" size="small">切分校验未通过，请重试</n-tag>
         </p>
         <div v-if="previewDays.length" class="grid">
@@ -166,6 +179,7 @@ const formBanks = ref<string[]>([]);
 const formBankDims = ref<Record<string, string[]>>({});
 /** 创建计划：是否打乱单词顺序；formSeed 只用于预览（最终种子是计划生成时间） */
 const formShuffle = ref(false);
+const formSilent = ref(false);
 const formSeed = ref(0);
 const activeBank = ref("");
 const banksReady = ref(false);
@@ -242,6 +256,10 @@ const selectedBankDims = computed(() =>
 const hasPlan = computed(() => learning.data.plan.length > 0);
 const planLen = computed(() => learning.data.plan.length);
 const planComplete = computed(() => isPlanComplete(planLen.value, learning.data.plan.days_done));
+/** 已完成计划摘要：新建计划不清，用于长期展示累计打卡 */
+const completions = computed(() => learning.data.plan.completions ?? []);
+const completedCount = computed(() => completions.value.length);
+const completedDays = computed(() => completions.value.reduce((s, c) => s + c.days, 0));
 /** 已生成计划实际使用的词库：优先计划创建时的选择，空/失效则回退当前级别全部词库 */
 const planKeys = computed(() => {
   const chosen = new Set(learning.data.plan.banks ?? []);
@@ -265,6 +283,7 @@ const planDays = computed(() =>
     : [],
 );
 const planShuffle = computed(() => !!learning.data.plan.word_shuffle);
+const planSilent = computed(() => !!learning.data.plan.word_silent);
 const totalQuestions = computed(() => planDays.value.reduce((s, d) => s + d.total, 0));
 /** 测试题量：每库词数 × 该库实际题型数（计划统一题型或各库默认） */
 const totalTestQuestions = computed(() =>
@@ -324,6 +343,9 @@ function setFormShuffle(on: boolean): void {
   if (on && !formSeed.value) formSeed.value = Date.now() || 1;
   resetPreview();
 }
+function setFormSilent(on: boolean): void {
+  formSilent.value = on;
+}
 
 function preview(): void {
   if (!validForm.value) return;
@@ -348,6 +370,7 @@ function fillFormFromPlan(): void {
   formBanks.value = [...planKeys.value];
   formBankDims.value = Object.fromEntries(planKeys.value.map((k) => [k, planBankDims(k)]));
   formShuffle.value = !!learning.data.plan.word_shuffle;
+  formSilent.value = !!learning.data.plan.word_silent;
   formSeed.value = formShuffle.value
     ? (Number(learning.data.plan.plan_updated_at) || Date.now() || 1)
     : 0;
@@ -365,6 +388,7 @@ function confirmPlan(): void {
     [...formKeys.value],
     selectedBankDims.value,
     formShuffle.value,
+    formSilent.value,
   );
   resetPreview();
   creating.value = false;
@@ -413,6 +437,17 @@ function goTest(): void {
 .muted { color: var(--c-text-2); font-size: 13.5px; }
 .plan-gen { margin: 10px 0 0; line-height: 1.6; }
 .actions { display: flex; gap: 12px; margin-top: 14px; align-items: center; flex-wrap: wrap; }
+/* 历史完成记录：安静的一行摘要，不抢当前计划进度 */
+.plan-history {
+  display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+  margin: 0 0 12px; font-size: 13.5px; color: var(--c-primary-strong);
+}
+.ph-check {
+  display: inline-grid; place-items: center; width: 18px; height: 18px;
+  border-radius: 50%; background: var(--c-primary-soft); color: var(--c-primary-strong);
+  font-size: 12px; font-weight: 700;
+}
+.ph-sep { color: var(--c-text-3, var(--c-text-2)); }
 .replace-tip { margin: 12px 0 0; color: var(--c-accent); }
 /* 删除计划：填充红 + 图标 + 投影，避免被当成普通文字按钮 */
 .del-plan { min-height: 42px; padding: 0 18px; box-shadow: 0 6px 14px rgba(220, 38, 38, 0.18); }

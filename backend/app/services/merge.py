@@ -111,6 +111,42 @@ def _bank_dims(v: Any) -> dict[str, list[str]]:
     return {str(k): sorted(set(_seen_list(v[k]))) for k in sorted(v) if _seen_list(v[k])}
 
 
+def _completions(v: Any) -> list[dict]:
+    """已完成计划摘要规范化：兼容 JSON 字符串；丢弃非法项。"""
+    if isinstance(v, str):
+        try:
+            v = json.loads(v or "[]")
+        except (json.JSONDecodeError, TypeError):
+            return []
+    if not isinstance(v, list):
+        return []
+    out: list[dict] = []
+    for x in v:
+        if not isinstance(x, dict):
+            continue
+        try:
+            gen = max(int(x.get("gen") or 0), 0)
+            at = max(int(x.get("at") or 0), 0)
+            days = int(x.get("days") or 0)
+        except (TypeError, ValueError):
+            continue
+        if days <= 0:
+            continue
+        out.append({"gen": gen, "at": at, "days": days})
+    return out
+
+
+def merge_plan_completions(server: Any, client: Any) -> list[dict]:
+    """完成记录按计划代际并集（老数据无代际时按天数去重），绝不丢记录。"""
+    by_key: dict[str, dict] = {}
+    for c in [*_completions(server), *_completions(client)]:
+        key = f"g{c['gen']}" if c["gen"] > 0 else f"l{c['days']}"
+        prev = by_key.get(key)
+        if prev is None or c["at"] < prev["at"]:
+            by_key[key] = c
+    return [by_key[k] for k in sorted(by_key, key=lambda k: (by_key[k]["at"], by_key[k]["gen"]))]
+
+
 def merge_plan(server: dict | None, client: dict | None) -> dict:
     """计划合并。
 
@@ -134,12 +170,14 @@ def merge_plan(server: dict | None, client: dict | None) -> dict:
         vbanks = _seen_list(cli.get("banks"))
         vbank_dims = _bank_dims(cli.get("bank_dims"))
         word_shuffle = bool(cli.get("word_shuffle"))
+        word_silent = bool(cli.get("word_silent"))
     elif srv_at > cli_at:
         length = srv.get("length") or 0
         days = srv_days
         vbanks = _seen_list(srv.get("banks"))
         vbank_dims = _bank_dims(srv.get("bank_dims"))
         word_shuffle = bool(srv.get("word_shuffle"))
+        word_silent = bool(srv.get("word_silent"))
     else:
         length = cli.get("length") or srv.get("length") or 0
         days = srv_days | cli_days
@@ -148,6 +186,7 @@ def merge_plan(server: dict | None, client: dict | None) -> dict:
         vbank_dims = _bank_dims(cli.get("bank_dims")) or _bank_dims(srv.get("bank_dims"))
         # 同代际客户端明确带了这个字段就以客户端为准；老数据没带则保留服务端
         word_shuffle = bool(cli.get("word_shuffle", srv.get("word_shuffle", False)))
+        word_silent = bool(cli.get("word_silent", srv.get("word_silent", False)))
 
     srv_rat = _plan_at(srv, "reading_updated_at")
     cli_rat = _plan_at(cli, "reading_updated_at")
@@ -174,6 +213,9 @@ def merge_plan(server: dict | None, client: dict | None) -> dict:
         "banks": sorted(set(vbanks)),
         "bank_dims": vbank_dims,
         "word_shuffle": word_shuffle,
+        "word_silent": word_silent,
+        # 完成记录与计划代际无关：新建计划只重置打卡，不丢历史完成
+        "completions": merge_plan_completions(srv.get("completions"), cli.get("completions")),
         "plan_updated_at": max(srv_at, cli_at),
         "reading_updated_at": max(srv_rat, cli_rat),
     }
