@@ -21,6 +21,11 @@ KET 合并规则（2026-11-28）：
 - 核心词（kword）+ 易混词（kconfuse）→ 必默（kword），按英文规范化去重；
   重复时保留核心词条目，用易混词补空字段，易混词的 id 丢弃。
 - 生难词（kcore）→ 高频；短语（kphrase）→ 固搭；同义（ksyn）不变。
+
+不规则动词（动变，2026-12-01）：
+- data-src/english/不规则动词表.json（原型 / 解释 / 过去式 / 过去分词）
+  同时构建为 PET 与 KET 的独立词库（pirv / kirv），各自 id 前缀，互不串号；
+  题型为选择题 / 默写题（choice / write），FCE 与初中英语不输出。
 """
 from __future__ import annotations
 
@@ -41,13 +46,19 @@ SRC_PET = ROOT / "PET" / "js" / "data.js"
 SRC_KET = ROOT / "PET" / "js" / "ket-data.js"
 OUT = REPO / "frontend" / "public" / "data" / "banks.json"
 PET_BOOK = REPO / "data-src" / "教材" / "PET" / "PET核心词图解+联想巧记速练.json"
+PET_ADDITIONS = REPO / "data-src" / "english" / "pet" / "word-additions.json"
+IRREGULAR_SRC = REPO / "data-src" / "english" / "不规则动词表.json"
 
-BANKS = ["bimo", "gaopin", "guding", "tongyi"]
-KET_BANKS = ["kword", "kcore", "kphrase", "ksyn"]
+BANKS = ["bimo", "gaopin", "guding", "tongyi", "pirv"]
+PET_SRC_BANKS = ["bimo", "gaopin", "guding", "tongyi"]
+KET_BANKS = ["kword", "kcore", "kphrase", "ksyn", "kirv"]
+# 同一份不规则动词表分别落到 PET / KET；前缀不同，避免跨库 id 冲突
+IRREGULAR_BANKS = [("pirv", "pv"), ("kirv", "kv")]
 KET_MERGE_PREFIX = "易混 · "
 
 FULL_DIMS = ["m2w", "w2m", "spell"]
 NO_SPELL = ["m2w", "w2m"]
+IRREGULAR_DIMS = ["choice", "write"]
 
 
 def _split_syn_pair(text: str | None) -> tuple[str, str]:
@@ -79,6 +90,8 @@ BANK_META = {
                "desc": "动词短语与固定搭配"},
     "tongyi": {"exam": "pet", "name": "同义替换", "short": "同义", "dims": NO_SPELL,
                "desc": "阅读里的同义改写对照（原短语 ↔ 同义短语）"},
+    "pirv": {"exam": "pet", "name": "不规则动词", "short": "动变", "dims": IRREGULAR_DIMS,
+             "desc": "不规则动词的过去式与过去分词"},
     "kword": {"exam": "ket", "name": "必默词", "short": "必默", "dims": FULL_DIMS,
               "desc": "KET 核心词 + 易混词（已去重）"},
     "kcore": {"exam": "ket", "name": "高频词", "short": "高频", "dims": NO_SPELL,
@@ -87,6 +100,8 @@ BANK_META = {
                 "desc": "get / take / put 等高频短语"},
     "ksyn": {"exam": "ket", "name": "同义替换", "short": "同义", "dims": NO_SPELL,
              "desc": "听力/阅读里前后换说法的地方"},
+    "kirv": {"exam": "ket", "name": "不规则动词", "short": "动变", "dims": IRREGULAR_DIMS,
+             "desc": "不规则动词的过去式与过去分词"},
     "jbimo": {"exam": "junior", "name": "必默词", "short": "必默", "dims": FULL_DIMS,
               "desc": "能力预备一级上词汇册"},
     "jgaopin": {"exam": "junior", "name": "高频词", "short": "高频", "dims": NO_SPELL,
@@ -111,7 +126,7 @@ def _load_js(path: Path, var: str) -> dict:
 
 def convert_pet(banks: dict, groups: dict, meta: dict) -> None:
     old = _load_js(SRC_PET, "PET_DATA")
-    for key in BANKS:
+    for key in PET_SRC_BANKS:
         rows = []
         for w in old["words"][key]:
             en = w.get("term") or ""
@@ -294,6 +309,114 @@ def convert_ket(banks: dict, groups: dict, meta: dict) -> dict:
     }
 
 
+def convert_irregular(banks: dict, meta: dict, path: Path = IRREGULAR_SRC) -> dict:
+    """不规则动词表 → PET / KET 各一个「动变」词库。
+
+    字段：en=原型、cn=解释、past=过去式、pp=过去分词。
+    两边内容相同，id 分别用 pv / kv 前缀，掌握度与错题互不串号。
+    """
+    if not path.exists():
+        raise SystemExit(f"缺少不规则动词表 {path}")
+    data = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(data, list) or not data:
+        raise SystemExit(f"{path.name} 应为非空数组")
+    seen: set[str] = set()
+    for idx, item in enumerate(data, start=1):
+        en = str(item.get("原型") or "").strip()
+        cn = str(item.get("解释") or "").strip()
+        past = str(item.get("过去式") or "").strip()
+        pp = str(item.get("过去分词") or "").strip()
+        if not (en and cn and past and pp):
+            raise SystemExit(f"{path.name} 第 {idx} 条缺少字段（原型/解释/过去式/过去分词）")
+        key = _norm_en(en)
+        if key in seen:
+            raise SystemExit(f"{path.name} 原型重复：{en}")
+        seen.add(key)
+    for bank, prefix in IRREGULAR_BANKS:
+        rows = []
+        for idx, item in enumerate(data, start=1):
+            rows.append({
+                "id": f"{prefix}{idx:03d}",
+                "en": str(item["原型"]).strip(),
+                "cn": str(item["解释"]).strip(),
+                "past": str(item["过去式"]).strip(),
+                "pp": str(item["过去分词"]).strip(),
+                "phonetic": "",
+                "pos": "v.",
+                "example": "",
+                "example_cn": "",
+                "category": "",
+                "audio": "",
+            })
+        banks[bank] = rows
+        meta[bank] = len(rows)
+    return {"count": len(data)}
+
+
+def apply_pet_additions(banks: dict, meta: dict, path: Path = PET_ADDITIONS) -> dict:
+    """把人工补充词条并入 PET 高频 / 固搭，并按英文与现有四库去重。
+
+    补充源只保存新增内容（data-src 可追溯）；构建时再和 bimo/gaopin/guding/tongyi
+    比对，撞词直接跳过，保证旧站数据仍是唯一事实来源。id 用 gx/dx 前缀，
+    与旧站数字 id 不冲突，掌握度/错题记录不串号。
+    """
+    stats = {"added": 0, "skipped": 0, "details": []}
+    if not path.exists():
+        print(f"提示：未找到 PET 补充词条 {path}，跳过")
+        return stats
+    data = json.loads(path.read_text(encoding="utf-8"))
+    existing: dict[str, str] = {}
+    for key in PET_SRC_BANKS:
+        for w in banks[key]:
+            existing.setdefault(_norm_en(w["en"]), key)
+    existing_ids = {w["id"] for rows in banks.values() for w in rows}
+    id_prefix = {"gaopin": "gx", "guding": "dx"}
+
+    for bank, prefix in id_prefix.items():
+        rows = data.get(bank, [])
+        if not isinstance(rows, list):
+            raise SystemExit(f"{path.name} 的 {bank} 不是数组")
+        for idx, item in enumerate(rows, start=1):
+            en = str(item.get("en") or "").strip()
+            key = _norm_en(en)
+            if not en or not key:
+                raise SystemExit(f"{path.name} 的 {bank} 第 {idx} 条缺少英文")
+            missing = [f for f in ("pos", "cn", "example") if not str(item.get(f) or "").strip()]
+            if missing:
+                raise SystemExit(f"补充词条 {en} 缺少字段：{'/'.join(missing)}")
+            if key in existing:
+                stats["skipped"] += 1
+                stats["details"].append(f"{en}(已在 {existing[key]})")
+                continue
+            row_id = f"{prefix}{idx:03d}"
+            if row_id in existing_ids:
+                raise SystemExit(f"补充词条 id 冲突：{row_id}")
+            banks[bank].append({
+                "id": row_id,
+                "en": en,
+                "cn": str(item.get("cn") or "").strip(),
+                "phonetic": str(item.get("phonetic") or "").strip(),
+                "pos": str(item.get("pos") or "").strip(),
+                "example": str(item.get("example") or "").strip(),
+                "example_cn": str(item.get("example_cn") or "").strip(),
+                "category": str(item.get("category") or "补充"),
+                "audio": "",
+            })
+            existing[key] = bank
+            existing_ids.add(row_id)
+            stats["added"] += 1
+        meta[bank] = len(banks[bank])
+
+    print(
+        f"PET 补充词条：新增 {stats['added']} 条"
+        f"（撞现有词库跳过 {stats['skipped']} 条）"
+    )
+    if stats["details"]:
+        print("  跳过： " + "、".join(stats["details"][:12])
+              + (" …" if len(stats["details"]) > 12 else ""))
+    return stats
+
+
 def main() -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
@@ -309,11 +432,13 @@ def main() -> int:
         print(f"提示：未找到 PET 核心词书 {PET_BOOK}，PET/KET 释义保持旧站原值")
     convert_pet(banks, groups, meta)
     stats = convert_ket(banks, groups, meta)
+    irregular = convert_irregular(banks, meta)
     book_hits = {"matched": 0, "updated": 0, "dirty": 0, "example": 0}
     for key in ("bimo", "gaopin", "kword", "kcore"):
         part = apply_book_to_rows(banks[key], book)
         for field in book_hits:
             book_hits[field] += part[field]
+    apply_pet_additions(banks, meta)
     junior_banks, junior_stats = build_junior_banks(book, banks)
     for key, rows in junior_banks.items():
         if rows:
@@ -331,6 +456,10 @@ def main() -> int:
     print(
         "KET 必默多词词组移入固定搭配：{moved} 条"
         "（与既有固搭重复合并 {merged} 条）".format(**stats)
+    )
+    print(
+        "不规则动词（动变）：PET / KET 各 1 库，共 {count} 条（题型：选择题 / 默写题）"
+        .format(**irregular)
     )
     if junior_stats:
         print(

@@ -1,10 +1,12 @@
 <template>
   <div class="card" :class="{ flipped }">
+    <button v-if="isAdmin" type="button" class="edit" @click.stop="emit('edit')">编辑词条</button>
     <template v-if="!flipped">
       <p class="word">{{ word.en }}</p>
+      <p v-if="isIrr && word.cn" class="irv-cn">{{ word.cn }}</p>
       <p v-if="word.phonetic && !word.alt" class="phon">{{ word.phonetic }}</p>
       <button type="button" class="flipbtn" @click="flipped = true">
-        {{ word.alt ? "看同义说法" : "看释义" }}
+        {{ word.alt ? "看同义说法" : isIrr ? "看动变" : "看释义" }}
       </button>
       <button v-if="word.en" type="button" class="audio" aria-label="听发音" :disabled="audioPending(word.en)" @click="play">
         <span v-if="audioPending(word.en)" class="audio-spin" aria-hidden="true" />
@@ -32,6 +34,18 @@
           </button>
         </p>
         <p v-if="synCn" class="syn-cn">{{ synCn }}</p>
+      </div>
+      <!-- 动变库：原型 → 过去式 / 过去分词 -->
+      <div v-else-if="isIrr" class="verbpair">
+        <p class="verbln">
+          <span class="verbtag">过去式</span>
+          <span class="verbform">{{ word.past }}</span>
+        </p>
+        <p class="verbln">
+          <span class="verbtag alt">过去分词</span>
+          <span class="verbform">{{ word.pp }}</span>
+        </p>
+        <button type="button" class="flipbtn" @click="flipped = false">翻回原型</button>
       </div>
       <div v-else class="cnrow">
         <p class="cn">{{ word.cn || "（暂无释义）" }}</p>
@@ -62,10 +76,17 @@
 <script setup lang="ts">
 import { computed, ref } from "vue";
 import type { PlanWord } from "../core/plan";
+import { isIrregularWord } from "../core/quiz";
 import { englishOnly, audioPending, playWordAudio, say } from "../core/say";
+import { useAuthStore } from "../stores/auth";
 
 const props = defineProps<{ word: PlanWord }>();
+const emit = defineEmits<{ (e: "edit"): void }>();
 const flipped = ref(false);
+const auth = useAuthStore();
+/** 动变库暂不支持原位修订（修订弹窗没有过去式 / 过去分词字段） */
+const isIrr = computed(() => isIrregularWord(props.word));
+const isAdmin = computed(() => auth.isAdmin && !isIrr.value);
 
 /** 同义库两个短语的中文释义（相同则只显示一次） */
 const synCn = computed(() => {
@@ -105,6 +126,14 @@ function sayAlt(): void {
   text-align: center;
   transition: border-color var(--dur-2) var(--ease-out), background var(--dur-2) var(--ease-out);
 }
+.edit {
+  position: absolute; top: 10px; right: 12px;
+  min-height: 30px; padding: 3px 11px;
+  border: 1px solid var(--c-line-strong); border-radius: var(--r-pill);
+  background: var(--c-surface); color: var(--c-text-2);
+  font: inherit; font-size: 12px; font-weight: 700; cursor: pointer;
+}
+.edit:hover { border-color: var(--c-primary); color: var(--c-primary-strong); }
 .word {
   margin: 0;
   font-family: var(--font-word);
@@ -218,6 +247,53 @@ function sayAlt(): void {
   font-weight: 600;
   line-height: 1.6;
   color: var(--c-text-2);
+}
+/* 动变库：过去式 / 过去分词两行 */
+.irv-cn {
+  margin: 8px 0 0;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--c-text-2);
+}
+.verbpair {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 620px;
+}
+.verbln {
+  margin: 0;
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.verbtag {
+  flex: 0 0 auto;
+  padding: 1px 8px;
+  border: 1px solid var(--c-line);
+  border-radius: var(--r-pill);
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--c-text-3);
+}
+.verbtag.alt {
+  color: var(--c-primary-strong);
+  border-color: #bfe3d1;
+  background: var(--c-primary-soft);
+}
+.verbform {
+  font-family: var(--font-word);
+  font-size: clamp(22px, 4.2vw, 30px);
+  font-weight: 800;
+  line-height: 1.4;
+  color: var(--c-primary-strong);
+  word-break: break-word;
+  overflow-wrap: anywhere;
 }
 .ex {
   margin: 14px 0 0;

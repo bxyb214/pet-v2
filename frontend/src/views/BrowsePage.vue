@@ -129,7 +129,7 @@
                 听发音
               </n-button>
             </div>
-            <p class="sub">点击卡片看{{ isSynBank ? "同义说法" : "释义" }}</p>
+            <p class="sub">点击卡片看{{ isSynBank ? "同义说法" : isIrrBank ? "动变" : "释义" }}</p>
           </template>
           <template v-else>
             <template v-if="isSynBank">
@@ -141,6 +141,11 @@
                   听同义说法
                 </n-button>
               </div>
+            </template>
+            <template v-else-if="isIrrBank">
+              <p class="word cn">{{ filtered[idx].cn }}</p>
+              <p class="irv-line"><span>过去式</span><b>{{ filtered[idx].past }}</b></p>
+              <p class="irv-line"><span>过去分词</span><b>{{ filtered[idx].pp }}</b></p>
             </template>
             <template v-else>
               <p class="word cn">{{ filtered[idx].cn }}</p>
@@ -155,16 +160,25 @@
                 </div>
               </template>
             </template>
-            <p class="sub">点击返回{{ isSynBank ? "短语" : "单词" }}</p>
+            <p class="sub">点击返回{{ isSynBank ? "短语" : isIrrBank ? "原型" : "单词" }}</p>
           </template>
         </div>
         <div class="nav">
           <n-button secondary :disabled="idx === 0" @click="prev">上一张</n-button>
           <span class="muted">{{ idx + 1 }} / {{ filtered.length }}</span>
           <n-button secondary :disabled="idx >= filtered.length - 1" @click="next">下一张</n-button>
+          <n-button v-if="auth.isAdmin && !isIrrBank && filtered[idx]" size="small" tertiary @click="openEdit(filtered[idx])">编辑当前词条</n-button>
         </div>
       </template>
     </template>
+
+    <EditWordDialog
+      v-model:show="editShow"
+      :bank="String(current)"
+      :word="editingWord"
+      @saved="onWordSaved"
+      @reset="reloadWordBanks"
+    />
   </div>
 </template>
 
@@ -182,11 +196,13 @@ import {
 import { api, downloadFile } from "../core/api";
 import { audioPending, splitExample, say } from "../core/say";
 import { availableBankKeys, bankShortLabel, loadBanks, type BankMeta, type ExamMeta } from "../core/banks";
+import type { WordEditPayload } from "../core/contentEdits";
+import EditWordDialog from "../components/EditWordDialog.vue";
 import { useAuthStore } from "../stores/auth";
 import type { WordBanks, BankKey, PlanWord } from "../core/plan";
 import type { CustomWordItem } from "../core/merge";
 import { bucketOf, masteryPct, masteryStats, requiredDimsForBank } from "../core/mastery";
-import { enPart, isSynonymBank } from "../core/quiz";
+import { enPart, isIrregularBank, isIrregularWord, isSynonymBank } from "../core/quiz";
 import { useLearningStore } from "../stores/learning";
 
 type CatKey = BankKey | "custom";
@@ -219,6 +235,22 @@ const view = ref<"list" | "card">(typeof window !== "undefined" && window.innerW
 const keyword = ref("");
 const idx = ref(0);
 const flipped = ref(false);
+const editShow = ref(false);
+const editingWord = ref<PlanWord | null>(null);
+
+function openEdit(w: PlanWord): void {
+  editingWord.value = w;
+  editShow.value = true;
+}
+function onWordSaved(payload: WordEditPayload): void {
+  if (editingWord.value) Object.assign(editingWord.value, payload);
+}
+async function reloadWordBanks(): Promise<void> {
+  const r = await loadBanks();
+  banks.value = r.banks;
+  bankMeta.value = r.bankMeta;
+  exams.value = r.exams;
+}
 
 // 生词本（Excel 批量导入）
 const myWords = ref<CustomWordItem[]>([]);
@@ -320,6 +352,8 @@ function exOf(w: PlanWord): { en: string; cn: string } {
 /* ---------- 同义替换库：展示「原短语 ↔ 同义短语」配对 ---------- */
 /** 同义词库（tongyi / ksyn）按词库 id 判定，避免个别脏数据把整库降级成普通词表 */
 const isSynBank = computed(() => isSynonymBank(String(currentBankKey.value)));
+/** 动变库（pirv / kirv）：展示原型 + 过去式 / 过去分词 */
+const isIrrBank = computed(() => isIrregularBank(String(currentBankKey.value)));
 
 /** 词条字段里的中英对照拆开：「make something to take home 制作可带回家的物品」→ 英文 + 中文 */
 function altEnOf(w: PlanWord): string {
@@ -367,7 +401,10 @@ const filtered = computed<PlanWord[]>(() => {
   const list = current.value === "custom" ? [] : (banks.value[current.value] ?? []);
   const kw = keyword.value.trim().toLowerCase();
   if (!kw) return list;
-  return list.filter((w) => w.en.toLowerCase().includes(kw) || w.cn.toLowerCase().includes(kw));
+  return list.filter((w) => {
+    const forms = isIrregularWord(w) ? `${String(w.past ?? "")} ${String(w.pp ?? "")}` : "";
+    return `${w.en} ${w.cn} ${forms}`.toLowerCase().includes(kw);
+  });
 });
 
 watch([current, keyword], () => {
@@ -396,10 +433,10 @@ const statCards = computed(() => {
   ];
 });
 
-// n-data-table 列定义（同义库：第二列显示 ↔ 同义说法；普通库：释义 / 例句）
+// n-data-table 列定义（同义库：第二列显示 ↔ 同义说法；动变库：过去式 / 过去分词；普通库：释义 / 例句）
 const columns = computed<DataTableColumns<PlanWord>>(() => [
   {
-    title: isSynBank.value ? "短语" : "单词",
+    title: isSynBank.value ? "短语" : isIrrBank.value ? "原型" : "单词",
     key: "en",
     width: 280,
     render: (w) =>
@@ -436,18 +473,35 @@ const columns = computed<DataTableColumns<PlanWord>>(() => [
             altCnOf(w) ? h("div", { class: "ex-cn2" }, altCnOf(w)) : null,
           ]),
       }
-    : {
-        title: "释义 / 例句",
-        key: "cn",
-        render: (w) => {
-          const ex = splitExample(String(w.example ?? ""), String(w.example_cn ?? ""));
-          return h("div", { class: "wc-ex" }, [
-            h("div", { class: "ex-cn" }, String(w.cn ?? "—")),
-            ex.en ? h("div", { class: "ex-en" }, ex.en) : null,
-            ex.cn ? h("div", { class: "ex-cn2" }, ex.cn) : null,
-          ]);
+    : isIrrBank.value
+      ? {
+          title: "释义 / 动变",
+          key: "irv",
+          render: (w) =>
+            h("div", { class: "wc-ex" }, [
+              h("div", { class: "ex-cn" }, String(w.cn ?? "—")),
+              h("div", { class: "irv-row" }, [
+                h("span", { class: "irv-tag" }, "过去式"),
+                h("span", null, String(w.past ?? "—")),
+              ]),
+              h("div", { class: "irv-row" }, [
+                h("span", { class: "irv-tag alt" }, "过去分词"),
+                h("span", null, String(w.pp ?? "—")),
+              ]),
+            ]),
+        }
+      : {
+          title: "释义 / 例句",
+          key: "cn",
+          render: (w) => {
+            const ex = splitExample(String(w.example ?? ""), String(w.example_cn ?? ""));
+            return h("div", { class: "wc-ex" }, [
+              h("div", { class: "ex-cn" }, String(w.cn ?? "—")),
+              ex.en ? h("div", { class: "ex-en" }, ex.en) : null,
+              ex.cn ? h("div", { class: "ex-cn2" }, ex.cn) : null,
+            ]);
+          },
         },
-      },
   {
     title: "掌握度",
     key: "pct",
@@ -476,6 +530,21 @@ const columns = computed<DataTableColumns<PlanWord>>(() => [
       );
     },
   },
+  ...(auth.isAdmin && !isIrrBank.value
+    ? [{
+        title: "操作",
+        key: "edit",
+        width: 84,
+        render: (w: PlanWord) => h(
+          NButton,
+          {
+            size: "tiny", quaternary: true, type: "primary",
+            onClick: (e: MouseEvent) => { e.stopPropagation(); openEdit(w); },
+          },
+          { default: () => "编辑" },
+        ),
+      }]
+    : []),
 ]);
 
 // 生词本操作
@@ -608,6 +677,16 @@ async function remove(id: number): Promise<void> {
 :deep(.ex-alt) { display: flex; align-items: baseline; }
 :deep(.alt-arrow) { color: #8aa094; font-weight: 700; margin-right: 6px; }
 :deep(.ex-alt-en) { font-weight: 600; font-size: 14.5px; color: var(--c-primary-strong, #15803d); line-height: 1.5; }
+/* 动变库：过去式 / 过去分词 */
+:deep(.irv-row) { display: flex; align-items: baseline; gap: 8px; font-size: 14px; color: var(--c-text, #1f2d26); line-height: 1.5; }
+:deep(.irv-tag) {
+  flex: none; padding: 0 6px; border: 1px solid var(--c-line, #e5efe9); border-radius: 999px;
+  font-size: 10.5px; font-weight: 800; color: var(--c-text-3, #8aa094);
+}
+:deep(.irv-tag.alt) { color: var(--c-primary-strong, #15803d); border-color: #bfe3d1; background: var(--c-primary-soft, #e7f6ec); }
+.irv-line { margin: 8px 0 0; display: flex; align-items: baseline; justify-content: center; gap: 10px; font-size: 15px; color: var(--c-text-2, #6b7f74); }
+.irv-line span { font-size: 11px; font-weight: 800; color: var(--c-text-3, #8aa094); }
+.irv-line b { font-family: var(--font-word); font-size: 24px; color: var(--c-primary-strong, #15803d); }
 :deep(.pct) { display: flex; align-items: center; gap: 6px; }
 :deep(.pct .n-progress) { flex: 1; }
 :deep(.pct-t) { font-size: 12px; color: var(--c-text-2, #6b7f74); font-variant-numeric: tabular-nums; width: 40px; text-align: right; }

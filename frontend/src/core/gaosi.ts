@@ -1,4 +1,5 @@
 /** 高思导引（三年级）：讲次索引与单讲内容（纯逻辑，静态 JSON 由 tools/build_gaosi_math.py 生成）。 */
+import { applyGaosiEdits, loadGaosiEdits } from "./contentEdits";
 
 export type GaosiRef = { answers: string[]; hint: string };
 
@@ -92,12 +93,22 @@ export async function loadGaosiIndex(): Promise<GaosiIndex> {
 export async function loadGaosiLecture(no: number): Promise<GaosiLecture | null> {
   const hit = lectureCache.get(no);
   if (hit) return hit;
-  const res = await fetch(`/data/math/gaosi/${no}.json`, { cache: "no-cache" });
+  const [res, edits] = await Promise.all([
+    fetch(`/data/math/gaosi/${no}.json`, { cache: "no-cache" }),
+    loadGaosiEdits(no),
+  ]);
   if (res.status === 404) return null;
   if (!res.ok) throw new Error("高思导引讲次加载失败");
   const data = (await res.json()) as GaosiLecture;
+  applyGaosiEdits(data, edits);
   lectureCache.set(no, data);
   return data;
+}
+
+/** 管理员保存/恢复题目后清缓存，下次加载重新合并覆盖内容。 */
+export function resetGaosiLectureCache(no?: number): void {
+  if (no === undefined) lectureCache.clear();
+  else lectureCache.delete(no);
 }
 
 export function questionCount(l: GaosiLecture): number {

@@ -1,4 +1,5 @@
 /** 词库数据加载：静态产物 /data/banks.json（tools/build_data.py 生成）。 */
+import { applyWordEdits, loadWordEdits } from "./contentEdits";
 import type { PlanWord, WordBanks } from "./plan";
 
 export type WordGroups = Record<string, Array<{ key: string; name: string; audio?: string }>>;
@@ -20,9 +21,9 @@ export interface ExamMeta {
   soon?: boolean;
 }
 
-const PET_BANKS = ["bimo", "gaopin", "guding", "tongyi"];
-/** KET 四库：核心词 + 易混词已合并为必默（kconfuse 不再输出） */
-const KET_BANKS = ["kword", "kcore", "kphrase", "ksyn"];
+const PET_BANKS = ["bimo", "gaopin", "guding", "tongyi", "pirv"];
+/** KET 四库：核心词 + 易混词已合并为必默（kconfuse 不再输出）；kirv 为不规则动词 */
+const KET_BANKS = ["kword", "kcore", "kphrase", "ksyn", "kirv"];
 /** 初中英语两库（词书 OCR 整理，暂只有单词） */
 const JUNIOR_BANKS = ["jbimo", "jgaopin"];
 
@@ -122,13 +123,18 @@ export function availableBankKeys(
 
 export async function loadBanks(): Promise<LoadedBanks> {
   try {
-    const res = await fetch("/data/banks.json", { cache: "no-cache" });
+    const [res, edits] = await Promise.all([
+      fetch("/data/banks.json", { cache: "no-cache" }),
+      loadWordEdits(),
+    ]);
     if (!res.ok) return { banks: EMPTY_BANKS, groups: {}, bankMeta: {}, exams: DEFAULT_EXAMS };
     const json = await res.json();
     const banks: WordBanks = { ...EMPTY_BANKS, ...(json.banks ?? {}) };
     for (const key of Object.keys(banks)) {
       banks[key] = (banks[key] ?? []).map(normalizeWord);
     }
+    // 管理员修订（按 bank + word_id）覆盖构建产物
+    applyWordEdits(banks as Record<string, PlanWord[]>, edits);
     const bankMeta: Record<string, BankMeta> = json.bankMeta ?? {};
     // 老数据没有 bankMeta 时兜底：全部当 PET
     if (!Object.keys(bankMeta).length) {

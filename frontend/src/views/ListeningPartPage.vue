@@ -3,6 +3,7 @@
     <BackButton to="/english/listening/home" label="返回听力" />
     <h1>{{ label }}</h1>
     <p class="sub">{{ hasSubs ? "听音频 · 对照字幕（可隐藏）· 0.8–1.2 倍速" : hasTranscript ? "听音频 · 对照原文（可隐藏）· 0.8–1.2 倍速" : "听音频 · 0.8–1.2 倍速" }}</p>
+    <button v-if="auth.isAdmin && pt" type="button" class="edit-btn" @click="editShow = true">编辑原文</button>
 
     <LoadingBlock v-if="!loaded" />
     <EmptyState v-else-if="error" :title="error" plain />
@@ -73,16 +74,30 @@
       <!-- 普通原文：无时间轴，不跟读高亮 -->
       <div v-if="hasTranscript" v-show="showSubs" class="transcript card">{{ pt.transcript }}</div>
     </template>
+
+    <EditListeningDialog
+      v-if="test && pt"
+      v-model:show="editShow"
+      :exam="auth.exam"
+      :test-no="test.no"
+      :part="pt.part"
+      :transcript="pt.transcript"
+      :sentences="pt.sentences"
+      @saved="onListeningSaved"
+      @reset="onListeningReset"
+    />
   </main>
 </template>
 
 <script setup lang="ts">
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from "vue";
 import { useRoute } from "vue-router";
-import { activeSentenceIdx, loadListening, type LTest } from "../core/listening";
+import { activeSentenceIdx, loadListening, resetListeningCache, type LTest } from "../core/listening";
+import type { ListeningEditPayload } from "../core/contentEdits";
 import { registerPlayerShortcuts } from "../core/keyboard";
 import { useAuthStore } from "../stores/auth";
 import BackButton from "../components/BackButton.vue";
+import EditListeningDialog from "../components/EditListeningDialog.vue";
 import LoadingBlock from "../components/LoadingBlock.vue";
 import EmptyState from "../components/EmptyState.vue";
 
@@ -111,6 +126,25 @@ const rate = ref(1.0);
 const activeIdx = ref(-1);
 const showSubs = ref(true);
 const subBox = ref<HTMLElement | null>(null);
+const editShow = ref(false);
+
+function onListeningSaved(payload: ListeningEditPayload): void {
+  const part = pt.value;
+  if (!part) return;
+  part.transcript = payload.transcript;
+  for (const s of payload.sentences) {
+    const line = part.sentences[s.i];
+    if (line) line.text = s.text;
+  }
+}
+
+/** 恢复默认后重新加载静态数据（本页缓存对象保持同一份引用）。 */
+async function onListeningReset(): Promise<void> {
+  resetListeningCache(auth.exam);
+  const d = await loadListening(auth.exam);
+  test.value = d.tests.find((t) => t.no === Number(route.params.testNo)) ?? null;
+  partNo.value = Number(route.params.part);
+}
 
 onMounted(async () => {
   try {
@@ -235,6 +269,13 @@ function fmtTime(t: number): string {
 .page { width: 100%; }
 h1 { color: var(--c-text); font-size: var(--fs-title); margin: 0 0 6px; }
 .sub { color: var(--c-text-2); font-size: var(--fs-sub); margin: 0 0 14px; }
+.edit-btn {
+  margin: -6px 0 14px; padding: 7px 14px;
+  border: 1px solid var(--c-line-strong); border-radius: var(--r-pill);
+  background: var(--c-surface); color: var(--c-text-2);
+  font: inherit; font-size: 12.5px; font-weight: 700; cursor: pointer;
+}
+.edit-btn:hover { border-color: var(--c-primary); color: var(--c-primary-strong); }
 
 .card {
   background: var(--c-surface); border: 1px solid var(--c-line);

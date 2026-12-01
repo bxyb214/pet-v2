@@ -4,7 +4,10 @@
       <span class="q-no tnum">{{ q.number ?? "·" }}</span>
       <span class="q-meta">{{ section }} · 第 {{ q.number ?? "—" }} 题</span>
       <span v-if="q.stars" class="q-stars" :aria-label="`难度 ${q.stars} 星`">{{ "★".repeat(q.stars) }}</span>
-      <button v-if="isAdmin && !submitted" type="button" class="redo" @click="revealed = !revealed">
+      <button v-if="isAdmin && !submitted" type="button" class="redo" @click="editShow = true">
+        编辑题目
+      </button>
+      <button v-if="canViewAnswer && !submitted" type="button" class="redo" @click="revealed = !revealed">
         {{ revealed ? "收起答案" : "查看答案" }}
       </button>
       <button v-if="submitted" type="button" class="redo" @click="redo">重做</button>
@@ -75,6 +78,15 @@
 
       <GaosiSolution v-if="fullVisible" :q="q" />
     </div>
+
+    <EditGaosiDialog
+      v-if="isAdmin"
+      v-model:show="editShow"
+      :lecture-no="lectureNo"
+      :question="q"
+      @saved="onEdited"
+      @reset="emit('reset')"
+    />
   </article>
 </template>
 
@@ -85,7 +97,9 @@ import type { GaosiQuestion } from "../core/gaosi";
 import type { AttemptStatus, GaosiAttempt } from "../core/gaosiPractice";
 import { answerPlan, judgeFields, normalizeAnswer } from "../core/gaosiAnswer";
 import { registerQuizShortcuts } from "../core/keyboard";
+import type { GaosiEditPayload } from "../core/contentEdits";
 import { useAuthStore } from "../stores/auth";
+import EditGaosiDialog from "./EditGaosiDialog.vue";
 import GaosiAnswerStem from "./GaosiAnswerStem.vue";
 import GaosiSolution from "./GaosiSolution.vue";
 
@@ -93,10 +107,13 @@ const props = defineProps<{
   q: GaosiQuestion;
   attempt: GaosiAttempt | null;
   section: string;
+  lectureNo: number;
 }>();
 
 const emit = defineEmits<{
   (e: "answered", p: { status: AttemptStatus; answers: string[]; correct: string[] }): void;
+  (e: "edited", payload: GaosiEditPayload): void;
+  (e: "reset"): void;
 }>();
 
 type Result = AttemptStatus | "self" | null;
@@ -113,6 +130,7 @@ const revealedFull = ref(false);
 const gaveUp = ref(false);
 const result = ref<Result>(null);
 const selfJudged = ref(false);
+const editShow = ref(false);
 
 const canViewAnswer = computed(() => auth.isAdmin || auth.gaosiAnswerEnabled);
 const fullVisible = computed(() => result.value === "correct"
@@ -271,6 +289,10 @@ function selfJudge(ok: boolean): void {
 
 function revealFull(): void {
   if (canViewAnswer.value) revealedFull.value = true;
+}
+
+function onEdited(payload: GaosiEditPayload): void {
+  emit("edited", payload);
 }
 
 function redo(): void {

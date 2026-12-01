@@ -5,6 +5,7 @@ from app.api.v1 import (
     admin,
     admin_ai,
     auth,
+    content,
     media,
     reading,
     speak,
@@ -25,5 +26,6 @@ api_router.include_router(speak_media.router)
 api_router.include_router(usage.router)
 api_router.include_router(words.router)
 api_router.include_router(reading.router)
+api_router.include_router(content.router)
 api_router.include_router(admin.router)
 api_router.include_router(admin_ai.router)

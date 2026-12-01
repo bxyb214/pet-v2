@@ -40,7 +40,7 @@
           </div>
         </template>
 
-        <WordStudyCard v-if="word" :key="word.id" :word="word" />
+        <WordStudyCard v-if="word" :key="word.id" :word="word" @edit="editShow = true" />
         <p v-else class="muted">这个词库今天没有单词。</p>
 
         <div class="navrow">
@@ -53,6 +53,15 @@
           <BackButton to="/english/words/plan" label="返回计划" variant="text" />
         </div>
       </n-card>
+
+      <EditWordDialog
+        v-if="word"
+        v-model:show="editShow"
+        :bank="bank"
+        :word="word"
+        @saved="onWordSaved"
+        @reset="reloadBanks"
+      />
     </template>
   </div>
 </template>
@@ -62,8 +71,10 @@ import { computed, ref, watch } from "vue";
 import { useRoute, useRouter } from "vue-router";
 import { NButton, NCard, NEmpty } from "naive-ui";
 import WordStudyCard from "../components/WordStudyCard.vue";
+import EditWordDialog from "../components/EditWordDialog.vue";
 import BackButton from "../components/BackButton.vue";
 import { availableBankKeys, loadBanks, EMPTY_BANKS, type BankMeta } from "../core/banks";
+import type { WordEditPayload } from "../core/contentEdits";
 import { splitPlan, type WordBanks } from "../core/plan";
 import { useLearningStore } from "../stores/learning";
 import { useAuthStore } from "../stores/auth";
@@ -112,6 +123,17 @@ const bankKeys = computed(() =>
 
 const bank = ref(String(route.query.bank ?? ""));
 const index = ref(0);
+const editShow = ref(false);
+
+async function reloadBanks(): Promise<void> {
+  const r = await loadBanks();
+  banks.value = r.banks;
+  bankMeta.value = r.bankMeta;
+}
+
+function onWordSaved(payload: WordEditPayload): void {
+  if (word.value) Object.assign(word.value, payload);
+}
 watch(
   [bankKeys, () => route.query.bank, dayNo],
   () => {

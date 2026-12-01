@@ -100,7 +100,11 @@
         </div>
 
         <div class="stem">
-          <template v-if="q.dim === 'w2m'">
+          <template v-if="qIsIrregular">
+            <p class="word" :style="wordStyle">{{ q.word.en }}</p>
+            <p v-if="q.word.cn" class="verbcn">{{ q.word.cn }}</p>
+          </template>
+          <template v-else-if="q.dim === 'w2m'">
             <p class="word" :style="wordStyle">{{ qStem }}</p>
             <p v-if="q.word.phonetic" class="phon">{{ q.word.phonetic }}</p>
           </template>
@@ -117,8 +121,59 @@
           </button>
         </div>
 
+        <!-- 动变默写：过去式 / 过去分词两个空 -->
+        <div v-if="qIsIrregular && q.dim === 'write'" class="verbrow">
+          <label class="verbfield">
+            <span class="verblbl">过去式</span>
+            <input
+              ref="verbPastEl"
+              v-model="typedPast"
+              class="spellinput verbinput"
+              :class="{ error: answered && !pastOk }"
+              type="text"
+              inputmode="text"
+              placeholder="写出过去式"
+              autocomplete="off"
+              autocapitalize="off"
+              autocorrect="off"
+              spellcheck="false"
+              aria-label="过去式"
+              :disabled="answered"
+              @keyup.enter="onVerbPastEnter"
+            />
+          </label>
+          <label class="verbfield">
+            <span class="verblbl">过去分词</span>
+            <input
+              ref="verbPpEl"
+              v-model="typedPp"
+              class="spellinput verbinput"
+              :class="{ error: answered && !ppOk }"
+              type="text"
+              inputmode="text"
+              placeholder="写出过去分词"
+              autocomplete="off"
+              autocapitalize="off"
+              autocorrect="off"
+              spellcheck="false"
+              aria-label="过去分词"
+              :disabled="answered"
+              @keyup.enter="submitVerb"
+            />
+          </label>
+          <n-button
+            v-if="!answered"
+            type="primary"
+            size="large"
+            :disabled="!typedPast.trim() || !typedPp.trim()"
+            @click="submitVerb"
+          >
+            提交
+          </n-button>
+        </div>
+
         <!-- 拼写：横线式大字号输入，答案居中 -->
-        <div v-if="q.dim === 'spell'" class="spellrow">
+        <div v-else-if="q.dim === 'spell'" class="spellrow">
           <input
             ref="spellEl"
             v-model="typed"
@@ -193,8 +248,17 @@
               <span class="alt-arrow">↔</span>
               <b>{{ synAlt }}</b>
             </p>
+            <!-- 动变库：同时给出过去式 / 过去分词 -->
+            <p v-if="qIsIrregular" class="fbverb">
+              <span>过去式 <b>{{ q.word.past }}</b></span>
+              <span>过去分词 <b>{{ q.word.pp }}</b></span>
+            </p>
             <p v-if="q.dim === 'spell' && !lastCorrect && typed.trim()" class="fbtyped">
               你写的是 <s>{{ typed.trim() }}</s>
+            </p>
+            <p v-if="qIsIrregular && q.dim === 'write' && !lastCorrect" class="fbtyped">
+              你写的是 过去式 <s>{{ typedPast.trim() || "（空）" }}</s>
+              · 过去分词 <s>{{ typedPp.trim() || "（空）" }}</s>
             </p>
             <p v-if="q.word.example" class="fbex">{{ q.word.example }}</p>
 
@@ -287,8 +351,9 @@ import { availableBankKeys, loadBanks, type BankMeta } from "../core/banks";
 import { useAuthStore } from "../stores/auth";
 import {
   makeRound, makeTestRound, seedFrom, stemOf, isSynonymWord,
-  bankDimLabel, checkAnswer, DIM_LABEL, SYN_DIM_LABEL, isSynonymBank, normalizeDims,
-  planDimsForBank, type QuizDim, type QuizQuestion,
+  bankDimLabel, checkAnswer, checkVariant, DIM_LABEL, SYN_DIM_LABEL, isSynonymBank,
+  isIrregularWord, isWriteDim, normalizeDims, planDimsForBank, testDimsForBank,
+  type QuizDim, type QuizQuestion,
 } from "../core/quiz";
 import { splitPlan, type WordBanks, type BankKey, type PlanWord } from "../core/plan";
 import { englishOnly, audioPending, playWordAudio, say } from "../core/say";
@@ -412,6 +477,9 @@ const answered = ref(false);
 const lastCorrect = ref(false);
 const picked = ref("");
 const typed = ref("");
+/** 动变默写：两个空分别保存 */
+const typedPast = ref("");
+const typedPp = ref("");
 const finished = ref(false);
 const correctCount = ref(0);
 /** 每题结果：true 对 / false 错 / null 未答——驱动顶部分段进度 */
@@ -496,6 +564,17 @@ const segStates = computed(() =>
 /** 当前词是否同义替换词（考短语配对） */
 const qIsSyn = computed(() => Boolean(q.value && isSynonymWord(q.value.word)));
 
+/** 当前题是否为动变题（不规则动词：原型 → 过去式 / 过去分词） */
+const qIsIrregular = computed(() => Boolean(q.value && isIrregularWord(q.value.word)));
+
+/** 默写两个空各自是否正确（答完后标红用） */
+const pastOk = computed(() =>
+  Boolean(q.value?.blanks && checkVariant(typedPast.value, q.value.blanks[0])),
+);
+const ppOk = computed(() =>
+  Boolean(q.value?.blanks && checkVariant(typedPp.value, q.value.blanks[1])),
+);
+
 /** 同义配对显示：原短语 / 同义短语（英英对照，反馈区用） */
 const synEn = computed(() => (q.value ? stemOf(q.value.word, "w2m") : ""));
 const synAlt = computed(() => (q.value ? stemOf(q.value.word, "m2w") : ""));
@@ -509,13 +588,18 @@ const qStem = computed(() => {
 /** 维度标签：同义库显示「选同义短语 / 看同义选短语」 */
 const dimLabel = computed(() => {
   if (!q.value) return "";
-  if (qIsSyn.value && q.value.dim !== "spell") return SYN_DIM_LABEL[q.value.dim];
+  if (qIsSyn.value && (q.value.dim === "w2m" || q.value.dim === "m2w")) {
+    return SYN_DIM_LABEL[q.value.dim];
+  }
   return DIM_LABEL[q.value.dim];
 });
 
 /** 维度提示：告诉孩子这一步要做什么，不用猜 */
 const tip = computed(() => {
   if (!q.value) return "";
+  if (qIsIrregular.value) {
+    return q.value.dim === "choice" ? "选择正确的过去式和过去分词" : "写出过去式和过去分词";
+  }
   if (q.value.dim === "spell") return "根据中文拼出单词";
   if (qIsSyn.value) return q.value.dim === "w2m" ? "选它的同义说法" : "选对应的原短语";
   if (q.value.dim === "w2m") return "选它的意思";
@@ -659,6 +743,8 @@ function applyBankState(key: string): void {
   answered.value = false;
   picked.value = "";
   typed.value = "";
+  typedPast.value = "";
+  typedPp.value = "";
   const pos = resumePosition(st);
   qIndex.value = pos.index;
   finished.value = st.finished || pos.finished;
@@ -747,6 +833,8 @@ function tryRestoreFreeSession(): void {
   answered.value = false;
   picked.value = "";
   typed.value = "";
+  typedPast.value = "";
+  typedPp.value = "";
   const pos = resumePosition(saved);
   qIndex.value = pos.index;
   finished.value = pos.finished;
@@ -773,6 +861,8 @@ function start(): void {
   picked.value = "";
   finished.value = false;
   typed.value = "";
+  typedPast.value = "";
+  typedPp.value = "";
   playIfW2M();
   saveSession();
 }
@@ -789,13 +879,14 @@ function toggleDim(dim: QuizDim, checked: boolean): void {
   }
 }
 
-function submit(ans: string): void {
-  if (!q.value || answered.value) return;
+/** 判分后的公共记账：掌握度、错题本、分段进度与续做落盘 */
+function finishAnswer(correct: boolean, pickedText: string): void {
+  if (!q.value) return;
   answered.value = true;
-  picked.value = ans;
-  lastCorrect.value = checkAnswer(ans, q.value.answer);
+  picked.value = pickedText;
+  lastCorrect.value = correct;
   const wordId = q.value.word.id;
-  if (lastCorrect.value) {
+  if (correct) {
     correctCount.value += 1;
     learning.recordRight(wordId, q.value.dim); // 错题本划维度（不在错题本时无副作用）
     learning.recordMastery(wordId, [q.value.dim]);
@@ -806,11 +897,33 @@ function submit(ans: string): void {
     learning.recordWrong(wordId, [...dims]); // 答错全维度重欠 + 回 1 天间隔
     if (!wrongWords.value.some((w) => w.id === wordId)) wrongWords.value.push(q.value.word);
   }
-  results.value[qIndex.value] = lastCorrect.value;
+  results.value[qIndex.value] = correct;
   saveActiveBankState();
   saveSession(); // 每题保存：刷新后从下一道未答题继续
   // 最后一题答完即打卡，不依赖「看结果」；用户可能答完就退出/刷新
   maybeMarkPlanDone();
+}
+
+function submit(ans: string): void {
+  if (!q.value || answered.value) return;
+  finishAnswer(checkAnswer(ans, q.value.answer), ans);
+}
+
+/** 动变默写：两个空都命中任一可接受写法才算对 */
+function submitVerb(): void {
+  if (!q.value || answered.value || !q.value.blanks) return;
+  if (!typedPast.value.trim() || !typedPp.value.trim()) return;
+  const correct = pastOk.value && ppOk.value;
+  finishAnswer(correct, `${typedPast.value.trim()} / ${typedPp.value.trim()}`);
+}
+
+/** 默写第一空回车：第二空没填先跳过去，否则直接提交 */
+function onVerbPastEnter(): void {
+  if (!typedPp.value.trim()) {
+    verbPpEl.value?.focus();
+    return;
+  }
+  submitVerb();
 }
 
 /** 防连点：答完 300ms 内不响应下一题，避免一下跳过两题 */
@@ -834,6 +947,8 @@ function next(): void {
   answered.value = false;
   picked.value = "";
   typed.value = "";
+  typedPast.value = "";
+  typedPp.value = "";
   saveActiveBankState();
   saveSession();
   playIfW2M();
@@ -875,6 +990,8 @@ function restart(): void {
   answered.value = false;
   picked.value = "";
   typed.value = "";
+  typedPast.value = "";
+  typedPp.value = "";
   finished.value = false;
 }
 
@@ -897,6 +1014,8 @@ watch([planLength, banksReady, planUpdatedAt, () => route.query.day, () => route
       answered.value = false;
       picked.value = "";
       typed.value = "";
+      typedPast.value = "";
+      typedPp.value = "";
       finished.value = false;
       roundMode.value = "free";
       planStarted = false;
@@ -939,27 +1058,41 @@ function playExample(word: PlanWord): void {
 /** 键盘：数字键选选项，Enter 提交 / 已作答后下一题（由全局快捷键面板分发） */
 const keyboard = registerQuizShortcuts({
   active: () => !!q.value && !finished.value,
-  kind: () => (q.value?.dim === "spell" ? "blank" : "choice"),
-  choiceCount: () => (q.value?.dim === "spell" ? 0 : q.value?.options.length ?? 0),
+  kind: () => (q.value && isWriteDim(q.value.dim) ? "blank" : "choice"),
+  choiceCount: () => (q.value && isWriteDim(q.value.dim) ? 0 : q.value?.options.length ?? 0),
   select: (index) => {
     const opt = q.value?.options[index];
     if (opt) submit(opt);
   },
   submit: () => {
-    if (q.value?.dim === "spell" && typed.value.trim()) submit(typed.value);
+    if (!q.value) return;
+    if (q.value.dim === "spell" && typed.value.trim()) submit(typed.value);
+    else if (qIsIrregular.value && q.value.dim === "write") submitVerb();
   },
   answered: () => answered.value,
   next: () => next(),
 });
 
-/** 拼写题在桌面端自动聚焦输入框，进入下一题即可直接敲键盘 */
+/** 拼写 / 默写题在桌面端自动聚焦输入框，进入下一题即可直接敲键盘 */
 const spellEl = ref<HTMLInputElement | null>(null);
+const verbPastEl = ref<HTMLInputElement | null>(null);
+const verbPpEl = ref<HTMLInputElement | null>(null);
 watch(
-  [() => q.value?.dim, answered, qIndex],
+  [() => q.value?.dim, () => q.value?.word.id, answered, qIndex],
   () => {
-    if (q.value?.dim !== "spell" || answered.value) return;
+    if (answered.value) return;
+    // 在 nextTick 里再读 ref，避免拿上一题已卸载的输入框
+    const kind = q.value?.dim === "spell"
+      ? "spell"
+      : qIsIrregular.value && q.value?.dim === "write"
+        ? "verb"
+        : null;
+    if (!kind) return;
     if (typeof window.matchMedia !== "function" || !window.matchMedia("(pointer: fine)").matches) return;
-    void nextTick(() => spellEl.value?.focus());
+    void nextTick(() => {
+      const el = kind === "spell" ? spellEl.value : verbPastEl.value;
+      el?.focus();
+    });
   },
   { immediate: true },
 );
@@ -976,15 +1109,13 @@ onUnmounted(() => {
   if (roundMode.value === "free" && round.value.length && !finished.value) clearCurrentSession();
 });
 
-const FULL_DIMS: QuizDim[] = ["w2m", "m2w", "spell"];
-/** 本次要考的维度：KET 按旧站规则不考拼写 */
-const ALL_DIMS = computed<QuizDim[]>(() => {
-  const dims = bankMeta.value[bank.value]?.dims;
-  return (dims && dims.length ? dims : FULL_DIMS) as QuizDim[];
-});
+/** 本次要考的维度：按词库声明的题型（动变为选择/默写；KET 不考拼写） */
+const ALL_DIMS = computed<QuizDim[]>(() =>
+  testDimsForBank(bank.value, bankMeta.value[bank.value]?.dims),
+);
 
 /** 随机学习可选的考核方式：按该词库允许的维度展示（顺序固定） */
-const DIM_ORDER: QuizDim[] = ["spell", "w2m", "m2w"];
+const DIM_ORDER: QuizDim[] = ["spell", "w2m", "m2w", "choice", "write"];
 /** 当前词库是否为同义替换库（整库都是成对短语），题型标签改用英英配对说法 */
 const bankIsSyn = computed(() => isSynonymBank(String(bank.value)));
 const dimOptions = computed<QuizDim[]>(() => {
@@ -1189,6 +1320,41 @@ watch(
   -webkit-text-fill-color: #b42318;
 }
 
+/* ---------- 动变默写（两个空） ---------- */
+.verbcn {
+  margin: 8px 0 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--c-text-2);
+  line-height: 1.5;
+}
+.verbrow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 16px 22px;
+  max-width: 760px;
+  margin: 0 auto;
+}
+.verbfield {
+  display: flex;
+  flex: 1 1 220px;
+  min-width: 0;
+  flex-direction: column;
+  gap: 6px;
+}
+.verblbl {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--c-text-3);
+  text-align: center;
+}
+.verbinput {
+  font-size: clamp(22px, 5vw, 32px);
+  letter-spacing: 0.03em;
+}
+
 /* ---------- 选项 ---------- */
 .opts { display: grid; gap: 10px; }
 .opt {
@@ -1324,6 +1490,15 @@ watch(
 .alt-arrow { color: var(--c-text-3); font-weight: 700; }
 .fbtyped { margin: 8px 0 0; font-size: 13px; color: var(--c-text-2); }
 .fbtyped s { color: #b42318; opacity: 0.85; }
+.fbverb {
+  margin: 8px 0 0;
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  font-size: 14px;
+  color: var(--c-text-2);
+}
+.fbverb b { font-family: var(--font-word); font-size: 15px; color: var(--c-text); }
 .fbex {
   margin: 8px 0 0;
   font-size: 13px;

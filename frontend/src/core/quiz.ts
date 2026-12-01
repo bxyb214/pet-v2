@@ -8,44 +8,80 @@ import { mulberry32, shuffleWith } from "./shuffle";
 /** 兼容既有引用：计划测试用稳定种子 */
 export { seedFrom } from "./shuffle";
 
-export type QuizDim = "spell" | "w2m" | "m2w";
+export type QuizDim = "spell" | "w2m" | "m2w" | "choice" | "write";
 
+/** 普通词库的三型（也作为词库没配 dims 时的兜底） */
 export const ALL_DIMS: QuizDim[] = ["w2m", "m2w", "spell"];
+
+/** 全部题型及固定顺序：计划里保存 / 勾选都按这个顺序 */
+export const ALL_DIM_KEYS: QuizDim[] = ["w2m", "m2w", "spell", "choice", "write"];
+
+/** 动变库（不规则动词）的题型：选择题 / 默写题 */
+export const IRREGULAR_DIMS: QuizDim[] = ["choice", "write"];
 
 export const DIM_LABEL: Record<QuizDim, string> = {
   spell: "单词填空",
   w2m: "看词选义",
   m2w: "看义选词",
+  choice: "选择题",
+  write: "默写题",
 };
 
 /** 同义替换库的两型标签：考两个同义英文短语配对，不考中文释义 */
-export const SYN_DIM_LABEL: Record<Exclude<QuizDim, "spell">, string> = {
+export type SynDim = "w2m" | "m2w";
+export const SYN_DIM_LABEL: Record<SynDim, string> = {
   w2m: "看原短语选同义",
   m2w: "看同义选原短语",
 };
 
 /** 按词库类型取题型标签：同义库用短语配对说法，普通库用看词/看义 */
 export function bankDimLabel(dim: QuizDim, synonym = false): string {
-  if (!synonym || dim === "spell") return DIM_LABEL[dim];
+  if (!synonym || (dim !== "w2m" && dim !== "m2w")) return DIM_LABEL[dim];
   return SYN_DIM_LABEL[dim];
 }
 
 export interface QuizQuestion {
   word: PlanWord;
   dim: QuizDim;
-  /** 选择题选项（spell 为空，输入作答） */
+  /** 选择题选项（spell / write 为空，输入作答） */
   options: string[];
   answer: string;
+  /** 动变默写：两个空各自接受的形式串（「 / 」分隔多种写法） */
+  blanks?: [string, string];
 }
 
 function isDim(v: string): v is QuizDim {
-  return v === "spell" || v === "w2m" || v === "m2w";
+  return (ALL_DIM_KEYS as string[]).includes(v);
 }
 
-/** 过滤并归一化题型选择：去重、按 ALL_DIMS 顺序；全部非法时返回空数组（调用方按默认处理） */
+/** 过滤并归一化题型选择：去重、按固定顺序；全部非法时返回空数组（调用方按默认处理） */
 export function normalizeDims(values?: readonly string[]): QuizDim[] {
   const keep = new Set((values ?? []).filter(isDim));
-  return ALL_DIMS.filter((d) => keep.has(d));
+  return ALL_DIM_KEYS.filter((d) => keep.has(d));
+}
+
+/** 动变词：带过去式与过去分词（bank 为 pirv / kirv） */
+export function isIrregularWord(w: PlanWord): boolean {
+  return (
+    typeof w.past === "string" && w.past.trim().length > 0 &&
+    typeof w.pp === "string" && w.pp.trim().length > 0
+  );
+}
+
+const IRREGULAR_BANK_KEYS = new Set(["pirv", "kirv"]);
+/** 整库按「原型 → 过去式 / 过去分词」出题的词库 */
+export function isIrregularBank(key: string): boolean {
+  return IRREGULAR_BANK_KEYS.has(key);
+}
+
+/** 动变库的两种题型 */
+export function isVerbDim(dim: QuizDim): boolean {
+  return dim === "choice" || dim === "write";
+}
+
+/** 需要输入作答的题型（普通拼写 + 动变默写） */
+export function isWriteDim(dim: QuizDim): boolean {
+  return dim === "spell" || dim === "write";
 }
 
 /** 同义替换词（带 alt 字段）：考「原短语 ↔ 同义短语」，不考中文释义 */
@@ -66,8 +102,9 @@ export function enPart(s: string): string {
   return (m ? m[1] : s).trim();
 }
 
-/** 题干文本：同义库 w2m 题干=原短语、m2w 题干=同义短语；普通库沿用 en/cn */
+/** 题干文本：同义库 w2m 题干=原短语、m2w 题干=同义短语；动变题=原型；普通库沿用 en/cn */
 export function stemOf(word: PlanWord, dim: QuizDim): string {
+  if (isVerbDim(dim) && isIrregularWord(word)) return String(word.en ?? "");
   if (dim === "w2m") return isSynonymWord(word) ? enPart(String(word.en ?? "")) : String(word.en ?? "");
   if (isSynonymWord(word)) return enPart(String(word.alt ?? ""));
   return String(word.cn ?? "");
@@ -76,17 +113,19 @@ export function stemOf(word: PlanWord, dim: QuizDim): string {
 /**
  * 计划测试的每词题型（v1 规则）：
  * 必默三型全考；高频 / 固定搭配 / 同义替换只考两型，不考拼写。
- * KET 各库沿用 bankMeta.dims。
+ * 动变库考选择题 / 默写题；KET 各库沿用 bankMeta.dims。
  */
-const PET_TEST_DIMS: Record<string, QuizDim[]> = {
+const TEST_DIMS: Record<string, QuizDim[]> = {
   bimo: ["spell", "w2m", "m2w"],
   gaopin: ["w2m", "m2w"],
   guding: ["w2m", "m2w"],
   tongyi: ["w2m", "m2w"],
+  pirv: ["choice", "write"],
+  kirv: ["choice", "write"],
 };
 
 export function testDimsForBank(key: string, metaDims?: string[]): QuizDim[] {
-  const fixed = PET_TEST_DIMS[key];
+  const fixed = TEST_DIMS[key];
   if (fixed) return [...fixed];
   const dims = (metaDims ?? []).filter(isDim);
   return dims.length ? dims : [...ALL_DIMS];
@@ -113,6 +152,29 @@ export function makeQuestion(
   dim: QuizDim,
   rand: () => number = Math.random,
 ): QuizQuestion {
+  // 动变库：一题同时考过去式 + 过去分词
+  if (isVerbDim(dim) && isIrregularWord(word)) {
+    const past = String(word.past ?? "").trim();
+    const pp = String(word.pp ?? "").trim();
+    const answer = `${past} / ${pp}`;
+    if (dim === "write") {
+      return { word, dim, options: [], answer, blanks: [past, pp] };
+    }
+    // 选择题：选项是「过去式 / 过去分词」配对，干扰项取其他动词
+    const seen = new Set([answer]);
+    const distractors: string[] = [];
+    for (const w of shuffleWith(
+      bank.filter((x) => x.id !== word.id && isIrregularWord(x)),
+      rand,
+    )) {
+      const pair = `${String(w.past ?? "").trim()} / ${String(w.pp ?? "").trim()}`;
+      if (seen.has(pair)) continue;
+      seen.add(pair);
+      distractors.push(pair);
+      if (distractors.length === 3) break;
+    }
+    return { word, dim, options: shuffleWith([answer, ...distractors], rand), answer };
+  }
   if (dim === "spell") {
     return { word, dim, options: [], answer: word.en };
   }
@@ -193,4 +255,20 @@ export function makeTestRound(
 /** 判分：忽略首尾空格，大小写不敏感 */
 export function checkAnswer(input: string, answer: string): boolean {
   return input.trim().toLowerCase() === answer.trim().toLowerCase();
+}
+
+const normWritten = (s: string): string => s.trim().toLowerCase().replace(/\s+/g, " ");
+
+/**
+ * 动变默写判分：源数据里 abode / abided、was / were 这类写法用「 / 」并列，
+ * 命中任一写法即正确；仍忽略大小写与多余空格。
+ */
+export function checkVariant(input: string, answer: string): boolean {
+  const written = normWritten(input);
+  if (!written) return false;
+  return answer
+    .split("/")
+    .map(normWritten)
+    .filter(Boolean)
+    .includes(written);
 }

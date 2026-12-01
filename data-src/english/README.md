@@ -10,6 +10,7 @@
 ```text
 data-src/english/
 ├─ README.md
+├─ 不规则动词表.json   （PET/KET「动变」词库源：原型 / 解释 / 过去式 / 过去分词）
 ├─ ket/  words.xlsx  reading.xlsx  grammar.xlsx  listening.xlsx  speaking.xlsx
 ├─ pet/  同上
 └─ fce/  同上

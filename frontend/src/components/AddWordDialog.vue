@@ -13,8 +13,10 @@
 
       <div class="row">
         <label class="field grow">
-          <span class="label">词性</span>
-          <input v-model="form.pos" class="input" maxlength="64" placeholder="如 n. / v. / phr." />
+          <span class="label">词性（选填）</span>
+          <select v-model="form.pos" class="input select">
+            <option v-for="o in POS_OPTIONS" :key="o.value" :value="o.value">{{ o.label }}</option>
+          </select>
         </label>
         <label class="field grow">
           <span class="label">释义（必填）</span>
@@ -49,6 +51,7 @@
 import { reactive, ref, watch } from "vue";
 import { useMessage } from "naive-ui";
 import { addCustomWord, buildCustomWordPayload } from "../core/customWords";
+import { POS_OPTIONS } from "../core/posOptions";
 
 const props = defineProps<{ show: boolean; word: string }>();
 const emit = defineEmits<{ "update:show": [value: boolean] }>();
@@ -138,6 +141,7 @@ async function save(): Promise<void> {
   background: #fff; color: var(--c-text);
   font-size: 14px; font-family: inherit;
 }
+.select { cursor: pointer; }
 .input:focus { outline: none; border-color: var(--c-primary); box-shadow: 0 0 0 3px var(--c-primary-soft); }
 .err { margin: 2px 0 8px; color: #b42318; font-size: 13px; }
 .acts { display: flex; justify-content: flex-end; gap: 8px; margin-top: 6px; }
