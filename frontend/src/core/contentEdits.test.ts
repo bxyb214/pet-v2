@@ -104,6 +104,28 @@ describe("高思修订合并", () => {
     });
   });
 
+  it("合并富文本题干与答案占位", () => {
+    const l = lecture();
+    const edit: GaosiEdit = {
+      question_id: "301-X-01",
+      text: "计算：",
+      items: [],
+      answer: ["100"],
+      solution: {
+        knowledge: "", analysis: "", steps: [], verification: "",
+      },
+      stem: {
+        html: '<p>计算：<span data-gaosi-slot="s1"></span></p>',
+        slots: [{ id: "s1", kind: "blank", answers: ["100", "100分"], options: [], correct: 0 }],
+      },
+    };
+    applyGaosiEdits(l, [edit]);
+    const q = l.sections[0].questions![0];
+    expect(q.stem).toEqual(edit.stem);
+    edit.stem!.slots[0].answers.push("一百");
+    expect(q.stem?.slots[0].answers).toEqual(["100", "100分"]);
+  });
+
   it("原题没有解析时补一个空壳", () => {
     const l = lecture();
     const q = l.sections[0].questions![0];

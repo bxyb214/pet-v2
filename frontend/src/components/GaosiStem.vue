@@ -1,11 +1,14 @@
 <template>
   <div class="stem">
-    <p class="qtext">{{ q.text }}</p>
-    <ol v-if="q.items.length" class="qitems">
-      <li v-for="(it, ii) in q.items" :key="ii">
-        <span v-if="it.index != null" class="item-idx">({{ it.index }})</span>{{ it.text }}
-      </li>
-    </ol>
+    <GaosiRichStem v-if="q.stem" :html="q.stem.html" :slots="richSlots" readonly />
+    <template v-else>
+      <p class="qtext">{{ q.text }}</p>
+      <ol v-if="q.items.length" class="qitems">
+        <li v-for="(it, ii) in q.items" :key="ii">
+          <span v-if="it.index != null" class="item-idx">({{ it.index }})</span>{{ it.text }}
+        </li>
+      </ol>
+    </template>
     <figure v-for="img in q.images" :key="img.src">
       <img :src="img.src" :alt="img.caption || '题目插图'" loading="lazy" />
       <figcaption v-if="img.caption">{{ img.caption }}</figcaption>
@@ -14,9 +17,29 @@
 </template>
 
 <script setup lang="ts">
+import { computed } from "vue";
+import type { GaosiSlotPlan } from "../core/gaosiAnswer";
 import type { GaosiQuestion } from "../core/gaosi";
+import { orderedStemSlots, slotChoiceOptions } from "../core/gaosiRich";
+import GaosiRichStem from "./GaosiRichStem.vue";
 
-defineProps<{ q: GaosiQuestion }>();
+const props = defineProps<{ q: GaosiQuestion }>();
+
+/** 只读渲染只关心占位顺序与类型；正确答案不在这里展示。 */
+const richSlots = computed<GaosiSlotPlan[]>(() => {
+  if (!props.q.stem) return [];
+  return orderedStemSlots(props.q.stem).map((slot) => (
+    slot.kind === "choice"
+      ? {
+        id: slot.id,
+        kind: "choice" as const,
+        expected: [String.fromCharCode(65 + slot.correct)],
+        options: slotChoiceOptions(slot),
+        correct: slot.correct,
+      }
+      : { id: slot.id, kind: "blank" as const, expected: slot.answers }
+  ));
+});
 </script>
 
 <style scoped>

@@ -156,6 +156,80 @@ def test_gaosi_edit_validation():
     assert client.get("/api/v1/content/gaosi/0", headers=_USER_HEAD).status_code == 400
 
 
+def _rich_body(html: str, slots: list[dict]) -> dict:
+    return {
+        "text": "",
+        "items": [],
+        "answer": [],
+        "solution": {"knowledge": "凑整", "analysis": "", "steps": [], "verification": ""},
+        "stem": {"html": html, "slots": slots},
+    }
+
+
+def test_gaosi_rich_stem_roundtrip():
+    _setup()
+    body = _rich_body(
+        '<p>计算：<span data-gaosi-slot="s1"></span></p>',
+        [{"id": "s1", "kind": "blank", "answers": ["100", "100分"], "options": [], "correct": 0}],
+    )
+    r = client.put("/api/v1/content/gaosi/301/301-X-01", headers=_ADMIN_HEAD, json=body)
+    assert r.status_code == 200, r.text
+    assert r.json()["stem"]["slots"][0]["answers"] == ["100", "100分"]
+
+    got = client.get("/api/v1/content/gaosi/301", headers=_USER_HEAD)
+    assert got.status_code == 200
+    assert got.json()["edits"] == [{"question_id": "301-X-01", **body}]
+
+    choice = _rich_body(
+        '<p>哪个更多？<span data-gaosi-slot="a"></span></p>',
+        [
+            {
+                "id": "a",
+                "kind": "choice",
+                "answers": [],
+                "options": ["一样多", "不一样多"],
+                "correct": 0,
+            }
+        ],
+    )
+    r = client.put("/api/v1/content/gaosi/301/301-X-01", headers=_ADMIN_HEAD, json=choice)
+    assert r.status_code == 200, r.text
+    assert r.json()["stem"]["slots"][0]["kind"] == "choice"
+
+    assert (
+        client.delete("/api/v1/content/gaosi/301/301-X-01", headers=_ADMIN_HEAD).status_code == 200
+    )
+    assert client.get("/api/v1/content/gaosi/301", headers=_USER_HEAD).json() == {"edits": []}
+
+
+def test_gaosi_rich_stem_validation():
+    _setup()
+    bad_script = _rich_body("", [])
+    bad_script["stem"] = {
+        "html": '<p><script>alert(1)</script><span data-gaosi-slot="s1"></span></p>',
+        "slots": [{"id": "s1", "kind": "blank", "answers": ["1"]}],
+    }
+    cases = [
+        _rich_body("<p>无占位</p>", [{"id": "s1", "kind": "blank", "answers": ["1"]}]),
+        _rich_body(
+            '<p><span data-gaosi-slot="s1"></span></p>',
+            [{"id": "s1", "kind": "choice", "options": ["只有一个"], "correct": 0}],
+        ),
+        _rich_body(
+            '<p><span data-gaosi-slot="s1"></span><span data-gaosi-slot="s1"></span></p>',
+            [{"id": "s1", "kind": "blank", "answers": ["1"]}],
+        ),
+        _rich_body(
+            '<p><span data-gaosi-slot="s1"></span></p>',
+            [{"id": "s1", "kind": "choice", "options": ["甲", "乙"], "correct": 2}],
+        ),
+        bad_script,
+    ]
+    for body in cases:
+        r = client.put("/api/v1/content/gaosi/301/q-rich", headers=_ADMIN_HEAD, json=body)
+        assert r.status_code == 400, r.text
+
+
 def test_requires_login():
     assert client.get("/api/v1/content/words").status_code == 401
     assert client.get("/api/v1/content/listening/pet").status_code == 401

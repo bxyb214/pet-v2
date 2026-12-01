@@ -192,6 +192,69 @@ describe("gaosiAnswer 选择题", () => {
   });
 });
 
+describe("gaosiAnswer 富文本占位", () => {
+  const stem = {
+    html: '<p>甲<span data-gaosi-slot="a"></span>乙<span data-gaosi-slot="b"></span></p>',
+    slots: [
+      { id: "a", kind: "blank" as const, answers: ["5", "五"], options: [], correct: 0 },
+      {
+        id: "b", kind: "choice" as const, answers: [],
+        options: ["一样多", "不一样多"], correct: 0,
+      },
+    ],
+  };
+
+  it("按占位生成填空 / 选择作答位", () => {
+    const plan = answerPlan(q({ stem }));
+    expect(plan.slots?.map((s) => s.kind)).toEqual(["blank", "choice"]);
+    expect(plan.expected).toEqual([["5", "五"], ["A"]]);
+    expect(plan.canonical).toEqual(["5", "A. 一样多"]);
+    expect(plan.auto).toBe(true);
+    expect(plan.textAnswer).toBe(false);
+  });
+
+  it("填空接受任一可接受答案，选择按字母判分", () => {
+    const plan = answerPlan(q({ stem }));
+    expect(judgeFields(["5", "A"], plan)).toBe(true);
+    expect(judgeFields(["五", "A"], plan)).toBe(true);
+    expect(judgeFields(["6", "A"], plan)).toBe(false);
+    expect(judgeFields(["5", "B"], plan)).toBe(false);
+  });
+
+  it("占位答案带小问前缀也能判分", () => {
+    const plan = answerPlan(q({
+      stem: {
+        html: '<p>甲<span data-gaosi-slot="a"></span>乙<span data-gaosi-slot="b"></span></p>',
+        slots: [
+          { id: "a", kind: "blank", answers: ["(1)20个"], options: [], correct: 0 },
+          { id: "b", kind: "blank", answers: ["(2)21个"], options: [], correct: 0 },
+        ],
+      },
+    }));
+    expect(judgeFields(["20", "21"], plan)).toBe(true);
+    expect(plan.canonical).toEqual(["(1)20个", "(2)21个"]);
+  });
+
+  it("占位没有答案时交给自评", () => {
+    const plan = answerPlan(q({
+      stem: {
+        html: '<p><span data-gaosi-slot="a"></span></p>',
+        slots: [{ id: "a", kind: "blank", answers: [], options: [], correct: 0 }],
+      },
+    }));
+    expect(plan.auto).toBe(false);
+    expect(judgeFields([""], plan)).toBeNull();
+  });
+
+  it("富文本题干没有占位时按文字自评题处理", () => {
+    const plan = answerPlan(q({
+      stem: { html: "<p>请说明理由</p>", slots: [] },
+    }));
+    expect(plan.textAnswer).toBe(true);
+    expect(plan.slots).toEqual([]);
+  });
+});
+
 describe("gaosiAnswer 文字答案", () => {
   function sol(answer: string[]) {
     return {

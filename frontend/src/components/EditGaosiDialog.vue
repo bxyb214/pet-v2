@@ -6,31 +6,29 @@
         <button class="x" aria-label="关闭" @click="close">✕</button>
       </div>
 
-      <p class="tip">保存后所有学生看到的题干、答案与解析都会替换为修订内容；图片与判分逻辑不变。</p>
-
-      <label class="field">
-        <span class="label">题干</span>
-        <textarea v-model="form.text" class="input area" rows="3" maxlength="5000" spellcheck="false"></textarea>
-      </label>
+      <p class="tip">
+        题干中插入「空位」，每个空位可设为填空（可填多个可接受答案）或选择（选项 + 正确项）；
+        选中题干里的「空」按退格可删除。保存后所有学生看到的题干、答案与解析都会替换为修订内容；图片不变。
+      </p>
 
       <div class="field">
-        <span class="label">小问</span>
-        <div v-for="(it, i) in form.items" :key="i" class="line">
-          <span class="no tnum">{{ it.index ?? i + 1 }}</span>
-          <input v-model="it.text" class="input" maxlength="2000" spellcheck="false" />
-          <button type="button" class="mini danger" @click="form.items.splice(i, 1)">删除</button>
-        </div>
-        <button type="button" class="mini" @click="addItem">+ 添加小问</button>
+        <span class="label">题干（富文本）</span>
+        <GaosiStemEditor v-model="form.html" @slot-added="ensureSlot" />
       </div>
 
       <div class="field">
-        <span class="label">答案（多小问逐条填写，判分用）</span>
-        <div v-for="(_, i) in form.answer" :key="i" class="line">
+        <span class="label">答案空位</span>
+        <GaosiSlotEditor v-model="form.slots" />
+      </div>
+
+      <div v-if="!form.slots.length" class="field">
+        <span class="label">参考答案（无空位时展示用）</span>
+        <div v-for="(_, i) in form.referenceAnswer" :key="i" class="line">
           <span class="no tnum">{{ i + 1 }}</span>
-          <input v-model="form.answer[i]" class="input" maxlength="1000" spellcheck="false" />
-          <button type="button" class="mini danger" @click="form.answer.splice(i, 1)">删除</button>
+          <input v-model="form.referenceAnswer[i]" class="input" maxlength="1000" spellcheck="false" />
+          <button type="button" class="mini danger" @click="form.referenceAnswer.splice(i, 1)">删除</button>
         </div>
-        <button type="button" class="mini" @click="form.answer.push('')">+ 添加答案</button>
+        <button type="button" class="mini" @click="form.referenceAnswer.push('')">+ 添加参考答案</button>
       </div>
 
       <label class="field">
@@ -71,13 +69,19 @@
 </template>
 
 <script setup lang="ts">
-/** 管理员修订高思题目：题干 / 小问 / 答案 / 知识点 / 思路 / 步骤 / 验算。 */
+/** 管理员修订高思题目：富文本题干 + 答案占位（填空 / 选择）+ 解析。 */
 import { reactive, ref, watch } from "vue";
 import { useMessage } from "naive-ui";
-import type { GaosiQuestion } from "../core/gaosi";
+import type { GaosiQuestion, GaosiStemSlot } from "../core/gaosi";
+import { answerPlan } from "../core/gaosiAnswer";
+import {
+  legacyStemToRich, richHtmlText, sanitizeRichHtml, slotDisplayAnswer, slotIdsInHtml,
+} from "../core/gaosiRich";
 import {
   resetGaosiEdit, saveGaosiEdit, type GaosiEditPayload,
 } from "../core/contentEdits";
+import GaosiStemEditor from "./GaosiStemEditor.vue";
+import GaosiSlotEditor from "./GaosiSlotEditor.vue";
 
 const props = defineProps<{
   show: boolean;
@@ -92,9 +96,9 @@ const emit = defineEmits<{
 const message = useMessage();
 
 const form = reactive({
-  text: "",
-  items: [] as { index: number | null; text: string }[],
-  answer: [] as string[],
+  html: "",
+  slots: [] as GaosiStemSlot[],
+  referenceAnswer: [] as string[],
   knowledge: "",
   analysis: "",
   steps: [] as string[],
@@ -103,15 +107,58 @@ const form = reactive({
 const busy = ref(false);
 const error = ref("");
 
+function cloneSlot(slot: GaosiStemSlot): GaosiStemSlot {
+  return {
+    id: slot.id,
+    kind: slot.kind === "choice" ? "choice" : "blank",
+    answers: [...slot.answers],
+    options: [...slot.options],
+    correct: Number(slot.correct ?? 0),
+  };
+}
+
+function blankSlot(id: string): GaosiStemSlot {
+  return { id, kind: "blank", answers: [""], options: [], correct: 0 };
+}
+
+/** 以题干里实际出现的空位为准：新空位补配置，删掉的空位移除配置。 */
+function reconcileSlots(): void {
+  const seen = new Set<string>();
+  const byId = new Map(form.slots.map((slot) => [slot.id, slot]));
+  const next: GaosiStemSlot[] = [];
+  for (const id of slotIdsInHtml(form.html)) {
+    if (seen.has(id)) continue;
+    seen.add(id);
+    const slot = byId.get(id);
+    if (slot) next.push(slot);
+    else next.push(blankSlot(id));
+  }
+  const same = next.length === form.slots.length
+    && next.every((slot, i) => slot === form.slots[i]);
+  if (!same) form.slots = next;
+}
+
+function ensureSlot(id: string): void {
+  if (!form.slots.some((slot) => slot.id === id)) form.slots.push(blankSlot(id));
+}
+
+watch(() => form.html, reconcileSlots);
+
 watch(
   () => [props.show, props.question?.id] as const,
   ([show]) => {
     if (!show || !props.question) return;
     const q = props.question;
     const sol = q.solution;
-    form.text = q.text;
-    form.items = (q.items ?? []).map((it) => ({ index: it.index, text: it.text }));
-    form.answer = [...(sol?.answer ?? q.reference?.answers ?? [])];
+    const stem = q.stem
+      ? {
+        html: q.stem.html,
+        slots: q.stem.slots.map(cloneSlot),
+      }
+      : legacyStemToRich(q, answerPlan(q));
+    form.html = stem.html;
+    form.slots = stem.slots.map(cloneSlot);
+    form.referenceAnswer = [...(sol?.answer ?? q.reference?.answers ?? [])];
     form.knowledge = sol?.knowledge ?? "";
     form.analysis = sol?.analysis ?? "";
     form.steps = [...(sol?.steps ?? [])];
@@ -122,26 +169,73 @@ watch(
   { immediate: true },
 );
 
-function addItem(): void {
-  form.items.push({ index: form.items.length + 1, text: "" });
-}
-
 function close(): void {
   if (busy.value) return;
   emit("update:show", false);
 }
 
-function payload(): GaosiEditPayload {
+function orderedSlots(): GaosiStemSlot[] | null {
+  const ids = slotIdsInHtml(form.html);
+  if (new Set(ids).size !== ids.length) {
+    error.value = "题干里有重复的空位，请删除重复的空位后重试";
+    return null;
+  }
+  const byId = new Map(form.slots.map((slot) => [slot.id, slot]));
+  const slots: GaosiStemSlot[] = [];
+  for (const id of ids) {
+    const slot = byId.get(id);
+    if (!slot) {
+      error.value = "空位配置丢失，请关闭后重试";
+      return null;
+    }
+    slots.push({
+      id,
+      kind: slot.kind,
+      answers: slot.answers.map((a) => a.trim()).filter(Boolean),
+      options: slot.options.map((o) => o.trim()),
+      correct: slot.correct,
+    });
+  }
+  return slots;
+}
+
+function validate(slots: GaosiStemSlot[]): boolean {
+  for (const [i, slot] of slots.entries()) {
+    if (slot.kind !== "choice") continue;
+    if (slot.options.length < 2 || slot.options.some((o) => !o)) {
+      error.value = `空 ${i + 1} 是选择题，至少需要两个非空选项`;
+      return false;
+    }
+    if (slot.correct < 0 || slot.correct >= slot.options.length) {
+      error.value = `空 ${i + 1} 还没有标记正确选项`;
+      return false;
+    }
+  }
+  return true;
+}
+
+function payload(): GaosiEditPayload | null {
+  const html = sanitizeRichHtml(form.html);
+  if (!html.trim()) {
+    error.value = "题干不能为空";
+    return null;
+  }
+  const slots = orderedSlots();
+  if (!slots || !validate(slots)) return null;
+  const answer = slots.length
+    ? slots.map(slotDisplayAnswer).filter(Boolean)
+    : form.referenceAnswer.map((a) => a.trim()).filter(Boolean);
   return {
-    text: form.text.trim(),
-    items: form.items.map((it) => ({ index: it.index, text: it.text.trim() })),
-    answer: form.answer.map((a) => a.trim()).filter(Boolean),
+    text: richHtmlText(html).slice(0, 5000),
+    items: [],
+    answer,
     solution: {
       knowledge: form.knowledge.trim(),
       analysis: form.analysis.trim(),
       steps: form.steps.map((s) => s.trim()).filter(Boolean),
       verification: form.verification.trim(),
     },
+    stem: { html, slots },
   };
 }
 
@@ -151,6 +245,7 @@ async function save(): Promise<void> {
   error.value = "";
   try {
     const body = payload();
+    if (!body) return;
     await saveGaosiEdit(props.lectureNo, props.question.id, body);
     emit("saved", body);
     message.success("已保存题目修订");
@@ -187,7 +282,7 @@ async function reset(): Promise<void> {
   background: rgba(16, 32, 24, 0.32);
 }
 .dlg {
-  width: min(720px, 100%); max-height: min(90vh, 780px); overflow: auto;
+  width: min(780px, 100%); max-height: min(92vh, 900px); overflow: auto;
   background: #fff; border-radius: var(--r-card);
   box-shadow: 0 18px 50px rgba(16, 40, 28, 0.24);
   padding: 18px 18px 16px;

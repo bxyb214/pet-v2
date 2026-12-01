@@ -91,7 +91,7 @@
 </template>
 
 <script setup lang="ts">
-import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from "vue";
+import { computed, defineAsyncComponent, nextTick, onBeforeUnmount, onMounted, ref, watch } from "vue";
 import { NButton } from "naive-ui";
 import type { GaosiQuestion } from "../core/gaosi";
 import type { AttemptStatus, GaosiAttempt } from "../core/gaosiPractice";
@@ -99,9 +99,11 @@ import { answerPlan, judgeFields, normalizeAnswer } from "../core/gaosiAnswer";
 import { registerQuizShortcuts } from "../core/keyboard";
 import type { GaosiEditPayload } from "../core/contentEdits";
 import { useAuthStore } from "../stores/auth";
-import EditGaosiDialog from "./EditGaosiDialog.vue";
 import GaosiAnswerStem from "./GaosiAnswerStem.vue";
 import GaosiSolution from "./GaosiSolution.vue";
+
+/** 编辑器（TipTap）只给管理员按需加载，不进学生主包。 */
+const EditGaosiDialog = defineAsyncComponent(() => import("./EditGaosiDialog.vue"));
 
 const props = defineProps<{
   q: GaosiQuestion;
@@ -137,12 +139,23 @@ const fullVisible = computed(() => result.value === "correct"
   || result.value === "self"
   || revealedFull.value);
 const hintVisible = computed(() => result.value === "wrong" && !revealedFull.value);
+/** 富文本题干只有一个选择占位时，A–F 快捷键仍然可用。 */
+const singleChoice = computed(() => {
+  const slots = plan.value.slots;
+  return slots?.length === 1 && slots[0].kind === "choice" ? slots[0] : null;
+});
+const hasBlankSlot = computed(() => {
+  if (plan.value.slots?.length) return plan.value.slots.some((slot) => slot.kind === "blank");
+  return !plan.value.options?.length && !plan.value.textAnswer;
+});
 const keyboard = registerQuizShortcuts({
   active: () => !submitted.value,
-  kind: () => (plan.value.options?.length ? "choice" : plan.value.textAnswer ? "text" : "blank"),
-  choiceCount: () => plan.value.options?.length ?? 0,
+  kind: () => (plan.value.options?.length || singleChoice.value
+    ? "choice"
+    : plan.value.textAnswer ? "text" : "blank"),
+  choiceCount: () => plan.value.options?.length ?? singleChoice.value?.options.length ?? 0,
   select: (index) => {
-    const opt = plan.value.options?.[index];
+    const opt = plan.value.options?.[index] ?? singleChoice.value?.options[index];
     if (opt) inputs.value = [opt.label];
   },
   submit,
@@ -151,13 +164,28 @@ const keyboard = registerQuizShortcuts({
 onBeforeUnmount(keyboard);
 
 const canSubmit = computed(() => inputs.value.length > 0 && inputs.value.every((v) => v.trim()));
-const answerHint = computed(() => (plan.value.options?.length
-  ? "选一个选项后提交"
-  : "在题目的空里填写最终结果，单位可省略"));
+const answerHint = computed(() => {
+  if (plan.value.slots?.length) {
+    return plan.value.slots.some((slot) => slot.kind === "choice")
+      ? "选择题选选项，填空题填写最终结果"
+      : "在题目的空里填写最终结果，单位可省略";
+  }
+  return plan.value.options?.length
+    ? "选一个选项后提交"
+    : "在题目的空里填写最终结果，单位可省略";
+});
 const userText = computed(() => {
   if (gaveUp.value) return "不会做";
   const values = inputs.value.map((v) => v.trim());
   if (plan.value.textAnswer) return values.join("；").trim();
+  if (plan.value.slots?.length) {
+    return values.map((value, i) => {
+      const slot = plan.value.slots?.[i];
+      if (slot?.kind !== "choice") return value;
+      const opt = slot.options.find((o) => o.label === value);
+      return opt ? (opt.text ? `${opt.label}. ${opt.text}` : opt.label) : value;
+    }).join("；").trim();
+  }
   if (plan.value.options?.length) {
     const opt = plan.value.options.find((o) => o.label === values[0]);
     if (opt) return opt.text ? `${opt.label}. ${opt.text}` : opt.label;
@@ -182,6 +210,9 @@ const verdictSub = computed(() => {
 });
 
 function inputsFromAttempt(answers: string[]): string[] {
+  if (plan.value.slots?.length) {
+    return answers.length === plan.value.slots.length ? [...answers] : [answers.join("；")];
+  }
   if (plan.value.options?.length) {
     const raw = answers[0] ?? "";
     const key = normalizeAnswer(raw);
@@ -218,11 +249,11 @@ function resetFromAttempt(): void {
   }
 }
 
-watch(() => props.q.id, resetFromAttempt, { immediate: true });
+watch(() => props.q, resetFromAttempt, { immediate: true });
 
 /** 桌面端进入填空/选择题时无需先点输入框，直接可以敲键盘 */
 function focusBlank(): void {
-  if (submitted.value || plan.value.options?.length || plan.value.textAnswer) return;
+  if (submitted.value || plan.value.textAnswer || !hasBlankSlot.value) return;
   if (typeof window.matchMedia !== "function" || !window.matchMedia("(pointer: fine)").matches) return;
   void nextTick(() => stem.value?.focusFirstBlank());
 }
@@ -293,6 +324,8 @@ function revealFull(): void {
 
 function onEdited(payload: GaosiEditPayload): void {
   emit("edited", payload);
+  // 题干 / 占位数量可能变化，重置输入，避免沿用旧作答结构
+  redo();
 }
 
 function redo(): void {

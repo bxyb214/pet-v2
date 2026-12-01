@@ -1,6 +1,18 @@
 <template>
   <div class="stem">
-    <div v-if="plan.options?.length" class="qtext choice-stem">
+    <GaosiRichStem
+      v-if="rich"
+      ref="richStem"
+      v-model="model"
+      :html="richHtml"
+      :slots="richSlots"
+      :disabled="disabled"
+      :reveal="reveal"
+      :status="status"
+      @submit="$emit('submit')"
+    />
+
+    <div v-else-if="plan.options?.length" class="qtext choice-stem">
       <span>{{ plan.stemText ?? q.text }}</span>
       <div class="choices" role="radiogroup" aria-label="选项">
         <label
@@ -56,10 +68,11 @@
 </template>
 
 <script setup lang="ts">
-import { computed } from "vue";
+import { computed, ref } from "vue";
 import type { AnswerPlan } from "../core/gaosiAnswer";
 import type { GaosiQuestion } from "../core/gaosi";
 import { stemParts } from "../core/gaosiStem";
+import GaosiRichStem from "./GaosiRichStem.vue";
 
 const props = defineProps<{
   q: GaosiQuestion;
@@ -73,6 +86,10 @@ defineEmits<{ (e: "submit"): void }>();
 
 const model = defineModel<string[]>({ required: true });
 const parts = computed(() => stemParts(props.q, props.plan));
+const rich = computed(() => !!props.q.stem && Array.isArray(props.plan.slots));
+const richHtml = computed(() => props.q.stem?.html ?? "");
+const richSlots = computed(() => props.plan.slots ?? []);
+const richStem = ref<InstanceType<typeof GaosiRichStem> | null>(null);
 const blankEls: HTMLInputElement[] = [];
 
 function setBlankRef(index: number, el: unknown): void {
@@ -81,6 +98,10 @@ function setBlankRef(index: number, el: unknown): void {
 
 /** 桌面端键盘作答：进入题目时把光标放进第一个空 */
 function focusFirstBlank(): void {
+  if (rich.value) {
+    richStem.value?.focusFirstBlank();
+    return;
+  }
   const el = blankEls.find((item) => item && !item.disabled);
   el?.focus();
   el?.select();

@@ -1,12 +1,18 @@
 /** 高思导引答案判定（纯逻辑）：归一化、多小问拆分、数值等价。 */
 
 import type { GaosiOption, GaosiQuestion } from "./gaosi";
+import { orderedStemSlots, slotChoiceOptions, slotDisplayAnswer } from "./gaosiRich";
 
 /** 选择题的一个选项；label 是作答与判分用的标识（A/B/C…） */
 export type ChoiceOption = {
   label: string;
   text: string;
 };
+
+/** 富文本题干里的一个作答位（按占位在题干中的出现顺序）。 */
+export type GaosiSlotPlan =
+  | { id: string; kind: "blank"; expected: string[] }
+  | { id: string; kind: "choice"; expected: string[]; options: ChoiceOption[]; correct: number };
 
 export type AnswerPlan = {
   /** 每个输入框可接受的答案；多小问时按小问一一对应 */
@@ -25,6 +31,8 @@ export type AnswerPlan = {
   choiceLabel?: string;
   /** 去掉内联选项后的题干 */
   stemText?: string;
+  /** 富文本题干的作答位；有值时优先于上面的旧字段 */
+  slots?: GaosiSlotPlan[];
 };
 
 const UNITS = [
@@ -264,7 +272,55 @@ function choicePlan(
   return null;
 }
 
+/** 富文本题干：按题干里的占位顺序生成作答位；没有占位时按文字自评题处理。 */
+function richAnswerPlan(q: GaosiQuestion): AnswerPlan | null {
+  if (!q.stem) return null;
+  const slots = orderedStemSlots(q.stem);
+  if (!slots.length) {
+    return {
+      expected: [],
+      canonical: canonicalAnswers(q),
+      auto: false,
+      long: false,
+      textAnswer: true,
+      slots: [],
+    };
+  }
+
+  const plans: GaosiSlotPlan[] = slots.map((slot) => {
+    if (slot.kind === "choice") {
+      const options = slotChoiceOptions(slot);
+      const correct = slot.correct >= 0 && slot.correct < options.length ? slot.correct : -1;
+      return {
+        id: slot.id,
+        kind: "choice",
+        expected: correct >= 0 ? [options[correct].label] : [],
+        options,
+        correct,
+      };
+    }
+    return {
+      id: slot.id,
+      kind: "blank",
+      expected: slot.answers.map((a) => a.trim()).filter(Boolean),
+    };
+  });
+  const canonical = slots.map(slotDisplayAnswer);
+
+  return {
+    expected: plans.map((p) => p.expected),
+    canonical,
+    auto: plans.every((p) => p.expected.length > 0),
+    long: canonical.some((v) => v.length > 18),
+    textAnswer: false,
+    slots: plans,
+  };
+}
+
 export function answerPlan(q: GaosiQuestion): AnswerPlan {
+  const rich = richAnswerPlan(q);
+  if (rich) return rich;
+
   const canonical = canonicalAnswers(q);
   const choice = choicePlan(q, canonical);
   if (choice) {
@@ -306,8 +362,25 @@ export function answerPlan(q: GaosiQuestion): AnswerPlan {
   };
 }
 
+/** 单个空可接受多个答案（任一对上即答对）。 */
+export function judgeAny(user: string, accepted: string[]): boolean {
+  const u = normalizeAnswer(user);
+  if (!u) return false;
+  return accepted.map((a) => expectedValue(a)).filter(Boolean).some((a) => equalOne(u, a));
+}
+
 /** 按输入框逐项判分；不可自动判分时返回 null */
 export function judgeFields(inputs: string[], plan: AnswerPlan): boolean | null {
+  if (plan.slots) {
+    if (!plan.auto || inputs.length !== plan.slots.length) return null;
+    return plan.slots.every((slot, i) => {
+      if (slot.kind === "choice") {
+        const expected = normalizeAnswer(slot.expected[0] ?? "");
+        return !!expected && normalizeAnswer(inputs[i]) === expected;
+      }
+      return judgeAny(inputs[i], slot.expected);
+    });
+  }
   if (!plan.auto) return null;
   if (inputs.length !== plan.expected.length) return null;
   return plan.expected.every((exp, i) => judgeResponse(inputs[i], exp));

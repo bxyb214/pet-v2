@@ -1,6 +1,6 @@
 /** 管理员内容修订：单词 / 听力 / 高思的覆盖读写与合并（纯逻辑 + API）。 */
 import { api } from "./api";
-import type { GaosiLecture, GaosiQuestion } from "./gaosi";
+import type { GaosiLecture, GaosiQuestion, GaosiStem } from "./gaosi";
 import type { ListeningData } from "./listening";
 import type { PlanWord } from "./plan";
 
@@ -139,6 +139,8 @@ export interface GaosiEditPayload {
   items: GaosiItemEdit[];
   answer: string[];
   solution: GaosiSolutionEdit;
+  /** 富文本题干（含答案占位）；旧数据没有此字段 */
+  stem?: GaosiStem | null;
 }
 
 export interface GaosiEdit extends GaosiEditPayload {
@@ -175,6 +177,20 @@ export async function resetGaosiEdit(lectureNo: number, questionId: string): Pro
 export function applyGaosiEdit(q: GaosiQuestion, edit: GaosiEdit): void {
   if (typeof edit.text === "string") q.text = edit.text;
   if (Array.isArray(edit.items)) q.items = edit.items.map((it) => ({ index: it.index ?? null, text: it.text ?? "" }));
+  if (edit.stem && typeof edit.stem.html === "string" && Array.isArray(edit.stem.slots)) {
+    q.stem = {
+      html: edit.stem.html,
+      slots: edit.stem.slots.map((slot) => ({
+        id: slot.id,
+        kind: slot.kind === "choice" ? "choice" : "blank",
+        answers: [...(slot.answers ?? [])],
+        options: [...(slot.options ?? [])],
+        correct: Number(slot.correct ?? 0),
+      })),
+    };
+  } else if (edit.stem === null) {
+    delete q.stem;
+  }
   const sol = q.solution ?? {
     knowledge: "", analysis: "", steps: [], verification: "", answer: [], official_match: "",
   };

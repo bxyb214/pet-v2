@@ -5,6 +5,7 @@
 """
 import json
 import re
+from typing import Literal
 
 from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field
@@ -28,7 +29,7 @@ EXAMS = {"pet", "ket"}
 
 
 def _dump(body: BaseModel) -> str:
-    return json.dumps(body.model_dump(), ensure_ascii=False)
+    return json.dumps(body.model_dump(exclude_none=True), ensure_ascii=False)
 
 
 def _load(raw: str) -> dict:
@@ -202,11 +203,66 @@ class GaosiSolutionIn(BaseModel):
     verification: str = Field(default="", max_length=5000)
 
 
+class GaosiSlotIn(BaseModel):
+    """题干里的一个答案占位：填空（可多个可接受答案）或选择（选项 + 正确项）。"""
+
+    id: str = Field(min_length=1, max_length=64)
+    kind: Literal["blank", "choice"] = "blank"
+    answers: list[str] = Field(default_factory=list, max_length=20)
+    options: list[str] = Field(default_factory=list, max_length=10)
+    correct: int = Field(default=0, ge=0, le=9)
+
+
+class GaosiStemIn(BaseModel):
+    """富文本题干；html 中每个 data-gaosi-slot 对应 slots 里的一项。"""
+
+    html: str = Field(default="", max_length=20_000)
+    slots: list[GaosiSlotIn] = Field(default_factory=list, max_length=50)
+
+
 class GaosiEditIn(BaseModel):
     text: str = Field(default="", max_length=5000)
     items: list[GaosiItemIn] = Field(default_factory=list, max_length=50)
     answer: list[str] = Field(default_factory=list, max_length=20)
     solution: GaosiSolutionIn = Field(default_factory=GaosiSolutionIn)
+    stem: GaosiStemIn | None = None
+
+
+SLOT_ID_RE = re.compile(r"^[A-Za-z0-9_-]{1,64}$")
+SLOT_ATTR_RE = re.compile(r'data-gaosi-slot="([^"]*)"')
+DANGEROUS_HTML_RE = re.compile(
+    r"<\s*(script|style|iframe|object|embed|form|input|textarea|select|button|svg|math)\b"
+    r"|\son\w+\s*=|javascript\s*:",
+    re.IGNORECASE,
+)
+
+
+def _check_gaosi_stem(stem: GaosiStemIn) -> None:
+    html = stem.html.strip()
+    if not html:
+        raise HTTPException(400, "题干不能为空")
+    if DANGEROUS_HTML_RE.search(html):
+        raise HTTPException(400, "题干含有不支持的标签或脚本")
+    ids = [slot.id for slot in stem.slots]
+    if len(ids) != len(set(ids)):
+        raise HTTPException(400, "答案占位 id 重复")
+    for slot_id in ids:
+        if not SLOT_ID_RE.fullmatch(slot_id):
+            raise HTTPException(400, "答案占位 id 不合法")
+        if html.count(f'data-gaosi-slot="{slot_id}"') != 1:
+            raise HTTPException(400, "答案占位与题干不一致")
+    if set(SLOT_ATTR_RE.findall(html)) != set(ids):
+        raise HTTPException(400, "答案占位与题干不一致")
+    for slot in stem.slots:
+        if any(len(answer) > 1000 for answer in slot.answers):
+            raise HTTPException(400, "答案过长")
+        if any(len(option) > 500 for option in slot.options):
+            raise HTTPException(400, "选项过长")
+        if slot.kind == "choice":
+            if len(slot.options) < 2 or any(not option.strip() for option in slot.options):
+                raise HTTPException(400, "选择题至少需要两个选项")
+            if slot.correct >= len(slot.options):
+                raise HTTPException(400, "选择题正确选项不存在")
 
 
 def _check_gaosi_body(body: GaosiEditIn) -> None:
@@ -214,6 +270,8 @@ def _check_gaosi_body(body: GaosiEditIn) -> None:
         raise HTTPException(400, "解析步骤过长")
     if any(len(ans) > 1000 for ans in body.answer):
         raise HTTPException(400, "答案过长")
+    if body.stem is not None:
+        _check_gaosi_stem(body.stem)
 
 
 def _gaosi_out(row: GaosiEdit) -> dict:

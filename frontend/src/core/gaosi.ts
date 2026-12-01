@@ -14,6 +14,23 @@ export type GaosiSolution = {
 
 export type GaosiOption = string | { label?: string; text?: string };
 
+/** 富文本题干里的答案占位：填空（可多个可接受答案）或选择（选项 + 正确项下标）。 */
+export type GaosiSlotKind = "blank" | "choice";
+
+export type GaosiStemSlot = {
+  id: string;
+  kind: GaosiSlotKind;
+  answers: string[];
+  options: string[];
+  correct: number;
+};
+
+/** 管理员修订后的富文本题干；html 中每个 data-gaosi-slot 对应 slots 里的一项。 */
+export type GaosiStem = {
+  html: string;
+  slots: GaosiStemSlot[];
+};
+
 export type GaosiQuestion = {
   id: string;
   section: string;
@@ -24,6 +41,8 @@ export type GaosiQuestion = {
   images: { src: string; caption: string }[];
   /** 显式选择题选项；旧数据没有，前端会从题干推断 */
   options?: GaosiOption[];
+  /** 管理员保存的富文本题干；存在时优先于 text/items 渲染与作答 */
+  stem?: GaosiStem;
   solution?: GaosiSolution;
   reference?: GaosiRef;
 };
