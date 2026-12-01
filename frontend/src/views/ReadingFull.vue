@@ -6,6 +6,14 @@
         <p class="title">{{ title }}</p>
         <p class="sub">{{ subtitle }}</p>
       </div>
+      <button
+        type="button"
+        class="add-tool"
+        :class="{ on: addMode }"
+        :disabled="!text"
+        :aria-pressed="addMode"
+        @click="addMode = !addMode"
+      >{{ addMode ? "退出添加" : "添加至我的生词" }}</button>
       <n-tag v-if="entry?.fullOnly" size="small" :bordered="false" type="warning">仅全文</n-tag>
     </div>
 
@@ -27,11 +35,15 @@
         <FullTextReader
           :paragraphs="p.paragraphs"
           :html="p.html"
+          :pickable="addMode"
           @pick="openAdd"
           @select="openAdd"
         />
       </article>
-      <p class="hint">点单词或划选短语，可手动填写释义并加入「我的生词」。</p>
+      <p class="hint">
+        <template v-if="addMode">选词模式已开启：点单词或划选短语，弹出添加界面；再次点击「退出添加」可关闭。</template>
+        <template v-else>点击「添加至我的生词」后，点单词或划选短语即可手动填写释义并加入生词本。</template>
+      </p>
     </template>
 
     <AddWordDialog v-model:show="dialogShow" :word="picked" />
@@ -79,6 +91,7 @@ const bookName = ref("");
 const edits = ref<FullEditMap>({});
 const dialogShow = ref(false);
 const picked = ref("");
+const addMode = ref(false);
 const editShow = ref(false);
 const editing = ref<{ part: number; kind: string; defaultHtml: string } | null>(null);
 
@@ -120,6 +133,9 @@ async function load(): Promise<void> {
   edits.value = ed;
   editing.value = null;
   editShow.value = false;
+  addMode.value = false;
+  dialogShow.value = false;
+  picked.value = "";
   const found = idx?.tests.find((t) => t.no === testNo.value) ?? null;
   entry.value = found;
   bookName.value = idx?.books.find((b) => b.id === (found?.book ?? full?.book))?.name ?? "";
@@ -130,6 +146,7 @@ onMounted(load);
 watch(testNo, () => { void load(); });
 
 function openAdd(term: string): void {
+  if (!addMode.value) return;
   picked.value = term;
   dialogShow.value = true;
 }
@@ -161,10 +178,21 @@ function onReset(part: number): void {
 
 <style scoped>
 .page { width: 100%; }
-.topbar { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+.topbar { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
 .title-wrap { flex: 1; min-width: 0; }
 .title { margin: 0; font-size: var(--fs-title); font-weight: 800; color: var(--c-text); }
 .sub { margin: 2px 0 0; font-size: 12.5px; color: var(--c-text-2); }
+.add-tool {
+  flex: none; min-height: 34px; padding: 0 14px;
+  border: 1px solid var(--c-primary); border-radius: var(--r-pill);
+  background: #fff; color: var(--c-primary-strong);
+  font: inherit; font-size: 12.5px; font-weight: 700; cursor: pointer;
+  transition: background var(--dur-1) var(--ease-out), color var(--dur-1) var(--ease-out);
+}
+.add-tool:hover:not(:disabled) { background: var(--c-primary-soft); }
+.add-tool.on { background: var(--c-primary-strong); border-color: var(--c-primary-strong); color: #fff; }
+.add-tool.on:hover { background: #166534; }
+.add-tool:disabled { opacity: 0.5; cursor: default; }
 
 .card {
   max-width: 760px; margin: 0 auto 14px;

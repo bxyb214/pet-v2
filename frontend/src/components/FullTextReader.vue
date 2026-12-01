@@ -1,5 +1,5 @@
 <template>
-  <div ref="root" class="reader" @mouseup="onSelect">
+  <div ref="root" class="reader" :class="{ picking: pickable }" @mouseup="onSelect">
     <div v-if="html" class="rich" v-html="html" @click="onRichClick"></div>
     <p v-for="(para, i) in paragraphs" v-else :key="i" class="para">
       <template v-for="(p, j) in tokenizePassage(para)" :key="j"><span>{{ p.lead }}</span><span
@@ -12,13 +12,19 @@
 </template>
 
 <script setup lang="ts">
-/** 阅读全文正文：默认按段落渲染；管理员编辑后渲染富文本。点词或划选短语可加入生词本。 */
+/** 阅读全文正文：默认按段落渲染；管理员编辑后渲染富文本。开启选词模式后点词或划选短语可加入生词本。 */
 import { ref } from "vue";
 import { normalizeTerm, tokenizePassage } from "../core/textTokens";
 
-withDefaults(defineProps<{ paragraphs?: string[]; html?: string }>(), {
+const props = withDefaults(defineProps<{
+  paragraphs?: string[];
+  html?: string;
+  /** 是否处于「添加至我的生词」选词模式；默认关闭，只阅读 */
+  pickable?: boolean;
+}>(), {
   paragraphs: () => [],
   html: "",
+  pickable: false,
 });
 const emit = defineEmits<{ pick: [word: string]; select: [phrase: string] }>();
 
@@ -26,6 +32,7 @@ const root = ref<HTMLElement | null>(null);
 const WORD_CHAR = /[A-Za-z'’\-]/;
 
 function pick(word: string): void {
+  if (!props.pickable) return;
   emit("pick", word);
 }
 
@@ -45,6 +52,7 @@ function caretAt(x: number, y: number): Range | null {
 
 /** 富文本模式：按点击位置取所在单词（保留管理员设置的加粗/段落格式）。 */
 function onRichClick(e: MouseEvent): void {
+  if (!props.pickable) return;
   const sel = window.getSelection();
   if (sel && !sel.isCollapsed) return; // 划选交给 mouseup
   const range = caretAt(e.clientX, e.clientY);
@@ -64,6 +72,7 @@ function onRichClick(e: MouseEvent): void {
 
 /** 鼠标划选：只接受正文内的英文短语，避免误触整段。 */
 function onSelect(): void {
+  if (!props.pickable) return;
   const sel = window.getSelection();
   if (!sel || sel.isCollapsed || !sel.rangeCount) return;
   const range = sel.getRangeAt(0);
@@ -86,11 +95,11 @@ function onSelect(): void {
 .para { margin: 0 0 1em; }
 .para:last-child { margin-bottom: 0; }
 .w {
-  cursor: pointer;
   border-radius: 3px;
   transition: background var(--dur-1) var(--ease-out), color var(--dur-1) var(--ease-out);
 }
-.w:hover { background: var(--c-primary-soft); color: var(--c-primary-strong); }
+.picking .w { cursor: pointer; }
+.picking .w:hover { background: var(--c-primary-soft); color: var(--c-primary-strong); }
 .rich { cursor: text; }
 .rich :deep(p), .rich :deep(div) { margin: 0 0 0.8em; }
 .rich :deep(p:last-child), .rich :deep(div:last-child) { margin-bottom: 0; }
