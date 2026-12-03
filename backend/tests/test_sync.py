@@ -31,6 +31,7 @@ def test_pull_initial():
     assert body["rev"] == 1
     assert body["data"]["mastery"] == []
     assert body["data"]["plan"]["length"] == 0
+    assert body["data"]["plan"]["study_days_done"] == []
 
 
 def test_push_roundtrip():
@@ -42,7 +43,7 @@ def test_push_roundtrip():
             "mistakes": [{"word_id": "w2", "dims": ["w2m"], "stage": 0, "due_at": "2026-11-23", "repeats": 0}],
             "progress": [{"key": "reading-101", "seen": ["q1"], "idx": 1}],
             "plan": {
-                "length": 30, "days_done": ["1"],
+                "length": 30, "days_done": ["1"], "study_days_done": ["3", "1"],
                 "banks": ["gaopin", "bimo", "gaopin"],
                 "bank_dims": {"bimo": ["spell", "w2m"], "gaopin": ["m2w"]},
                 "word_shuffle": True,
@@ -58,6 +59,7 @@ def test_push_roundtrip():
     pull = client.get("/api/v1/sync/pull", headers=HEAD).json()
     assert pull["data"]["mastery"][0]["word_id"] == "w1"
     assert pull["data"]["plan"]["days_done"] == ["1"]
+    assert pull["data"]["plan"]["study_days_done"] == ["1", "3"]
     assert pull["data"]["plan"]["banks"] == ["bimo", "gaopin"]
     assert pull["data"]["plan"]["bank_dims"] == {
         "bimo": ["spell", "w2m"], "gaopin": ["m2w"],
@@ -76,7 +78,7 @@ def test_push_conflict_409_and_merge_retry():
             "mastery": [{"word_id": "w1", "mastered_dims": ["spell"]}],
             "mistakes": [],
             "progress": [{"key": "reading-101", "seen": ["q1"], "idx": 1}],
-            "plan": {"length": 30, "days_done": ["1"]},
+            "plan": {"length": 30, "days_done": ["1"], "study_days_done": ["1"]},
         },
     }
     assert client.post("/api/v1/sync/push", headers=HEAD, json=first).status_code == 200
@@ -88,7 +90,7 @@ def test_push_conflict_409_and_merge_retry():
             "mastery": [{"word_id": "w1", "mastered_dims": ["w2m"]}],
             "mistakes": [],
             "progress": [],
-            "plan": {"length": 0, "days_done": ["2"]},
+            "plan": {"length": 0, "days_done": ["2"], "study_days_done": ["2"]},
         },
     }
     r = client.post("/api/v1/sync/push", headers=HEAD, json=stale)
@@ -110,6 +112,7 @@ def test_push_conflict_409_and_merge_retry():
     assert sorted(m["word_id"] for m in final["mastery"]) == ["w1"]
     assert sorted(final["mastery"][0]["mastered_dims"]) == ["spell", "w2m"]
     assert final["plan"]["days_done"] == ["1", "2"]
+    assert final["plan"]["study_days_done"] == ["1", "2"]
     assert final["progress"][0]["seen"] == ["q1"]
 
 

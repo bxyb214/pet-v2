@@ -4,7 +4,7 @@
       <div class="pw-num">
         <b class="tnum">{{ doneCount }}</b><i>/ {{ length }} 天</i>
       </div>
-      <div class="pw-chip tnum">{{ left === 0 ? "全部完成" : `还剩 ${left} 天` }}</div>
+      <div class="pw-chip tnum">{{ chipText }}</div>
     </div>
 
     <div class="pw-wall" :class="{ weekly: length > 60 }">
@@ -12,21 +12,35 @@
         v-for="(c, i) in cells"
         :key="c.key"
         class="cell"
-        :class="c.state"
+        :class="[c.state, c.level ? `lvl${c.level}` : '', { current: c.current, 'has-stars': starMode && c.level > 0 }]"
         :style="{ animationDelay: `${Math.min(i * 18, 420)}ms` }"
         :title="c.title"
       >
         <span class="n tnum">{{ c.label }}</span>
-        <svg v-if="c.state === 'done'" class="ck" viewBox="0 0 24 24" aria-hidden="true">
+        <svg v-if="!starMode && c.state === 'done'" class="ck" viewBox="0 0 24 24" aria-hidden="true">
           <path d="M4.5 12.5l4.6 4.6L19.5 6.8" />
         </svg>
+        <span v-if="starMode && c.level" class="stars" :aria-label="`${c.level} 星`">
+          <svg v-for="s in c.level" :key="s" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z" />
+          </svg>
+        </span>
       </div>
     </div>
 
     <div class="pw-legend">
-      <span><i class="dot done"></i>已完成</span>
-      <span><i class="dot today"></i>今天</span>
-      <span><i class="dot todo"></i>还没学</span>
+      <template v-if="starMode">
+        <span><i class="dot lvl1"></i>学过（1 星）</span>
+        <span><i class="dot lvl2"></i>测过（2 星）</span>
+        <span><i class="dot lvl3"></i>学完+测完（3 星）</span>
+        <span><i class="dot today"></i>今天</span>
+        <span><i class="dot todo"></i>还没开始</span>
+      </template>
+      <template v-else>
+        <span><i class="dot done"></i>已完成</span>
+        <span><i class="dot today"></i>今天</span>
+        <span><i class="dot todo"></i>还没学</span>
+      </template>
     </div>
   </div>
 </template>
@@ -35,49 +49,130 @@
 /**
  * 计划进度墙：一格一天（>60 天改成一格一周）。
  * 比百分比进度条多给三件事：哪天做了、断没断、还剩几格。
- * 计划按连续天数推进，第一个没做的天就是「今天」，它之前必然都做完了，所以只有三态。
+ *
+ * 两种模式：
+ * - 普通模式（阅读/口语计划，不传 studyDays）：三态 done/today/todo。
+ * - 星级模式（词汇计划，传入 studyDays）：只学=1 星、只测=2 星、学+测=3 星；
+ *   周格取该周所有天的最低星级。
  */
 import { computed } from "vue";
+import { planStarLevel, planWeekStarLevel, type PlanStarLevel } from "../core/plan";
 
 const props = defineProps<{
   /** 计划总天数 */
   length: number;
-  /** 已完成的天（字符串或数字都行，接口给的是字符串） */
+  /** 已完成测验的天（字符串或数字都行，接口给的是字符串） */
   daysDone: Array<string | number>;
+  /** 学习完成的天；传入即进入星级模式，阅读/口语计划不传 */
+  studyDays?: Array<string | number>;
 }>();
 
-type CellState = "done" | "today" | "todo";
-interface Cell { key: string; label: string; state: CellState; title: string }
+type CellState = "done" | "today" | "todo" | "";
+interface Cell {
+  key: string;
+  label: string;
+  state: CellState;
+  level: PlanStarLevel;
+  current: boolean;
+  title: string;
+}
 
-const doneCount = computed(() => props.daysDone.length);
+const starMode = computed(() => props.studyDays !== undefined);
+const studySet = computed(() => new Set((props.studyDays ?? []).map(String)));
+const quizSet = computed(() => new Set(props.daysDone.map(String)));
+
+function levelOf(day: number): PlanStarLevel {
+  return planStarLevel(day, props.daysDone, props.studyDays);
+}
+
+/** 星级模式：满 3 星才算完成；普通模式沿用测验完成数 */
+const doneCount = computed(() => {
+  if (!starMode.value) return props.daysDone.length;
+  let n = 0;
+  for (let d = 1; d <= props.length; d += 1) if (levelOf(d) === 3) n += 1;
+  return n;
+});
 const left = computed(() => Math.max(props.length - doneCount.value, 0));
-const doneSet = computed(() => new Set(props.daysDone.map(String)));
+const chipText = computed(() => {
+  if (left.value > 0) return starMode.value ? `还剩 ${left.value} 天未满星` : `还剩 ${left.value} 天`;
+  return starMode.value ? "全部满星" : "全部完成";
+});
 
-/** 第一个没做的天（全部做完为 0） */
+/** 第一个未完成的天（全部完成为 0）；普通模式看测验，星级模式看是否满 3 星 */
 const firstOpen = computed(() => {
-  for (let d = 1; d <= props.length; d += 1) if (!doneSet.value.has(String(d))) return d;
+  for (let d = 1; d <= props.length; d += 1) {
+    const open = starMode.value ? levelOf(d) < 3 : !quizSet.value.has(String(d));
+    if (open) return d;
+  }
   return 0;
 });
 
 const cells = computed<Cell[]>(() => {
   const len = props.length;
   const open = firstOpen.value;
-  const stateOf = (d: number): CellState =>
-    doneSet.value.has(String(d)) ? "done" : d === open ? "today" : "todo";
+
+  if (!starMode.value) {
+    const done = quizSet.value;
+    const stateOf = (d: number): CellState =>
+      done.has(String(d)) ? "done" : d === open ? "today" : "todo";
+
+    if (len <= 60) {
+      return Array.from({ length: len }, (_, i) => {
+        const d = i + 1;
+        return {
+          key: `d${d}`, label: String(d), state: stateOf(d),
+          level: 0 as PlanStarLevel, current: false, title: `第 ${d} 天`,
+        };
+      });
+    }
+
+    const weeks = Math.ceil(len / 7);
+    return Array.from({ length: weeks }, (_, i) => {
+      const days = Array.from({ length: 7 }, (_, k) => i * 7 + k + 1).filter((d) => d <= len);
+      const doneN = days.filter((d) => done.has(String(d))).length;
+      const state: CellState = doneN === days.length ? "done" : open && days.includes(open) ? "today" : "todo";
+      return {
+        key: `w${i + 1}`, label: `W${i + 1}`, state,
+        level: 0 as PlanStarLevel, current: false,
+        title: `第 ${i + 1} 周 · ${doneN}/${days.length} 天`,
+      };
+    });
+  }
 
   if (len <= 60) {
     return Array.from({ length: len }, (_, i) => {
       const d = i + 1;
-      return { key: `d${d}`, label: String(d), state: stateOf(d), title: `第 ${d} 天` };
+      const level = levelOf(d);
+      const state: CellState = level > 0 ? "" : d === open ? "today" : "todo";
+      const learned = studySet.value.has(String(d));
+      const quizzed = quizSet.value.has(String(d));
+      return {
+        key: `d${d}`,
+        label: String(d),
+        state,
+        level,
+        current: level > 0 && d === open,
+        title: `第 ${d} 天 · 学习${learned ? "✓" : "—"} · 测验${quizzed ? "✓" : "—"}`,
+      };
     });
   }
 
   const weeks = Math.ceil(len / 7);
   return Array.from({ length: weeks }, (_, i) => {
     const days = Array.from({ length: 7 }, (_, k) => i * 7 + k + 1).filter((d) => d <= len);
-    const done = days.filter((d) => doneSet.value.has(String(d))).length;
-    const state: CellState = done === days.length ? "done" : open && days.includes(open) ? "today" : "todo";
-    return { key: `w${i + 1}`, label: `W${i + 1}`, state, title: `第 ${i + 1} 周 · ${done}/${days.length} 天` };
+    const levels = days.map(levelOf);
+    const level = planWeekStarLevel(levels);
+    const learned = days.filter((d) => studySet.value.has(String(d))).length;
+    const quizzed = days.filter((d) => quizSet.value.has(String(d))).length;
+    const state: CellState = level > 0 ? "" : open && days.includes(open) ? "today" : "todo";
+    return {
+      key: `w${i + 1}`,
+      label: `W${i + 1}`,
+      state,
+      level,
+      current: level > 0 && open > 0 && days.includes(open),
+      title: `第 ${i + 1} 周 · 学习 ${learned}/${days.length} 天 · 测验 ${quizzed}/${days.length} 天`,
+    };
   });
 });
 </script>
@@ -146,6 +241,35 @@ const cells = computed<Cell[]>(() => {
   animation: breathe 1.8s var(--ease-out) infinite;
 }
 
+/* ---------- 星级模式 ---------- */
+.cell.has-stars .n {
+  position: absolute; top: 6px; left: 8px;
+  font-size: 11.5px; font-weight: 700; color: var(--c-text-2);
+}
+.cell.has-stars .stars {
+  display: inline-flex; align-items: center; justify-content: center;
+  gap: 1px; margin-top: 12px;
+}
+.cell .stars svg {
+  width: 11px; height: 11px;
+  fill: currentColor; stroke: none;
+}
+.cell.lvl1 { background: #f4fdf7; border-color: #d8f3e1; }
+.cell.lvl1 .stars { color: var(--c-primary-light); }
+.cell.lvl2 { background: var(--c-primary-soft); border-color: #cfeadd; }
+.cell.lvl2 .stars { color: var(--c-primary); }
+.cell.lvl3 { background: #dcf5e6; border-color: #b7e6c9; }
+.cell.lvl3 .stars { color: var(--c-primary-strong); }
+.cell.lvl3 .n { color: var(--c-primary-strong); }
+/* 下一个要做的天：已在星级中时只加一圈提示，不改底色 */
+.cell.current {
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.1);
+  border-color: var(--c-primary);
+}
+/* 周格里星星略小，保证三颗放得下 */
+.pw-wall.weekly .cell .stars { margin-top: 2px; }
+.pw-wall.weekly .cell .stars svg { width: 10px; height: 10px; }
+
 @keyframes cell-in {
   from { opacity: 0; transform: translateY(4px) scale(0.94); }
   to { opacity: 1; transform: none; }
@@ -166,6 +290,9 @@ const cells = computed<Cell[]>(() => {
 }
 .dot.done { background: var(--c-primary); border-color: var(--c-primary); }
 .dot.today { background: var(--c-primary-soft); border-color: var(--c-primary); }
+.dot.lvl1 { background: #f4fdf7; border-color: #b7e6c9; }
+.dot.lvl2 { background: var(--c-primary-soft); border-color: var(--c-primary); }
+.dot.lvl3 { background: #dcf5e6; border-color: var(--c-primary-strong); }
 
 @media (min-width: 768px) {
   .pw-wall { grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 10px; }

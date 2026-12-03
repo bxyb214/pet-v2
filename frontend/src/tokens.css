@@ -14,6 +14,7 @@
   /* ---------- 品牌绿 ---------- */
   --c-primary: #16a34a;         /* 填充色（配白字需 ≥18px 加粗） */
   --c-primary-strong: #15803d;  /* 文字/链接：对白 5.3:1 */
+  --c-primary-light: #4ade80;   /* 浅绿：一星标记等低强度强调 */
   --c-primary-soft: #e7f6ec;
   --c-mint-bg: #f2faf5;
 

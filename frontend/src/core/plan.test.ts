@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import {
   isPlanComplete, planSourceBanks, shuffleSeedForPlan, splitPlan, validatePlan,
   buildReadingPlan, validateReadingPlan, readingDayOf, readingParts,
-  type WordBanks,
+  planStarLevel, planWeekStarLevel, type PlanStarLevel, type WordBanks,
 } from "./plan";
 
 function makeBank(prefix: string, n: number) {
@@ -202,6 +202,32 @@ describe("isPlanComplete（词汇计划完成判定）", () => {
 
   it("计划变长后旧打卡不算完成", () => {
     expect(isPlanComplete(4, ["1", "2", "3"])).toBe(false);
+  });
+});
+
+describe("planStarLevel（每日星级）", () => {
+  it("只学=1、只测=2、学+测=3、都没做=0", () => {
+    expect(planStarLevel(1, [], ["1"])).toBe(1);
+    expect(planStarLevel(1, ["1"], [])).toBe(2);
+    expect(planStarLevel(1, ["1"], ["1"])).toBe(3);
+    expect(planStarLevel(1, [], [])).toBe(0);
+  });
+
+  it("字符串/数字混用，老计划只有测验天时是 2 星", () => {
+    expect(planStarLevel("3", [3], ["3"])).toBe(3);
+    expect(planStarLevel(3, ["1", "2", "3"], undefined)).toBe(2);
+    expect(planStarLevel(4, ["1", "2", "3"], ["1", "2", "3"])).toBe(0);
+  });
+});
+
+describe("planWeekStarLevel（周格星级）", () => {
+  it("取该周所有天的最低档；空数组为 0", () => {
+    expect(planWeekStarLevel([])).toBe(0);
+    const full: PlanStarLevel[] = [3, 3, 3];
+    expect(planWeekStarLevel(full)).toBe(3);
+    expect(planWeekStarLevel([0, 3, 3])).toBe(0);
+    expect(planWeekStarLevel([1, 3, 3])).toBe(1);
+    expect(planWeekStarLevel([2, 3, 2])).toBe(2);
   });
 });
 

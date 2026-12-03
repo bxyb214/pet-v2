@@ -51,6 +51,7 @@ def test_plan_union():
     assert out == {
         "length": 30,
         "days_done": ["1", "2", "3"],
+        "study_days_done": [],
         "reading_length": 20,
         "reading_days_done": ["1"],
         "reading_books": [],
@@ -62,6 +63,29 @@ def test_plan_union():
         "plan_updated_at": 0,
         "reading_updated_at": 0,
     }
+
+
+def test_plan_study_days_union_independent():
+    """学习完成天与测验完成天同代际并集，两者互不影响。"""
+    srv = {"length": 30, "days_done": ["1"], "study_days_done": ["1"]}
+    cli = {"length": 30, "days_done": ["2"], "study_days_done": ["3"]}
+    out = merge_plan(srv, cli)
+    assert out["days_done"] == ["1", "2"]
+    assert out["study_days_done"] == ["1", "3"]
+
+
+def test_plan_study_days_reset_with_new_timestamp():
+    srv = {"length": 30, "days_done": ["1"], "study_days_done": ["1"], "plan_updated_at": 100}
+    cli = {"length": 0, "days_done": [], "study_days_done": [], "plan_updated_at": 200}
+    out = merge_plan(srv, cli)
+    assert out["study_days_done"] == []
+
+
+def test_plan_study_days_missing_field_keeps_server():
+    srv = {"length": 30, "days_done": [], "study_days_done": ["2"]}
+    cli = {"length": 30, "days_done": []}
+    out = merge_plan(srv, cli)
+    assert out["study_days_done"] == ["2"]
 
 
 def test_plan_delete_wins_with_new_timestamp():

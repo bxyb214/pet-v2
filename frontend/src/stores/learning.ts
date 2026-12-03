@@ -297,6 +297,17 @@ export const useLearningStore = defineStore("learning", {
         this.markDirty();
       }
     },
+    /** 学习完成：当天每个非空词库都翻到最后一张；不触发计划完成摘要（仍以测验为准） */
+    markPlanDayStudied(day: number): void {
+      const key = String(day);
+      const plan = this.data.plan;
+      if (!Array.isArray(plan.study_days_done)) plan.study_days_done = [];
+      if (!plan.study_days_done.includes(key)) {
+        plan.study_days_done.push(key);
+        plan.study_days_done.sort((a, b) => Number(a) - Number(b));
+        this.markDirty();
+      }
+    },
     /** 计划生成（P1：新建/改天数重置打卡；时间戳让新计划覆盖服务端旧计划） */
     setPlan(
       length: number,
@@ -307,6 +318,7 @@ export const useLearningStore = defineStore("learning", {
     ): void {
       this.data.plan.length = length;
       this.data.plan.days_done = [];
+      this.data.plan.study_days_done = [];
       // 空数组/对象 = 全部词库 / 各库默认题型（兼容老数据）
       this.data.plan.banks = [...new Set(banks)].sort();
       this.data.plan.bank_dims = Object.fromEntries(
@@ -324,6 +336,7 @@ export const useLearningStore = defineStore("learning", {
     deletePlan(): void {
       this.data.plan.length = 0;
       this.data.plan.days_done = [];
+      this.data.plan.study_days_done = [];
       this.data.plan.banks = [];
       this.data.plan.bank_dims = {};
       this.data.plan.word_shuffle = false;

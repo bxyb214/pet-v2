@@ -59,12 +59,26 @@ describe("learning store（无网络，纯本地逻辑）", () => {
     expect(s.data.plan.word_silent).toBe(false);
   });
 
+  it("markPlanDayStudied 独立记录学习天：去重排序、不计完成摘要、deletePlan 清空", () => {
+    const s = useLearningStore();
+    s.setPlan(3, ["bimo"], { bimo: ["w2m"] });
+    s.markPlanDayStudied(3);
+    s.markPlanDayStudied(1);
+    s.markPlanDayStudied(3);
+    expect(s.data.plan.study_days_done).toEqual(["1", "3"]);
+    expect(s.data.plan.days_done).toEqual([]); // 学习不动测验天
+    expect(s.data.plan.completions).toEqual([]); // 完成摘要仍以测验为准
+    s.deletePlan();
+    expect(s.data.plan.study_days_done).toEqual([]);
+  });
+
   it("setPlan 在已完成计划上新建：重置打卡，保留掌握与错题", () => {
     const s = useLearningStore();
     s.setPlan(3, ["bimo"], { bimo: ["spell", "w2m"] });
     s.markPlanDayDone(1);
     s.markPlanDayDone(2);
     s.markPlanDayDone(3);
+    s.markPlanDayStudied(1);
     s.recordMastery("w1", ["w2m"]);
     s.recordWrong("w2", ["spell"]);
     const before = s.data.plan.plan_updated_at ?? 0;
@@ -74,6 +88,7 @@ describe("learning store（无网络，纯本地逻辑）", () => {
     expect(s.data.plan).toMatchObject({
       length: 5,
       days_done: [],
+      study_days_done: [],
       banks: ["gaopin"],
       bank_dims: { gaopin: ["w2m"] },
     });

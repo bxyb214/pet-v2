@@ -23,7 +23,11 @@
 
       <template v-if="hasPlan">
         <!-- 进度用「可数的格子」而不是百分比：看得出哪天做了、还剩几格 -->
-        <PlanWall :length="planLen" :days-done="learning.data.plan.days_done" />
+        <PlanWall
+          :length="planLen"
+          :days-done="learning.data.plan.days_done"
+          :study-days="learning.data.plan.study_days_done ?? []"
+        />
 
         <p v-if="totalQuestions" class="muted plan-gen">
           共 {{ totalQuestions }} 个单词 · {{ totalTestQuestions }} 道测试题
@@ -34,7 +38,7 @@
 
         <div v-if="!creating" class="actions">
           <n-button v-if="planComplete" type="primary" @click="startCreate">新建计划</n-button>
-          <n-button secondary @click="goLearn">{{ planComplete ? "复习" : "学习" }}第 {{ nextPlanDay }} 天</n-button>
+          <n-button secondary @click="goLearn">{{ planComplete ? "复习" : "学习" }}第 {{ nextStudyDay }} 天</n-button>
           <n-button type="primary" :secondary="planComplete" @click="goTest">{{ planComplete ? "重测" : "测试" }}第 {{ nextPlanDay }} 天</n-button>
           <n-button type="error" strong class="del-plan" @click="delOpen = true">
             <template #icon>
@@ -317,6 +321,14 @@ const nextPlanDay = computed(() => {
   }
   return planLen.value || 1;
 });
+/** 下一个未学习的天（学习星独立于测验） */
+const nextStudyDay = computed(() => {
+  const done = new Set((learning.data.plan.study_days_done ?? []).map(String));
+  for (let d = 1; d <= planLen.value; d++) {
+    if (!done.has(String(d))) return d;
+  }
+  return planLen.value || 1;
+});
 const validForm = computed(
   () =>
     Number.isInteger(days.value) &&
@@ -405,7 +417,7 @@ function deletePlan(): void {
   learning.deletePlan();
 }
 function goLearn(): void {
-  void router.push(`/english/words/study/day?day=${nextPlanDay.value}`);
+  void router.push(`/english/words/study/day?day=${nextStudyDay.value}`);
 }
 function goTest(): void {
   void router.push(`/english/words/study?day=${nextPlanDay.value}`);

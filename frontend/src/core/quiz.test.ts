@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import {
-  makeQuestion, makeRound, makeTestRound, seedFrom, testDimsForBank, stemOf, enPart,
+  makeQuestion, makeRound, makeTestRound, makeBankReviewRound, seedFrom, testDimsForBank, stemOf, enPart,
   checkAnswer, checkVariant, ALL_DIMS, bankDimLabel, isSynonymBank, isIrregularBank,
   isIrregularWord, SYN_DIM_LABEL, normalizeDims, planDimsForBank, type QuizDim,
 } from "./quiz";
@@ -235,6 +235,25 @@ describe("makeTestRound（计划测试按词出多题）", () => {
     expect(a).toEqual(b);
     // 选项在「最像的一批」里抽样，单个题可能撞同一顺序；整轮比较更稳
     expect(a.map((q) => q.options)).not.toEqual(c.map((q) => q.options));
+  });
+});
+
+describe("makeBankReviewRound（错题复习轮）", () => {
+  const bank = makeBank(10);
+  const wrong = bank.slice(0, 2);
+
+  it("只给错词按题型出题，并给每题标所属词库", () => {
+    const round = makeBankReviewRound(bank, "bimo", wrong, testDimsForBank("bimo"), 5);
+    expect(round.length).toBe(6); // 2 词 × 必默 3 型
+    expect(new Set(round.map((q) => q.word.id))).toEqual(new Set(wrong.map((w) => w.id)));
+    expect(round.every((q) => q.bank === "bimo")).toBe(true);
+    expect(round.map((q) => q.dim).sort()).toEqual([
+      "m2w", "m2w", "spell", "spell", "w2m", "w2m",
+    ]);
+  });
+
+  it("没有错词时返回空数组", () => {
+    expect(makeBankReviewRound(bank, "bimo", [], testDimsForBank("bimo"), 1)).toEqual([]);
   });
 });
 

@@ -71,6 +71,7 @@ describe("mergePlan", () => {
     ).toEqual({
       length: 30,
       days_done: ["1", "2", "3"],
+      study_days_done: [],
       reading_length: 0,
       reading_days_done: [],
       reading_books: [],
@@ -93,6 +94,7 @@ describe("mergePlan", () => {
     ).toEqual({
       length: 30,
       days_done: [],
+      study_days_done: [],
       reading_length: 20,
       reading_days_done: ["1", "2"],
       reading_books: [],
@@ -137,6 +139,39 @@ describe("mergePlan", () => {
     expect(out.reading_length).toBe(20);
     expect(out.reading_days_done).toEqual(["1"]);
     expect(out.reading_books).toEqual(["t1"]);
+  });
+});
+
+describe("mergePlan · 学习完成天", () => {
+  it("同代际 study_days_done 并集，且与 days_done 独立", () => {
+    const out = mergePlan(
+      { length: 30, days_done: ["1"], study_days_done: ["1"], reading_length: 0, reading_days_done: [] },
+      { length: 30, days_done: ["2"], study_days_done: ["3"], reading_length: 0, reading_days_done: [] },
+    );
+    expect(out.days_done).toEqual(["1", "2"]);
+    expect(out.study_days_done).toEqual(["1", "3"]);
+  });
+
+  it("新代际覆盖学习天；老数据缺失不丢服务端", () => {
+    const reset = mergePlan(
+      { length: 30, days_done: ["1"], study_days_done: ["1"], reading_length: 0, reading_days_done: [], plan_updated_at: 100 },
+      { length: 0, days_done: [], study_days_done: [], reading_length: 0, reading_days_done: [], plan_updated_at: 200 },
+    );
+    expect(reset.study_days_done).toEqual([]);
+
+    const kept = mergePlan(
+      { length: 30, days_done: [], study_days_done: ["2"], reading_length: 0, reading_days_done: [] },
+      { length: 30, days_done: [], reading_length: 0, reading_days_done: [] },
+    );
+    expect(kept.study_days_done).toEqual(["2"]);
+  });
+
+  it("去重并按数字排序", () => {
+    const out = mergePlan(
+      { length: 30, days_done: [], study_days_done: ["10", "2"], reading_length: 0, reading_days_done: [] },
+      { length: 30, days_done: [], study_days_done: ["2", "1"], reading_length: 0, reading_days_done: [] },
+    );
+    expect(out.study_days_done).toEqual(["1", "2", "10"]);
   });
 });
 

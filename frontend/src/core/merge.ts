@@ -8,7 +8,10 @@ type MistakeItem = { word_id: string; dims: string[]; stage: number; due_at: str
 type ProgressItem = { key: string; seen: string[]; idx: number };
 type PlanData = {
   length: number;
+  /** 测验完成的天（原有语义） */
   days_done: string[];
+  /** 学习完成的天（当天每个非空词库都翻到最后一张）；缺省兼容老数据 */
+  study_days_done?: string[];
   reading_length: number;
   reading_days_done: string[];
   /** 阅读计划覆盖的教材 id；空/缺省 = 全部教材（兼容老数据） */
@@ -63,6 +66,7 @@ export type { MasteryItem, MistakeItem, ProgressItem, PlanData, PlanCompletion, 
 export const EMPTY_PLAN: PlanData = {
   length: 0,
   days_done: [],
+  study_days_done: [],
   reading_length: 0,
   reading_days_done: [],
   reading_books: [],
@@ -208,6 +212,12 @@ export function mergePlan(server: PlanData | undefined, client: PlanData | undef
     : vFresh === "server"
       ? toSeen(srv.days_done)
       : [...toSeen(srv.days_done), ...toSeen(cli.days_done)];
+  // 学习完成天与测验完成天同代际并集：两者独立记账，绝不由 days_done 推导
+  const studyDays = vFresh === "client"
+    ? toSeen(cli.study_days_done)
+    : vFresh === "server"
+      ? toSeen(srv.study_days_done)
+      : [...toSeen(srv.study_days_done), ...toSeen(cli.study_days_done)];
   // 词库及其题型是同一份词汇计划的属性，不做并集：同代际客户端非空以客户端为准
   const vbanks = vFresh === "client"
     ? cli.banks ?? []
@@ -258,6 +268,7 @@ export function mergePlan(server: PlanData | undefined, client: PlanData | undef
   return {
     length,
     days_done: sortDays(days),
+    study_days_done: sortDays(studyDays),
     reading_length: rlength,
     reading_days_done: sortDays(rdays),
     reading_books: [...new Set(rbooks)].sort(),

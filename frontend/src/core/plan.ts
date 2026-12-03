@@ -175,6 +175,29 @@ export function isPlanComplete(
   return true;
 }
 
+/** 单日星级：只学=1 星，只测=2 星，学+测=3 星，都没做=0。 */
+export type PlanStarLevel = 0 | 1 | 2 | 3;
+
+export function planStarLevel(
+  day: number | string,
+  quizDaysDone: ReadonlyArray<string | number> | undefined,
+  studyDaysDone: ReadonlyArray<string | number> | undefined,
+): PlanStarLevel {
+  const key = String(day);
+  const studied = (studyDaysDone ?? []).some((d) => String(d) === key);
+  const quizzed = (quizDaysDone ?? []).some((d) => String(d) === key);
+  if (studied && quizzed) return 3;
+  if (quizzed) return 2;
+  if (studied) return 1;
+  return 0;
+}
+
+/** 周格星际取该周所有有效天的最低档：整周每天都到该档才点亮。 */
+export function planWeekStarLevel(levels: ReadonlyArray<PlanStarLevel>): PlanStarLevel {
+  if (!levels.length) return 0;
+  return Math.min(...levels) as PlanStarLevel;
+}
+
 /** 阅读计划（R9）：单位是 Part，按顺序 ceil(parts/N) 切分，末天吸收余量。 */
 export interface ReadingPartRef {
   book: string;

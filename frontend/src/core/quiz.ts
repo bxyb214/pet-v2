@@ -2,7 +2,7 @@
  * 测验生成（V2–V4）纯逻辑。
  * 朗读规则红线：w2m（看词选义）答题前有发音；spell/m2w 答题前不放。
  */
-import type { PlanWord } from "./plan";
+import type { BankKey, PlanWord } from "./plan";
 import { mulberry32, shuffleWith } from "./shuffle";
 
 /** 兼容既有引用：计划测试用稳定种子 */
@@ -48,6 +48,8 @@ export interface QuizQuestion {
   answer: string;
   /** 动变默写：两个空各自接受的形式串（「 / 」分隔多种写法） */
   blanks?: [string, string];
+  /** 所属词库：错题复习/计划测试用于按库取重欠维度；自由测验可缺省 */
+  bank?: BankKey;
 }
 
 function isDim(v: string): v is QuizDim {
@@ -310,6 +312,21 @@ export function makeTestRound(
     prev = q.id;
   }
   return out;
+}
+
+/**
+ * 错题复习轮：只给错词按该库题型重新出题，并给每题标上所属词库，
+ * 便于跨词库复习时答错按各自库的题型重欠。无错词返回空数组。
+ */
+export function makeBankReviewRound(
+  bank: PlanWord[],
+  bankKey: BankKey,
+  wrongWords: PlanWord[],
+  dims: QuizDim[],
+  seed: number,
+): QuizQuestion[] {
+  if (!wrongWords.length) return [];
+  return makeTestRound(bank, wrongWords, dims, seed).map((q) => ({ ...q, bank: bankKey }));
 }
 
 /** 判分：忽略首尾空格，大小写不敏感 */

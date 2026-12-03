@@ -2,13 +2,13 @@
   <div class="page quiz">
     <!-- 计划模式：题目在创建计划时已按天生成，进来按词库分别测试 -->
     <div v-if="roundMode === 'plan' && planDay" class="planbar">
-      <b>第 {{ planDayNo }} 天 · 测试</b>
-      <span>{{ planBreakdown }}</span>
-      <span class="planbar-total">共 {{ planTestTotal }} 题</span>
+      <b>第 {{ planDayNo }} 天 · {{ inReview ? "复习" : "测试" }}</b>
+      <span>{{ inReview ? reviewBreakdown : planBreakdown }}</span>
+      <span class="planbar-total">共 {{ inReview ? round.length : planTestTotal }} 题</span>
     </div>
 
-    <!-- 测试中也能切换四个部分：每库独立进度，完成打勾 -->
-    <nav v-if="roundMode === 'plan' && planBankNav.length > 1" class="banknav" aria-label="选择词库">
+    <!-- 测试中也能切换四个部分：每库独立进度，完成打勾；复习轮不切库 -->
+    <nav v-if="roundMode === 'plan' && !inReview && planBankNav.length > 1" class="banknav" aria-label="选择词库">
       <button
         v-for="b in planBankNav"
         :key="b.key"
@@ -291,7 +291,8 @@
     <!-- ========== 结算 ========== -->
     <section v-else class="result">
       <p class="reye">
-        <template v-if="allBanksDone">今日测试完成</template>
+        <template v-if="inReview">{{ reviewKind === "day" ? "当天错题复习完成" : "本库错题复习完成" }}</template>
+        <template v-else-if="allBanksDone">今日测试完成</template>
         <template v-else-if="roundMode === 'plan'">{{ activeBankLabel }} · 本库完成</template>
         <template v-else>本轮完成</template>
       </p>
@@ -319,13 +320,41 @@
       </div>
 
       <div class="ractions">
-        <template v-if="roundMode === 'plan'">
-          <n-button v-if="allBanksDone" type="primary" size="large" @click="restart">
-            再测一遍今天
+        <template v-if="inReview">
+          <n-button v-if="resultWrongWords.length" type="primary" size="large" @click="retryReview">
+            再复习一遍（{{ resultWrongWords.length }}）
           </n-button>
+          <n-button secondary size="large" @click="exitReview">
+            {{ resultWrongWords.length ? (reviewKind === "day" ? "返回今日结果" : "返回本库结果") : "复习全部通过" }}
+          </n-button>
+          <BackButton to="/english/words/plan" label="返回计划" variant="text" />
+        </template>
+        <template v-else-if="roundMode === 'plan'">
+          <template v-if="allBanksDone">
+            <n-button v-if="dayWrongCount" type="primary" size="large" @click="startDayReview">
+              复习当天错题（{{ dayWrongCount }}）
+            </n-button>
+            <n-button
+              :type="dayWrongCount ? 'default' : 'primary'"
+              :secondary="dayWrongCount > 0"
+              size="large"
+              @click="restart"
+            >
+              再测一遍今天
+            </n-button>
+          </template>
           <template v-else>
             <n-button v-if="hasNextBank" type="primary" size="large" @click="nextUnfinishedBank">
               下一个词库
+            </n-button>
+            <n-button
+              v-if="wrongWords.length"
+              :secondary="hasNextBank"
+              :type="hasNextBank ? 'default' : 'primary'"
+              size="large"
+              @click="startBankReview(activeBank, wrongWords)"
+            >
+              复习本库错题（{{ wrongWords.length }}）
             </n-button>
             <n-button secondary size="large" @click="restart">重做本库</n-button>
           </template>
@@ -346,7 +375,7 @@
 import { computed, nextTick, onUnmounted, ref, watch } from "vue";
 import {
   NButton, NCard, NCheckbox, NInput, NRadioButton,
-  NRadioGroup, NTag,
+  NRadioGroup, NTag, useMessage,
 } from "naive-ui";
 import { useRoute } from "vue-router";
 import { useLearningStore } from "../stores/learning";
@@ -356,7 +385,7 @@ import { registerQuizShortcuts } from "../core/keyboard";
 import { availableBankKeys, loadBanks, type BankMeta } from "../core/banks";
 import { useAuthStore } from "../stores/auth";
 import {
-  makeRound, makeTestRound, seedFrom, stemOf, isSynonymWord,
+  makeRound, makeTestRound, makeBankReviewRound, seedFrom, stemOf, isSynonymWord,
   bankDimLabel, checkAnswer, checkVariant, DIM_LABEL, SYN_DIM_LABEL, isSynonymBank,
   isIrregularWord, isWriteDim, normalizeDims, planDimsForBank, testDimsForBank,
   type QuizDim, type QuizQuestion,
@@ -370,6 +399,7 @@ import {
 
 const learning = useLearningStore();
 const auth = useAuthStore();
+const message = useMessage();
 /** 续做键跟随当前登录用户，与学习快照 pet_sync_v2::<用户名> 同构 */
 const ownerName = computed(() => learning.owner || auth.username);
 const banks = ref<WordBanks>({});
@@ -500,6 +530,13 @@ const correctCount = ref(0);
 /** 每题结果：true 对 / false 错 / null 未答——驱动顶部分段进度 */
 const results = ref<Array<boolean | null>>([]);
 const wrongWords = ref<PlanWord[]>([]);
+/** 错题复习：本库或当天全天；复习轮不写计划会话/计划状态 */
+type ReviewKind = "bank" | "day";
+interface ReviewGroup { bank: BankKey; words: PlanWord[] }
+const reviewKind = ref<ReviewKind | null>(null);
+const reviewGroups = ref<ReviewGroup[]>([]);
+const reviewPass = ref(0);
+const inReview = computed(() => reviewKind.value !== null);
 let planStarted = false;
 let startedDay = 0;
 let startedAt = -1;
@@ -514,8 +551,8 @@ useImmersive(testActive);
 /** 退出目标：计划测试回计划页，随机学习回词库 */
 const exitTo = computed(() => (roundMode.value === "plan" ? "/english/words/plan" : "/english/words/browse"));
 
-/** 当天所有有词的词库都完成测试 */
-const allBanksDone = computed(() => allPlanBanksFinished());
+/** 当天所有有词的词库都完成测试（复习轮不参与，保证结算显示复习本轮） */
+const allBanksDone = computed(() => !inReview.value && allPlanBanksFinished());
 
 /** 计划模式下是否每个词库都已完成（答完最后一题就算，不必等点了「看结果」） */
 function allPlanBanksFinished(): boolean {
@@ -560,6 +597,19 @@ const resultRate = computed(() =>
 const rate = computed(() => resultRate.value);
 const rateCopy = computed(() =>
   rate.value === 100 ? "全对，很稳" : rate.value >= 80 ? "不错，再巩固一轮" : "错的几个再来一次就好",
+);
+
+/** 当天各库测验错词总数（复习入口用；同一词只算一次） */
+const dayWrongCount = computed(() => {
+  const ids = new Set<string>();
+  for (const k of planKeys.value) {
+    for (const w of planStates.value[k]?.wrongWords ?? []) ids.add(w.id);
+  }
+  return ids.size;
+});
+/** 复习条上的范围说明 */
+const reviewBreakdown = computed(() =>
+  reviewKind.value === "day" ? "当天错题" : `${activeBankLabel.value} 错题`,
 );
 
 const dueInBank = computed(() => {
@@ -658,6 +708,8 @@ function currentScope(): string {
 
 /** 当前轮次快照：每题答完即落盘，刷新后可回到第一道未答题 */
 function saveSession(): void {
+  // 复习轮是临时会话：不覆盖正常计划测试的续做
+  if (inReview.value) return;
   const scope = currentScope();
   if (!scope || !round.value.length) return;
   saveQuizSession(scope, {
@@ -698,6 +750,8 @@ function buildBankState(key: string): BankTestState {
       seedFrom(planUpdatedAt.value, currentDay(), key),
     )
     : [];
+  // 每题记住所属词库：错题复习/跨库结算时按本库题型重欠
+  round.forEach((question) => { question.bank = key; });
   return {
     round,
     results: new Array(round.length).fill(null),
@@ -735,6 +789,8 @@ function restoreBankState(key: string): BankTestState | null {
 
 /** 把当前词库视图写回 planStates（切库/落盘前调用） */
 function saveActiveBankState(): void {
+  // 复习轮不属于计划测试，不能写回各库题组/进度
+  if (inReview.value) return;
   if (roundMode.value !== "plan" || !activeBank.value) return;
   const st = planStates.value[activeBank.value];
   if (!st) return;
@@ -768,6 +824,7 @@ function applyBankState(key: string): void {
 }
 
 function switchBank(key: string): void {
+  if (inReview.value) return;
   if (!planStates.value[key] || key === activeBank.value) return;
   saveActiveBankState();
   saveSession();
@@ -780,6 +837,10 @@ function switchBank(key: string): void {
  * 题目由 plan_updated_at + 天 + 词库 作种子确定性生成。
  */
 function startPlanTest(dayArg?: number): void {
+  // 换天/重建计划时退出任何进行中的复习轮
+  reviewKind.value = null;
+  reviewGroups.value = [];
+  reviewPass.value = 0;
   const day = dayArg ?? resolvePlanDay();
   activePlanDay.value = day;
   const pd = planDays.value[day - 1];
@@ -809,7 +870,112 @@ function markPlanAllDone(): void {
 
 /** 各库都答完就打卡：答完最后一题、切库、离开页面、重新进入都走这里 */
 function maybeMarkPlanDone(): void {
+  if (inReview.value) return;
   if (allPlanBanksFinished()) markPlanAllDone();
+}
+
+/**
+ * 进入错题复习轮：只给错词按各自词库的题型重新出题。
+ * 复习轮不写计划会话/planStates，也不改变测验完成与星级。
+ */
+function startReview(kind: ReviewKind, groups: ReviewGroup[], pass = 0): boolean {
+  const cleaned = groups
+    .map((g) => ({ bank: g.bank, words: [...g.words] }))
+    .filter((g) => g.words.length > 0);
+  const built: QuizQuestion[] = [];
+  let firstBank: BankKey = "";
+  for (const g of cleaned) {
+    try {
+      const qs = makeBankReviewRound(
+        banks.value[g.bank] ?? g.words,
+        g.bank,
+        g.words,
+        planBankDims(g.bank),
+        seedFrom(planUpdatedAt.value, currentDay(), g.bank, "review", pass),
+      );
+      if (!qs.length) continue;
+      built.push(...qs);
+      if (!firstBank) firstBank = g.bank;
+    } catch {
+      /* 词库太小等：跳过该组，不打断其他词库的复习 */
+    }
+  }
+  if (!built.length) {
+    message.warning("没有可复习的错题");
+    return false;
+  }
+  reviewKind.value = kind;
+  reviewGroups.value = cleaned;
+  reviewPass.value = pass;
+  activeBank.value = firstBank;
+  round.value = built;
+  results.value = new Array(built.length).fill(null);
+  correctCount.value = 0;
+  wrongWords.value = [];
+  qIndex.value = 0;
+  answered.value = false;
+  picked.value = "";
+  typed.value = "";
+  typedPast.value = "";
+  typedPp.value = "";
+  finished.value = false;
+  playIfW2M();
+  return true;
+}
+
+function startBankReview(key: BankKey, wrong: PlanWord[]): void {
+  startReview("bank", [{ bank: key, words: wrong }]);
+}
+
+function startDayReview(): void {
+  const groups = planKeys.value
+    .map((k) => ({ bank: k, words: [...(planStates.value[k]?.wrongWords ?? [])] }))
+    .filter((g) => g.words.length > 0);
+  startReview("day", groups);
+}
+
+/** 再复习一遍：只考本轮剩余的错词，换一个种子避免顺序完全相同 */
+function retryReview(): void {
+  if (!inReview.value || !wrongWords.value.length) return;
+  const remaining = [...wrongWords.value];
+  if (reviewKind.value === "bank") {
+    const key = reviewGroups.value[0]?.bank ?? activeBank.value;
+    if (key) startReview("bank", [{ bank: key, words: remaining }], reviewPass.value + 1);
+    return;
+  }
+  const wrongIds = new Set(remaining.map((w) => w.id));
+  const byBank = new Map<BankKey, PlanWord[]>();
+  for (const q of round.value) {
+    if (!wrongIds.has(q.word.id)) continue;
+    const key = q.bank ?? activeBank.value;
+    if (!key) continue;
+    const list = byBank.get(key) ?? [];
+    if (!list.some((w) => w.id === q.word.id)) list.push(q.word);
+    byBank.set(key, list);
+  }
+  const groups = [...byBank.entries()].map(([bank, words]) => ({ bank, words }));
+  if (groups.length) startReview("day", groups, reviewPass.value + 1);
+}
+
+/** 退出复习，回到原来的单库/当天结算 */
+function exitReview(): void {
+  if (!inReview.value) return;
+  reviewKind.value = null;
+  reviewGroups.value = [];
+  reviewPass.value = 0;
+  const key = planKeys.value.includes(activeBank.value)
+    ? activeBank.value
+    : (planKeys.value[0] ?? "");
+  if (key && planStates.value[key]) {
+    applyBankState(key);
+    return;
+  }
+  round.value = [];
+  results.value = [];
+  wrongWords.value = [];
+  qIndex.value = 0;
+  correctCount.value = 0;
+  finished.value = true;
 }
 
 /** 自由测验（从词库页进入）：恢复单轮会话 */
@@ -906,9 +1072,13 @@ function finishAnswer(correct: boolean, pickedText: string): void {
     learning.recordRight(wordId, q.value.dim); // 错题本划维度（不在错题本时无副作用）
     learning.recordMastery(wordId, [q.value.dim]);
   } else {
-    // 计划测试按该库实际考的维度重欠（必默 3 维，其他库 2 维），
+    // 计划测试/错题复习按该题所属库实际考的维度重欠（必默 3 维，其他库 2 维），
     // 避免非必默库永远欠一个不会考的「拼写」维度。
-    const dims = roundMode.value === "plan" ? planBankDims(activeBank.value) : ALL_DIMS.value;
+    const dims = q.value.bank
+      ? planBankDims(q.value.bank)
+      : roundMode.value === "plan"
+        ? planBankDims(activeBank.value)
+        : ALL_DIMS.value;
     learning.recordWrong(wordId, [...dims]); // 答错全维度重欠 + 回 1 天间隔
     if (!wrongWords.value.some((w) => w.id === wordId)) wrongWords.value.push(q.value.word);
   }
@@ -990,6 +1160,10 @@ function nextUnfinishedBank(): void {
 }
 
 function restart(): void {
+  if (inReview.value) {
+    retryReview();
+    return;
+  }
   if (roundMode.value === "plan") {
     if (allBanksDone.value) restartDay();
     else restartBank();

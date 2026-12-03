@@ -152,13 +152,16 @@ def merge_plan(server: dict | None, client: dict | None) -> dict:
 
     - 创建/删除/改天数属于“结构性变更”，用 plan_updated_at / reading_updated_at
       取较新的一方；否则删除后会被服务端旧计划并回来。
-    - 同一代际（时间戳相同，含老数据）仍保持红线语义：days_done 并集、length 取非 0。
+    - 同一代际（时间戳相同，含老数据）仍保持红线语义：days_done 并集、
+      study_days_done 并集、length 取非 0。
     - 词汇与阅读计划各自独立。
     """
     srv = server or {}
     cli = client or {}
     srv_days = set(_seen_list(srv.get("days_done")))
     cli_days = set(_seen_list(cli.get("days_done")))
+    srv_study = set(_seen_list(srv.get("study_days_done")))
+    cli_study = set(_seen_list(cli.get("study_days_done")))
     srv_rdays = set(_seen_list(srv.get("reading_days_done")))
     cli_rdays = set(_seen_list(cli.get("reading_days_done")))
 
@@ -167,6 +170,7 @@ def merge_plan(server: dict | None, client: dict | None) -> dict:
     if cli_at > srv_at:
         length = cli.get("length") or 0
         days = cli_days
+        study = cli_study
         vbanks = _seen_list(cli.get("banks"))
         vbank_dims = _bank_dims(cli.get("bank_dims"))
         word_shuffle = bool(cli.get("word_shuffle"))
@@ -174,6 +178,7 @@ def merge_plan(server: dict | None, client: dict | None) -> dict:
     elif srv_at > cli_at:
         length = srv.get("length") or 0
         days = srv_days
+        study = srv_study
         vbanks = _seen_list(srv.get("banks"))
         vbank_dims = _bank_dims(srv.get("bank_dims"))
         word_shuffle = bool(srv.get("word_shuffle"))
@@ -181,6 +186,8 @@ def merge_plan(server: dict | None, client: dict | None) -> dict:
     else:
         length = cli.get("length") or srv.get("length") or 0
         days = srv_days | cli_days
+        # 学习完成天与测验完成天同代际并集，两者独立记账
+        study = srv_study | cli_study
         # 词库及其题型是「同一份计划的属性」，不做并集：客户端非空即以客户端为准
         vbanks = _seen_list(cli.get("banks")) or _seen_list(srv.get("banks"))
         vbank_dims = _bank_dims(cli.get("bank_dims")) or _bank_dims(srv.get("bank_dims"))
@@ -207,6 +214,7 @@ def merge_plan(server: dict | None, client: dict | None) -> dict:
     return {
         "length": length,
         "days_done": sorted(days, key=lambda x: int(x)),
+        "study_days_done": sorted(study, key=lambda x: int(x)),
         "reading_length": rlength,
         "reading_days_done": sorted(rdays, key=lambda x: int(x)),
         "reading_books": sorted(set(rbooks)),

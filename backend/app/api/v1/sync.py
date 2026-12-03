@@ -40,6 +40,7 @@ def _read_data(db: Session, user_id: int) -> dict:
             {
                 "length": plan.length,
                 "days_done": json.loads(plan.days_done or "[]"),
+                "study_days_done": json.loads(plan.study_days_done or "[]"),
                 "reading_length": plan.reading_length,
                 "reading_days_done": json.loads(plan.reading_days_done or "[]"),
                 "reading_books": json.loads(plan.reading_books or "[]"),
@@ -53,7 +54,7 @@ def _read_data(db: Session, user_id: int) -> dict:
             }
             if plan
             else {
-                "length": 0, "days_done": [], "reading_length": 0,
+                "length": 0, "days_done": [], "study_days_done": [], "reading_length": 0,
                 "reading_days_done": [], "reading_books": [],
                 "banks": [], "bank_dims": {}, "word_shuffle": False, "word_silent": False,
                 "completions": [],
@@ -113,6 +114,7 @@ def _write_data(db: Session, user_id: int, data: SyncData) -> None:
         db.add(plan)
     plan.length = data.plan.length
     plan.days_done = json.dumps(sorted(set(data.plan.days_done), key=int))
+    plan.study_days_done = json.dumps(sorted(set(data.plan.study_days_done), key=int))
     plan.reading_length = data.plan.reading_length
     plan.reading_days_done = json.dumps(sorted(set(data.plan.reading_days_done), key=int))
     plan.reading_books = json.dumps(sorted(set(data.plan.reading_books)))

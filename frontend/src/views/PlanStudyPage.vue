@@ -29,8 +29,10 @@
         >
           <span class="bn">{{ bankMeta[k]?.short || k }}</span>
           <span class="bc tnum">{{ planDay.banks[k]?.length ?? 0 }}</span>
+          <span v-if="reachedBanks.has(k)" class="bdone" aria-label="已翻到最后一张">✓</span>
         </button>
       </nav>
+      <p v-if="dayStudied" class="studied">✓ 今日学习已完成 · 学习星已记录</p>
 
       <n-card size="small" class="studycard">
         <template #header>
@@ -76,6 +78,10 @@ import BackButton from "../components/BackButton.vue";
 import { availableBankKeys, loadBanks, EMPTY_BANKS, type BankMeta } from "../core/banks";
 import type { WordEditPayload } from "../core/contentEdits";
 import { shuffleSeedForPlan, splitPlan, type WordBanks } from "../core/plan";
+import {
+  clearStudyProgress, loadStudyReached, markStudyReached, pruneStudyProgress,
+  studyProgressScope,
+} from "../core/studyProgress";
 import { useLearningStore } from "../stores/learning";
 import { useAuthStore } from "../stores/auth";
 
@@ -83,6 +89,10 @@ const learning = useLearningStore();
 const auth = useAuthStore();
 const route = useRoute();
 const router = useRouter();
+
+/** 与学习快照/测验续做同一归属：本地进度按用户隔离 */
+const ownerName = computed(() => learning.owner || auth.username);
+const planUpdatedAt = computed(() => Number(learning.data.plan.plan_updated_at) || 0);
 
 const banks = ref<WordBanks>(EMPTY_BANKS);
 const bankMeta = ref<Record<string, BankMeta>>({});
@@ -117,6 +127,11 @@ const planDays = computed(() =>
 const dayNo = computed(() => {
   const n = Number(route.query.day ?? 0);
   if (Number.isInteger(n) && n >= 1 && n <= planLength.value) return n;
+  // 先找未学习的天；老计划没有学习记录时回退到未测验的天
+  const studied = new Set((learning.data.plan.study_days_done ?? []).map(String));
+  for (let d = 1; d <= planLength.value; d++) {
+    if (!studied.has(String(d))) return d;
+  }
   const done = new Set(learning.data.plan.days_done);
   for (let d = 1; d <= planLength.value; d++) {
     if (!done.has(String(d))) return d;
@@ -127,6 +142,16 @@ const planDay = computed(() => planDays.value[dayNo.value - 1] ?? null);
 const bankKeys = computed(() =>
   planKeys.value.filter((k) => (planDay.value?.banks[k]?.length ?? 0) > 0),
 );
+
+/** 当天学习完成（已写入同步数据） */
+const dayStudied = computed(() =>
+  new Set((learning.data.plan.study_days_done ?? []).map(String)).has(String(dayNo.value)),
+);
+/** 本地临时进度：哪些词库已翻到最后一张 */
+const studyScope = computed(() =>
+  studyProgressScope(ownerName.value, planUpdatedAt.value, dayNo.value),
+);
+const reachedBanks = ref<Set<string>>(new Set());
 
 const bank = ref(String(route.query.bank ?? ""));
 const index = ref(0);
@@ -154,6 +179,48 @@ watch(
 );
 
 const words = computed(() => planDay.value?.banks[bank.value] ?? []);
+
+/** 换天/换计划代际时重载本天的「已翻到最后」集合；已学完则填满当前词库 */
+watch(
+  [studyScope, bankKeys, dayStudied],
+  () => {
+    if (ownerName.value) pruneStudyProgress(ownerName.value, planUpdatedAt.value);
+    if (!studyScope.value || !bankKeys.value.length) {
+      reachedBanks.value = new Set();
+      return;
+    }
+    reachedBanks.value = dayStudied.value
+      ? new Set(bankKeys.value)
+      : loadStudyReached(studyScope.value);
+  },
+  { immediate: true, flush: "post" },
+);
+
+/**
+ * 翻到某库最后一张即记该库学完；当天所有非空词库都到达最后一张时，
+ * 写入 plan.study_days_done（学习星）。flush:post 保证在切库/换天把 index 归零之后执行。
+ */
+watch(
+  [bank, index, words, dayNo],
+  () => {
+    if (!studyScope.value || dayStudied.value) return;
+    const list = words.value;
+    if (!list.length || index.value !== list.length - 1) return;
+    const key = bank.value;
+    if (!key) return;
+    if (!reachedBanks.value.has(key)) {
+      const next = new Set(reachedBanks.value);
+      next.add(key);
+      reachedBanks.value = next;
+      markStudyReached(studyScope.value, key);
+    }
+    if (bankKeys.value.length && bankKeys.value.every((k) => reachedBanks.value.has(k))) {
+      learning.markPlanDayStudied(dayNo.value);
+      clearStudyProgress(studyScope.value);
+    }
+  },
+  { flush: "post" },
+);
 const word = computed(() => words.value[index.value] ?? null);
 const breakdown = computed(() => {
   const pd = planDay.value;
@@ -214,7 +281,12 @@ function goTest(): void {
   color: var(--c-primary-strong);
 }
 .bankchip.on .bc { color: var(--c-primary-strong); }
+.bankchip .bdone { font-size: 11px; font-weight: 800; color: var(--c-primary-strong); }
 .bankchip:focus-visible { outline: 2px solid var(--c-primary); outline-offset: 2px; }
+.studied {
+  margin: -4px 0 14px; font-size: 13px; font-weight: 600;
+  color: var(--c-primary-strong);
+}
 
 .studycard :deep(.n-card__content) { padding-top: 6px; }
 .cardhead {

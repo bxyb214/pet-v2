@@ -31,7 +31,8 @@ class PlanCompletion(BaseModel):
 
 class PlanData(BaseModel):
     length: int = Field(default=0)  # 任意天数，0=未生成
-    days_done: list[str] = Field(default_factory=list)
+    days_done: list[str] = Field(default_factory=list)  # 测验完成的天
+    study_days_done: list[str] = Field(default_factory=list)  # 学习完成的天（每个非空词库都翻到最后一张）
     reading_length: int = Field(default=0)  # 阅读计划天数，0=未生成
     reading_days_done: list[str] = Field(default_factory=list)
     reading_books: list[str] = Field(default_factory=list)  # 阅读计划覆盖的教材 id；空=全部
