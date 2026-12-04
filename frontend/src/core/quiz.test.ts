@@ -22,6 +22,21 @@ describe("makeQuestion", () => {
     expect(new Set(q.options).size).toBe(4);
   });
 
+  it("w2m：释义只有空白差异时视为同一项，不重复出项", () => {
+    const dup: PlanWord[] = [
+      { id: "a", en: "feel/be proud of", cn: "为……感到骄傲 / 自豪" },
+      { id: "b", en: "be proud of", cn: "为…… 感到骄傲 / 自豪" },
+      { id: "c", en: "look forward to", cn: "期待" },
+      { id: "d", en: "take part in", cn: "参加" },
+      { id: "e", en: "give up", cn: "放弃" },
+    ];
+    const q = makeQuestion(dup, dup[0], "w2m");
+    expect(q.options).toHaveLength(4);
+    expect(q.options).toContain(dup[0].cn);
+    const keys = q.options.map((o) => o.replace(/\s+/g, ""));
+    expect(new Set(keys).size).toBe(4);
+  });
+
   it("m2w：题干为中文，选项为英文", () => {
     const q = makeQuestion(bank, word, "m2w");
     expect(q.answer).toBe(word.en);

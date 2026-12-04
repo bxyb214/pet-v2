@@ -140,6 +140,11 @@ function likeness(a: string, b: string): number {
   return lev * 0.6 + lenScore * 0.2 + ((prefix + suffix) / len) * 0.2;
 }
 
+/** 选项去重键：忽略大小写与空白差异（同一释义在词库里可能写成「为…… 感到」/「为……感到」）。 */
+function optionKey(s: string): string {
+  return s.trim().toLowerCase().replace(/\s+/g, "");
+}
+
 /**
  * 干扰项挑选：优先形近/义近（编辑距离、长度、首尾）且同词性的词，避免一眼就能排除。
  * 取最像的前 count 个；选项顺序仍由调用方随机打乱。
@@ -149,12 +154,12 @@ function pickAlike(
   answer: string,
   count: number,
 ): string[] {
-  const seen = new Set([answer.trim().toLowerCase()]);
+  const seen = new Set([optionKey(answer)]);
   const pool: Array<{ value: string; score: number }> = [];
   for (const item of items) {
     const value = String(item.value ?? "").trim();
     if (!value) continue;
-    const key = value.toLowerCase();
+    const key = optionKey(value);
     if (seen.has(key)) continue;
     seen.add(key);
     pool.push({ value, score: likeness(answer, value) + (item.samePos ? 0.12 : 0) });
