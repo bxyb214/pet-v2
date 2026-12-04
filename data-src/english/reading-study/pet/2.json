@@ -1,0 +1,2002 @@
+{
+ "schema": 1,
+ "exam": "pet",
+ "test_no": 2,
+ "parts": {
+  "1": {
+   "hash": "ae2ae45b9082f0a4",
+   "target": 3,
+   "sentences": [
+    {
+     "en": "We've tried booking tickets for tomorrow's theatre trip, but the website isn't working.",
+     "cn": "我们试过预订明天戏剧之旅的票，但网站打不开。",
+     "key": "tried booking tickets",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "现在完成时 · 动名词作宾语 · 转折连词",
+     "note": "try doing sth 表示“尝试做某事”，中国学生常与 try to do（努力做）混淆；现在完成时 have tried 强调到目前为止的尝试，与后半句现在进行时 isn't working 形成对比。",
+     "tense": "现在完成时 + 现在进行时",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "We"
+      },
+      {
+       "r": "谓语（现在完成时）",
+       "t": "'ve tried"
+      },
+      {
+       "r": "宾语（动名词短语）",
+       "t": "booking tickets for tomorrow's theatre trip"
+      },
+      {
+       "r": "转折连词",
+       "t": "but"
+      },
+      {
+       "r": "从句主语",
+       "t": "the website"
+      },
+      {
+       "r": "从句谓语（现在进行时否定）",
+       "t": "isn't working"
+      }
+     ],
+     "gram": [
+      {
+       "c": 31,
+       "g": "现在完成时",
+       "d": "have tried 表示“到现在为止已经尝试过”，强调与现在的联系，常与 already、just、yet 等连用。"
+      },
+      {
+       "c": 21,
+       "g": "不定式作宾语 vs 动名词作宾语",
+       "d": "try 后接动名词表示“尝试做某事”，接不定式表示“努力去做某事”，本句是前者。"
+      },
+      {
+       "c": 42,
+       "g": "表示并列、转折、时间关系的连接词",
+       "d": "but 连接两个并列分句，表示转折，前后时态不同是正常的。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "We ______ booking tickets for tomorrow's theatre trip, but the website isn't working.",
+       "opts": [
+        "have tried",
+        "tried",
+        "try",
+        "are trying"
+       ],
+       "a": 0,
+       "why": "句意强调“到目前为止已经尝试过”，用现在完成时 have tried；一般过去时 tried 只陈述过去，与后句现在的状况衔接不如完成时自然；are trying 表示正在尝试，与 but 后的语境不符。",
+       "c": 31
+      },
+      {
+       "stem": "We've tried ______ tickets for tomorrow's theatre trip, but the website isn't working.",
+       "opts": [
+        "booking",
+        "to book",
+        "book",
+        "booked"
+       ],
+       "a": 0,
+       "why": "try doing sth 表示“尝试做某事”，符合语境；try to do 意为“努力做”，此处不强调努力；book 和 booked 语法上不能直接作 tried 的宾语。",
+       "c": 21
+      }
+     ]
+    },
+    {
+     "en": "Any items which are left out will be taken to reception by staff.",
+     "cn": "任何被遗留在外面的物品都会被工作人员送到前台。",
+     "key": "will be taken to reception",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "被动语态 · 定语从句 · 一般将来时",
+     "note": "本句有两个被动结构：定语从句中的 are left out 和主句的 will be taken，中国学生容易漏掉 be 动词或把 by staff 的位置放错。",
+     "tense": "一般将来时被动 + 一般现在时被动",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "Any items"
+      },
+      {
+       "r": "定语从句",
+       "t": "which are left out"
+      },
+      {
+       "r": "谓语（将来时被动）",
+       "t": "will be taken"
+      },
+      {
+       "r": "状语（地点）",
+       "t": "to reception"
+      },
+      {
+       "r": "状语（施动者）",
+       "t": "by staff"
+      }
+     ],
+     "gram": [
+      {
+       "c": 33,
+       "g": "被动语态",
+       "d": "will be taken 是一般将来时的被动结构 will be + 过去分词；are left out 是一般现在时被动，表示规定性动作。"
+      },
+      {
+       "c": 37,
+       "g": "引导定语从句的关系词",
+       "d": "which 指代先行词 Any items，在从句中作主语，不能换成 who。"
+      },
+      {
+       "c": 32,
+       "g": "一般将来时和过去将来时",
+       "d": "will be taken 表示将来会发生的被动动作，常用于通知、告示中说明后果。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "Any items which ______ out will be taken to reception by staff.",
+       "opts": [
+        "left",
+        "will leave",
+        "are left",
+        "leave"
+       ],
+       "a": 2,
+       "why": "items 与 leave out 是被动关系，且从句用一般现在时被动 are left out 表示规定；leave 和 will leave 是主动，left 缺少助动词。",
+       "c": 33
+      },
+      {
+       "stem": "Any items ______ are left out will be taken to reception by staff.",
+       "opts": [
+        "which",
+        "who",
+        "whose",
+        "where"
+       ],
+       "a": 0,
+       "why": "先行词 Any items 指物，在从句中作主语，用关系代词 which；who 指人，whose 表所属，where 作地点状语。",
+       "c": 37
+      }
+     ]
+    },
+    {
+     "en": "I've just thought, I'd better collect you after school – if you wait for the bus like we agreed, we'll be late getting there.",
+     "cn": "我刚想到，我最好放学后来接你——如果你像我们商量好的那样等公交车，我们到那儿就会晚了。",
+     "key": "we'll be late getting there",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "had better · 条件句 · 现在完成时",
+     "note": "I'd better 是 I had better 的缩写，后接动词原形，中国学生常误写成 I'd better to collect；if 引导真实条件句，主句用一般将来时，从句用一般现在时。",
+     "tense": "现在完成时 + had better + 第一条件句",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "I"
+      },
+      {
+       "r": "谓语（现在完成时）",
+       "t": "'ve just thought"
+      },
+      {
+       "r": "主语 + 情态短语",
+       "t": "I'd better"
+      },
+      {
+       "r": "谓语（动词原形）",
+       "t": "collect"
+      },
+      {
+       "r": "宾语",
+       "t": "you"
+      },
+      {
+       "r": "状语（时间）",
+       "t": "after school"
+      },
+      {
+       "r": "条件状语从句",
+       "t": "if you wait for the bus like we agreed"
+      },
+      {
+       "r": "主句",
+       "t": "we'll be late getting there"
+      }
+     ],
+     "gram": [
+      {
+       "c": 25,
+       "g": "表示建议、义务、必要和禁止的情态动词",
+       "d": "had better 表示“最好”，后接动词原形，否定式为 had better not do。"
+      },
+      {
+       "c": 40,
+       "g": "条件句",
+       "d": "if 引导真实条件句，从句用一般现在时 wait，主句用一般将来时 will be late。"
+      },
+      {
+       "c": 31,
+       "g": "现在完成时",
+       "d": "I've just thought 用现在完成时 + just，表示“刚刚想到”，对现在有影响。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "I'd better ______ you after school – if you wait for the bus like we agreed, we'll be late getting there.",
+       "opts": [
+        "to collect",
+        "collect",
+        "collected",
+        "collecting"
+       ],
+       "a": 1,
+       "why": "had better 后接动词原形，不加 to，也不用 -ing 或过去式；to collect 是常见错误。",
+       "c": 25
+      },
+      {
+       "stem": "I've just thought, I'd better collect you after school – if you ______ for the bus like we agreed, we'll be late getting there.",
+       "opts": [
+        "are waiting",
+        "wait",
+        "waited",
+        "will wait"
+       ],
+       "a": 1,
+       "why": "if 引导真实条件句时，从句用一般现在时表将来，不用 will；waited 与将来事实不符，are waiting 强调正在进行，不合语境。",
+       "c": 40
+      }
+     ]
+    }
+   ],
+   "status": "cached",
+   "part": 1,
+   "kind": "短文本理解",
+   "word_count": 160,
+   "built": "2026-12-03"
+  },
+  "2": {
+   "hash": "84613e1ee0fc9b5e",
+   "target": 5,
+   "sentences": [
+    {
+     "en": "Guides also explain how using the internet helps check facts for your research.",
+     "cn": "导游还会解释使用互联网如何帮助你为研究核实事实。",
+     "key": "helps check facts",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "宾语从句 · 动名词作主语",
+     "note": "how 引导的宾语从句作 explain 的宾语，从句主语是动名词短语 using the internet，谓语 helps 用第三人称单数。中国学生易把 using 误写成 use，或把 helps 写成 help。",
+     "tense": "一般现在时 · 宾语从句",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "Guides"
+      },
+      {
+       "r": "状语",
+       "t": "also"
+      },
+      {
+       "r": "谓语",
+       "t": "explain"
+      },
+      {
+       "r": "宾语从句",
+       "t": "how using the internet helps check facts for your research"
+      },
+      {
+       "r": "从句主语（动名词短语）",
+       "t": "using the internet"
+      },
+      {
+       "r": "从句谓语+宾语",
+       "t": "helps check facts for your research"
+      }
+     ],
+     "gram": [
+      {
+       "c": 39,
+       "g": "宾语从句",
+       "d": "how 引导的从句作 explain 的宾语，从句用陈述语序：how using the internet helps…，不能写成 how does using the internet help。"
+      },
+      {
+       "c": 20,
+       "g": "动名词作主语",
+       "d": "从句主语是动名词短语 using the internet，视为单数，所以谓语用 helps。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "Guides also explain ______ using the internet helps check facts for your research.",
+       "opts": [
+        "that",
+        "what",
+        "which",
+        "how"
+       ],
+       "a": 3,
+       "why": "从句缺方式状语，用 how 表示“如何”；that 不充当成分且语义不通，what 需在从句中作主语或宾语，which 需有先行范围。",
+       "c": 39
+      },
+      {
+       "stem": "Guides also explain how ______ the internet helps check facts for your research.",
+       "opts": [
+        "use",
+        "used",
+        "using",
+        "to use"
+       ],
+       "a": 2,
+       "why": "从句主语位置需要名词性成分，动名词 using 作主语且视为单数，与 helps 一致；use 是动词原形不能作主语，used 和 to use 在此不合语法。",
+       "c": 20
+      }
+     ]
+    },
+    {
+     "en": "Discover why being an artist was an important job in previous centuries and create your own painting to put on your wall!",
+     "cn": "来了解为什么在过去的几个世纪里当艺术家是一份重要的工作，并创作你自己的画作挂到墙上！",
+     "key": "create your own painting",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "祈使句 · 宾语从句 · 不定式作目的状语",
+     "note": "两个祈使句用 and 并列，why 引导宾语从句，从句主语是动名词 being an artist。不定式 to put on your wall 表示目的。学生易在 being 处误用 be。",
+     "tense": "祈使句 · 一般过去时从句",
+     "parse": [
+      {
+       "r": "谓语（祈使句）",
+       "t": "Discover"
+      },
+      {
+       "r": "宾语从句",
+       "t": "why being an artist was an important job in previous centuries"
+      },
+      {
+       "r": "从句主语（动名词短语）",
+       "t": "being an artist"
+      },
+      {
+       "r": "并列谓语（祈使句）",
+       "t": "create"
+      },
+      {
+       "r": "宾语",
+       "t": "your own painting"
+      },
+      {
+       "r": "目的状语（不定式）",
+       "t": "to put on your wall"
+      }
+     ],
+     "gram": [
+      {
+       "c": 34,
+       "g": "祈使句",
+       "d": "Discover…and create… 都是动词原形开头的祈使句，用 and 连接两个连续动作。"
+      },
+      {
+       "c": 39,
+       "g": "宾语从句",
+       "d": "why 引导的从句作 Discover 的宾语，用陈述语序 being an artist was…。"
+      },
+      {
+       "c": 19,
+       "g": "动词不定式",
+       "d": "to put on your wall 作目的状语，说明创作画作的用途。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "Discover why ______ an artist was an important job in previous centuries and create your own painting to put on your wall!",
+       "opts": [
+        "be",
+        "been",
+        "being",
+        "to be"
+       ],
+       "a": 2,
+       "why": "从句主语需名词性成分，动名词 being 作主语；be 是动词原形不能作主语，been 不能单独作主语，to be 虽可作主语但此处与 was 搭配不合习惯且语义侧重不同。",
+       "c": 39
+      },
+      {
+       "stem": "Discover why being an artist was an important job in previous centuries and ______ your own painting to put on your wall!",
+       "opts": [
+        "to create",
+        "create",
+        "created",
+        "creating"
+       ],
+       "a": 1,
+       "why": "and 连接两个并列祈使句，需动词原形 create；creating 不能构成祈使句，created 是过去式，to create 与前面 Discover 不并列。",
+       "c": 34
+      }
+     ]
+    },
+    {
+     "en": "After that, try some of the things people did for work at the time, like making clothes and baking, and finish with a concert in an ancient palace where you'll join in singing traditional songs!",
+     "cn": "之后，试试当时人们为了工作而做的一些事情，比如做衣服和烘焙，最后在一座古老的宫殿里听音乐会，你将在那里一起唱传统歌曲！",
+     "key": "join in singing",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "定语从句 · 动名词 · 一般将来时",
+     "note": "people did for work at the time 是省略关系代词 that/which 的定语从句修饰 things；where 引导定语从句修饰 palace。join in 后接动名词 singing。学生易漏掉省略的关系代词理解，或把 join in 写成 join。",
+     "tense": "一般现在时祈使句 · 一般将来时从句",
+     "parse": [
+      {
+       "r": "时间状语",
+       "t": "After that"
+      },
+      {
+       "r": "谓语（祈使句）",
+       "t": "try"
+      },
+      {
+       "r": "宾语",
+       "t": "some of the things"
+      },
+      {
+       "r": "定语从句（省略关系代词）",
+       "t": "people did for work at the time"
+      },
+      {
+       "r": "举例状语",
+       "t": "like making clothes and baking"
+      },
+      {
+       "r": "并列谓语（祈使句）",
+       "t": "finish with a concert in an ancient palace"
+      },
+      {
+       "r": "定语从句",
+       "t": "where you'll join in singing traditional songs"
+      }
+     ],
+     "gram": [
+      {
+       "c": 37,
+       "g": "引导定语从句的关系词",
+       "d": "things 后是省略了 that/which 的限制性定语从句 people did for work；palace 后用关系副词 where 引导从句。"
+      },
+      {
+       "c": 20,
+       "g": "动名词",
+       "d": "like 表示“例如”时后接动名词 making…and baking；join in 后也接动名词 singing。"
+      },
+      {
+       "c": 32,
+       "g": "一般将来时",
+       "d": "you'll join in 用 will 表示将来在音乐会上要做的事。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "After that, try some of the things ______ people did for work at the time, like making clothes and baking, and finish with a concert in an ancient palace where you'll join in singing traditional songs!",
+       "opts": [
+        "whose",
+        "that",
+        "where",
+        "who"
+       ],
+       "a": 1,
+       "why": "先行词 things 指物，从句 did 缺宾语，用关系代词 that（可省略）；who 指人，whose 表所属，where 作地点状语而从句不缺状语。",
+       "c": 37
+      },
+      {
+       "stem": "After that, try some of the things people did for work at the time, like making clothes and baking, and finish with a concert in an ancient palace ______ you'll join in singing traditional songs!",
+       "opts": [
+        "where",
+        "which",
+        "that",
+        "when"
+       ],
+       "a": 0,
+       "why": "先行词 palace 是地点，从句 you'll join in singing 结构完整，缺地点状语，用 where；which/that 需在从句作主语或宾语，when 指时间。",
+       "c": 37
+      }
+     ]
+    },
+    {
+     "en": "She examined ruins of an ancient village close to the town and wrote about them for her history show.",
+     "cn": "她考察了镇子附近一个古村落的遗址，并为她的历史节目写了相关文章。",
+     "key": "close to the town",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "一般过去时 · 介词短语作定语",
+     "note": "close to the town 是介词短语作后置定语修饰 village，不是修饰 examined。examined 与 wrote 是并列过去式谓语。学生易把 close 误当动词或漏看并列结构。",
+     "tense": "一般过去时",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "She"
+      },
+      {
+       "r": "谓语1",
+       "t": "examined"
+      },
+      {
+       "r": "宾语1",
+       "t": "ruins of an ancient village"
+      },
+      {
+       "r": "定语（介词短语）",
+       "t": "close to the town"
+      },
+      {
+       "r": "并列谓语2",
+       "t": "wrote about them for her history show"
+      }
+     ],
+     "gram": [
+      {
+       "c": 30,
+       "g": "一般过去时",
+       "d": "examined 和 wrote 用一般过去时叙述过去完成的考察与写作。"
+      },
+      {
+       "c": 28,
+       "g": "介词构成的短语",
+       "d": "close to the town 是介词短语，作后置定语说明 village 的位置。"
+      },
+      {
+       "c": 42,
+       "g": "并列连接词",
+       "d": "and 连接两个并列谓语 examined…和 wrote…。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "She ______ ruins of an ancient village close to the town and wrote about them for her history show.",
+       "opts": [
+        "examining",
+        "to examine",
+        "examine",
+        "examined"
+       ],
+       "a": 3,
+       "why": "and 连接并列谓语，后面 wrote 是过去式，前面也需过去式 examined；examine 是原形，examining 不能单独作谓语，to examine 与 wrote 不并列。",
+       "c": 30
+      },
+      {
+       "stem": "She examined ruins of an ancient village ______ to the town and wrote about them for her history show.",
+       "opts": [
+        "close",
+        "closely",
+        "closer",
+        "closing"
+       ],
+       "a": 0,
+       "why": "close to 是固定介词短语，表示“靠近”，用原级 close；closely 是副词表“仔细地”，closer 需 than 构成比较，closing 是动词 -ing 形式不合此处。",
+       "c": 28
+      }
+     ]
+    },
+    {
+     "en": "Although you can watch this online from home, at the event, you'll visit them with her!",
+     "cn": "虽然你可以在家在线观看，但在活动现场，你将和她一起去参观这些遗址！",
+     "key": "watch this online",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "让步状语从句 · 情态动词 · 一般将来时",
+     "note": "Although 引导让步状语从句，不能与 but 连用；can 表能力/可能性，will 表将来。them 指前文的 ruins。学生易在 Although 从句后再加 but。",
+     "tense": "一般现在时 · 一般将来时",
+     "parse": [
+      {
+       "r": "让步状语从句",
+       "t": "Although you can watch this online from home"
+      },
+      {
+       "r": "时间/地点状语",
+       "t": "at the event"
+      },
+      {
+       "r": "主语",
+       "t": "you"
+      },
+      {
+       "r": "谓语（将来时）",
+       "t": "'ll visit"
+      },
+      {
+       "r": "宾语",
+       "t": "them"
+      },
+      {
+       "r": "伴随状语",
+       "t": "with her"
+      }
+     ],
+     "gram": [
+      {
+       "c": 42,
+       "g": "让步连接词",
+       "d": "Although 引导让步状语从句，主句前不能再加 but。"
+      },
+      {
+       "c": 23,
+       "g": "表示能力和可能性的情态动词",
+       "d": "can watch 表示“可以/能够观看”，说明一种可能性。"
+      },
+      {
+       "c": 32,
+       "g": "一般将来时",
+       "d": "you'll visit 用 will 表示活动当天的将来安排。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "______ you can watch this online from home, at the event, you'll visit them with her!",
+       "opts": [
+        "So",
+        "Although",
+        "Because",
+        "But"
+       ],
+       "a": 1,
+       "why": "前后是让步关系，用 Although；But 不能引导从句置于句首与主句这样搭配，Because 表原因、So 表结果，均不合逻辑。",
+       "c": 42
+      },
+      {
+       "stem": "Although you ______ watch this online from home, at the event, you'll visit them with her!",
+       "opts": [
+        "must",
+        "need",
+        "should",
+        "can"
+       ],
+       "a": 3,
+       "why": "表示“可以/能够在线观看”用 can；must 表必须，need 作情态多用于否定疑问，should 表建议，均不合语境。",
+       "c": 23
+      }
+     ]
+    }
+   ],
+   "status": "cached",
+   "part": 2,
+   "kind": "信息匹配",
+   "word_count": 640,
+   "built": "2026-12-03"
+  },
+  "3": {
+   "hash": "8566744dbb9dc1e3",
+   "target": 5,
+   "sentences": [
+    {
+     "en": "My guitar teacher knew I wanted to be in a band and said putting posters up at school to find musicians could help.",
+     "cn": "我的吉他老师知道我想加入一个乐队，还说在学校张贴海报招募乐手可能会有帮助。",
+     "key": "putting posters up at school",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "宾语从句 · 动名词作主语",
+     "note": "本句有两个并列谓语，各自带宾语从句；第二个从句的主语是动名词短语 putting posters up at school，中国学生常误用不定式作主语或漏掉 could。",
+     "tense": "一般过去时 + 宾语从句",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "My guitar teacher"
+      },
+      {
+       "r": "谓语1",
+       "t": "knew"
+      },
+      {
+       "r": "宾语从句1",
+       "t": "I wanted to be in a band"
+      },
+      {
+       "r": "谓语2",
+       "t": "and said"
+      },
+      {
+       "r": "宾语从句2（主语为动名词短语）",
+       "t": "putting posters up at school to find musicians could help"
+      }
+     ],
+     "gram": [
+      {
+       "c": 39,
+       "g": "宾语从句",
+       "d": "knew 和 said 后各跟一个宾语从句，从句用陈述语序，且主句为过去时，从句相应使用过去时 wanted/could。"
+      },
+      {
+       "c": 20,
+       "g": "动名词作主语",
+       "d": "putting posters up at school 是动名词短语作第二个宾语从句的主语，谓语用 could help。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "My guitar teacher knew ______ in a band and said putting posters up at school to find musicians could help.",
+       "opts": [
+        "I want to be",
+        "I wanted to be",
+        "did I want to be",
+        "I had wanted be"
+       ],
+       "a": 1,
+       "why": "宾语从句要用陈述语序，且主句为过去时，从句用 wanted to be；B 是疑问语序，C 时态不一致，D 缺少 to。",
+       "c": 39
+      },
+      {
+       "stem": "My guitar teacher knew I wanted to be in a band and said ______ posters up at school to find musicians could help.",
+       "opts": [
+        "to put",
+        "put",
+        "puts",
+        "putting"
+       ],
+       "a": 3,
+       "why": "从句主语需用动名词 putting；put 是动词原形不能作主语，to put 虽可作主语但此处与 could help 搭配不当且不符合原句，puts 是第三人称单数谓语形式。",
+       "c": 20
+      }
+     ]
+    },
+    {
+     "en": "In the end, I heard about a band who'd recently stopped playing.",
+     "cn": "最后，我听说了一支最近刚停止演出的乐队。",
+     "key": "heard about a band",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "定语从句 · 过去完成时",
+     "note": "who'd 是 who had 的缩写，引导定语从句并在从句中作主语；中国学生易把 who'd 误读为 who would，也易忽略过去完成时表示“在过去之前已发生”。",
+     "tense": "一般过去时 + 过去完成时定语从句",
+     "parse": [
+      {
+       "r": "状语",
+       "t": "In the end"
+      },
+      {
+       "r": "主语",
+       "t": "I"
+      },
+      {
+       "r": "谓语",
+       "t": "heard about"
+      },
+      {
+       "r": "宾语",
+       "t": "a band"
+      },
+      {
+       "r": "定语从句",
+       "t": "who'd recently stopped playing"
+      }
+     ],
+     "gram": [
+      {
+       "c": 37,
+       "g": "关系代词 who",
+       "d": "who 引导定语从句修饰 a band，指人，在从句中作主语。"
+      },
+      {
+       "c": 31,
+       "g": "过去完成时",
+       "d": "who'd stopped 即 who had stopped，表示在“听说”之前乐队已停止演出，体现“过去的过去”。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "In the end, I heard about a band ______ recently stopped playing.",
+       "opts": [
+        "who",
+        "whom",
+        "whose",
+        "which"
+       ],
+       "a": 0,
+       "why": "先行词 a band 指人，关系词在从句中作主语，用 who；which 指物，whose 表所属，whom 只作宾语。",
+       "c": 37
+      },
+      {
+       "stem": "In the end, I heard about a band who ______ recently stopped playing.",
+       "opts": [
+        "had",
+        "has",
+        "have",
+        "would"
+       ],
+       "a": 0,
+       "why": "停止演出发生在“听说”之前，用过去完成时 had stopped；has/have 与过去语境不符，would 不表示完成。",
+       "c": 31
+      }
+     ]
+    },
+    {
+     "en": "We've become close mates: me singing, Kath on drums and Victor on keyboards.",
+     "cn": "我们成了亲密的朋友：我唱歌，凯丝打鼓，维克托弹键盘。",
+     "key": "become close mates",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "现在完成时 · 独立主格结构",
+     "note": "冒号后是三个独立主格结构（名词/代词 + 分词或介词短语），用来补充说明各人分工；中国学生常误写成完整句子或漏掉介词 on。",
+     "tense": "现在完成时 + 独立主格",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "We"
+      },
+      {
+       "r": "谓语",
+       "t": "'ve become"
+      },
+      {
+       "r": "表语",
+       "t": "close mates"
+      },
+      {
+       "r": "独立主格1",
+       "t": "me singing"
+      },
+      {
+       "r": "独立主格2",
+       "t": "Kath on drums"
+      },
+      {
+       "r": "独立主格3",
+       "t": "and Victor on keyboards"
+      }
+     ],
+     "gram": [
+      {
+       "c": 31,
+       "g": "现在完成时",
+       "d": "have become 表示从过去持续到现在的状态变化，强调现在已是亲密朋友。"
+      },
+      {
+       "c": 28,
+       "g": "介词短语",
+       "d": "on drums / on keyboards 用介词 on 表示演奏的乐器，是固定搭配。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "We ______ close mates: me singing, Kath on drums and Victor on keyboards.",
+       "opts": [
+        "are becoming",
+        "became",
+        "become",
+        "have become"
+       ],
+       "a": 3,
+       "why": "强调到现在为止已成为亲密朋友，用现在完成时 have become；become 时态不明，became 只表过去，are becoming 表正在变化。",
+       "c": 31
+      },
+      {
+       "stem": "We've become close mates: me singing, Kath ______ drums and Victor on keyboards.",
+       "opts": [
+        "in",
+        "on",
+        "with",
+        "at"
+       ],
+       "a": 1,
+       "why": "表示演奏某种乐器用介词 on，on drums 意为“打鼓”；in/at/with 均不符合该固定搭配。",
+       "c": 28
+      }
+     ]
+    },
+    {
+     "en": "He took us round his studio and let us record our song Days there.",
+     "cn": "他带我们参观了他的录音室，并让我们在那里录制了我们的歌曲《Days》。",
+     "key": "let us record",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "let sb do 结构 · 并列谓语",
+     "note": "let 后接宾语 + 动词原形（不带 to），中国学生常误加 to 写成 let us to record；took 与 let 是并列的过去式谓语。",
+     "tense": "一般过去时",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "He"
+      },
+      {
+       "r": "谓语1",
+       "t": "took"
+      },
+      {
+       "r": "宾语",
+       "t": "us"
+      },
+      {
+       "r": "状语",
+       "t": "round his studio"
+      },
+      {
+       "r": "谓语2",
+       "t": "and let"
+      },
+      {
+       "r": "宾语+宾补",
+       "t": "us record our song Days"
+      },
+      {
+       "r": "状语",
+       "t": "there"
+      }
+     ],
+     "gram": [
+      {
+       "c": 19,
+       "g": "不定式（省略 to）",
+       "d": "let sb do sth 中作宾语补足语的不定式省略 to，record 用原形。"
+      },
+      {
+       "c": 42,
+       "g": "并列连词 and",
+       "d": "and 连接两个并列谓语 took 和 let，时态保持一致。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "He took us round his studio and let us ______ our song Days there.",
+       "opts": [
+        "record",
+        "recorded",
+        "recording",
+        "to record"
+       ],
+       "a": 0,
+       "why": "let sb do sth 中宾补用不带 to 的动词原形 record；to record 多了 to，recording/recorded 形式不符。",
+       "c": 19
+      },
+      {
+       "stem": "He ______ us round his studio and let us record our song Days there.",
+       "opts": [
+        "took",
+        "has taken",
+        "is taking",
+        "takes"
+       ],
+       "a": 0,
+       "why": "与并列谓语 let（过去式）保持一致，用一般过去时 took；其余时态与 let 不一致。",
+       "c": 42
+      }
+     ]
+    },
+    {
+     "en": "Don't do anything you don't want to do; don't worry about doing things yourself; it's better than being with the wrong person.",
+     "cn": "不要做你不想做的事；不要担心自己动手做事；这比跟错的人合作要好。",
+     "key": "worry about doing things",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "祈使句 · 动名词作介词宾语 · 比较级",
+     "note": "三个分句均为祈使或比较结构；worry about 后接动名词，better than 后接动名词 being，中国学生易误用不定式或漏掉 being。",
+     "tense": "祈使句 + 比较级",
+     "parse": [
+      {
+       "r": "祈使句1",
+       "t": "Don't do anything you don't want to do"
+      },
+      {
+       "r": "定语从句",
+       "t": "you don't want to do"
+      },
+      {
+       "r": "祈使句2",
+       "t": "don't worry about doing things yourself"
+      },
+      {
+       "r": "主句",
+       "t": "it's better than being with the wrong person"
+      }
+     ],
+     "gram": [
+      {
+       "c": 34,
+       "g": "祈使句",
+       "d": "Don't do... / don't worry... 是否定祈使句，用 don't + 动词原形。"
+      },
+      {
+       "c": 20,
+       "g": "动名词作介词宾语",
+       "d": "about 和 than 后都接动名词 doing/being，介词后不能直接跟动词原形。"
+      },
+      {
+       "c": 10,
+       "g": "比较级",
+       "d": "better than 是 good 的比较级结构，than 后接动名词短语 being with the wrong person。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "Don't worry about ______ things yourself; it's better than being with the wrong person.",
+       "opts": [
+        "do",
+        "doing",
+        "done",
+        "to do"
+       ],
+       "a": 1,
+       "why": "介词 about 后接动名词 doing；do 是原形，to do 是不定式，done 是过去分词，均不能作介词宾语。",
+       "c": 20
+      },
+      {
+       "stem": "Don't do anything you don't want to do; don't worry about doing things yourself; it's ______ than being with the wrong person.",
+       "opts": [
+        "better",
+        "good",
+        "well",
+        "best"
+       ],
+       "a": 0,
+       "why": "有 than 提示用比较级 better；good 是原级，well 是副词原级，best 是最高级。",
+       "c": 10
+      }
+     ]
+    }
+   ],
+   "status": "cached",
+   "part": 3,
+   "kind": "长文理解",
+   "word_count": 365,
+   "built": "2026-12-03"
+  },
+  "5": {
+   "hash": "9d2f9e0a131fdc88",
+   "target": 3,
+   "sentences": [
+    {
+     "en": "Once someone had decided to take up calligraphy, years of practice were required before they became an expert.",
+     "cn": "一旦某人决定开始学习书法，就需要经过多年的练习才能成为专家。",
+     "key": "had decided to take up",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "过去完成时 · 时间状语从句 · 被动语态",
+     "note": "once 引导时间状语从句，从句用过去完成时表示“在过去某动作之前已完成”；主句用一般过去时的被动语态 were required。中国学生易把 had decided 误写成 decided，忽略“先决定、后需要练习”的先后关系。",
+     "tense": "过去完成时 + 一般过去时被动",
+     "parse": [
+      {
+       "r": "时间状语从句",
+       "t": "Once someone had decided to take up calligraphy"
+      },
+      {
+       "r": "从句主语",
+       "t": "someone"
+      },
+      {
+       "r": "从句谓语",
+       "t": "had decided"
+      },
+      {
+       "r": "从句宾语（不定式）",
+       "t": "to take up calligraphy"
+      },
+      {
+       "r": "主句主语",
+       "t": "years of practice"
+      },
+      {
+       "r": "主句谓语（被动）",
+       "t": "were required"
+      },
+      {
+       "r": "时间状语从句",
+       "t": "before they became an expert"
+      }
+     ],
+     "gram": [
+      {
+       "c": 31,
+       "g": "过去完成时",
+       "d": "had decided 表示在“需要多年练习”这一过去情况之前就已完成的动作，体现“过去的过去”。"
+      },
+      {
+       "c": 33,
+       "g": "被动语态",
+       "d": "were required 是一般过去时的被动结构，主语 years of practice 是动作的承受者。"
+      },
+      {
+       "c": 42,
+       "g": "时间关系连接词",
+       "d": "once 表示“一旦”，before 表示“在……之前”，都引导时间状语从句。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "Once someone ______ to take up calligraphy, years of practice were required before they became an expert.",
+       "opts": [
+        "has decided",
+        "will decide",
+        "decides",
+        "had decided"
+       ],
+       "a": 3,
+       "why": "主句是过去时 were required，从句动作发生在其之前，应用过去完成时 had decided。decides 与过去语境不符；has decided 是现在完成时，不能表示“过去的过去”；will decide 是将来时，时态冲突。",
+       "c": 31
+      },
+      {
+       "stem": "Once someone had decided to take up calligraphy, years of practice ______ before they became an expert.",
+       "opts": [
+        "were required",
+        "are required",
+        "had required",
+        "required"
+       ],
+       "a": 0,
+       "why": "主语 years of practice 是“被需要”的对象，且整句为过去语境，故用一般过去时被动 were required。required 是主动形式；are required 时态不符；had required 既时态不当又缺被动。",
+       "c": 33
+      }
+     ]
+    },
+    {
+     "en": "Drawing each part of a letter had to follow a special order, and the final piece of work had to be completely accurate.",
+     "cn": "书写字母的每一部分都必须遵循特定的顺序，而且最终的作品必须完全准确。",
+     "key": "had to follow a special order",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "动名词作主语 · 情态动词 have to · 并列句",
+     "note": "句首 Drawing each part of a letter 是动名词短语作主语，谓语用 had to follow。中国学生易误把 Drawing 当作谓语动词，或在 and 前后结构不一致。",
+     "tense": "一般过去时 + 情态动词 have to",
+     "parse": [
+      {
+       "r": "主语（动名词短语）",
+       "t": "Drawing each part of a letter"
+      },
+      {
+       "r": "谓语",
+       "t": "had to follow"
+      },
+      {
+       "r": "宾语",
+       "t": "a special order"
+      },
+      {
+       "r": "并列连词",
+       "t": "and"
+      },
+      {
+       "r": "第二分句主语",
+       "t": "the final piece of work"
+      },
+      {
+       "r": "第二分句谓语",
+       "t": "had to be"
+      },
+      {
+       "r": "表语",
+       "t": "completely accurate"
+      }
+     ],
+     "gram": [
+      {
+       "c": 20,
+       "g": "动名词作主语",
+       "d": "Drawing each part of a letter 是动名词短语作全句主语，表示一种行为。谓语用单数形式的 had to follow。"
+      },
+      {
+       "c": 25,
+       "g": "表示义务的情态动词",
+       "d": "had to 表示过去“必须、不得不”，强调客观上的必要性。"
+      },
+      {
+       "c": 42,
+       "g": "并列连接词",
+       "d": "and 连接两个结构平行的分句，前后都用 had to + 动词原形。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "______ each part of a letter had to follow a special order, and the final piece of work had to be completely accurate.",
+       "opts": [
+        "To drew",
+        "Draw",
+        "Drawing",
+        "Drew"
+       ],
+       "a": 2,
+       "why": "句首需要动名词短语作主语，故用 Drawing。Draw 是动词原形，不能作主语；Drew 是过去式，也不能作主语；To drew 形式错误，不定式应为 to draw。",
+       "c": 20
+      },
+      {
+       "stem": "Drawing each part of a letter ______ a special order, and the final piece of work had to be completely accurate.",
+       "opts": [
+        "has to follow",
+        "have to follow",
+        "had to follow",
+        "had to following"
+       ],
+       "a": 2,
+       "why": "全句为过去语境，且主语是动名词短语（视为单数），故用 had to follow。has to follow 时态不符；had to following 中 to 后应接动词原形；have to follow 主谓不一致且时态不符。",
+       "c": 25
+      }
+     ]
+    },
+    {
+     "en": "The pictures were also painted in a wide range of sizes, and in important buildings like palaces, a painting might even cover a whole wall!",
+     "cn": "这些画作的尺寸也多种多样，而且在宫殿等重要建筑里，一幅画甚至可能覆盖整面墙！",
+     "key": "in a wide range of sizes",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "被动语态 · 介词短语 · 情态动词表可能",
+     "note": "were painted 是一般过去时被动语态；in a wide range of sizes 是固定介词短语，表示“尺寸多种多样”。中国学生易把 a wide range of 后的名词写成单数或误用 range 搭配。",
+     "tense": "一般过去时被动 + 情态动词 might",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "The pictures"
+      },
+      {
+       "r": "谓语（被动）",
+       "t": "were also painted"
+      },
+      {
+       "r": "方式状语（介词短语）",
+       "t": "in a wide range of sizes"
+      },
+      {
+       "r": "并列连词",
+       "t": "and"
+      },
+      {
+       "r": "地点状语",
+       "t": "in important buildings like palaces"
+      },
+      {
+       "r": "第二分句主语",
+       "t": "a painting"
+      },
+      {
+       "r": "第二分句谓语（情态动词）",
+       "t": "might even cover"
+      },
+      {
+       "r": "宾语",
+       "t": "a whole wall"
+      }
+     ],
+     "gram": [
+      {
+       "c": 33,
+       "g": "被动语态",
+       "d": "were painted 是一般过去时被动语态，主语 The pictures 是动作的承受者。"
+      },
+      {
+       "c": 28,
+       "g": "介词短语",
+       "d": "in a wide range of sizes 是固定搭配，表示“尺寸范围很广”，介词 in 不可换成 on 或 at。"
+      },
+      {
+       "c": 23,
+       "g": "表示可能性的情态动词",
+       "d": "might 表示“可能”，语气比 may 更不确定，后接动词原形 cover。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "The pictures ______ also painted in a wide range of sizes, and in important buildings like palaces, a painting might even cover a whole wall!",
+       "opts": [
+        "have",
+        "was",
+        "were",
+        "are"
+       ],
+       "a": 2,
+       "why": "主语 The pictures 是复数，且全句为过去语境，被动语态用 were painted。was 与复数主语不一致；are 时态不符；have painted 是主动完成时，与被动含义不符。",
+       "c": 33
+      },
+      {
+       "stem": "The pictures were also painted in a wide range of sizes, and in important buildings like palaces, a painting ______ even cover a whole wall!",
+       "opts": [
+        "need",
+        "should",
+        "might",
+        "must"
+       ],
+       "a": 2,
+       "why": "此处表示“甚至可能覆盖整面墙”，用 might 表可能性。must 表强烈肯定推测或必须，语气过强；should 表应该；need 作情态动词多用于否定或疑问。",
+       "c": 23
+      }
+     ]
+    }
+   ],
+   "status": "cached",
+   "part": 5,
+   "kind": "完形填空（三选一）",
+   "word_count": 148,
+   "built": "2026-12-03"
+  },
+  "4": {
+   "hash": "e478296c7bd85ae1",
+   "target": 5,
+   "sentences": [
+    {
+     "en": "The kit was supplied by a company called Educational Passages, which aims to use boat-building projects to develop children's interest in science and technology.",
+     "cn": "这个工具包由一家名为“教育航程”的公司提供，该公司旨在利用造船项目来培养孩子们对科学技术的兴趣。",
+     "key": "was supplied by a company",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "被动语态 · 非限制性定语从句",
+     "note": "主句是被动语态，后面 which 引导非限制性定语从句补充说明公司；中国学生易误把 which 换成 that，或漏掉被动语态中的 be 动词。",
+     "tense": "一般过去时被动 + 非限制性定语从句",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "The kit"
+      },
+      {
+       "r": "谓语（被动）",
+       "t": "was supplied"
+      },
+      {
+       "r": "状语",
+       "t": "by a company called Educational Passages"
+      },
+      {
+       "r": "定语从句",
+       "t": "which aims to use boat-building projects to develop children's interest in science and technology"
+      }
+     ],
+     "gram": [
+      {
+       "c": 33,
+       "g": "被动语态",
+       "d": "主语 The kit 是动作的承受者，用 was supplied by 表示“由……提供”。"
+      },
+      {
+       "c": 38,
+       "g": "非限制性定语从句",
+       "d": "which 指代前面的 a company，用逗号隔开，不能用 that 引导。"
+      },
+      {
+       "c": 19,
+       "g": "动词不定式",
+       "d": "aims to use 和 to develop 都是不定式，分别作 aims 的宾语和表示目的。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "The kit ______ by a company called Educational Passages.",
+       "opts": [
+        "was supplying",
+        "has supplied",
+        "supplied",
+        "was supplied"
+       ],
+       "a": 3,
+       "why": "主语 kit 与 supply 是被动关系，且叙述过去事件，用一般过去时被动 was supplied。supplied 是主动过去式；was supplying 是过去进行主动；has supplied 是主动完成，均不符合被动关系。",
+       "c": 33
+      },
+      {
+       "stem": "The kit was supplied by a company called Educational Passages, ______ aims to develop children's interest in science.",
+       "opts": [
+        "that",
+        "what",
+        "which",
+        "who"
+       ],
+       "a": 2,
+       "why": "逗号后是非限制性定语从句，先行词是物（company），只能用 which。that 不能引导非限制性定语从句；who 指人；what 不能作关系词。",
+       "c": 38
+      }
+     ]
+    },
+    {
+     "en": "For example, because the kit includes technology which sends information about the boat's position back to a computer, they learned about how waves move around the oceans.",
+     "cn": "例如，由于这个工具包包含能把船只位置信息传回电脑的技术，他们了解了海浪如何在海洋中运动。",
+     "key": "sends information about",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "原因状语从句 · 定语从句 · 宾语从句",
+     "note": "because 引导原因状语从句，其中 which 引导定语从句修饰 technology，how 引导宾语从句作 about 的宾语；学生易在 how 从句中误用语序或漏掉关系词 which。",
+     "tense": "一般现在时 + 一般过去时",
+     "parse": [
+      {
+       "r": "状语",
+       "t": "For example"
+      },
+      {
+       "r": "原因状语从句",
+       "t": "because the kit includes technology which sends information about the boat's position back to a computer"
+      },
+      {
+       "r": "主语",
+       "t": "they"
+      },
+      {
+       "r": "谓语",
+       "t": "learned"
+      },
+      {
+       "r": "宾语从句",
+       "t": "about how waves move around the oceans"
+      }
+     ],
+     "gram": [
+      {
+       "c": 41,
+       "g": "原因连接词",
+       "d": "because 引导原因状语从句，说明他们了解海浪运动的原因。"
+      },
+      {
+       "c": 37,
+       "g": "定语从句关系词",
+       "d": "which 指代 technology，在定语从句中作主语。"
+      },
+      {
+       "c": 39,
+       "g": "宾语从句",
+       "d": "how waves move around the oceans 作介词 about 的宾语，用陈述语序。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "Because the kit ______ technology which sends information back to a computer, they learned about waves.",
+       "opts": [
+        "include",
+        "included",
+        "includes",
+        "is including"
+       ],
+       "a": 2,
+       "why": "主句 learned 是过去时，但从句陈述工具包的一般特征，用一般现在时 includes，主语 the kit 为第三人称单数。include 缺第三人称单数；included 与客观事实不符；is including 进行时不当。",
+       "c": 41
+      },
+      {
+       "stem": "They learned about ______ waves move around the oceans.",
+       "opts": [
+        "how",
+        "how do",
+        "that do",
+        "what"
+       ],
+       "a": 0,
+       "why": "介词 about 后接 how 引导的宾语从句，从句用陈述语序 how waves move。how do 语序错误；that do 结构错误；what 与 move around 搭配不当。",
+       "c": 39
+      }
+     ]
+    },
+    {
+     "en": "The students spent two years making the boat, and also chose items to send with it on its journey.",
+     "cn": "学生们花了两年时间制作这艘船，还挑选了一些物品随船一起踏上旅程。",
+     "key": "spent two years making",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "spend 搭配动名词 · 不定式作目的状语",
+     "note": "spend time doing sth 是固定搭配，用动名词 making；to send 表示挑选物品的目的。中国学生常误用 spend time to do。",
+     "tense": "一般过去时 + 动名词/不定式",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "The students"
+      },
+      {
+       "r": "谓语",
+       "t": "spent"
+      },
+      {
+       "r": "宾语",
+       "t": "two years"
+      },
+      {
+       "r": "非谓语（动名词）",
+       "t": "making the boat"
+      },
+      {
+       "r": "并列谓语",
+       "t": "and also chose"
+      },
+      {
+       "r": "宾语",
+       "t": "items"
+      },
+      {
+       "r": "非谓语（不定式作目的）",
+       "t": "to send with it on its journey"
+      }
+     ],
+     "gram": [
+      {
+       "c": 20,
+       "g": "动名词",
+       "d": "spend time doing sth 中用动名词 making 表示花时间做的事。"
+      },
+      {
+       "c": 19,
+       "g": "动词不定式",
+       "d": "to send with it 作目的状语，说明挑选物品的目的。"
+      },
+      {
+       "c": 42,
+       "g": "并列连接词",
+       "d": "and 连接 spent 和 chose 两个并列谓语。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "The students spent two years ______ the boat.",
+       "opts": [
+        "to make",
+        "made",
+        "make",
+        "making"
+       ],
+       "a": 3,
+       "why": "spend time doing sth 是固定搭配，用动名词 making。to make 是常见错误；make 缺介词结构；made 为过去式，不能作宾语补足。",
+       "c": 20
+      },
+      {
+       "stem": "The students chose items ______ with the boat on its journey.",
+       "opts": [
+        "sent",
+        "to send",
+        "send",
+        "sending"
+       ],
+       "a": 1,
+       "why": "不定式 to send 作目的状语，表示挑选物品是为了随船寄出。send 原形不能直接作目的状语；sending 表示主动进行，语义不符；sent 为过去式。",
+       "c": 19
+      }
+     ]
+    },
+    {
+     "en": "These included photos and coins that were placed inside.",
+     "cn": "这些物品包括放在里面的照片和硬币。",
+     "key": "that were placed inside",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "定语从句 · 被动语态",
+     "note": "that 引导定语从句修饰 photos and coins，从句用被动语态 were placed。学生易漏掉关系词 that 或误用主动语态。",
+     "tense": "一般过去时被动 + 定语从句",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "These"
+      },
+      {
+       "r": "谓语",
+       "t": "included"
+      },
+      {
+       "r": "宾语",
+       "t": "photos and coins"
+      },
+      {
+       "r": "定语从句",
+       "t": "that were placed inside"
+      }
+     ],
+     "gram": [
+      {
+       "c": 37,
+       "g": "定语从句关系词",
+       "d": "that 指代 photos and coins，在从句中作主语。"
+      },
+      {
+       "c": 33,
+       "g": "被动语态",
+       "d": "照片和硬币是“被放置”的，用 were placed。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "These included photos and coins that ______ inside.",
+       "opts": [
+        "placed",
+        "were placed",
+        "were placing",
+        "have placed"
+       ],
+       "a": 1,
+       "why": "coins 与 place 是被动关系，且叙述过去，用一般过去时被动 were placed。placed 是主动过去式；were placing 是过去进行主动；have placed 是主动完成。",
+       "c": 33
+      },
+      {
+       "stem": "These included photos and coins ______ were placed inside.",
+       "opts": [
+        "whose",
+        "what",
+        "which",
+        "who"
+       ],
+       "a": 2,
+       "why": "先行词是物（photos and coins），定语从句缺主语，用 which。who 指人；what 不能作关系词；whose 表所属，后需接名词。",
+       "c": 37
+      }
+     ]
+    },
+    {
+     "en": "The two groups of students have since connected online, making friends and learning about new cultures.",
+     "cn": "此后，这两组学生已经在网上建立了联系，结交了朋友，也了解了新的文化。",
+     "key": "have since connected online",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "现在完成时 · 现在分词作结果状语",
+     "note": "have since connected 表示“从那时起已经联系上”，since 是副词；making 和 learning 是现在分词作伴随/结果状语。学生易把 since 误当连词或漏掉完成时。",
+     "tense": "现在完成时 + 现在分词",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "The two groups of students"
+      },
+      {
+       "r": "谓语（现在完成时）",
+       "t": "have since connected"
+      },
+      {
+       "r": "状语",
+       "t": "online"
+      },
+      {
+       "r": "非谓语（现在分词）",
+       "t": "making friends and learning about new cultures"
+      }
+     ],
+     "gram": [
+      {
+       "c": 31,
+       "g": "现在完成时",
+       "d": "have connected 表示过去发生并持续到现在的结果，since 作副词表示“此后”。"
+      },
+      {
+       "c": 20,
+       "g": "动名词/现在分词",
+       "d": "making 和 learning 是现在分词短语，作伴随或结果状语。"
+      },
+      {
+       "c": 42,
+       "g": "并列连接词",
+       "d": "and 连接 making friends 和 learning about new cultures 两个并列成分。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "The two groups of students ______ online since then.",
+       "opts": [
+        "connected",
+        "have connected",
+        "are connecting",
+        "connect"
+       ],
+       "a": 1,
+       "why": "since then 表示从过去到现在，用现在完成时 have connected。connect 一般现在时；connected 一般过去时；are connecting 现在进行时，均不能表达持续到现在的结果。",
+       "c": 31
+      },
+      {
+       "stem": "The two groups have connected online, ______ friends and learning about new cultures.",
+       "opts": [
+        "making",
+        "to make",
+        "made",
+        "make"
+       ],
+       "a": 0,
+       "why": "此处用现在分词 making 作伴随/结果状语，与 learning 并列。make 原形不能作状语；to make 表目的但与前文不并列；made 为过去式。",
+       "c": 20
+      }
+     ]
+    }
+   ],
+   "status": "cached",
+   "part": 4,
+   "kind": "七选五（句子还原）",
+   "word_count": 353,
+   "built": "2026-12-03"
+  },
+  "6": {
+   "hash": "5b651f49f9740f26",
+   "target": 3,
+   "sentences": [
+    {
+     "en": "I really need your help with the history homework that Mr Wilson gave us a few days ago.",
+     "cn": "我真的需要你帮我做威尔逊先生几天前布置的历史作业。",
+     "key": "the history homework that",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "定语从句 · 关系代词 that",
+     "note": "that 引导定语从句修饰 homework，在从句中作 gave 的宾语，不能换成 what；中国学生常误用 what 或漏掉关系词。",
+     "tense": "一般现在时 + 一般过去时（定语从句）",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "I"
+      },
+      {
+       "r": "状语",
+       "t": "really"
+      },
+      {
+       "r": "谓语",
+       "t": "need"
+      },
+      {
+       "r": "宾语",
+       "t": "your help"
+      },
+      {
+       "r": "状语",
+       "t": "with the history homework"
+      },
+      {
+       "r": "定语从句",
+       "t": "that Mr Wilson gave us a few days ago"
+      }
+     ],
+     "gram": [
+      {
+       "c": 37,
+       "g": "引导定语从句的关系词",
+       "d": "that 指代先行词 homework，在从句中作 gave 的宾语，因此可以省略，但不能用 what。"
+      },
+      {
+       "c": 30,
+       "g": "一般过去时",
+       "d": "从句中 gave 表示几天前发生的动作，用一般过去时。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "I really need your help with the history homework ______ Mr Wilson gave us a few days ago.",
+       "opts": [
+        "that",
+        "what",
+        "who",
+        "whose"
+       ],
+       "a": 0,
+       "why": "先行词是物 homework，从句中缺宾语，用 that（或 which）。what 不能引导定语从句；who 指人；whose 表所属。",
+       "c": 37
+      },
+      {
+       "stem": "I really need your help with the history homework that Mr Wilson ______ us a few days ago.",
+       "opts": [
+        "has given",
+        "is giving",
+        "gave",
+        "gives"
+       ],
+       "a": 2,
+       "why": "a few days ago 是明确的过去时间状语，须用一般过去时 gave。现在完成时不能与明确的过去时间连用。",
+       "c": 30
+      }
+     ]
+    },
+    {
+     "en": "Mr Wilson said it might be a good idea to go through our ideas with a friend before we start doing any work on the project.",
+     "cn": "威尔逊先生说，在我们开始做这个项目的任何工作之前，和朋友一起梳理一下我们的想法可能是个好主意。",
+     "key": "might be a good idea to",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "宾语从句 · 情态动词 might · 时间状语从句 · 动名词",
+     "note": "said 后是宾语从句，it 是形式主语，真正主语是 to go through...；before 引导时间状语从句用一般现在时表将来。学生易把 it 误当实义主语或把 start doing 写成 start to do 时混淆。",
+     "tense": "一般过去时 + 情态动词 might + 一般现在时（时间状语从句）",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "Mr Wilson"
+      },
+      {
+       "r": "谓语",
+       "t": "said"
+      },
+      {
+       "r": "宾语从句",
+       "t": "it might be a good idea to go through our ideas with a friend"
+      },
+      {
+       "r": "形式主语",
+       "t": "it"
+      },
+      {
+       "r": "真正主语（不定式）",
+       "t": "to go through our ideas with a friend"
+      },
+      {
+       "r": "时间状语从句",
+       "t": "before we start doing any work on the project"
+      }
+     ],
+     "gram": [
+      {
+       "c": 39,
+       "g": "宾语从句",
+       "d": "said 后接宾语从句，从句用陈述语序 it might be...，不能用疑问语序。"
+      },
+      {
+       "c": 23,
+       "g": "表示可能性的情态动词",
+       "d": "might 表示可能性（也许），比 may 更不确定，后接动词原形 be。"
+      },
+      {
+       "c": 42,
+       "g": "时间关系连接词",
+       "d": "before 引导时间状语从句，主句是过去时，从句用一般现在时 start 表示将来。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "Mr Wilson said it ______ be a good idea to go through our ideas with a friend.",
+       "opts": [
+        "mights",
+        "might",
+        "might be going",
+        "might to"
+       ],
+       "a": 1,
+       "why": "情态动词 might 后直接接动词原形 be，不加 -s、不加 to。mights 不存在；might to 多余；might be going 后还缺 be 且语义不符。",
+       "c": 23
+      },
+      {
+       "stem": "Mr Wilson said it might be a good idea to go through our ideas with a friend before we ______ doing any work on the project.",
+       "opts": [
+        "start",
+        "started",
+        "will start",
+        "have started"
+       ],
+       "a": 0,
+       "why": "before 引导时间状语从句，用一般现在时表示将来动作，不用 will。started 与语境时态不符；have started 强调完成，不合逻辑。",
+       "c": 42
+      }
+     ]
+    },
+    {
+     "en": "As you know, out of all our school subjects, history is the one I like most, so I really want to do my best!",
+     "cn": "如你所知，在我们所有的学校科目中，历史是我最喜欢的，所以我真的很想尽力做到最好！",
+     "key": "the one I like most",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "定语从句省略关系词 · 最高级 · 因果连接词 so",
+     "note": "the one 后是省略了 that/which 的定语从句 I like most；most 是副词最高级，前面不加 the。学生易在 most 前误加 the，或把 so 与 because 混用。",
+     "tense": "一般现在时 + 副词最高级",
+     "parse": [
+      {
+       "r": "状语从句",
+       "t": "As you know"
+      },
+      {
+       "r": "状语",
+       "t": "out of all our school subjects"
+      },
+      {
+       "r": "主语",
+       "t": "history"
+      },
+      {
+       "r": "系动词",
+       "t": "is"
+      },
+      {
+       "r": "表语",
+       "t": "the one"
+      },
+      {
+       "r": "定语从句（省略关系词）",
+       "t": "I like most"
+      },
+      {
+       "r": "结果状语从句",
+       "t": "so I really want to do my best"
+      }
+     ],
+     "gram": [
+      {
+       "c": 38,
+       "g": "限制性定语从句",
+       "d": "the one 后接限制性定语从句 I like most，关系代词 that/which 作宾语已省略。"
+      },
+      {
+       "c": 16,
+       "g": "副词的最高级",
+       "d": "most 是副词 much 的最高级，修饰 like，作状语时前面通常不加 the。"
+      },
+      {
+       "c": 41,
+       "g": "表示因果关系的连接词",
+       "d": "so 引出结果：因为历史是我最喜欢的科目，所以我想尽力。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "history is the one ______ I like most, so I really want to do my best.",
+       "opts": [
+        "whose",
+        "what",
+        "which",
+        "who"
+       ],
+       "a": 2,
+       "why": "先行词 the one 指物，从句中 like 缺宾语，用 which（或 that，也可省略）。what 不引导定语从句；who 指人；whose 表所属。",
+       "c": 38
+      },
+      {
+       "stem": "out of all our school subjects, history is the one I like ______, so I really want to do my best.",
+       "opts": [
+        "most",
+        "much",
+        "the most",
+        "more"
+       ],
+       "a": 0,
+       "why": "副词最高级作状语修饰 like，前面不加 the，故用 most。the most 多用于形容词最高级作定语/表语；more 是比较级；much 不能单独作最高级。",
+       "c": 16
+      }
+     ]
+    }
+   ],
+   "status": "new",
+   "part": 6,
+   "kind": "开放式完形（每空一词）",
+   "word_count": 130,
+   "built": "2026-12-03"
+  }
+ },
+ "meta": {
+  "parts": 6,
+  "sentences": 24,
+  "built": "2026-12-03",
+  "source": "production reading_texts + fulltext"
+ },
+ "book": "t2",
+ "title": "Test 2"
+}

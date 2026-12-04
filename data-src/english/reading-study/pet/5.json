@@ -1,0 +1,1901 @@
+{
+ "schema": 1,
+ "exam": "pet",
+ "test_no": 5,
+ "parts": {
+  "2": {
+   "hash": "0f66ffec661c4ddb",
+   "target": 5,
+   "sentences": [
+    {
+     "en": "Booking essential as each guide can only take a maximum of ten.",
+     "cn": "必须预订，因为每位导游最多只能带十人。",
+     "key": "a maximum of ten",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "情态动词 can 表能力 · as 引导原因状语从句",
+     "note": "as 在这里表示原因，不是“当……时”，中国学生常误判为时间状语从句；a maximum of 后接数词表示上限。",
+     "tense": "一般现在时 · 原因状语从句",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "Booking"
+      },
+      {
+       "r": "表语",
+       "t": "essential"
+      },
+      {
+       "r": "状语从句（原因）",
+       "t": "as each guide can only take a maximum of ten"
+      }
+     ],
+     "gram": [
+      {
+       "c": 23,
+       "g": "表示能力和可能性的情态动词",
+       "d": "can 在此表示能力上的限制（最多能带十人），不是许可。"
+      },
+      {
+       "c": 41,
+       "g": "表示因果关系的连接词",
+       "d": "as 引导原因状语从句，说明为什么必须预订。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "Booking essential ______ each guide can only take a maximum of ten.",
+       "opts": [
+        "unless",
+        "although",
+        "because",
+        "so that"
+       ],
+       "a": 2,
+       "why": "前后是因果关系，用 because/as 类连词；although 表让步、so that 表目的、unless 表条件，均不合逻辑。",
+       "c": 41
+      },
+      {
+       "stem": "Booking essential as each guide ______ only take a maximum of ten.",
+       "opts": [
+        "need",
+        "should",
+        "can",
+        "must"
+       ],
+       "a": 2,
+       "why": "表示导游能力上的上限用 can；must/should 表义务或建议，need 作情态多用于否定和疑问，均不表示“最多能带”。",
+       "c": 23
+      }
+     ]
+    },
+    {
+     "en": "Travel by river to one of the oldest – and smallest – family kitchens, where they still use the same 100-year-old secret recipe.",
+     "cn": "乘船沿河前往最古老——也是最小——的家庭厨房之一，那里至今仍在使用同一份有百年历史的秘方。",
+     "key": "one of the oldest",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "最高级 · one of + 复数 · where 引导非限制性定语从句",
+     "note": "one of the + 最高级 + 复数名词是固定结构，名词必须用复数；where 指代前面的地点 kitchens，不能用 which 直接替换（which 在从句中需作主语或宾语）。",
+     "tense": "一般现在时 · 非限制性定语从句",
+     "parse": [
+      {
+       "r": "谓语（祈使）",
+       "t": "Travel"
+      },
+      {
+       "r": "状语",
+       "t": "by river"
+      },
+      {
+       "r": "状语",
+       "t": "to one of the oldest – and smallest – family kitchens"
+      },
+      {
+       "r": "定语从句",
+       "t": "where they still use the same 100-year-old secret recipe"
+      }
+     ],
+     "gram": [
+      {
+       "c": 10,
+       "g": "形容词的比较级和最高级",
+       "d": "the oldest 和 the smallest 是最高级，与 one of 连用表示“最……之一”。"
+      },
+      {
+       "c": 38,
+       "g": "限制性定语从句和非限制性定语从句",
+       "d": "where 引导非限制性定语从句，用逗号隔开，补充说明 kitchens。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "Travel by river to one of the ______ family kitchens in the area.",
+       "opts": [
+        "oldest",
+        "most old",
+        "old",
+        "older"
+       ],
+       "a": 0,
+       "why": "one of the + 最高级 + 复数名词是固定搭配，old 的最高级是 oldest；older 是比较级，most old 形式错误，old 原级不合语义。",
+       "c": 10
+      },
+      {
+       "stem": "Travel by river to one of the oldest family kitchens, ______ they still use the same secret recipe.",
+       "opts": [
+        "when",
+        "where",
+        "which",
+        "that"
+       ],
+       "a": 1,
+       "why": "先行词是地点 kitchens，从句结构完整，缺地点状语，用 where；which/that 需在从句中作成分，when 指时间。",
+       "c": 38
+      }
+     ]
+    },
+    {
+     "en": "You'll have the chance to get out and explore tiny streets or cafés you'll recognise from some well-known novels, then relax in air-conditioned comfort as guides take you to the next stop, showing you beautiful parts of the city.",
+     "cn": "你将有机会下车探索那些你会在一些著名小说中认出来的小街或咖啡馆，然后在空调的舒适环境中放松，导游会带你去下一站，并带你欣赏城市的美丽之处。",
+     "key": "have the chance to get out",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "不定式作定语 · 省略关系词的定语从句 · as 引导时间状语从句 · 现在分词作伴随状语",
+     "note": "chance 后接不定式作定语；streets or cafés 后的定语从句省略了关系词 that/which；句末 showing 是现在分词作伴随状语，逻辑主语是 guides。",
+     "tense": "一般将来时 · 时间状语从句 · 分词状语",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "You"
+      },
+      {
+       "r": "谓语",
+       "t": "'ll have"
+      },
+      {
+       "r": "宾语",
+       "t": "the chance"
+      },
+      {
+       "r": "定语（不定式）",
+       "t": "to get out and explore tiny streets or cafés you'll recognise from some well-known novels"
+      },
+      {
+       "r": "状语从句（时间）",
+       "t": "as guides take you to the next stop"
+      },
+      {
+       "r": "非谓语（伴随状语）",
+       "t": "showing you beautiful parts of the city"
+      }
+     ],
+     "gram": [
+      {
+       "c": 19,
+       "g": "动词不定式",
+       "d": "to get out and explore... 作 chance 的定语，说明机会的内容。"
+      },
+      {
+       "c": 37,
+       "g": "引导定语从句的关系词",
+       "d": "streets or cafés 后接定语从句，关系词作 recognise 的宾语，被省略。"
+      },
+      {
+       "c": 42,
+       "g": "表示并列、转折、时间关系的连接词",
+       "d": "as 引导时间状语从句，表示“当……时”，与主句动作同时发生。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "You'll have the chance ______ out and explore tiny streets or cafés.",
+       "opts": [
+        "to get",
+        "get",
+        "getting",
+        "got"
+       ],
+       "a": 0,
+       "why": "chance 后习惯用不定式作定语，表示“有机会做某事”；getting 不能作 chance 的定语，get/got 为谓语形式，结构错误。",
+       "c": 19
+      },
+      {
+       "stem": "______ you to the next stop, guides show you beautiful parts of the city.",
+       "opts": [
+        "To take",
+        "Take",
+        "Taken",
+        "Taking"
+       ],
+       "a": 3,
+       "why": "guides 与 take 是主动关系且表示伴随动作，用现在分词 taking；taken 表被动，to take 表目的，take 为谓语形式，均不合。",
+       "c": 42
+      }
+     ]
+    },
+    {
+     "en": "Most tourists head to the shops in the city centre, but there's more to see, like the latest attraction – a sculpture trail created especially by local artists.",
+     "cn": "大多数游客都去市中心的商店，但还有更多可看的东西，比如最新的景点——一条由当地艺术家特别创作的雕塑小径。",
+     "key": "created especially by local artists",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "转折连词 but · 过去分词作后置定语 · 被动含义",
+     "note": "created especially by local artists 是过去分词短语作后置定语，修饰 a sculpture trail，相当于 which was created...；中国学生易误用 creating。",
+     "tense": "一般现在时 · 过去分词定语",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "Most tourists"
+      },
+      {
+       "r": "谓语",
+       "t": "head"
+      },
+      {
+       "r": "状语",
+       "t": "to the shops in the city centre"
+      },
+      {
+       "r": "转折分句",
+       "t": "but there's more to see, like the latest attraction – a sculpture trail created especially by local artists"
+      }
+     ],
+     "gram": [
+      {
+       "c": 42,
+       "g": "表示并列、转折、时间关系的连接词",
+       "d": "but 连接两个并列分句，表示转折。"
+      },
+      {
+       "c": 33,
+       "g": "被动语态",
+       "d": "created especially by local artists 含被动含义，雕塑小径是“被创作”的。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "There's more to see, like the latest attraction – a sculpture trail ______ especially by local artists.",
+       "opts": [
+        "creating",
+        "to create",
+        "create",
+        "created"
+       ],
+       "a": 3,
+       "why": "trail 与 create 是被动关系，用过去分词作后置定语；creating 表主动，to create 表目的或将来，create 为谓语形式，均不合。",
+       "c": 33
+      },
+      {
+       "stem": "Most tourists head to the shops in the city centre, ______ there's more to see.",
+       "opts": [
+        "because",
+        "but",
+        "or",
+        "so"
+       ],
+       "a": 1,
+       "why": "前后为转折关系，用 but；so 表结果、because 表原因、or 表选择，均不符合语境。",
+       "c": 42
+      }
+     ]
+    },
+    {
+     "en": "Tickets give access to exhibits which aren't on public display in some attractions and also entry to a 4D cinema.",
+     "cn": "门票可以让你参观一些景点中不公开展出的展品，还可以进入4D影院。",
+     "key": "give access to exhibits",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "which 引导定语从句 · 否定形式的被动 · give access to",
+     "note": "which 指代 exhibits，在从句中作主语，谓语用 aren't；on public display 是固定短语，表示“公开展出”。",
+     "tense": "一般现在时 · 定语从句 · 被动",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "Tickets"
+      },
+      {
+       "r": "谓语",
+       "t": "give"
+      },
+      {
+       "r": "宾语",
+       "t": "access to exhibits ... and also entry to a 4D cinema"
+      },
+      {
+       "r": "定语从句",
+       "t": "which aren't on public display in some attractions"
+      }
+     ],
+     "gram": [
+      {
+       "c": 37,
+       "g": "引导定语从句的关系词",
+       "d": "which 引导定语从句修饰 exhibits，在从句中作主语。"
+      },
+      {
+       "c": 33,
+       "g": "被动语态",
+       "d": "aren't on public display 表示“不被公开展出”，含被动意义。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "Tickets give access to exhibits ______ aren't on public display in some attractions.",
+       "opts": [
+        "where",
+        "which",
+        "who",
+        "what"
+       ],
+       "a": 1,
+       "why": "先行词 exhibits 是物，从句缺主语，用 which；who 指人，where 作地点状语，what 不能引导定语从句。",
+       "c": 37
+      },
+      {
+       "stem": "Tickets give access to exhibits which ______ on public display in some attractions.",
+       "opts": [
+        "doesn't",
+        "don't",
+        "isn't",
+        "aren't"
+       ],
+       "a": 3,
+       "why": "主语 which 指复数 exhibits，且 on display 是系表结构，用 aren't；isn't 单复数不符，don't/doesn't 需要实义动词。",
+       "c": 33
+      }
+     ]
+    }
+   ],
+   "status": "cached",
+   "part": 2,
+   "kind": "信息匹配",
+   "word_count": 642,
+   "built": "2026-12-03"
+  },
+  "5": {
+   "hash": "35f3a6964aab80a8",
+   "target": 3,
+   "sentences": [
+    {
+     "en": "He started producing them in 1896, and set up the Ford Motor Company in 1903.",
+     "cn": "他于1896年开始生产汽车，并于1903年创立了福特汽车公司。",
+     "key": "started producing them",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "动名词作宾语 · 一般过去时并列谓语",
+     "note": "start后接动名词表示“开始做某事”，与and后的set up并列，共用主语He。中国学生易误用start to produce而忽略此处动名词形式，也易漏掉and连接的第二个谓语动词的过去式。",
+     "tense": "一般过去时 · 动名词作宾语",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "He"
+      },
+      {
+       "r": "谓语1",
+       "t": "started"
+      },
+      {
+       "r": "宾语（动名词短语）",
+       "t": "producing them"
+      },
+      {
+       "r": "时间状语",
+       "t": "in 1896"
+      },
+      {
+       "r": "并列连词+谓语2",
+       "t": "and set up"
+      },
+      {
+       "r": "宾语",
+       "t": "the Ford Motor Company"
+      },
+      {
+       "r": "时间状语",
+       "t": "in 1903"
+      }
+     ],
+     "gram": [
+      {
+       "c": 20,
+       "g": "动名词作宾语",
+       "d": "start后接动名词producing，表示“开始生产”，与后面的set up构成并列谓语。"
+      },
+      {
+       "c": 42,
+       "g": "并列连接词and",
+       "d": "and连接started和set up两个过去式谓语，主语同为He，第二个谓语前不再重复主语。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "He started ______ them in 1896, and set up the Ford Motor Company in 1903.",
+       "opts": [
+        "to producing",
+        "produce",
+        "produced",
+        "producing"
+       ],
+       "a": 3,
+       "why": "start后可直接接动名词作宾语，started producing表示“开始生产”；produce是原形，不能作started的宾语；to producing搭配错误；produced是过去式，不能作宾语。",
+       "c": 20
+      },
+      {
+       "stem": "He started producing them in 1896, and ______ up the Ford Motor Company in 1903.",
+       "opts": [
+        "sets",
+        "setting",
+        "has set",
+        "set"
+       ],
+       "a": 3,
+       "why": "and连接两个并列的过去式谓语，与started时态一致，故用set（set的过去式同形）；sets是第三人称单数现在时；setting是非谓语；has set是现在完成时，与in 1903不符。",
+       "c": 42
+      }
+     ]
+    },
+    {
+     "en": "While this was a lot for ordinary people, the Model T cars were still incredibly popular.",
+     "cn": "虽然这对普通人来说是一笔不小的数目，但T型车仍然极其受欢迎。",
+     "key": "were still incredibly popular",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "让步状语从句 · 连系动词+形容词",
+     "note": "while在此引导让步状语从句，意为“虽然”，与主句形成对比。中国学生易把while只理解为“当……时”，忽略其让步含义；也易在were后误加be动词或漏掉副词incredibly修饰形容词。",
+     "tense": "一般过去时 · 让步状语从句",
+     "parse": [
+      {
+       "r": "让步状语从句",
+       "t": "While this was a lot for ordinary people"
+      },
+      {
+       "r": "从句主语",
+       "t": "this"
+      },
+      {
+       "r": "从句谓语（连系动词）",
+       "t": "was"
+      },
+      {
+       "r": "从句表语",
+       "t": "a lot"
+      },
+      {
+       "r": "从句状语",
+       "t": "for ordinary people"
+      },
+      {
+       "r": "主句主语",
+       "t": "the Model T cars"
+      },
+      {
+       "r": "主句谓语（连系动词）",
+       "t": "were"
+      },
+      {
+       "r": "状语+表语",
+       "t": "still incredibly popular"
+      }
+     ],
+     "gram": [
+      {
+       "c": 42,
+       "g": "让步状语从句while",
+       "d": "while在此表示“虽然、尽管”，引导让步状语从句，与主句构成转折对比。"
+      },
+      {
+       "c": 18,
+       "g": "连系动词were",
+       "d": "were是连系动词，后接形容词popular作表语，说明主语the Model T cars的性质。"
+      },
+      {
+       "c": 15,
+       "g": "程度副词修饰形容词",
+       "d": "incredibly是程度副词，修饰形容词popular，表示“极其受欢迎”。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "______ this was a lot for ordinary people, the Model T cars were still incredibly popular.",
+       "opts": [
+        "If",
+        "So",
+        "While",
+        "Because"
+       ],
+       "a": 2,
+       "why": "前后句意形成让步对比，用While“虽然”最合适；Because表因果，逻辑不通；So是并列连词不能引导从句；If表条件，与still的转折语气不符。",
+       "c": 42
+      },
+      {
+       "stem": "While this was a lot for ordinary people, the Model T cars ______ still incredibly popular.",
+       "opts": [
+        "was",
+        "were",
+        "are",
+        "be"
+       ],
+       "a": 1,
+       "why": "主语the Model T cars是复数，且全文叙述过去，故用were；was是单数；are是现在时，与全文过去时态不符；be是原形，不能单独作谓语。",
+       "c": 18
+      }
+     ]
+    },
+    {
+     "en": "In fact, Ford was finding it difficult to make enough of them, so he developed a new, quicker system to use in his factory.",
+     "cn": "事实上，福特发现很难生产出足够多的车，于是他开发了一套新的、更快的系统用于他的工厂。",
+     "key": "was finding it difficult to make",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "过去进行时 · it作形式宾语 · 不定式作真正宾语",
+     "note": "find it difficult to do sth.中it是形式宾语，真正宾语是后面的不定式短语，difficult作宾语补足语。中国学生易漏掉形式宾语it，或误用finding difficult to make。so连接因果，后接过去式developed。",
+     "tense": "过去进行时 · 形式宾语it · 不定式",
+     "parse": [
+      {
+       "r": "状语",
+       "t": "In fact"
+      },
+      {
+       "r": "主语",
+       "t": "Ford"
+      },
+      {
+       "r": "谓语（过去进行时）",
+       "t": "was finding"
+      },
+      {
+       "r": "形式宾语",
+       "t": "it"
+      },
+      {
+       "r": "宾语补足语",
+       "t": "difficult"
+      },
+      {
+       "r": "真正宾语（不定式短语）",
+       "t": "to make enough of them"
+      },
+      {
+       "r": "因果连词",
+       "t": "so"
+      },
+      {
+       "r": "主语",
+       "t": "he"
+      }
+     ],
+     "gram": [
+      {
+       "c": 30,
+       "g": "过去进行时",
+       "d": "was finding表示过去某阶段持续的状态，与后文developed形成背景与结果的搭配。"
+      },
+      {
+       "c": 19,
+       "g": "不定式作真正宾语",
+       "d": "find it difficult to make中，it是形式宾语，to make enough of them是真正的宾语，difficult是宾补。"
+      },
+      {
+       "c": 41,
+       "g": "因果连词so",
+       "d": "so连接前后因果：因为难以生产足够多的车，所以开发了新系统。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "In fact, Ford was finding ______ difficult to make enough of them, so he developed a new, quicker system.",
+       "opts": [
+        "this",
+        "it",
+        "that",
+        "them"
+       ],
+       "a": 1,
+       "why": "find it difficult to do sth.中用it作形式宾语，真正宾语是后面的不定式；that不能作形式宾语；this指代不明；them与后面的them重复且不合结构。",
+       "c": 19
+      },
+      {
+       "stem": "In fact, Ford was finding it difficult to make enough of them, ______ he developed a new, quicker system to use in his factory.",
+       "opts": [
+        "so",
+        "although",
+        "but",
+        "or"
+       ],
+       "a": 0,
+       "why": "前后为因果关系，用so“所以”；but表转折，逻辑相反；or表选择；although表让步，均不符合句意。",
+       "c": 41
+      }
+     ]
+    }
+   ],
+   "status": "cached",
+   "part": 5,
+   "kind": "完形填空（三选一）",
+   "word_count": 142,
+   "built": "2026-12-03"
+  },
+  "3": {
+   "hash": "3f4f5fc057feafc0",
+   "target": 5,
+   "sentences": [
+    {
+     "en": "Because the books in our library aren't very modern, we accessed online nature sites instead, with links Mr Jones gave us.",
+     "cn": "因为我们图书馆里的书不太新，所以我们改用了在线自然网站，链接是琼斯先生给我们的。",
+     "key": "accessed online nature sites",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "原因状语从句 · 定语从句",
+     "note": "because 引导原因状语从句，主句用一般过去时；with links Mr Jones gave us 中含省略关系代词 that/which 的定语从句，中国学生常漏掉这层修饰关系。",
+     "tense": "一般过去时 · 原因状语从句",
+     "parse": [
+      {
+       "r": "原因状语从句",
+       "t": "Because the books in our library aren't very modern"
+      },
+      {
+       "r": "主语",
+       "t": "we"
+      },
+      {
+       "r": "谓语",
+       "t": "accessed"
+      },
+      {
+       "r": "宾语",
+       "t": "online nature sites"
+      },
+      {
+       "r": "状语",
+       "t": "instead"
+      },
+      {
+       "r": "定语（含省略关系词的定语从句）",
+       "t": "with links Mr Jones gave us"
+      }
+     ],
+     "gram": [
+      {
+       "c": 41,
+       "g": "原因连接词",
+       "d": "because 引导原因状语从句，说明主句动作发生的原因，注意与 so 不同时出现在同一句中。"
+      },
+      {
+       "c": 37,
+       "g": "关系词省略的定语从句",
+       "d": "links 后省略了关系代词 that/which，Mr Jones gave us 修饰 links，这是 B1 常考的省略现象。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "______ the books in our library aren't very modern, we accessed online nature sites instead.",
+       "opts": [
+        "Because",
+        "But",
+        "So",
+        "Although"
+       ],
+       "a": 0,
+       "why": "前后是因果关系，用 Because 引导原因状语从句；Although 表让步、So 不能引导从句放句首表原因、But 表转折，均不合逻辑。",
+       "c": 41
+      },
+      {
+       "stem": "We accessed online nature sites with links ______ Mr Jones gave us.",
+       "opts": [
+        "what",
+        "where",
+        "which",
+        "whose"
+       ],
+       "a": 2,
+       "why": "先行词 links 指物，在从句中作 gave 的宾语，用 which（也可省略）；what 不能引导定语从句，whose 表所属，where 表地点。",
+       "c": 37
+      }
+     ]
+    },
+    {
+     "en": "He also said to consider some questions to ask at the visitor centre, as guides were giving a talk and could provide answers.",
+     "cn": "他还说要考虑一些在游客中心提问的问题，因为导游们要做讲座，能提供答案。",
+     "key": "were giving a talk",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "宾语从句 · 不定式 · 过去进行时",
+     "note": "said 后接不定式 to consider 表建议内容；as 引导原因状语从句，其中 were giving 是过去进行时，与 could provide 并列，学生易误用一般过去时。",
+     "tense": "过去进行时 · 原因状语从句",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "He"
+      },
+      {
+       "r": "状语",
+       "t": "also"
+      },
+      {
+       "r": "谓语",
+       "t": "said"
+      },
+      {
+       "r": "宾语（不定式短语）",
+       "t": "to consider some questions to ask at the visitor centre"
+      },
+      {
+       "r": "原因状语从句",
+       "t": "as guides were giving a talk and could provide answers"
+      }
+     ],
+     "gram": [
+      {
+       "c": 19,
+       "g": "动词不定式作宾语",
+       "d": "said to consider 中不定式作 said 的宾语，表示所说的内容；questions to ask 中不定式作后置定语。"
+      },
+      {
+       "c": 30,
+       "g": "过去进行时",
+       "d": "were giving 表示过去某时正在进行的动作，与 could provide 并列，共同说明原因。"
+      },
+      {
+       "c": 41,
+       "g": "原因连接词 as",
+       "d": "as 在此表示原因，语气弱于 because，引导原因状语从句。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "He also said ______ some questions to ask at the visitor centre.",
+       "opts": [
+        "considered",
+        "considering",
+        "to consider",
+        "consider"
+       ],
+       "a": 2,
+       "why": "say 后接不定式表示“说要去做某事”，此处 to consider 作宾语；consider 原形、动名词和过去式均不能直接跟在 said 后表达该意思。",
+       "c": 19
+      },
+      {
+       "stem": "He said guides ______ a talk at that time, so they could provide answers.",
+       "opts": [
+        "were giving",
+        "will give",
+        "give",
+        "have given"
+       ],
+       "a": 0,
+       "why": "主句为过去时，从句表示过去某时正在进行的动作，用过去进行时 were giving；give 时态不符，have given 与过去语境冲突，will give 指将来。",
+       "c": 30
+      }
+     ]
+    },
+    {
+     "en": "This time was completely different, as we were just following the guides.",
+     "cn": "这一次完全不同，因为我们只是跟着导游走。",
+     "key": "completely different",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "连系动词 · 程度副词 · 原因状语从句",
+     "note": "was 是连系动词，后接形容词 different 作表语；completely 修饰形容词，位置在形容词前，学生易误放句末或误用 complete。",
+     "tense": "一般过去时 · 过去进行时",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "This time"
+      },
+      {
+       "r": "连系动词",
+       "t": "was"
+      },
+      {
+       "r": "状语",
+       "t": "completely"
+      },
+      {
+       "r": "表语",
+       "t": "different"
+      },
+      {
+       "r": "原因状语从句",
+       "t": "as we were just following the guides"
+      }
+     ],
+     "gram": [
+      {
+       "c": 18,
+       "g": "连系动词",
+       "d": "was 在此为连系动词，后接形容词 different 作表语，说明主语的状态。"
+      },
+      {
+       "c": 15,
+       "g": "程度副词修饰形容词",
+       "d": "completely 修饰 different，表示程度，须放在形容词之前。"
+      },
+      {
+       "c": 41,
+       "g": "原因连接词 as",
+       "d": "as 引导原因状语从句，解释“不同”的原因。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "This time was ______ different from last time.",
+       "opts": [
+        "completely",
+        "completing",
+        "completion",
+        "complete"
+       ],
+       "a": 0,
+       "why": "修饰形容词 different 要用副词 completely；complete 是形容词/动词，completing 是分词，completion 是名词，均不能修饰形容词。",
+       "c": 15
+      },
+      {
+       "stem": "This time was completely different, ______ we were just following the guides.",
+       "opts": [
+        "so",
+        "as",
+        "but",
+        "or"
+       ],
+       "a": 1,
+       "why": "前后为因果关系，as 引导原因状语从句；so 表结果但语序不当，but 表转折，or 表选择，均不合逻辑。",
+       "c": 41
+      }
+     ]
+    },
+    {
+     "en": "Being careful not to stand on any plants, we measured a five-metre square on the ground.",
+     "cn": "为了小心不踩到任何植物，我们在地面上量出了一个五米见方的区域。",
+     "key": "measured a five-metre square",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "现在分词作状语 · 不定式否定式",
+     "note": "句首 Being careful 是现在分词短语作状语，逻辑主语须与主句主语 we 一致；not to stand 是否定不定式，学生易写成 to not stand。",
+     "tense": "一般过去时 · 分词状语",
+     "parse": [
+      {
+       "r": "状语（现在分词短语）",
+       "t": "Being careful not to stand on any plants"
+      },
+      {
+       "r": "主语",
+       "t": "we"
+      },
+      {
+       "r": "谓语",
+       "t": "measured"
+      },
+      {
+       "r": "宾语",
+       "t": "a five-metre square"
+      },
+      {
+       "r": "状语",
+       "t": "on the ground"
+      }
+     ],
+     "gram": [
+      {
+       "c": 20,
+       "g": "现在分词作状语",
+       "d": "Being careful... 是现在分词短语作状语，表示伴随状态，其逻辑主语是主句主语 we。"
+      },
+      {
+       "c": 19,
+       "g": "不定式的否定式",
+       "d": "not to stand 是否定不定式，否定词 not 放在 to 之前。"
+      },
+      {
+       "c": 12,
+       "g": "名词作定语",
+       "d": "five-metre 中名词加连字符作定语修饰 square，注意 metre 用单数。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "______ careful not to stand on any plants, we measured a five-metre square.",
+       "opts": [
+        "Been",
+        "Being",
+        "To be",
+        "Be"
+       ],
+       "a": 1,
+       "why": "此处需要现在分词短语作状语，逻辑主语为 we，用 Being；Be 是祈使句形式，Been 不能作状语开头，To be 表目的但搭配 careful 不自然。",
+       "c": 20
+      },
+      {
+       "stem": "We were careful ______ on any plants while measuring.",
+       "opts": [
+        "not to stand",
+        "to not stand",
+        "don't stand",
+        "not standing"
+       ],
+       "a": 0,
+       "why": "不定式的否定式把 not 放在 to 之前，即 not to stand；to not stand 语序不规范，not standing 不接在 careful 后表此意，don't stand 不能作宾语。",
+       "c": 19
+      }
+     ]
+    },
+    {
+     "en": "We had to guess which animals make their homes inside, and how they survive hot and cold weather.",
+     "cn": "我们得猜哪些动物在里面安家，以及它们如何度过炎热和寒冷的天气。",
+     "key": "survive hot and cold weather",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "宾语从句 · 情态动词 have to",
+     "note": "guess 后接两个并列的宾语从句，分别由 which 和 how 引导，从句用陈述语序；had to 是 have to 的过去式，表过去必须。",
+     "tense": "一般过去时 · 宾语从句",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "We"
+      },
+      {
+       "r": "谓语（情态动词短语）",
+       "t": "had to guess"
+      },
+      {
+       "r": "宾语从句1",
+       "t": "which animals make their homes inside"
+      },
+      {
+       "r": "连词",
+       "t": "and"
+      },
+      {
+       "r": "宾语从句2",
+       "t": "how they survive hot and cold weather"
+      }
+     ],
+     "gram": [
+      {
+       "c": 39,
+       "g": "宾语从句",
+       "d": "which animals... 和 how they survive... 都是 guess 的宾语从句，须用陈述语序，不能用疑问语序。"
+      },
+      {
+       "c": 25,
+       "g": "情态动词 have to",
+       "d": "had to 表示过去必须做某事，是 have to 的过去式。"
+      },
+      {
+       "c": 42,
+       "g": "并列连接词 and",
+       "d": "and 连接两个并列的宾语从句，保持结构平衡。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "We had to guess how ______ hot and cold weather.",
+       "opts": [
+        "did they survive",
+        "do they survive",
+        "they survive",
+        "they survived"
+       ],
+       "a": 2,
+       "why": "宾语从句要用陈述语序，且主句为过去时但所述为一般事实，可用一般现在时 they survive；do they survive 和 did they survive 是疑问语序，they survived 与事实性描述不符。",
+       "c": 39
+      },
+      {
+       "stem": "We ______ guess which animals make their homes inside.",
+       "opts": [
+        "have to",
+        "must to",
+        "ought",
+        "had to"
+       ],
+       "a": 3,
+       "why": "全文为过去时，表示过去必须用 had to；have to 时态不符，must 后不加 to，ought 后须接 to。",
+       "c": 25
+      }
+     ]
+    }
+   ],
+   "status": "cached",
+   "part": 3,
+   "kind": "长文理解",
+   "word_count": 369,
+   "built": "2026-12-03"
+  },
+  "4": {
+   "hash": "3bbd941bdf2b7538",
+   "target": 5,
+   "sentences": [
+    {
+     "en": "In 2022, when she was 19, Zara completed her 52,000-kilometre flight in a microlight, a type of plane that is small but very fast.",
+     "cn": "2022年，19岁的扎拉驾驶一架微型飞机完成了52,000公里的飞行，这种飞机体积小但速度非常快。",
+     "key": "a type of plane that",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "定语从句 · 时间状语从句",
+     "note": "句中 when she was 19 是时间状语从句，that is small but very fast 是修饰 plane 的定语从句。中国学生易把两个从句混在一起，或漏掉定语从句的关系词 that。",
+     "tense": "一般过去时 + 定语从句",
+     "parse": [
+      {
+       "r": "时间状语",
+       "t": "In 2022"
+      },
+      {
+       "r": "时间状语从句",
+       "t": "when she was 19"
+      },
+      {
+       "r": "主语",
+       "t": "Zara"
+      },
+      {
+       "r": "谓语",
+       "t": "completed"
+      },
+      {
+       "r": "宾语",
+       "t": "her 52,000-kilometre flight"
+      },
+      {
+       "r": "状语",
+       "t": "in a microlight, a type of plane that is small but very fast"
+      }
+     ],
+     "gram": [
+      {
+       "c": 37,
+       "g": "引导定语从句的关系词",
+       "d": "that is small but very fast 修饰 a type of plane，that 在从句中作主语，不能换成 what。"
+      },
+      {
+       "c": 42,
+       "g": "时间状语从句连接词",
+       "d": "when she was 19 由 when 引导，表示主句动作发生的时间。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "In 2022, ______ she was 19, Zara completed her 52,000-kilometre flight.",
+       "opts": [
+        "whose",
+        "what",
+        "when",
+        "which"
+       ],
+       "a": 2,
+       "why": "这里需要引导时间状语从句，when 正确；which/what/whose 都不能引导时间状语从句。",
+       "c": 42
+      },
+      {
+       "stem": "Zara flew in a microlight, a type of plane ______ is small but very fast.",
+       "opts": [
+        "who",
+        "that",
+        "what",
+        "where"
+       ],
+       "a": 1,
+       "why": "先行词 plane 指物，从句缺主语，用关系代词 that；what 不引导定语从句，who 指人，where 作地点状语。",
+       "c": 37
+      }
+     ]
+    },
+    {
+     "en": "It wasn’t long before she began learning to fly and eventually started wondering about doing a round-the-world trip.",
+     "cn": "没过多久她就开始学习飞行，并最终开始琢磨进行一次环球旅行。",
+     "key": "began learning to fly",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "动名词作宾语 · 不定式作宾语",
+     "note": "begin 后可接动名词或不定式，learn to fly 中 to fly 作 learn 的宾语；wondering about doing 中介词 about 后要用动名词。中国学生易在介词后误用动词原形。",
+     "tense": "一般过去时 + 非谓语",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "It"
+      },
+      {
+       "r": "系动词",
+       "t": "wasn’t"
+      },
+      {
+       "r": "表语",
+       "t": "long"
+      },
+      {
+       "r": "时间状语从句",
+       "t": "before she began learning to fly and eventually started wondering about doing a round-the-world trip"
+      },
+      {
+       "r": "非谓语（宾语）",
+       "t": "learning to fly"
+      },
+      {
+       "r": "非谓语（介词宾语）",
+       "t": "doing a round-the-world trip"
+      }
+     ],
+     "gram": [
+      {
+       "c": 20,
+       "g": "动名词",
+       "d": "learning to fly 与 wondering about doing 中的动名词形式分别作 begin 的宾语和介词 about 的宾语。"
+      },
+      {
+       "c": 19,
+       "g": "动词不定式",
+       "d": "to fly 作 learn 的宾语，表示‘学习飞行’这一具体动作。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "It wasn’t long before she began ______ to fly.",
+       "opts": [
+        "learned",
+        "learning",
+        "learns",
+        "learn"
+       ],
+       "a": 1,
+       "why": "begin 后可接动名词，且句中已有谓语 began，需用非谓语形式 learning；learn/learns/learned 均不能作 begin 的宾语。",
+       "c": 20
+      },
+      {
+       "stem": "She started wondering about ______ a round-the-world trip.",
+       "opts": [
+        "to do",
+        "did",
+        "do",
+        "doing"
+       ],
+       "a": 3,
+       "why": "介词 about 后必须用动名词 doing；to do 不能作介词宾语，do/did 为谓语形式。",
+       "c": 20
+      }
+     ]
+    },
+    {
+     "en": "One of the biggest issues was that on a round-the-world flight, conditions change depending on location.",
+     "cn": "最大的问题之一是，在环球飞行中，天气状况会因地点而变化。",
+     "key": "depending on location",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "表语从句 · 现在分词作状语",
+     "note": "was 后接 that 引导的表语从句，depending on location 是现在分词短语作状语。中国学生易在 that 从句中再误加一个连词，或把 depending 误写成 depend。",
+     "tense": "一般过去时 + 表语从句",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "One of the biggest issues"
+      },
+      {
+       "r": "系动词",
+       "t": "was"
+      },
+      {
+       "r": "表语从句",
+       "t": "that on a round-the-world flight, conditions change depending on location"
+      },
+      {
+       "r": "状语",
+       "t": "on a round-the-world flight"
+      },
+      {
+       "r": "非谓语（状语）",
+       "t": "depending on location"
+      }
+     ],
+     "gram": [
+      {
+       "c": 39,
+       "g": "宾语从句/表语从句",
+       "d": "that 引导表语从句，说明 issue 的具体内容，that 在从句中不作成分但不能省略。"
+      },
+      {
+       "c": 20,
+       "g": "动名词/现在分词",
+       "d": "depending on location 为现在分词短语作状语，逻辑主语是 conditions。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "One of the biggest issues was ______ conditions change depending on location.",
+       "opts": [
+        "that",
+        "what",
+        "which",
+        "if"
+       ],
+       "a": 0,
+       "why": "was 后需要引导表语从句且从句意思完整，用 that；what 需在从句中作成分，which 表选择，if 表‘是否’，均不合。",
+       "c": 39
+      },
+      {
+       "stem": "Conditions change ______ on location during a round-the-world flight.",
+       "opts": [
+        "depended",
+        "depending",
+        "to depend",
+        "depend"
+       ],
+       "a": 1,
+       "why": "此处作伴随状语，用现在分词 depending；depend/depended 为谓语形式，to depend 表目的不合逻辑。",
+       "c": 20
+      }
+     ]
+    },
+    {
+     "en": "The freezing temperatures of Alaska and Russia and the sandstorms in the Middle East were huge challenges.",
+     "cn": "阿拉斯加和俄罗斯的严寒气温以及中东的沙尘暴都是巨大的挑战。",
+     "key": "The freezing temperatures of",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "-ing 形容词作定语 · 介词短语作定语",
+     "note": "freezing 是 -ing 形式构成的形容词，修饰 temperatures；of Alaska and Russia 与 in the Middle East 都是介词短语作后置定语。中国学生易把 freezing 误当动词。",
+     "tense": "一般过去时 + 形容词作定语",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "The freezing temperatures of Alaska and Russia and the sandstorms in the Middle East"
+      },
+      {
+       "r": "定语",
+       "t": "freezing"
+      },
+      {
+       "r": "定语（介词短语）",
+       "t": "of Alaska and Russia"
+      },
+      {
+       "r": "系动词",
+       "t": "were"
+      },
+      {
+       "r": "表语",
+       "t": "huge challenges"
+      }
+     ],
+     "gram": [
+      {
+       "c": 12,
+       "g": "-ed / -ing 形容词和名词作定语",
+       "d": "freezing 由动词 freeze 加 -ing 构成形容词，表示‘极冷的’，修饰 temperatures。"
+      },
+      {
+       "c": 3,
+       "g": "名词的限定成分",
+       "d": "of Alaska and Russia 和 in the Middle East 作后置定语，限定 temperatures 和 sandstorms。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "The ______ temperatures of Alaska and Russia were huge challenges.",
+       "opts": [
+        "freezing",
+        "froze",
+        "frozenly",
+        "freeze"
+       ],
+       "a": 0,
+       "why": "修饰 temperatures 表示‘极冷的’，用 -ing 形容词 freezing；freeze/froze 为动词，frozenly 不是形容词。",
+       "c": 12
+      },
+      {
+       "stem": "The sandstorms ______ the Middle East were huge challenges.",
+       "opts": [
+        "in",
+        "on",
+        "to",
+        "at"
+       ],
+       "a": 0,
+       "why": "表示在某个地区内部用介词 in；on 表表面，at 表点，to 表方向，均不合。",
+       "c": 3
+      }
+     ]
+    },
+    {
+     "en": "She is keen for other young women see her achievement, as there are not enough girls and women looking to go into subjects like engineering and technology.",
+     "cn": "她热切希望其他年轻女性看到她的成就，因为愿意投身工程和技术等领域的女孩和女性还不够多。",
+     "key": "looking to go into",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "原因状语从句 · 现在分词作定语",
+     "note": "as 引导原因状语从句；looking to go into 是现在分词短语作后置定语修饰 girls and women。中国学生易把 as 误当‘当……时’，或把 looking 误写成 look。",
+     "tense": "一般现在时 + 原因状语从句",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "She"
+      },
+      {
+       "r": "系动词+表语",
+       "t": "is keen"
+      },
+      {
+       "r": "状语",
+       "t": "for other young women see her achievement"
+      },
+      {
+       "r": "原因状语从句",
+       "t": "as there are not enough girls and women looking to go into subjects like engineering and technology"
+      },
+      {
+       "r": "非谓语（定语）",
+       "t": "looking to go into subjects like engineering and technology"
+      }
+     ],
+     "gram": [
+      {
+       "c": 41,
+       "g": "表示因果关系的连接词",
+       "d": "as 在此引导原因状语从句，意为‘因为’，说明她希望别人看到成就的原因。"
+      },
+      {
+       "c": 20,
+       "g": "动名词/现在分词",
+       "d": "looking to go into... 为现在分词短语作后置定语，修饰 girls and women。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "She is keen for other young women see her achievement, ______ there are not enough girls in engineering.",
+       "opts": [
+        "as",
+        "so",
+        "unless",
+        "although"
+       ],
+       "a": 0,
+       "why": "前后为因果关系，用 as 引导原因状语从句；so 引导结果，although 表让步，unless 表条件。",
+       "c": 41
+      },
+      {
+       "stem": "There are not enough girls and women ______ to go into subjects like engineering.",
+       "opts": [
+        "looking",
+        "to look",
+        "look",
+        "looked"
+       ],
+       "a": 0,
+       "why": "此处作后置定语修饰 women，表示主动、进行，用现在分词 looking；look 为谓语，looked 表被动，to look 表目的不合。",
+       "c": 20
+      }
+     ]
+    }
+   ],
+   "status": "cached",
+   "part": 4,
+   "kind": "七选五（句子还原）",
+   "word_count": 348,
+   "built": "2026-12-03"
+  },
+  "6": {
+   "hash": "636222e20d0aa6af",
+   "target": 3,
+   "sentences": [
+    {
+     "en": "Since then, I have already been on lots of longer runs with the group.",
+     "cn": "从那以后，我已经和团队一起参加了很多次更长的跑步。",
+     "key": "have already been on",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "现在完成时 · 时间状语",
+     "note": "since then 是现在完成时的典型标志，表示从过去某点持续到现在；中国学生易误用一般过去时，或把 already 与 yet 混用。",
+     "tense": "现在完成时",
+     "parse": [
+      {
+       "r": "时间状语",
+       "t": "Since then"
+      },
+      {
+       "r": "主语",
+       "t": "I"
+      },
+      {
+       "r": "谓语（现在完成时）",
+       "t": "have already been on"
+      },
+      {
+       "r": "宾语",
+       "t": "lots of longer runs"
+      },
+      {
+       "r": "状语",
+       "t": "with the group"
+      }
+     ],
+     "gram": [
+      {
+       "c": 31,
+       "g": "现在完成时",
+       "d": "since then 表示“从那时起”，主句用 have been on 表示经历，already 强调“已经”。"
+      },
+      {
+       "c": 26,
+       "g": "时间介词",
+       "d": "since 后接时间点，常与现在完成时连用，构成 since then 固定搭配。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "Since then, I ______ on lots of longer runs with the group.",
+       "opts": [
+        "will be",
+        "am",
+        "have already been",
+        "was"
+       ],
+       "a": 2,
+       "why": "since then 要求现在完成时，have already been 正确；was 是一般过去时，am 是现在时，will be 是将来时，均与 since then 不搭配。",
+       "c": 31
+      },
+      {
+       "stem": "Since ______, I have already been on lots of longer runs with the group.",
+       "opts": [
+        "later",
+        "then",
+        "ago",
+        "before"
+       ],
+       "a": 1,
+       "why": "since then 是固定搭配，意为“从那时起”；ago 不能与 since 连用，before 和 later 也不构成该固定短语。",
+       "c": 26
+      }
+     ]
+    },
+    {
+     "en": "As well as helping us improve our running technique, the coaches also give lots of really useful information about different types of kit.",
+     "cn": "除了帮助我们提高跑步技术，教练们还提供了很多关于不同类型装备的非常有用的信息。",
+     "key": "As well as helping us",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "动名词 · as well as 连接",
+     "note": "as well as 后接动名词 helping，与主句形成“除了……还……”；中国学生易误用 help 原形或不定式，且注意 information 是不可数名词。",
+     "tense": "一般现在时 · 动名词",
+     "parse": [
+      {
+       "r": "状语（as well as 短语）",
+       "t": "As well as helping us improve our running technique"
+      },
+      {
+       "r": "主语",
+       "t": "the coaches"
+      },
+      {
+       "r": "状语",
+       "t": "also"
+      },
+      {
+       "r": "谓语",
+       "t": "give"
+      },
+      {
+       "r": "宾语",
+       "t": "lots of really useful information"
+      },
+      {
+       "r": "定语",
+       "t": "about different types of kit"
+      }
+     ],
+     "gram": [
+      {
+       "c": 20,
+       "g": "动名词",
+       "d": "as well as 是介词短语，后接动名词 helping，不接动词原形。"
+      },
+      {
+       "c": 1,
+       "g": "不可数名词",
+       "d": "information 是不可数名词，不能用 informations，可用 lots of 修饰。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "As well as ______ us improve our running technique, the coaches also give useful information.",
+       "opts": [
+        "help",
+        "helped",
+        "helping",
+        "to help"
+       ],
+       "a": 2,
+       "why": "as well as 后接动名词，helping 正确；help 原形、to help 不定式和 helped 过去式均不符合介词后接动名词的规则。",
+       "c": 20
+      },
+      {
+       "stem": "The coaches give lots of really useful ______ about different types of kit.",
+       "opts": [
+        "informations'",
+        "an information",
+        "information",
+        "informations"
+       ],
+       "a": 2,
+       "why": "information 是不可数名词，没有复数形式，也不能加 a/an，故用 information；informations 和 an information 均错误。",
+       "c": 1
+      }
+     ]
+    },
+    {
+     "en": "In fact, I was given a running plan last week which should help me get quicker.",
+     "cn": "事实上，上周我得到了一份跑步计划，它应该能帮助我变得更快。",
+     "key": "was given a running plan",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "被动语态 · 定语从句 · 情态动词",
+     "note": "was given 是一般过去时被动语态，which 引导定语从句修饰 plan；中国学生易漏掉被动结构中的 be 动词，或误用 who 引导指物的定语从句。",
+     "tense": "一般过去时被动 · 定语从句",
+     "parse": [
+      {
+       "r": "状语",
+       "t": "In fact"
+      },
+      {
+       "r": "主语",
+       "t": "I"
+      },
+      {
+       "r": "谓语（被动语态）",
+       "t": "was given"
+      },
+      {
+       "r": "宾语",
+       "t": "a running plan"
+      },
+      {
+       "r": "时间状语",
+       "t": "last week"
+      },
+      {
+       "r": "定语从句",
+       "t": "which should help me get quicker"
+      }
+     ],
+     "gram": [
+      {
+       "c": 33,
+       "g": "被动语态",
+       "d": "I was given a running plan 是一般过去时被动语态，强调“我得到”这一承受动作。"
+      },
+      {
+       "c": 37,
+       "g": "关系词",
+       "d": "which 引导定语从句修饰物 a running plan，在从句中作主语。"
+      },
+      {
+       "c": 23,
+       "g": "情态动词",
+       "d": "should 表示“应该”，说明这份计划预期能帮助提高速度。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "In fact, I ______ a running plan last week which should help me get quicker.",
+       "opts": [
+        "was given",
+        "am given",
+        "gave",
+        "have given"
+       ],
+       "a": 0,
+       "why": "主语 I 是动作的承受者，且时间 last week 表示过去，故用一般过去时被动 was given；gave 是主动，am given 是现在被动，have given 是现在完成主动，均不符。",
+       "c": 33
+      },
+      {
+       "stem": "I was given a running plan last week ______ should help me get quicker.",
+       "opts": [
+        "who",
+        "whom",
+        "where",
+        "which"
+       ],
+       "a": 3,
+       "why": "先行词 a running plan 是物，关系词在从句中作主语，用 which；who/whom 指人，where 指地点，均不对。",
+       "c": 37
+      }
+     ]
+    }
+   ],
+   "status": "cached",
+   "part": 6,
+   "kind": "开放式完形（每空一词）",
+   "word_count": 144,
+   "built": "2026-12-03"
+  },
+  "1": {
+   "hash": "6dd2698c61903ab7",
+   "target": 3,
+   "sentences": [
+    {
+     "en": "Include any good photos you took.",
+     "cn": "把你拍到的任何好照片也加上。",
+     "key": "any good photos",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "定语从句 · 省略关系代词",
+     "note": "photos 后是省略了 that/which 的定语从句 you took，中国学生容易漏掉这个定语从句或误加关系代词。any 在此表示“任何”，后接可数名词复数。",
+     "tense": "一般过去时 · 省略关系代词的定语从句",
+     "parse": [
+      {
+       "r": "谓语",
+       "t": "Include"
+      },
+      {
+       "r": "宾语",
+       "t": "any good photos"
+      },
+      {
+       "r": "定语从句（省略关系代词）",
+       "t": "you took"
+      }
+     ],
+     "gram": [
+      {
+       "c": 37,
+       "g": "引导定语从句的关系词",
+       "d": "photos 后是定语从句 you took，关系代词 that/which 作 took 的宾语，可以省略。"
+      },
+      {
+       "c": 8,
+       "g": "不定代词",
+       "d": "any 表示“任何”，修饰可数名词复数 photos，用于肯定句表示不限哪一个。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "Include any good photos ______.",
+       "opts": [
+        "you took them",
+        "took you",
+        "you did take them",
+        "you took"
+       ],
+       "a": 3,
+       "why": "定语从句中关系代词作宾语已省略，took 后不能再加宾语 them；B、D 重复宾语，C 语序错误。",
+       "c": 37
+      },
+      {
+       "stem": "Include ______ good photos you took.",
+       "opts": [
+        "a",
+        "any",
+        "much",
+        "some"
+       ],
+       "a": 1,
+       "why": "此处表示“你拍的任何好照片”，用 any 修饰复数名词 photos；some 不表示“任何”，much 修饰不可数名词，a 不能直接修饰复数。",
+       "c": 8
+      }
+     ]
+    },
+    {
+     "en": "I found an extra duvet, so forget what I said about bringing one.",
+     "cn": "我找到了一床多余的被子，所以忘掉我之前说的要带一床被子的话吧。",
+     "key": "forget what I said",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "宾语从句 · 动名词",
+     "note": "what I said 是宾语从句，what 既作引导词又作 said 的宾语，学生常误用 that 或 which。about 后接动名词 bringing，不能接不定式。",
+     "tense": "一般过去时 · 宾语从句 · 动名词",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "I"
+      },
+      {
+       "r": "谓语",
+       "t": "found"
+      },
+      {
+       "r": "宾语",
+       "t": "an extra duvet"
+      },
+      {
+       "r": "结果状语从句",
+       "t": "so forget what I said about bringing one"
+      }
+     ],
+     "gram": [
+      {
+       "c": 39,
+       "g": "宾语从句",
+       "d": "what I said 作 forget 的宾语，what 在从句中作 said 的宾语，不能用 that 或 which 代替。"
+      },
+      {
+       "c": 20,
+       "g": "动名词",
+       "d": "about 是介词，后接动名词 bringing，不能接不定式 to bring。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "I found an extra duvet, so forget ______ I said about bringing one.",
+       "opts": [
+        "what",
+        "which",
+        "it",
+        "that"
+       ],
+       "a": 0,
+       "why": "从句缺少 said 的宾语，需用 what 兼作引导词和宾语；that 不充当成分，which 需有先行词，it 不能引导从句。",
+       "c": 39
+      },
+      {
+       "stem": "I found an extra duvet, so forget what I said about ______ one.",
+       "opts": [
+        "to bring",
+        "bring",
+        "bringing",
+        "brought"
+       ],
+       "a": 2,
+       "why": "about 是介词，后接动名词 bringing；to bring 是不定式，bring 是原形，brought 是过去式，均不能作介词宾语。",
+       "c": 20
+      }
+     ]
+    },
+    {
+     "en": "I'll help you fix yours tomorrow if you like!",
+     "cn": "如果你愿意，我明天帮你修你的车！",
+     "key": "help you fix",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "条件句 · 不定式作宾补",
+     "note": "if you like 是条件状语从句，主句用一般将来时，从句用一般现在时，学生易误用 will like。help sb (to) do sth 中 fix 用原形。",
+     "tense": "一般将来时 · 条件状语从句",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "I"
+      },
+      {
+       "r": "谓语",
+       "t": "'ll help"
+      },
+      {
+       "r": "宾语",
+       "t": "you"
+      },
+      {
+       "r": "宾语补足语（省略 to 的不定式）",
+       "t": "fix yours"
+      },
+      {
+       "r": "时间状语",
+       "t": "tomorrow"
+      },
+      {
+       "r": "条件状语从句",
+       "t": "if you like"
+      }
+     ],
+     "gram": [
+      {
+       "c": 40,
+       "g": "条件句",
+       "d": "if 引导的条件状语从句中，主句用一般将来时 will help，从句用一般现在时 like，不用 will like。"
+      },
+      {
+       "c": 19,
+       "g": "动词不定式",
+       "d": "help sb (to) do sth 结构中，宾补用省略 to 的不定式 fix，也可用 to fix。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "I'll help you fix yours tomorrow if you ______!",
+       "opts": [
+        "liked",
+        "will like",
+        "would like",
+        "like"
+       ],
+       "a": 3,
+       "why": "if 条件状语从句用一般现在时表将来，不用 will 或 would；liked 与将来语境不符。",
+       "c": 40
+      },
+      {
+       "stem": "I'll help you ______ yours tomorrow if you like!",
+       "opts": [
+        "fix",
+        "fixed",
+        "fixing",
+        "to fixing"
+       ],
+       "a": 0,
+       "why": "help sb do sth 用省略 to 的不定式 fix；to fixing 搭配错误，fixed 是过去式，fixing 不能作宾补。",
+       "c": 19
+      }
+     ]
+    }
+   ],
+   "status": "new",
+   "part": 1,
+   "kind": "短文本理解",
+   "word_count": 174,
+   "built": "2026-12-03"
+  }
+ },
+ "meta": {
+  "parts": 6,
+  "sentences": 24,
+  "built": "2026-12-03",
+  "source": "production reading_texts + fulltext"
+ },
+ "book": "t2",
+ "title": "Test 5"
+}

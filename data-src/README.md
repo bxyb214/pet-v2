@@ -25,6 +25,7 @@ data-src/
 | KET 阅读/语法/听力 | `python tools/build_ket_content.py --exam ket` | `data-src/english/ket/{reading,grammar,listening}.xlsx` | `data/ket/reading.json`、`data/ket/listening.json` |
 | 单词评测题库 | `python tools/build_vocab_test.py` | `data-src/english/{ket,pet}/words.xlsx` + `data-src/教材/*真题`（仅本地）；释义优先取 PET 核心词书 | `vocab-test.json`；待补清单 `_work/真题生词待补.md` |
 | 阅读全文 + 分析/词表 | `python tools/build_reading_full.py <extract\|analyze\|emit\|check\|all>` | `data-src/教材/{KET,PET}/01-*-真题/**/Test<N>_阅读*.md`（仅本地）+ `data-src/english/reading-full-catalog.json` | `reading-full-index.json`、`reading-full/<testNo>.json`、`reading-vocab.json`（KET 在 `ket/` 下）；分析/词表缓存在 `data-src/english/reading-ai/{pet,ket}/` |
+| 阅读精读句子/测验 | `python tools/build_reading_study.py --exam pet` | 生产 `reading_texts` 整理后的 Trainer 1/2 全文（本地导出 `_work/pet-reading-study/fulltext.json`） | `data-src/english/reading-study/pet/<testNo>.json`；`tools/build_reading_v2.js` 构建 `reading.json` 时覆盖旧站句子 |
 | 模板回填现有数据 | `tools/export_content.py` | `frontend/public/data/*.json` | 写回 `data-src/english/pet|ket/*.xlsx` |
 
 - 脚本支持 `--dry`（只校验、不写文件）。
@@ -51,6 +52,16 @@ data-src/
 - `frontend/public/data/` 是构建产物且不入 git：**发布前必须先 `emit`，再 `npm run build` / `deploy_nas.py deploy`**。
 - 常用参数：`--only 201,202`、`--book teen1`、`--limit N`、`--force`、`--refresh-words`、`--dry`、
   `--concurrency 3`、`--batch-words 60`、`--max-requests N`。
+
+## 阅读精读句子（reading-study）
+
+`tools/build_reading_study.py` 用管理员整理后的全文重做 PET Trainer 1/2 的精读句子与测验：
+
+- 输入是本地 `_work/pet-reading-study/fulltext.json`（从生产 `reading_texts` 覆盖 + 离线全文兜底导出的纯文本，**不入 git**）。
+- 按文章长度选句：<180 词 3 句、180–299 词 4 句、≥300 词 5 句；每句给出中译、key、成分拆解、1–3 个考点与 1–2 道语法选择题。
+- 输出 `data-src/english/reading-study/pet/<testNo>.json`（含文本 hash，可增量、`reviewed` 后不被覆盖），
+  `tools/build_reading_v2.js` 构建 `reading.json` 时按 Part 覆盖旧站句子；原句保留旧 id，新增句用内容 hash id。
+- 运行前需 `ANTHROPIC_AUTH_TOKEN` + `ANTHROPIC_BASE_URL`（或 `PET_LLM_API_KEY`）；`--dry` 只统计不联网。
 
 ## 单词总库（wordlib）
 

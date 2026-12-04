@@ -1,0 +1,1881 @@
+{
+ "schema": 1,
+ "exam": "pet",
+ "test_no": 102,
+ "parts": {
+  "2": {
+   "hash": "22aab70c97e64786",
+   "target": 5,
+   "sentences": [
+    {
+     "en": "These studios are huge, with plenty of space for displaying the scenery and stages where big stars acted in scenes from famous films.",
+     "cn": "这些摄影棚非常巨大，有充足的空间来展示大型明星在著名电影场景中表演时所用的布景和舞台。",
+     "key": "plenty of space for displaying",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "定语从句 · 动名词作介词宾语",
+     "note": "where 引导定语从句修饰 stages，for displaying 中介词后接动名词。中国学生易把 where 误用为 which，或把 displaying 误写成 display。",
+     "tense": "一般现在时 · 定语从句",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "These studios"
+      },
+      {
+       "r": "系动词+表语",
+       "t": "are huge"
+      },
+      {
+       "r": "状语",
+       "t": "with plenty of space"
+      },
+      {
+       "r": "定语(介词短语)",
+       "t": "for displaying the scenery and stages"
+      },
+      {
+       "r": "定语从句",
+       "t": "where big stars acted in scenes from famous films"
+      }
+     ],
+     "gram": [
+      {
+       "c": 37,
+       "g": "关系副词where",
+       "d": "先行词是 stages（地点），从句中缺地点状语，故用 where 引导，相当于 in which。"
+      },
+      {
+       "c": 20,
+       "g": "动名词作介词宾语",
+       "d": "介词 for 后接动名词 displaying，表示用途。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "These studios are huge, with plenty of space for ______ the scenery and stages.",
+       "opts": [
+        "display",
+        "displayed",
+        "displaying",
+        "to displaying"
+       ],
+       "a": 2,
+       "why": "介词 for 后须用动名词 displaying；display 是动词原形，displayed 是过去分词，to displaying 结构错误。",
+       "c": 20
+      },
+      {
+       "stem": "These studios are huge, with plenty of space for displaying the scenery and stages ______ big stars acted in scenes from famous films.",
+       "opts": [
+        "that",
+        "when",
+        "where",
+        "which"
+       ],
+       "a": 2,
+       "why": "先行词 stages 表地点，从句 big stars acted 不缺主语或宾语，缺地点状语，故用 where；which/that 作关系代词需在从句中充当成分，when 表时间。",
+       "c": 37
+      }
+     ]
+    },
+    {
+     "en": "Many famous movies from the last century were made in these studios, and you can still see the costumes worn in them, and the original sets used in the films.",
+     "cn": "许多上个世纪的著名电影就是在这几个摄影棚拍摄的，你仍然可以看到片中穿过的服装以及电影中使用过的原始布景。",
+     "key": "the costumes worn in them",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "被动语态 · 过去分词作定语",
+     "note": "were made 是一般过去时被动语态；worn 和 used 是过去分词作后置定语，相当于 which were worn/used。中国学生易漏掉被动结构或把分词误写成现在分词。",
+     "tense": "一般过去时被动 · 过去分词定语",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "Many famous movies from the last century"
+      },
+      {
+       "r": "谓语(被动)",
+       "t": "were made"
+      },
+      {
+       "r": "状语",
+       "t": "in these studios"
+      },
+      {
+       "r": "并列分句主语",
+       "t": "you"
+      },
+      {
+       "r": "谓语",
+       "t": "can still see"
+      },
+      {
+       "r": "宾语",
+       "t": "the costumes worn in them, and the original sets used in the films"
+      }
+     ],
+     "gram": [
+      {
+       "c": 33,
+       "g": "一般过去时被动语态",
+       "d": "movies 是动作承受者，用 were made 表示“被拍摄”。"
+      },
+      {
+       "c": 12,
+       "g": "过去分词作后置定语",
+       "d": "worn in them 和 used in the films 修饰 costumes 和 sets，表示被动完成的动作。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "Many famous movies from the last century ______ in these studios.",
+       "opts": [
+        "were made",
+        "are making",
+        "have made",
+        "made"
+       ],
+       "a": 0,
+       "why": "movies 与 make 是被动关系，且时间状语 from the last century 表过去，故用一般过去时被动 were made；made 主动语态，are making 进行时，have made 主动完成时均不合。",
+       "c": 33
+      },
+      {
+       "stem": "You can still see the costumes ______ in them, and the original sets used in the films.",
+       "opts": [
+        "to wear",
+        "wear",
+        "wearing",
+        "worn"
+       ],
+       "a": 3,
+       "why": "costumes 与 wear 是被动关系，用过去分词 worn 作后置定语；wearing 表主动进行，to wear 表目的，wear 为动词原形，均不能作定语。",
+       "c": 12
+      }
+     ]
+    },
+    {
+     "en": "To visit this studio, get tickets in advance through the website, to avoid long queues – it's very popular with people who love top movies from the 40s, many of which were filmed here.",
+     "cn": "要参观这个摄影棚，请提前通过网站购票，以避免排长队——它非常受喜爱40年代顶级电影的人欢迎，其中许多电影就是在这里拍摄的。",
+     "key": "in advance through the website",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "不定式作目的状语 · 非限制性定语从句",
+     "note": "句首 To visit 表目的；many of which 是非限制性定语从句，which 指代 movies。中国学生易把 many of which 误写成 many of them 或 many of that。",
+     "tense": "祈使句 · 非限制性定语从句",
+     "parse": [
+      {
+       "r": "目的状语(非谓语)",
+       "t": "To visit this studio"
+      },
+      {
+       "r": "谓语(祈使)",
+       "t": "get"
+      },
+      {
+       "r": "宾语",
+       "t": "tickets"
+      },
+      {
+       "r": "状语",
+       "t": "in advance through the website"
+      },
+      {
+       "r": "目的状语",
+       "t": "to avoid long queues"
+      },
+      {
+       "r": "定语从句",
+       "t": "who love top movies from the 40s, many of which were filmed here"
+      }
+     ],
+     "gram": [
+      {
+       "c": 19,
+       "g": "不定式作目的状语",
+       "d": "To visit this studio 和 to avoid long queues 均表示目的。"
+      },
+      {
+       "c": 38,
+       "g": "非限制性定语从句",
+       "d": "many of which were filmed here 补充说明 movies，which 指代先行词，不能用 that。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "______ this studio, get tickets in advance through the website.",
+       "opts": [
+        "Visited",
+        "Visiting",
+        "To visit",
+        "Visit"
+       ],
+       "a": 2,
+       "why": "句首表目的用不定式 To visit；Visiting 表主动进行，Visited 过去分词表被动，Visit 与后面 get 冲突且不能表目的。",
+       "c": 19
+      },
+      {
+       "stem": "It's very popular with people who love top movies from the 40s, many of ______ were filmed here.",
+       "opts": [
+        "what",
+        "which",
+        "that",
+        "them"
+       ],
+       "a": 1,
+       "why": "逗号后是非限制性定语从句，指代 movies 用 which；them 会造成句子无连词，that 不能用于非限制性定语从句，what 不引导定语从句。",
+       "c": 38
+      }
+     ]
+    },
+    {
+     "en": "The tour also includes a bus ride to places in the surrounding area which have appeared in films, with a staff member to tell you whatever you'd like to know.",
+     "cn": "这次游览还包括乘巴士前往周边地区曾在电影中出现过的地方，并有一名工作人员告诉你任何你想知道的事情。",
+     "key": "in the surrounding area",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "定语从句 · 宾语从句 · 不定式作定语",
+     "note": "which 引导定语从句修饰 places；whatever 引导宾语从句作 tell 的宾语；to tell 作 staff member 的定语。中国学生易把 whatever 误用为 what 或 however。",
+     "tense": "一般现在时 · 定语从句+宾语从句",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "The tour"
+      },
+      {
+       "r": "谓语",
+       "t": "also includes"
+      },
+      {
+       "r": "宾语",
+       "t": "a bus ride to places in the surrounding area"
+      },
+      {
+       "r": "定语从句",
+       "t": "which have appeared in films"
+      },
+      {
+       "r": "状语",
+       "t": "with a staff member to tell you whatever you'd like to know"
+      }
+     ],
+     "gram": [
+      {
+       "c": 37,
+       "g": "关系代词which",
+       "d": "which 在定语从句中作主语，指代 places。"
+      },
+      {
+       "c": 39,
+       "g": "宾语从句",
+       "d": "whatever you'd like to know 作 tell 的宾语，whatever 意为“任何……的东西”。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "The tour includes a bus ride to places in the surrounding area ______ have appeared in films.",
+       "opts": [
+        "which",
+        "who",
+        "what",
+        "where"
+       ],
+       "a": 0,
+       "why": "从句缺主语，先行词 places 指物，用 which；where 作状语，who 指人，what 不引导定语从句。",
+       "c": 37
+      },
+      {
+       "stem": "There is a staff member to tell you ______ you'd like to know.",
+       "opts": [
+        "however",
+        "whatever",
+        "whenever",
+        "whoever"
+       ],
+       "a": 1,
+       "why": "tell 后需要宾语，表示“任何……的东西”用 whatever；however 表方式，whenever 表时间，whoever 指人，均不合。",
+       "c": 39
+      }
+     ]
+    },
+    {
+     "en": "FilmPark has an amazing collection of old cars once used in films – and they still work!",
+     "cn": "电影公园收藏了一批曾在电影中使用过的老爷车——而且它们还能开！",
+     "key": "an amazing collection of old cars",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "过去分词作定语 · 一般现在时",
+     "note": "once used in films 是过去分词短语作后置定语，修饰 old cars，相当于 which were once used。中国学生易误加 were 或把 used 写成 using。",
+     "tense": "一般现在时 · 过去分词定语",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "FilmPark"
+      },
+      {
+       "r": "谓语",
+       "t": "has"
+      },
+      {
+       "r": "宾语",
+       "t": "an amazing collection of old cars"
+      },
+      {
+       "r": "定语(过去分词短语)",
+       "t": "once used in films"
+      },
+      {
+       "r": "并列分句",
+       "t": "they still work"
+      }
+     ],
+     "gram": [
+      {
+       "c": 12,
+       "g": "过去分词作后置定语",
+       "d": "once used in films 修饰 cars，表被动和完成。"
+      },
+      {
+       "c": 29,
+       "g": "一般现在时",
+       "d": "has 和 work 表示现在的状态和事实。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "FilmPark has an amazing collection of old cars once ______ in films.",
+       "opts": [
+        "use",
+        "used",
+        "using",
+        "to use"
+       ],
+       "a": 1,
+       "why": "cars 与 use 是被动关系，用过去分词 used 作定语；using 表主动，to use 表目的，use 为原形，均不能作后置定语。",
+       "c": 12
+      },
+      {
+       "stem": "FilmPark ______ an amazing collection of old cars – and they still work!",
+       "opts": [
+        "is having",
+        "had",
+        "has",
+        "have"
+       ],
+       "a": 2,
+       "why": "主语 FilmPark 是单数，一般现在时用 has；have 主谓不一致，is having 进行时不合，had 过去时与 still work 矛盾。",
+       "c": 29
+      }
+     ]
+    }
+   ],
+   "status": "cached",
+   "part": 2,
+   "kind": "信息匹配",
+   "word_count": 651,
+   "built": "2026-12-03"
+  },
+  "4": {
+   "hash": "c5aedcd6880d4584",
+   "target": 5,
+   "sentences": [
+    {
+     "en": "Mary had worn her engagement ring for more than half a century when she suddenly lost it.",
+     "cn": "玛丽戴她的订婚戒指已经五十多年了，这时她突然把它弄丢了。",
+     "key": "for more than half a century",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "过去完成时 · when 引导的时间状语从句",
+     "note": "had worn 表示“丢失”之前已持续的状态，属于“过去的过去”；中国学生常误用一般过去时 wore，忽略两个过去动作的先后。",
+     "tense": "过去完成时 + 一般过去时",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "Mary"
+      },
+      {
+       "r": "谓语",
+       "t": "had worn"
+      },
+      {
+       "r": "宾语",
+       "t": "her engagement ring"
+      },
+      {
+       "r": "状语",
+       "t": "for more than half a century"
+      },
+      {
+       "r": "时间状语从句",
+       "t": "when she suddenly lost it"
+      }
+     ],
+     "gram": [
+      {
+       "c": 31,
+       "g": "过去完成时",
+       "d": "had worn 表示在 lost 之前已持续五十多年的动作，体现“过去的过去”。"
+      },
+      {
+       "c": 42,
+       "g": "时间状语从句连接词",
+       "d": "when 在此表示“就在这时”，引出突然发生的过去动作 lost。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "Mary ______ her engagement ring for more than half a century when she suddenly lost it.",
+       "opts": [
+        "wore",
+        "had worn",
+        "has worn",
+        "was wearing"
+       ],
+       "a": 1,
+       "why": "lost 是过去动作，戴戒指在它之前已持续五十多年，须用过去完成时 had worn。wore 无法体现先后；has worn 与过去语境不符；was wearing 强调进行，不表示持续年限。",
+       "c": 31
+      },
+      {
+       "stem": "Mary had worn her engagement ring for more than half a century ______ she suddenly lost it.",
+       "opts": [
+        "until",
+        "when",
+        "while",
+        "since"
+       ],
+       "a": 1,
+       "why": "when 表示“就在这时”，引出突然发生的过去动作，与 suddenly 搭配。while 强调同时持续；until 表示“直到”，语义不通；since 需与完成时搭配且表“自从”。",
+       "c": 42
+      }
+     ]
+    },
+    {
+     "en": "When she discovered it was missing, she searched everywhere for it for days, before finally giving up.",
+     "cn": "当她发现戒指不见了时，她到处找了好几天，最后才放弃。",
+     "key": "before finally giving up",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "宾语从句 · 动名词作介词宾语",
+     "note": "it was missing 是 discovered 的宾语从句，missing 作表语表示“不见了”；before doing 中 give up 要用 -ing 形式，学生易误写为 before finally gave up。",
+     "tense": "一般过去时 + 动名词",
+     "parse": [
+      {
+       "r": "时间状语从句",
+       "t": "When she discovered it was missing"
+      },
+      {
+       "r": "主语",
+       "t": "she"
+      },
+      {
+       "r": "谓语",
+       "t": "searched"
+      },
+      {
+       "r": "状语",
+       "t": "everywhere for it for days"
+      },
+      {
+       "r": "介词短语（非谓语）",
+       "t": "before finally giving up"
+      }
+     ],
+     "gram": [
+      {
+       "c": 39,
+       "g": "宾语从句",
+       "d": "it was missing 作 discovered 的宾语从句，用陈述语序。"
+      },
+      {
+       "c": 20,
+       "g": "动名词",
+       "d": "before 是介词，后接动名词 giving up，不接不定式或过去式。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "When she discovered ______, she searched everywhere for it for days.",
+       "opts": [
+        "it missing",
+        "it was missing",
+        "was it missing",
+        "it is missing"
+       ],
+       "a": 1,
+       "why": "宾语从句须用陈述语序且与主句过去时呼应，故用 it was missing。was it missing 是疑问语序；it is missing 时态不一致；it missing 缺谓语。",
+       "c": 39
+      },
+      {
+       "stem": "She searched everywhere for it for days, before finally ______.",
+       "opts": [
+        "to give up",
+        "gave up",
+        "give up",
+        "giving up"
+       ],
+       "a": 3,
+       "why": "before 在此作介词，后接动名词 giving up。give up 是原形；gave up 是谓语动词；to give up 为不定式，均不能作介词宾语。",
+       "c": 20
+      }
+     ]
+    },
+    {
+     "en": "So she decided not to tell anyone about what had happened, apart from her son.",
+     "cn": "所以她决定除了她儿子之外，不告诉任何人发生了什么事。",
+     "key": "decided not to tell",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "不定式的否定式 · 宾语从句",
+     "note": "decide 后接不定式，否定形式是 not to do，不能写成 decide don't tell；what had happened 是介词 about 的宾语从句，用过去完成时。",
+     "tense": "一般过去时 + 不定式 + 过去完成时",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "she"
+      },
+      {
+       "r": "谓语",
+       "t": "decided"
+      },
+      {
+       "r": "宾语（不定式否定式）",
+       "t": "not to tell anyone"
+      },
+      {
+       "r": "介词短语 + 宾语从句",
+       "t": "about what had happened"
+      },
+      {
+       "r": "状语",
+       "t": "apart from her son"
+      }
+     ],
+     "gram": [
+      {
+       "c": 19,
+       "g": "动词不定式",
+       "d": "decide 后接不定式 to tell，否定式把 not 放在 to 前：not to tell。"
+      },
+      {
+       "c": 39,
+       "g": "宾语从句",
+       "d": "what had happened 作介词 about 的宾语从句，what 在从句中作主语。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "She decided ______ anyone about what had happened, apart from her son.",
+       "opts": [
+        "not telling",
+        "not to tell",
+        "to not tell",
+        "don't tell"
+       ],
+       "a": 1,
+       "why": "不定式的否定式是 not to do，故为 not to tell。to not tell 语序不规范；not telling 不能作 decide 的宾语；don't tell 是谓语形式。",
+       "c": 19
+      },
+      {
+       "stem": "She decided not to tell anyone about ______.",
+       "opts": [
+        "what had happened",
+        "what was happened",
+        "that had happened",
+        "what did happen"
+       ],
+       "a": 0,
+       "why": "about 后需宾语从句，what 作从句主语且用陈述语序，动作发生在 decided 之前用过去完成时。what did happen 语序错误；that 不能作主语；what was happened 误用被动。",
+       "c": 39
+      }
+     ]
+    },
+    {
+     "en": "In fact, it was so similar that no-one else in her family even knew her original ring was missing.",
+     "cn": "事实上，它（新戒指）如此相似，以至于她家里其他人都不知道她原来的戒指不见了。",
+     "key": "so similar that",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "so...that 结果状语从句 · 宾语从句",
+     "note": "so + 形容词 + that 引导结果状语从句；knew 后接省略 that 的宾语从句 her original ring was missing，学生易漏掉从句谓语 was。",
+     "tense": "一般过去时 + 结果状语从句",
+     "parse": [
+      {
+       "r": "状语",
+       "t": "In fact"
+      },
+      {
+       "r": "主语",
+       "t": "it"
+      },
+      {
+       "r": "系动词 + 表语",
+       "t": "was so similar"
+      },
+      {
+       "r": "结果状语从句",
+       "t": "that no-one else in her family even knew"
+      },
+      {
+       "r": "宾语从句",
+       "t": "her original ring was missing"
+      }
+     ],
+     "gram": [
+      {
+       "c": 42,
+       "g": "结果状语从句连接词",
+       "d": "so...that 表示“如此……以至于”，that 引导结果状语从句。"
+      },
+      {
+       "c": 39,
+       "g": "宾语从句",
+       "d": "her original ring was missing 是 knew 的宾语从句，that 被省略。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "In fact, it was ______ similar that no-one else in her family even knew her original ring was missing.",
+       "opts": [
+        "such",
+        "too",
+        "very",
+        "so"
+       ],
+       "a": 3,
+       "why": "so + 形容词 + that 构成结果状语从句。too 表“太……而不能”；such 修饰名词；very 不能与 that 从句这样搭配。",
+       "c": 42
+      },
+      {
+       "stem": "No-one else in her family even knew her original ring ______ missing.",
+       "opts": [
+        "is",
+        "was",
+        "will be",
+        "has been"
+       ],
+       "a": 1,
+       "why": "主句 knew 为过去时，宾语从句须用过去时 was missing 表示当时状态。is 时态不一致；has been 与过去语境不符；will be 表将来，不合逻辑。",
+       "c": 39
+      }
+     ]
+    },
+    {
+     "en": "One day Mary's daughter-in-law Colleen was working in the same garden where Mary had been all those years ago.",
+     "cn": "有一天，玛丽的儿媳科琳正在当年玛丽待过的同一个花园里干活。",
+     "key": "in the same garden where",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "过去进行时 · 定语从句关系副词 where",
+     "note": "where 引导定语从句修饰 garden，在从句中作地点状语；从句用过去完成时 had been，表示比 was working 更早的过去。学生易误用 which 或 that。",
+     "tense": "过去进行时 + 过去完成时 + 定语从句",
+     "parse": [
+      {
+       "r": "时间状语",
+       "t": "One day"
+      },
+      {
+       "r": "主语",
+       "t": "Mary's daughter-in-law Colleen"
+      },
+      {
+       "r": "谓语",
+       "t": "was working"
+      },
+      {
+       "r": "地点状语",
+       "t": "in the same garden"
+      },
+      {
+       "r": "定语从句",
+       "t": "where Mary had been all those years ago"
+      }
+     ],
+     "gram": [
+      {
+       "c": 37,
+       "g": "关系副词 where",
+       "d": "先行词 garden 表地点，从句缺地点状语，故用 where 引导定语从句。"
+      },
+      {
+       "c": 30,
+       "g": "过去进行时",
+       "d": "was working 表示过去某一时刻正在进行的动作。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "One day Colleen was working in the same garden ______ Mary had been all those years ago.",
+       "opts": [
+        "when",
+        "where",
+        "which",
+        "that"
+       ],
+       "a": 1,
+       "why": "先行词 garden 表地点，从句缺地点状语，用关系副词 where。which/that 需在从句中作主语或宾语；when 指时间。",
+       "c": 37
+      },
+      {
+       "stem": "Colleen was working in the garden where Mary ______ all those years ago.",
+       "opts": [
+        "had been",
+        "has been",
+        "is",
+        "was"
+       ],
+       "a": 0,
+       "why": "玛丽待在那里早于科琳干活，是“过去的过去”，用过去完成时 had been。was 无法体现先后；has been 与过去语境不符；is 时态错误。",
+       "c": 30
+      }
+     ]
+    }
+   ],
+   "status": "cached",
+   "part": 4,
+   "kind": "七选五（句子还原）",
+   "word_count": 340,
+   "built": "2026-12-03"
+  },
+  "5": {
+   "hash": "2806f581bb794d68",
+   "target": 3,
+   "sentences": [
+    {
+     "en": "However, it seems that sheep are also social animals that can recognise other sheep as well as familiar humans.",
+     "cn": "然而，似乎绵羊也是社会性动物，它们不仅能认出其他绵羊，还能认出熟悉的人类。",
+     "key": "it seems that sheep",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "宾语从句 · 定语从句",
+     "note": "it seems that…是形式主语结构，真正内容在that从句中；animals后接that引导的定语从句，中国学生易漏掉关系词或误用which。",
+     "tense": "一般现在时 · 宾语从句+定语从句",
+     "parse": [
+      {
+       "r": "连接词",
+       "t": "However"
+      },
+      {
+       "r": "主句（形式主语+系动词+表语从句）",
+       "t": "it seems that sheep are also social animals"
+      },
+      {
+       "r": "定语从句（修饰animals）",
+       "t": "that can recognise other sheep as well as familiar humans"
+      }
+     ],
+     "gram": [
+      {
+       "c": 39,
+       "g": "宾语从句",
+       "d": "it seems that…中that引导表语/宾语性从句，说明“似乎……”的内容，that不可换成what。"
+      },
+      {
+       "c": 37,
+       "g": "引导定语从句的关系词",
+       "d": "animals后接that引导的限制性定语从句，that在从句中作主语，指代animals。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "However, ______ that sheep are also social animals that can recognise other sheep as well as familiar humans.",
+       "opts": [
+        "it is seemed",
+        "it seem",
+        "it seems",
+        "seems it"
+       ],
+       "a": 2,
+       "why": "it作形式主语，谓语用第三人称单数seems，后接that从句；B主谓不一致，C语序错误，D被动形式不成立。",
+       "c": 39
+      },
+      {
+       "stem": "However, it seems that sheep are also social animals ______ can recognise other sheep as well as familiar humans.",
+       "opts": [
+        "which",
+        "who",
+        "that",
+        "what"
+       ],
+       "a": 2,
+       "why": "先行词animals指物，从句缺主语，用that/which均可；此处选项中只有that正确，who指人，what不能引导定语从句。",
+       "c": 37
+      }
+     ]
+    },
+    {
+     "en": "In experiments, researchers trained eight sheep to recognise the faces of celebrities from photographs.",
+     "cn": "在实验中，研究人员训练八只绵羊从照片中辨认名人的面孔。",
+     "key": "trained eight sheep to recognise",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "动词不定式作宾语补足语 · 一般过去时",
+     "note": "train sb to do sth是固定搭配，to do作宾语补足语；中国学生易误用train sb doing或漏掉to。",
+     "tense": "一般过去时 · 不定式作宾补",
+     "parse": [
+      {
+       "r": "状语",
+       "t": "In experiments"
+      },
+      {
+       "r": "主语",
+       "t": "researchers"
+      },
+      {
+       "r": "谓语",
+       "t": "trained"
+      },
+      {
+       "r": "宾语",
+       "t": "eight sheep"
+      },
+      {
+       "r": "宾语补足语（不定式）",
+       "t": "to recognise the faces of celebrities from photographs"
+      }
+     ],
+     "gram": [
+      {
+       "c": 19,
+       "g": "动词不定式",
+       "d": "train sb to do sth中，to recognise…作宾语补足语，说明训练的内容。"
+      },
+      {
+       "c": 30,
+       "g": "一般过去时",
+       "d": "描述已完成的实验过程，谓语用过去式trained。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "In experiments, researchers ______ eight sheep to recognise the faces of celebrities from photographs.",
+       "opts": [
+        "were trained",
+        "train",
+        "trained",
+        "training"
+       ],
+       "a": 2,
+       "why": "句子描述已完成的实验，用一般过去时trained；A时态不符，C主语researchers是施动者不能用被动，D非谓语不能单独作谓语。",
+       "c": 30
+      },
+      {
+       "stem": "In experiments, researchers trained eight sheep ______ the faces of celebrities from photographs.",
+       "opts": [
+        "to recognise",
+        "recognise",
+        "recognised",
+        "recognising"
+       ],
+       "a": 0,
+       "why": "train sb to do sth固定搭配，用不定式作宾补；A缺to，B动名词不作宾补，D过去式不能作宾补。",
+       "c": 19
+      }
+     ]
+    },
+    {
+     "en": "At one end of a room, they would see two different photographs, and would receive a reward of food for approaching the photograph of the celebrity; if they approached the wrong photograph, they got nothing.",
+     "cn": "在房间的一端，它们会看到两张不同的照片，如果走近名人的那张照片就会得到食物奖励；如果走近错误的照片，它们就什么也得不到。",
+     "key": "would receive a reward of food",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "过去将来时 · 条件状语从句 · 动名词作介词宾语",
+     "note": "would see/would receive表示实验中的习惯性预期，if条件句用一般过去时表过去习惯；for后接动名词approaching，中国学生易误用to approach。",
+     "tense": "过去将来时 · 条件句 · 动名词",
+     "parse": [
+      {
+       "r": "状语",
+       "t": "At one end of a room"
+      },
+      {
+       "r": "主语",
+       "t": "they"
+      },
+      {
+       "r": "谓语1",
+       "t": "would see two different photographs"
+      },
+      {
+       "r": "谓语2",
+       "t": "would receive a reward of food for approaching the photograph of the celebrity"
+      },
+      {
+       "r": "条件状语从句",
+       "t": "if they approached the wrong photograph"
+      },
+      {
+       "r": "主句",
+       "t": "they got nothing"
+      }
+     ],
+     "gram": [
+      {
+       "c": 32,
+       "g": "一般将来时和过去将来时",
+       "d": "would see/would receive表示从过去看将来的习惯性动作，描述实验中的预期反应。"
+      },
+      {
+       "c": 40,
+       "g": "条件句",
+       "d": "if引导条件状语从句，用一般过去时approached表示过去的习惯，主句got nothing与之呼应。"
+      },
+      {
+       "c": 20,
+       "g": "动名词",
+       "d": "介词for后接动名词approaching，表示“因为走近……”，不能用不定式。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "At one end of a room, they ______ two different photographs, and would receive a reward of food for approaching the photograph of the celebrity.",
+       "opts": [
+        "will see",
+        "would have seen",
+        "would see",
+        "have seen"
+       ],
+       "a": 2,
+       "why": "与后文would receive并列，表示过去实验中的习惯性预期，用would see；A时态不符，C表示与过去事实相反，D现在完成时不合语境。",
+       "c": 32
+      },
+      {
+       "stem": "At one end of a room, they would see two different photographs, and would receive a reward of food for ______ the photograph of the celebrity.",
+       "opts": [
+        "approached",
+        "approaching",
+        "to approach",
+        "approach"
+       ],
+       "a": 1,
+       "why": "介词for后接动名词approaching；A动词原形不能作介词宾语，B不定式不作介词宾语，D过去式不能作介词宾语。",
+       "c": 20
+      }
+     ]
+    }
+   ],
+   "status": "cached",
+   "part": 5,
+   "kind": "完形填空（三选一）",
+   "word_count": 155,
+   "built": "2026-12-03"
+  },
+  "6": {
+   "hash": "c2e234a424440bb2",
+   "target": 3,
+   "sentences": [
+    {
+     "en": "The aim was to display the work that the fashion students have recently been involved in all year here at the college, and show parents and friends the results.",
+     "cn": "这次活动的目的是展示时装专业的学生全年在学院里所参与的作品，并向家长和朋友展示成果。",
+     "key": "have recently been involved in",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "现在完成时 · 定语从句 · 不定式作表语",
+     "note": "主句是 The aim was to display...，其中 to display 作表语；work 后接 that 引导的定语从句，从句谓语用现在完成时 have been involved in。中国学生易把 involved in 后的介词漏掉，或误把 that 从句当成宾语从句。",
+     "tense": "一般过去时 + 现在完成时（定语从句）",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "The aim"
+      },
+      {
+       "r": "连系动词",
+       "t": "was"
+      },
+      {
+       "r": "表语（不定式）",
+       "t": "to display the work"
+      },
+      {
+       "r": "定语从句（修饰 work）",
+       "t": "that the fashion students have recently been involved in all year here at the college"
+      },
+      {
+       "r": "并列不定式",
+       "t": "and show parents and friends the results"
+      }
+     ],
+     "gram": [
+      {
+       "c": 31,
+       "g": "现在完成时",
+       "d": "定语从句中 have recently been involved in 表示从过去持续到现在的经历/状态，与 all year 呼应。"
+      },
+      {
+       "c": 37,
+       "g": "引导定语从句的关系词",
+       "d": "that 引导限制性定语从句修饰 the work，that 在从句中作 involved in 的宾语。"
+      },
+      {
+       "c": 19,
+       "g": "动词不定式",
+       "d": "to display...and show... 作表语，说明 aim 的具体内容；show sb sth 为双宾语结构。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "The aim was to display the work that the fashion students ______ in all year here at the college.",
+       "opts": [
+        "are recently involving",
+        "had recently involved",
+        "have recently been involved",
+        "recently involved"
+       ],
+       "a": 2,
+       "why": "从句中有 all year 表示持续到现在，且 students 与 involve 是被动关系，用现在完成时的被动 have been involved。B 一般过去时不能体现持续到现在；C 主动进行且搭配错误；D 过去完成时缺少过去参照点。",
+       "c": 31
+      },
+      {
+       "stem": "The aim was to display the work ______ the fashion students have recently been involved in.",
+       "opts": [
+        "whose",
+        "what",
+        "which",
+        "who"
+       ],
+       "a": 2,
+       "why": "先行词 work 是物，从句中 involved in 缺宾语，用 which（或 that）。who 指人；whose 表所属；what 不能引导定语从句。",
+       "c": 37
+      }
+     ]
+    },
+    {
+     "en": "The models that took part in the show were actually the students themselves, wearing their own clothes designs.",
+     "cn": "参加表演的模特其实就是学生本人，他们穿着自己设计的服装。",
+     "key": "took part in the show",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "定语从句 · 反身代词 · 现在分词作状语",
+     "note": "that took part in the show 是限制性定语从句修饰 models；themselves 是反身代词，用于强调“正是学生本人”。句末 wearing... 是现在分词短语作伴随状语，中国学生常误写成并列谓语 were wearing。",
+     "tense": "一般过去时 + 现在分词短语",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "The models"
+      },
+      {
+       "r": "定语从句",
+       "t": "that took part in the show"
+      },
+      {
+       "r": "谓语",
+       "t": "were"
+      },
+      {
+       "r": "表语",
+       "t": "actually the students themselves"
+      },
+      {
+       "r": "伴随状语（现在分词）",
+       "t": "wearing their own clothes designs"
+      }
+     ],
+     "gram": [
+      {
+       "c": 37,
+       "g": "引导定语从句的关系词",
+       "d": "that 引导定语从句修饰 The models，在从句中作主语。"
+      },
+      {
+       "c": 6,
+       "g": "反身代词",
+       "d": "themselves 强调“学生本人”，作 the students 的同位语。"
+      },
+      {
+       "c": 12,
+       "g": "-ed / -ing 形容词和名词作定语",
+       "d": "wearing... 为现在分词短语作伴随状语，表示模特穿着自己设计的衣服。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "The models ______ took part in the show were actually the students themselves.",
+       "opts": [
+        "what",
+        "which",
+        "who",
+        "whose"
+       ],
+       "a": 2,
+       "why": "先行词 models 指人，从句缺主语，用 who（或 that）。which 指物；whose 表所属；what 不引导定语从句。",
+       "c": 37
+      },
+      {
+       "stem": "The models were actually the students ______, wearing their own clothes designs.",
+       "opts": [
+        "they",
+        "their",
+        "them",
+        "themselves"
+       ],
+       "a": 3,
+       "why": "此处强调“学生本人”，用反身代词 themselves 作同位语。them 是宾格不能强调；their 是物主代词；they 是主格，均不合。",
+       "c": 6
+      }
+     ]
+    },
+    {
+     "en": "There’s absolutely no doubt in my mind that all these students are extremely talented – and I’m sure we’ll hear more about them in the future.",
+     "cn": "我心中毫无疑问，所有这些学生都极具天赋——而且我相信将来我们会更多地听到他们的消息。",
+     "key": "no doubt in my mind",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "同位语从句 · 一般将来时 · 程度副词",
+     "note": "that 引导的是同位语从句，解释 no doubt 的内容，不能用 which。extremely 修饰形容词 talented，是程度副词。中国学生易把同位语从句误当定语从句，或把 hear more about 的介词 about 漏掉。",
+     "tense": "一般现在时 + 一般将来时",
+     "parse": [
+      {
+       "r": "主句（There be）",
+       "t": "There’s absolutely no doubt in my mind"
+      },
+      {
+       "r": "同位语从句",
+       "t": "that all these students are extremely talented"
+      },
+      {
+       "r": "并列分句",
+       "t": "and I’m sure"
+      },
+      {
+       "r": "宾语从句",
+       "t": "we’ll hear more about them in the future"
+      }
+     ],
+     "gram": [
+      {
+       "c": 39,
+       "g": "宾语从句",
+       "d": "I’m sure 后接省略 that 的宾语从句 we’ll hear more about them in the future。"
+      },
+      {
+       "c": 32,
+       "g": "一般将来时",
+       "d": "we’ll hear 表示对未来的预测，与 in the future 呼应。"
+      },
+      {
+       "c": 15,
+       "g": "程度副词",
+       "d": "extremely 修饰形容词 talented，表示程度很高。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "There’s absolutely no doubt in my mind ______ all these students are extremely talented.",
+       "opts": [
+        "what",
+        "whether",
+        "which",
+        "that"
+       ],
+       "a": 3,
+       "why": "doubt 后接同位语从句说明其内容，用 that 引导且 that 不作成分。which 需在从句中作成分；what 不能引导同位语从句；whether 表“是否”，与 no doubt 语义矛盾。",
+       "c": 39
+      },
+      {
+       "stem": "I’m sure we ______ more about them in the future.",
+       "opts": [
+        "have heard",
+        "hear",
+        "heard",
+        "will hear"
+       ],
+       "a": 3,
+       "why": "in the future 表示将来，用一般将来时 will hear。A 一般现在时不能表示单纯将来预测；B 过去时与 in the future 矛盾；D 现在完成时不能与 in the future 搭配。",
+       "c": 32
+      }
+     ]
+    }
+   ],
+   "status": "new",
+   "part": 6,
+   "kind": "开放式完形（每空一词）",
+   "word_count": 169,
+   "built": "2026-12-03"
+  },
+  "1": {
+   "hash": "5b5cfa8ee7e831d3",
+   "target": 3,
+   "sentences": [
+    {
+     "en": "Have you got books you've already read?",
+     "cn": "你有已经读过的书吗？",
+     "key": "you've already read",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "现在完成时 · 省略关系词的定语从句",
+     "note": "books 后接定语从句，关系代词 that/which 作 read 的宾语被省略；中国学生常漏掉 already 与完成时的搭配，或误把 read 当原形。",
+     "tense": "现在完成时 + 定语从句",
+     "parse": [
+      {
+       "r": "谓语",
+       "t": "Have you got"
+      },
+      {
+       "r": "宾语",
+       "t": "books"
+      },
+      {
+       "r": "定语从句（省略关系词）",
+       "t": "you've already read"
+      }
+     ],
+     "gram": [
+      {
+       "c": 31,
+       "g": "现在完成时",
+       "d": "you've already read 用现在完成时表示“到现在为止已经读完”，already 常用于肯定句。"
+      },
+      {
+       "c": 37,
+       "g": "关系词省略",
+       "d": "books 后的定语从句中关系代词作 read 的宾语，因此可以省略，句子仍是 books (that) you've already read。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "Have you got books you ______ read?",
+       "opts": [
+        "still",
+        "yet",
+        "already",
+        "ever"
+       ],
+       "a": 2,
+       "why": "already 用于肯定意义的完成时，表示“已经”；yet 多用于否定句和疑问句；ever 表示“曾经”，语义不合；still 不修饰完成时的这种用法。",
+       "c": 31
+      },
+      {
+       "stem": "Have you got books ______ you've already read?",
+       "opts": [
+        "whose",
+        "where",
+        "which",
+        "who"
+       ],
+       "a": 2,
+       "why": "先行词 books 是物，关系词在从句中作 read 的宾语，用 which（也可省略）；who/whose 指人，where 作地点状语。",
+       "c": 37
+      }
+     ]
+    },
+    {
+     "en": "I'm supposed to meet her at the cinema in 10 minutes, but Dad's driving me into town and we're in a huge traffic jam!",
+     "cn": "我本应在10分钟后到电影院见她，但爸爸正开车送我进城，我们遇上了严重的堵车！",
+     "key": "I'm supposed to meet",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "be supposed to · 现在进行时 · 转折连词 but",
+     "note": "be supposed to 表示“按计划应该”，中国学生易误解为被动语态；but 连接两个并列分句，注意前后时态：前者表安排，后者用现在进行时描述当前情况。",
+     "tense": "一般现在时（be supposed to）+ 现在进行时",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "I"
+      },
+      {
+       "r": "谓语（be supposed to）",
+       "t": "'m supposed to meet"
+      },
+      {
+       "r": "宾语",
+       "t": "her"
+      },
+      {
+       "r": "状语",
+       "t": "at the cinema in 10 minutes"
+      },
+      {
+       "r": "并列分句（转折）",
+       "t": "but Dad's driving me into town and we're in a huge traffic jam"
+      }
+     ],
+     "gram": [
+      {
+       "c": 19,
+       "g": "不定式作宾语",
+       "d": "be supposed to 后接动词不定式 meet，表示“应该/按计划做某事”。"
+      },
+      {
+       "c": 29,
+       "g": "现在进行时",
+       "d": "Dad's driving 和 we're in 描述此刻正在发生的情况，用现在进行时。"
+      },
+      {
+       "c": 42,
+       "g": "转折连词 but",
+       "d": "but 连接前后两个并列分句，表示转折：本应赴约，却被堵在路上。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "I'm supposed ______ her at the cinema in 10 minutes.",
+       "opts": [
+        "to meet",
+        "meet",
+        "meeting",
+        "met"
+       ],
+       "a": 0,
+       "why": "be supposed to do 是固定结构，to 后接动词原形；meeting/met 形式不符，meet 缺 to。",
+       "c": 19
+      },
+      {
+       "stem": "Dad ______ me into town and we're in a huge traffic jam!",
+       "opts": [
+        "is driving",
+        "drives",
+        "drove",
+        "has driven"
+       ],
+       "a": 0,
+       "why": "此处描述此刻正在发生的事，用现在进行时 is driving；一般现在时表习惯，过去时和完成时与语境不符。",
+       "c": 29
+      }
+     ]
+    },
+    {
+     "en": "Just wanted to thank players in Saturday's match, and people who supported them.",
+     "cn": "只是想感谢周六比赛中的球员们，以及支持他们的那些人。",
+     "key": "people who supported them",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "不定式作宾语 · 定语从句 · 名词所有格",
+     "note": "wanted to thank 中不定式作宾语；people who supported them 是关系代词 who 引导的定语从句，中国学生易漏掉 who 或误用 which。Saturday's 是名词所有格表时间。",
+     "tense": "一般过去时 + 定语从句",
+     "parse": [
+      {
+       "r": "谓语（省略主语 I）",
+       "t": "Just wanted"
+      },
+      {
+       "r": "宾语（不定式）",
+       "t": "to thank"
+      },
+      {
+       "r": "宾语1",
+       "t": "players in Saturday's match"
+      },
+      {
+       "r": "宾语2（含定语从句）",
+       "t": "people who supported them"
+      }
+     ],
+     "gram": [
+      {
+       "c": 19,
+       "g": "不定式作宾语",
+       "d": "wanted 后接不定式 to thank 作宾语，说明想做的事。"
+      },
+      {
+       "c": 37,
+       "g": "关系代词 who",
+       "d": "people 指人，定语从句用 who 引导，who 在从句中作主语。"
+      },
+      {
+       "c": 4,
+       "g": "名词所有格",
+       "d": "Saturday's match 用 's 表示“周六的比赛”，表时间所属。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "Just wanted ______ players in Saturday's match.",
+       "opts": [
+        "to thank",
+        "thank",
+        "thanked",
+        "thanking"
+       ],
+       "a": 0,
+       "why": "want 后接不定式作宾语，即 want to do；thank 缺 to，thanking/thanked 形式不符。",
+       "c": 19
+      },
+      {
+       "stem": "Just wanted to thank players in Saturday's match, and people ______ supported them.",
+       "opts": [
+        "who",
+        "whose",
+        "where",
+        "which"
+       ],
+       "a": 0,
+       "why": "先行词 people 指人，关系词在从句中作主语，用 who；which 指物，whose 表所属，where 作地点状语。",
+       "c": 37
+      }
+     ]
+    }
+   ],
+   "status": "new",
+   "part": 1,
+   "kind": "短文本理解",
+   "word_count": 131,
+   "built": "2026-12-03"
+  },
+  "3": {
+   "hash": "da7f37cf56f3e3e4",
+   "target": 5,
+   "sentences": [
+    {
+     "en": "So when her parents heard about an activity called coasteering – exploring rocks along the coast by climbing and swimming – they thought Lily would love it.",
+     "cn": "所以当她的父母听说一项叫做海岸攀岩的活动——沿着海岸通过攀爬和游泳来探索岩石——他们认为莉莉会喜欢它。",
+     "key": "heard about an activity",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "时间状语从句 · 宾语从句 · 过去分词作定语",
+     "note": "本句主干是 they thought (that) Lily would love it，when 引导时间状语从句；called coasteering 是过去分词短语作后置定语，破折号中间是解释性同位语。中国学生易把 called 误当谓语，或漏掉宾语从句的引导词 that。",
+     "tense": "一般过去时 · 宾语从句",
+     "parse": [
+      {
+       "r": "时间状语从句",
+       "t": "when her parents heard about an activity called coasteering – exploring rocks along the coast by climbing and swimming –"
+      },
+      {
+       "r": "主语",
+       "t": "they"
+      },
+      {
+       "r": "谓语",
+       "t": "thought"
+      },
+      {
+       "r": "宾语从句",
+       "t": "Lily would love it"
+      }
+     ],
+     "gram": [
+      {
+       "c": 42,
+       "g": "时间状语从句",
+       "d": "when 引导时间状语从句，表示“当……时”，从句用一般过去时，与主句时态一致。"
+      },
+      {
+       "c": 39,
+       "g": "宾语从句",
+       "d": "thought 后接宾语从句 Lily would love it，连词 that 被省略；从句用 would 表示过去将来。"
+      },
+      {
+       "c": 12,
+       "g": "过去分词作定语",
+       "d": "an activity called coasteering 中 called coasteering 是过去分词短语作后置定语，修饰 activity，相当于 which is called coasteering。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "So ______ her parents heard about an activity called coasteering, they thought Lily would love it.",
+       "opts": [
+        "because of",
+        "during",
+        "when",
+        "although"
+       ],
+       "a": 2,
+       "why": "when 引导时间状语从句，符合“当……时”的语义。although 表让步，语义不通；because of 是介词短语，不能接从句；during 是介词，也不能引导从句。",
+       "c": 42
+      },
+      {
+       "stem": "They thought Lily ______ love it.",
+       "opts": [
+        "would",
+        "would have",
+        "has",
+        "will"
+       ],
+       "a": 0,
+       "why": "主句 thought 是过去时，宾语从句表示过去将来，用 would love。will 时态不一致；would have loved 表示与过去事实相反；has 不能与 love 原形搭配。",
+       "c": 39
+      }
+     ]
+    },
+    {
+     "en": "But then she discovered that on courses at Porthdean, there'd also be people her age jumping from rocks into the sea, and also exploring caves – which she was never normally allowed to do, so she really wanted to go.",
+     "cn": "但后来她发现，在Porthdean的课程上，还会有她这个年纪的人从岩石上跳进海里，还会探索洞穴——这是她平时从来不被允许做的事，所以她真的很想去。",
+     "key": "people her age jumping",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "宾语从句 · 现在分词作定语 · 被动语态 · 非限制性定语从句",
+     "note": "discovered 后是 that 引导的宾语从句，从句中 there'd be 是 there would be；people her age jumping... 是现在分词短语作后置定语。which 引导非限制性定语从句，指代前面探索洞穴这件事；was allowed to 是被动语态。学生易把 jumping 误作谓语，或把 which 理解为修饰 caves。",
+     "tense": "一般过去时 · 被动语态",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "she"
+      },
+      {
+       "r": "谓语",
+       "t": "discovered"
+      },
+      {
+       "r": "宾语从句",
+       "t": "that on courses at Porthdean, there'd also be people her age jumping from rocks into the sea, and also exploring caves"
+      },
+      {
+       "r": "非限制性定语从句",
+       "t": "which she was never normally allowed to do"
+      },
+      {
+       "r": "结果状语从句",
+       "t": "so she really wanted to go"
+      }
+     ],
+     "gram": [
+      {
+       "c": 39,
+       "g": "宾语从句",
+       "d": "discovered 后接 that 引导的宾语从句，从句内部是 there would be 结构，表示“会有”。"
+      },
+      {
+       "c": 12,
+       "g": "现在分词作定语",
+       "d": "people her age jumping from rocks 中 jumping 是现在分词短语作后置定语，修饰 people，表示主动进行的动作。"
+      },
+      {
+       "c": 33,
+       "g": "被动语态",
+       "d": "she was never normally allowed to do 是一般过去时的被动语态，表示“她不被允许做”。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "But then she discovered ______ on courses at Porthdean, there'd also be people her age jumping from rocks into the sea.",
+       "opts": [
+        "which",
+        "if",
+        "that",
+        "what"
+       ],
+       "a": 2,
+       "why": "discovered 后接陈述内容的宾语从句，用 that 引导且 that 可省略。what 不能引导陈述性宾语从句；which 表“哪一个”；if 表“是否”，语义不符。",
+       "c": 39
+      },
+      {
+       "stem": "She was never normally allowed ______ caves.",
+       "opts": [
+        "exploring",
+        "to explore",
+        "explore",
+        "explored"
+       ],
+       "a": 1,
+       "why": "be allowed to do sth 是固定搭配，用不定式作主语补足语。exploring 不能用于该结构；explore 缺 to；explored 为过去分词，不能作 allow 的补足语。",
+       "c": 33
+      }
+     ]
+    },
+    {
+     "en": "But she still asked her dad to go along too and, although he wondered whether he'd like coasteering himself, he knew how much Lily wanted someone to accompany her, so he agreed.",
+     "cn": "但她还是让爸爸也一起去，虽然爸爸不知道自己会不会喜欢海岸攀岩，但他知道莉莉多么希望有人陪她，所以他同意了。",
+     "key": "wondered whether he'd like",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "不定式作宾补 · 让步状语从句 · 宾语从句 · 反身代词",
+     "note": "asked her dad to go along 是 ask sb to do sth 结构；although 引导让步状语从句，其中 whether 引导宾语从句，he'd like 是 he would like。how much 引导宾语从句作 knew 的宾语；himself 是反身代词，强调“他自己”。学生易漏掉 whether，或把 how much 误作疑问句。",
+     "tense": "一般过去时 · 宾语从句",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "she"
+      },
+      {
+       "r": "谓语",
+       "t": "still asked"
+      },
+      {
+       "r": "宾语+宾补",
+       "t": "her dad to go along too"
+      },
+      {
+       "r": "让步状语从句",
+       "t": "although he wondered whether he'd like coasteering himself"
+      },
+      {
+       "r": "主句",
+       "t": "he knew how much Lily wanted someone to accompany her"
+      },
+      {
+       "r": "结果状语从句",
+       "t": "so he agreed"
+      }
+     ],
+     "gram": [
+      {
+       "c": 36,
+       "g": "间接引语（请求）",
+       "d": "ask sb to do sth 是请求句的间接引语结构，用不定式作宾语补足语。"
+      },
+      {
+       "c": 42,
+       "g": "让步状语从句",
+       "d": "although 引导让步状语从句，表示“虽然”，不能与 but 连用。"
+      },
+      {
+       "c": 39,
+       "g": "宾语从句",
+       "d": "wondered 后接 whether 引导的宾语从句，表示“是否”；knew 后接 how much 引导的宾语从句。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "She still asked her dad ______ along too.",
+       "opts": [
+        "to go",
+        "go",
+        "going",
+        "gone"
+       ],
+       "a": 0,
+       "why": "ask sb to do sth 是请求句变间接引语的结构；go 缺 to，going 不能作 ask 的宾补，gone 为过去分词，语义不通。",
+       "c": 36
+      },
+      {
+       "stem": "Although he wondered ______ he'd like coasteering himself, he knew how much Lily wanted someone to accompany her.",
+       "opts": [
+        "which",
+        "that",
+        "what",
+        "whether"
+       ],
+       "a": 3,
+       "why": "wondered 表示“想知道”，后接 whether 引导的宾语从句，意为“是否”。that 不表疑问；what 和 which 在从句中需充当成分，此处从句成分完整。",
+       "c": 39
+      }
+     ]
+    },
+    {
+     "en": "Lily and her dad drove to Porthdean, where they attended a session with their instructors to learn basic safety and techniques, and were given helmets and special wetsuits to keep the cold out.",
+     "cn": "莉莉和爸爸开车到Porthdean，在那里他们和教练一起上了一节课，学习基本的安全知识和技巧，并得到了头盔和特殊的潜水服来御寒。",
+     "key": "were given helmets",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "非限制性定语从句 · 一般过去时被动语态 · 不定式表目的",
+     "note": "where 引导非限制性定语从句，修饰地点 Porthdean；主句有两个并列谓语 attended 和 were given，后者是一般过去时被动语态。to learn 和 to keep 都是不定式表目的。学生易把 where 误作并列连词，或忽略 were given 的被动含义。",
+     "tense": "一般过去时 · 被动语态",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "Lily and her dad"
+      },
+      {
+       "r": "谓语",
+       "t": "drove"
+      },
+      {
+       "r": "地点状语",
+       "t": "to Porthdean"
+      },
+      {
+       "r": "非限制性定语从句",
+       "t": "where they attended a session with their instructors to learn basic safety and techniques, and were given helmets and special wetsuits to keep the cold out"
+      }
+     ],
+     "gram": [
+      {
+       "c": 38,
+       "g": "非限制性定语从句",
+       "d": "where 引导非限制性定语从句，先行词是地点 Porthdean，where 在从句中作地点状语。"
+      },
+      {
+       "c": 33,
+       "g": "被动语态",
+       "d": "were given 是一般过去时的被动语态，与 attended 并列，主语 they 是动作的承受者。"
+      },
+      {
+       "c": 19,
+       "g": "不定式表目的",
+       "d": "to learn basic safety and techniques 和 to keep the cold out 都是不定式短语作目的状语。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "Lily and her dad drove to Porthdean, ______ they attended a session with their instructors.",
+       "opts": [
+        "when",
+        "where",
+        "which",
+        "that"
+       ],
+       "a": 1,
+       "why": "先行词 Porthdean 是地点，从句中缺少地点状语，用 where 引导非限制性定语从句。which 需在从句中作主语或宾语；that 不能引导非限制性定语从句；when 指时间。",
+       "c": 38
+      },
+      {
+       "stem": "They attended a session and ______ helmets and special wetsuits to keep the cold out.",
+       "opts": [
+        "are given",
+        "gave",
+        "have given",
+        "were given"
+       ],
+       "a": 3,
+       "why": "主语 they 是“被给予”头盔和潜水服，且全文为一般过去时，用 were given。gave 是主动且时态/语态不符；are given 时态不符；have given 是主动完成时。",
+       "c": 33
+      }
+     ]
+    },
+    {
+     "en": "But our instructors encouraged the whole group so much, we were ready to try absolutely all the challenges, even stuff we hadn't expected at all, like jumping off high cliffs!",
+     "cn": "但我们的教练极大地鼓励了整个团队，我们准备好尝试所有的挑战，甚至是我们完全没预料到的东西，比如从高高的悬崖上跳下去！",
+     "key": "hadn't expected at all",
+     "quiz": [
+      "meaning",
+      "blank",
+      "grammar"
+     ],
+     "point": "过去完成时 · 定语从句 · 动名词",
+     "note": "we hadn't expected at all 是省略了关系代词 that/which 的定语从句，修饰 stuff；hadn't expected 是过去完成时，表示在“准备好尝试”之前没预料到。like jumping off high cliffs 中 jumping 是动名词作介词 like 的宾语。学生易把 hadn't expected 误用成 didn't expect，或忽略省略的关系词。",
+     "tense": "过去完成时 · 定语从句",
+     "parse": [
+      {
+       "r": "主语",
+       "t": "our instructors"
+      },
+      {
+       "r": "谓语",
+       "t": "encouraged"
+      },
+      {
+       "r": "宾语",
+       "t": "the whole group"
+      },
+      {
+       "r": "程度状语",
+       "t": "so much"
+      },
+      {
+       "r": "主句",
+       "t": "we were ready to try absolutely all the challenges"
+      },
+      {
+       "r": "定语从句",
+       "t": "even stuff we hadn't expected at all"
+      },
+      {
+       "r": "举例状语",
+       "t": "like jumping off high cliffs"
+      }
+     ],
+     "gram": [
+      {
+       "c": 31,
+       "g": "过去完成时",
+       "d": "hadn't expected 表示在过去某个时间点（准备好尝试时）之前没预料到，体现“过去的过去”。"
+      },
+      {
+       "c": 37,
+       "g": "定语从句关系词",
+       "d": "stuff 后接定语从句 we hadn't expected at all，关系代词 that/which 作 expected 的宾语被省略。"
+      },
+      {
+       "c": 20,
+       "g": "动名词",
+       "d": "like jumping off high cliffs 中 jumping 是动名词，作介词 like 的宾语。"
+      }
+     ],
+     "gq": [
+      {
+       "stem": "We were ready to try all the challenges, even stuff we ______ at all.",
+       "opts": [
+        "don't expect",
+        "hadn't expected",
+        "wouldn't expect",
+        "didn't expect"
+       ],
+       "a": 1,
+       "why": "主句 were ready 是过去时，定语从句表示在此之前“没预料到”，用过去完成时 hadn't expected。didn't expect 不能体现“过去的过去”；don't expect 时态不符；wouldn't expect 表意愿，语义不符。",
+       "c": 31
+      },
+      {
+       "stem": "We were ready to try all the challenges, even stuff ______ we hadn't expected at all.",
+       "opts": [
+        "when",
+        "where",
+        "who",
+        "that"
+       ],
+       "a": 3,
+       "why": "先行词 stuff 是物，关系代词在从句中作 expected 的宾语，用 that（可省略）。who 指人；where 指地点；when 指时间。",
+       "c": 37
+      }
+     ]
+    }
+   ],
+   "status": "new",
+   "part": 3,
+   "kind": "长文理解",
+   "word_count": 363,
+   "built": "2026-12-03",
+   "reviewed": true
+  }
+ },
+ "meta": {
+  "parts": 6,
+  "sentences": 24,
+  "built": "2026-12-03",
+  "source": "production reading_texts + fulltext"
+ },
+ "book": "t1",
+ "title": "Test 2"
+}

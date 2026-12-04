@@ -2,6 +2,9 @@
  * 阅读数据迁移：旧站 PET/js/reading-data.js（window.PET_GRAMMAR + window.PET_READING）
  * → frontend/public/data/reading.json
  *
+ * 精读句子覆盖：若 data-src/english/reading-study/pet/<testNo>.json 存在，按 Part 用
+ * tools/build_reading_study.py 生成的句子替换旧站句子（原句保留旧 id，新增句用内容 hash id）。
+ *
  * 校验项：id 唯一 / key∈en / gram.c∈1-42 / parse≥3 / gq 四选项+答案合法+why / quiz 题型合法
  * 规范化：test3-6 缺 no（源 dict 用 "test" 字段，合并脚本丢包了）→ 从 title 或 test 回填
  *
@@ -9,10 +12,12 @@
  */
 const fs = require("fs");
 const path = require("path");
+const crypto = require("crypto");
 
 const ROOT = path.resolve(__dirname, "..");
 const SRC = path.join(ROOT, "..", "PET", "js", "reading-data.js");
 const OUT = path.join(ROOT, "frontend", "public", "data", "reading.json");
+const STUDY = path.join(ROOT, "data-src", "english", "reading-study", "pet");
 const DRY = process.argv.includes("--dry");
 
 // ---------- 读旧站数据 ----------
@@ -61,6 +66,45 @@ const tests = RD.tests.map((t, i) => {
     if (t.book !== "t1") no = t.test != null ? t.test : no;
   }
   return { ...t, no };
+});
+
+// ---------- 精读句子覆盖（data-src/english/reading-study/pet） ----------
+// 全文整理后由 build_reading_study.py 生成；未覆盖的 Part 继续用旧站句子。
+function normEn(s) {
+  return String(s || "").replace(/[’‘]/g, "'").replace(/\s+/g, " ").trim().toLowerCase();
+}
+function shortHash(s) {
+  return crypto.createHash("sha1").update(normEn(s)).digest("hex").slice(0, 10);
+}
+const studyByNo = new Map();
+if (fs.existsSync(STUDY)) {
+  for (const f of fs.readdirSync(STUDY)) {
+    if (!f.endsWith(".json")) continue;
+    const data = JSON.parse(fs.readFileSync(path.join(STUDY, f), "utf8"));
+    if (data && Number.isFinite(data.test_no) && data.parts) studyByNo.set(data.test_no, data);
+  }
+}
+let overlayed = 0;
+tests.forEach((t) => {
+  const study = studyByNo.get(t.no);
+  if (!study) return;
+  const prefix = t.book === "t1" ? `b1t${t.no - 100}` : `t${t.no}`;
+  t.parts.forEach((p) => {
+    const rows = study.parts[String(p.part)]?.sentences;
+    if (!Array.isArray(rows) || !rows.length) return;
+    const oldByEn = new Map((p.sentences || []).map((s) => [normEn(s.en), s]));
+    p.sentences = rows.map((s) => {
+      const kept = oldByEn.get(normEn(s.en));
+      const cps = [...new Set((s.gram || []).map((g) => g.c))];
+      return {
+        ...s,
+        id: kept ? kept.id : `${prefix}p${p.part}h${shortHash(s.en)}`,
+        quiz: Array.isArray(s.quiz) && s.quiz.length ? s.quiz : ["meaning", "blank", "grammar"],
+        cs: cps,
+      };
+    });
+    overlayed += p.sentences.length;
+  });
 });
 
 tests.forEach((t) => {
