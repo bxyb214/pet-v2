@@ -27,6 +27,8 @@
           :length="planLen"
           :days-done="learning.data.plan.days_done"
           :study-days="learning.data.plan.study_days_done ?? []"
+          clickable
+          @pick="dayPick = $event"
         />
 
         <p v-if="totalQuestions" class="muted plan-gen">
@@ -145,13 +147,37 @@
       note="删除后学习进度保留，可重新生成新计划。"
       @confirm="deletePlan"
     />
+
+    <!-- 点任意一天：学习或测试该天，不必按顺序等 -->
+    <n-modal
+      :show="dayPick > 0"
+      preset="card"
+      :title="`第 ${dayPick} 天`"
+      class="day-modal"
+      @update:show="(v) => { if (!v) dayPick = 0 }"
+    >
+      <p class="day-meta">
+        共 {{ pickedDayTotal }} 词
+        <template v-if="pickedDayBreakdown"> · {{ pickedDayBreakdown }}</template>
+        <template v-if="pickedDayTestTotal"> · {{ pickedDayTestTotal }} 道测试题</template>
+      </p>
+      <div class="day-actions">
+        <n-button type="primary" size="large" :disabled="!pickedDayTotal" @click="learnPickedDay">
+          学习第 {{ dayPick }} 天
+        </n-button>
+        <n-button type="primary" secondary size="large" :disabled="!pickedDayTestTotal" @click="testPickedDay">
+          测试第 {{ dayPick }} 天
+        </n-button>
+      </div>
+      <p class="hint day-tip">可以随时补学或提前学习任意一天，完成记录照常累计。</p>
+    </n-modal>
   </div>
 </template>
 
 <script setup lang="ts">
 import { computed, ref, watch } from "vue";
 import { useRouter } from "vue-router";
-import { NButton, NCard, NCheckbox, NInputNumber, NTabPane, NTabs, NTag, useMessage } from "naive-ui";
+import { NButton, NCard, NCheckbox, NInputNumber, NModal, NTabPane, NTabs, NTag, useMessage } from "naive-ui";
 import { useLearningStore } from "../stores/learning";
 import PlanWall from "../components/PlanWall.vue";
 import LoadingBlock from "../components/LoadingBlock.vue";
@@ -173,6 +199,8 @@ const previewDays = ref<PlanDay[]>([]);
 const validateOk = ref(false);
 const creating = ref(false);
 const delOpen = ref(false);
+/** 点击计划墙上的某一天：0 = 未选 */
+const dayPick = ref(0);
 const auth = useAuthStore();
 const message = useMessage();
 
@@ -329,6 +357,26 @@ const nextStudyDay = computed(() => {
   }
   return planLen.value || 1;
 });
+/** 计划墙上选中的那一天（与学习/测试页用同一套 splitPlan 结果） */
+const pickedPlanDay = computed(() => planDays.value[dayPick.value - 1] ?? null);
+const pickedDayTotal = computed(() => pickedPlanDay.value?.total ?? 0);
+const pickedDayBreakdown = computed(() => {
+  const d = pickedPlanDay.value;
+  if (!d) return "";
+  return planKeys.value
+    .map((k) => ({ label: bankMeta.value[k]?.short || k, n: d.banks[k]?.length ?? 0 }))
+    .filter((x) => x.n > 0)
+    .map((x) => `${x.label} ${x.n}`)
+    .join(" · ");
+});
+const pickedDayTestTotal = computed(() => {
+  const d = pickedPlanDay.value;
+  if (!d) return 0;
+  return planKeys.value.reduce(
+    (s, k) => s + (d.banks[k]?.length ?? 0) * planBankDims(k).length,
+    0,
+  );
+});
 const validForm = computed(
   () =>
     Number.isInteger(days.value) &&
@@ -422,6 +470,20 @@ function goLearn(): void {
 function goTest(): void {
   void router.push(`/english/words/study?day=${nextPlanDay.value}`);
 }
+/** 计划墙选中的天：学习页（翻卡） */
+function learnPickedDay(): void {
+  const d = dayPick.value;
+  if (!d) return;
+  dayPick.value = 0;
+  void router.push(`/english/words/study/day?day=${d}`);
+}
+/** 计划墙选中的天：测试页 */
+function testPickedDay(): void {
+  const d = dayPick.value;
+  if (!d) return;
+  dayPick.value = 0;
+  void router.push(`/english/words/study?day=${d}`);
+}
 </script>
 
 <style scoped>
@@ -481,5 +543,10 @@ function goTest(): void {
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-top: 12px; }
 .daycard { background: var(--c-mint-bg, #f6faf7); border-radius: 10px; padding: 10px 12px; }
 .daynum { margin: 0 0 2px; font-weight: 700; font-size: 13.5px; }
+/* 点某一天后的选择弹窗 */
+.day-meta { margin: 0 0 14px; color: var(--c-text-2); font-size: 13.5px; line-height: 1.6; }
+.day-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+.day-actions :deep(.n-button) { min-width: 132px; }
+.day-tip { margin: 14px 0 0; }
 
 </style>

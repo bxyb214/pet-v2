@@ -7,14 +7,22 @@
       <div class="pw-chip tnum">{{ chipText }}</div>
     </div>
 
-    <div class="pw-wall" :class="{ weekly: length > 60 }">
-      <div
+    <div class="pw-wall" :class="{ weekly: weeklyMode }">
+      <component
+        :is="clickable ? 'button' : 'div'"
         v-for="(c, i) in cells"
         :key="c.key"
+        :type="clickable ? 'button' : undefined"
         class="cell"
-        :class="[c.state, c.level ? `lvl${c.level}` : '', { current: c.current, 'has-stars': starMode && c.level > 0 }]"
+        :class="[c.state, c.level ? `lvl${c.level}` : '', {
+          current: c.current,
+          'has-stars': starMode && c.level > 0,
+          pickable: clickable,
+        }]"
         :style="{ animationDelay: `${Math.min(i * 18, 420)}ms` }"
-        :title="c.title"
+        :title="clickable ? `${c.title} · 点击选择` : c.title"
+        :aria-label="clickable ? `${c.title}，点击选择学习或测试` : undefined"
+        @click="clickable && c.day > 0 ? emit('pick', c.day) : undefined"
       >
         <span class="n tnum">{{ c.label }}</span>
         <svg v-if="!starMode && c.state === 'done'" class="ck" viewBox="0 0 24 24" aria-hidden="true">
@@ -25,7 +33,7 @@
             <path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z" />
           </svg>
         </span>
-      </div>
+      </component>
     </div>
 
     <div class="pw-legend">
@@ -54,6 +62,9 @@
  * - 普通模式（阅读/口语计划，不传 studyDays）：三态 done/today/todo。
  * - 星级模式（词汇计划，传入 studyDays）：只学=1 星、只测=2 星、学+测=3 星；
  *   周格取该周所有天的最低星级。
+ *
+ * clickable：格子变成按钮，点击某天 emit pick(day)（词汇计划用于随时学/测任意一天）。
+ * 可点击时即使超过 60 天也保持一格一天，避免一周格无法定位到具体某天。
  */
 import { computed } from "vue";
 import { planStarLevel, planWeekStarLevel, type PlanStarLevel } from "../core/plan";
@@ -65,7 +76,11 @@ const props = defineProps<{
   daysDone: Array<string | number>;
   /** 学习完成的天；传入即进入星级模式，阅读/口语计划不传 */
   studyDays?: Array<string | number>;
+  /** 格子可点击（词汇计划） */
+  clickable?: boolean;
 }>();
+
+const emit = defineEmits<{ pick: [day: number] }>();
 
 type CellState = "done" | "today" | "todo" | "";
 interface Cell {
@@ -75,11 +90,15 @@ interface Cell {
   level: PlanStarLevel;
   current: boolean;
   title: string;
+  /** 该格代表的日（周格为 0） */
+  day: number;
 }
 
 const starMode = computed(() => props.studyDays !== undefined);
 const studySet = computed(() => new Set((props.studyDays ?? []).map(String)));
 const quizSet = computed(() => new Set(props.daysDone.map(String)));
+/** 可点击时按天铺开；否则长计划按周合并 */
+const weeklyMode = computed(() => props.length > 60 && !props.clickable);
 
 function levelOf(day: number): PlanStarLevel {
   return planStarLevel(day, props.daysDone, props.studyDays);
@@ -107,61 +126,57 @@ const firstOpen = computed(() => {
   return 0;
 });
 
+/** 单天格子（两种模式共用） */
+function dayCell(d: number, open: number): Cell {
+  if (!starMode.value) {
+    return {
+      key: `d${d}`,
+      label: String(d),
+      state: quizSet.value.has(String(d)) ? "done" : d === open ? "today" : "todo",
+      level: 0 as PlanStarLevel,
+      current: false,
+      title: `第 ${d} 天`,
+      day: d,
+    };
+  }
+  const level = levelOf(d);
+  const state: CellState = level > 0 ? "" : d === open ? "today" : "todo";
+  const learned = studySet.value.has(String(d));
+  const quizzed = quizSet.value.has(String(d));
+  return {
+    key: `d${d}`,
+    label: String(d),
+    state,
+    level,
+    current: level > 0 && d === open,
+    title: `第 ${d} 天 · 学习${learned ? "✓" : "—"} · 测验${quizzed ? "✓" : "—"}`,
+    day: d,
+  };
+}
+
 const cells = computed<Cell[]>(() => {
   const len = props.length;
   const open = firstOpen.value;
 
-  if (!starMode.value) {
-    const done = quizSet.value;
-    const stateOf = (d: number): CellState =>
-      done.has(String(d)) ? "done" : d === open ? "today" : "todo";
-
-    if (len <= 60) {
-      return Array.from({ length: len }, (_, i) => {
-        const d = i + 1;
-        return {
-          key: `d${d}`, label: String(d), state: stateOf(d),
-          level: 0 as PlanStarLevel, current: false, title: `第 ${d} 天`,
-        };
-      });
-    }
-
-    const weeks = Math.ceil(len / 7);
-    return Array.from({ length: weeks }, (_, i) => {
-      const days = Array.from({ length: 7 }, (_, k) => i * 7 + k + 1).filter((d) => d <= len);
-      const doneN = days.filter((d) => done.has(String(d))).length;
-      const state: CellState = doneN === days.length ? "done" : open && days.includes(open) ? "today" : "todo";
-      return {
-        key: `w${i + 1}`, label: `W${i + 1}`, state,
-        level: 0 as PlanStarLevel, current: false,
-        title: `第 ${i + 1} 周 · ${doneN}/${days.length} 天`,
-      };
-    });
-  }
-
-  if (len <= 60) {
-    return Array.from({ length: len }, (_, i) => {
-      const d = i + 1;
-      const level = levelOf(d);
-      const state: CellState = level > 0 ? "" : d === open ? "today" : "todo";
-      const learned = studySet.value.has(String(d));
-      const quizzed = quizSet.value.has(String(d));
-      return {
-        key: `d${d}`,
-        label: String(d),
-        state,
-        level,
-        current: level > 0 && d === open,
-        title: `第 ${d} 天 · 学习${learned ? "✓" : "—"} · 测验${quizzed ? "✓" : "—"}`,
-      };
-    });
+  // 可点击时必须一格一天，否则点周格无法确定要学哪一天
+  if (props.clickable || len <= 60) {
+    return Array.from({ length: len }, (_, i) => dayCell(i + 1, open));
   }
 
   const weeks = Math.ceil(len / 7);
   return Array.from({ length: weeks }, (_, i) => {
     const days = Array.from({ length: 7 }, (_, k) => i * 7 + k + 1).filter((d) => d <= len);
-    const levels = days.map(levelOf);
-    const level = planWeekStarLevel(levels);
+    if (!starMode.value) {
+      const doneN = days.filter((d) => quizSet.value.has(String(d))).length;
+      const state: CellState = doneN === days.length ? "done" : open && days.includes(open) ? "today" : "todo";
+      return {
+        key: `w${i + 1}`, label: `W${i + 1}`, state,
+        level: 0 as PlanStarLevel, current: false,
+        title: `第 ${i + 1} 周 · ${doneN}/${days.length} 天`,
+        day: 0,
+      };
+    }
+    const level = planWeekStarLevel(days.map(levelOf));
     const learned = days.filter((d) => studySet.value.has(String(d))).length;
     const quizzed = days.filter((d) => quizSet.value.has(String(d))).length;
     const state: CellState = level > 0 ? "" : open && days.includes(open) ? "today" : "todo";
@@ -172,6 +187,7 @@ const cells = computed<Cell[]>(() => {
       level,
       current: level > 0 && open > 0 && days.includes(open),
       title: `第 ${i + 1} 周 · 学习 ${learned}/${days.length} 天 · 测验 ${quizzed}/${days.length} 天`,
+      day: 0,
     };
   });
 });
@@ -201,6 +217,9 @@ const cells = computed<Cell[]>(() => {
   position: relative;
   aspect-ratio: 1 / 1;
   min-height: 44px;
+  padding: 0;
+  font: inherit;
+  color: inherit;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -209,6 +228,13 @@ const cells = computed<Cell[]>(() => {
   background: #fff;
   animation: cell-in var(--dur-3) var(--ease-out) both;
 }
+/* 可点击的格子：整格都是按钮，鼠标/键盘都有明确反馈 */
+.cell.pickable {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.cell.pickable:hover { outline: 2px solid var(--c-primary); outline-offset: 1px; }
+.cell.pickable:focus-visible { outline: 2px solid var(--c-primary-strong); outline-offset: 2px; }
 .cell .n {
   font-size: 12px; font-weight: 700; color: var(--c-text-3);
   font-variant-numeric: tabular-nums; letter-spacing: 0.2px;
